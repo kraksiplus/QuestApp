@@ -1,0 +1,1040 @@
+{
+  "version": 1,
+  "titulo": "Anatomía Patológica C1: repaso P1+P2 (45 anclas)",
+  "preguntas": [
+    {
+      "id": "ap-c1-011",
+      "enunciado": "¿Cuál es la morfología de la apoptosis?",
+      "alternativas": [
+        "Célula de menor tamaño con citoplasma denso y eosinófilo, condensación periférica de la cromatina, fragmentación en cuerpos apoptósicos rodeados de membrana y fagocitosis por macrófagos y células vecinas, sin inflamación",
+        "Tumefacción celular, pérdida de ARN, picnosis y arquitectura conservada del tejido",
+        "Célula de mayor tamaño con citoplasma vacuolado, ruptura de membrana y reacción inflamación neutrofílica",
+        "Condensación central de la cromatina con hinchazón mitocondrial y contenido que escapa al intersticio",
+        "Degeneración vacuolar del RE con figuras de mielina y digestión licuefactiva del citoplasma"
+      ],
+      "respuesta": 0,
+      "pista": "Es la muerte que encoge la célula y no avisa al sistema inmune.",
+      "argumento": "La apoptosis muestra reducción del tamaño celular con citoplasma denso y eosinófilo, condensación periférica de la cromatina (hallazgo más distintivo), cuerpos apoptósicos rodeados de membrana y fagocitosis, sin inflamación.\nLa necrosis comienza con tumefacción, no con reducción del tamaño; invertir esa dirección es la trampa clásica.\nLa membrana apoptósica permanece intacta y no hay escape de contenido ni inflamación.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap02",
+        "muerte_celular"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 43"
+    },
+    {
+      "id": "ap-c1-012",
+      "enunciado": "¿Cuáles son los tipos de necrosis y un ejemplo de cada uno?",
+      "alternativas": [
+        "Coagulativa (isquemia, SNC), licuefactiva (tuberculosis), caseosa (pancreatitis), grasa (vasculitis), fibrinoide (gangrena seca) y gangrenosa (infarto renal)",
+        "Coagulativa (infarto isquémico), licuefactiva (infección bacteriana y SNC), caseosa (tuberculosis), grasa...",
+        "Coagulativa, licuefactiva, caseosa, grasa y fibrinoide; la gangrena es un quinto patrón específico de muerte celular, con su propia vía bioquímica",
+        "Coagulativa (tuberculosis), caseosa (infarto), grasa (SNC), licuefactiva (pancreatitis) y fibrinoide (gangrena húmeda)",
+        "Solo existen tres patrones: coagulativa, licuefactiva y caseosa; la grasa, la fibrinoide y la gangrenosa son variantes de la coagulativa"
+      ],
+      "respuesta": 1,
+      "pista": "Empareja cada patrón con su ejemplar clásico; uno de los seis es más un término clínico que un patrón.",
+      "argumento": "Coagulativa: infarto isquémico (todos los órganos menos encéfalo); licuefactiva: infección bacteriana y SNC; caseosa: tuberculosis; grasa: pancreatitis; fibrinoide: vasculitis inmunitaria; gangrenosa: isquemia de extremidad, húmeda si sobreinfección.\nEl SNC y la tuberculosis están en los pares opuestos de la lista correcta.\nLa gangrena es término clínico, normalmente necrosis coagulativa, no un patrón específico ni otro ejemplar.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap02",
+        "necrosis"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 40-41"
+    },
+    {
+      "id": "ap-c1-013",
+      "enunciado": "¿Cómo se ve una necrosis al microscopio?",
+      "alternativas": [
+        "Basofilia citoplásmica por acumulación de ARN, hipercromasia nuclear persistente y arquitectura siempre destruida",
+        "Cromatina condensada en la periferia nuclear con cuerpos rodeados de membrana y sin inflamación de tipo neutrofílico",
+        "Mayor eosinofilia citoplásmica (pérdida de ARN), pérdida progresiva del núcleo por picnosis, cariorexis y cariólisis...",
+        "Tumefacción con vacuolas del RE y cambio graso, reversibles al eliminar el estímulo",
+        "Degeneración hialina del citoplasma con cuerpos de psamoma laminados"
+      ],
+      "respuesta": 2,
+      "pista": "Tres cambios nucleares en secuencia y un citoplasma que se vuelve rosa.",
+      "argumento": "La necrosis muestra mayor eosinofilia citoplásmica, pérdida progresiva del núcleo por picnosis, cariorexis y cariólisis (desaparece en 1-2 días) y arquitectura conservada (coagulativa) o digerida (licuefactiva); puede haber figuras de mielina y citoplasma vacuolado.\nLa eosinofilia reemplaza a la basofilia por pérdida de ARN.\nPicnosis, cariorexis y cariólisis son cambios de degradación del ADN, no causas distintas.\nLa condensación periférica y los cuerpos membranosos son de apoptosis.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap02",
+        "necrosis"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 40"
+    },
+    {
+      "id": "ap-c1-039",
+      "enunciado": "¿Cuál es la evolución habitual esperada en un proceso inflamatorio agudo?",
+      "alternativas": [
+        "Resolución completa, curación por reposición de tejido conjuntivo o progresión a inflamación crónica",
+        "Progresión constante a inflamación crónica en todo proceso agudo, con fibrosis y destrucción tisular sostenida.",
+        "Necrosis tisular extensa y muerte como destino habitual.",
+        "Resolución espontánea sin posibilidad de cicatriz.",
+        "Conversión invariable en cicatriz queloideana."
+      ],
+      "respuesta": 0,
+      "pista": "Piensa en tres destinos posibles, no en uno solo.",
+      "argumento": "La inflamación aguda evoluciona a resolución (lesión breve y tejido regenerable), cicatrización (destrucción mayor o tejido no regenerativo) o cronicidad (agente persistente). Necrosis y muerte son consecuencias graves, no destinos normales.\nLa cronicidad exige que el agresor no se elimine: no es el destino normal.\nNecrosis y muerte corresponden a procesos descontrolados.\nResolución sin cicatriz solo si la lesión es breve y limitada.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap03",
+        "inflamacion"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 95, 102"
+    },
+    {
+      "id": "ap-c1-066",
+      "enunciado": "¿Cuál es la diferencia entre hiperemia y congestión?",
+      "alternativas": [
+        "Hiperemia: pasiva, venosa, por obstrucción del drenaje linfático; congestión: activa, arteriolar, por inflamación aguda.",
+        "Ambas son pasivas; la hiperemia es capilar y la congestión es linfática.",
+        "Ambas son activas; la hiperemia es neural y la congestión es miogénica.",
+        "La hiperemia es cianótica por hemoglobina desoxigenada; la congestión es roja y cálida.",
+        "Hiperemia: proceso activo por dilatación arteriolar; congestión: proceso pasivo por menor flujo de salida venoso"
+      ],
+      "respuesta": 4,
+      "pista": "Activo frente a pasivo; el pulmón rojo-azulado con macrófagos cargados orienta a una de ellas.",
+      "argumento": "La hiperemia es activa, arteriolar, por aumento del aporte (inflamación, músculo en ejercicio); la congestión es pasiva, venosa, por dificultad del retorno (insuficiencia cardiaca, obstrucción venosa).\nPulmón rojo-azulado con macrófagos cargados de hemosiderina es congestión crónica, no hiperemia.\nEl color cianótico se debe a hemoglobina desoxigenada.\nLos ejes invertidos son el error típico.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap04",
+        "hemodinamia"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 117"
+    },
+    {
+      "id": "ap-c1-067",
+      "enunciado": "¿Cuál es la diferencia entre embolia y trombosis, y cuál es el tipo de embolismo más frecuente?",
+      "alternativas": [
+        "La trombosis viaja por la sangre hasta impactar a distancia; la embolia se forma en el sitio mismo de la lesión endotelial.",
+        "Trombosis: se forma en el sitio; embolia: masa desprendida que migra. La más frecuente es el tromboembolismo",
+        "El embolismo más frecuente es el de líquido amniótico por su alta incidencia obstétrica.",
+        "El embolismo más frecuente es el graso, tras fracturas de huesos largos.",
+        "La embolia siempre es un coágulo post mortem desprendido de la pared."
+      ],
+      "respuesta": 1,
+      "pista": "Uno se forma y queda; el otro viaja e impacta.",
+      "argumento": "La trombosis es un coágulo formado en el vaso, en el sitio; la embolia es una masa desprendida que viaja por la sangre y se impacta en otro punto. El embolismo más frecuente es el tromboembolismo, un trombo desprendido.\nNo todo émbolo es un trombo: también hay grasa, aire, líquido amniótico, colesterol y tumor.\nLa embolia grasa y la amniótica son raras frente al tromboembolismo.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap04",
+        "hemodinamia"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 130"
+    },
+    {
+      "id": "ap-c1-068",
+      "enunciado": "¿Cuáles son los tres tipos de shock y un ejemplo de cada uno?",
+      "alternativas": [
+        "Obstructivo (anemia grave), hipovolémico (deshidratación leve) y séptico (quemadura extensa sin infección).",
+        "Cardiogénico (hemorragia digestiva), hipovolémico (taponamiento cardiaco) y séptico (neumotórax a tensión).",
+        "Neurógeno (infarto de miocardio), obstructivo (pérdida de volumen) y anafiláctico (arritmia).",
+        "Cardiogénico por falla de bomba, hipovolémico por volumen reducido y séptico por vasodilatación periférica",
+        "Cardiogénico (fibrilación auricular aislada sin falla), distributivo (estenosis valvular grave) y hipovolémico (embolia pulmonar masiva aguda)."
+      ],
+      "respuesta": 3,
+      "pista": "Asocia cada tipo a bomba, volumen o vasos.",
+      "argumento": "Los tres tipos clásicos son el cardiogénico (fallo de bomba: infarto, arritmia grave), el hipovolémico (pérdida de volumen: hemorragia masiva) y el séptico o distributivo (infección bacteriana grave con vasodilatación).\nLa clasificación actual agrega el obstructivo (taponamiento, embolia pulmonar masiva) y el neurógeno o anafiláctico.\nEl shock séptico no es hipovolémico: hay vasodilatación y fuga capilar, no solo pérdida de volumen.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap04",
+        "hemodinamia"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 134-135"
+    },
+    {
+      "id": "ap-c1-070",
+      "enunciado": "¿Cuál es la tríada de Virchow?",
+      "alternativas": [
+        "Estasis venosa prolongada, hipoxia tisular y acidosis metabólica; el factor más importante es la hipoxia mantenida.",
+        "Vasodilatación, fuga capilar y activación de la coagulación; el más importante es el factor tisular.",
+        "Lesión endotelial, flujo anómalo (estasis o turbulencia) e hipercoagulabilidad",
+        "Hipertensión, hiperlipidemia e hiperglicemia; el más importante es el daño vascular crónico.",
+        "Turbulencia arterial, bradicardia y leucopenia; el más importante es el flujo lento."
+      ],
+      "respuesta": 2,
+      "pista": "Tres factores; el endotelio manda. Explica la trombosis, no la embolia.",
+      "argumento": "La tríada de Virchow reúne lesión endotelial, alteración del flujo sanguíneo (estasis o turbulencia) e hipercoagulabilidad; la integridad del endotelio es el factor más importante.\nLa tríada explica la trombosis, no la embolia; la embolia es una consecuencia posible del trombo.\nVasodilatación y fuga capilar pertenecen al shock séptico.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap04",
+        "hemodinamia"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 125"
+    },
+    {
+      "id": "ap-c1-071",
+      "enunciado": "¿Cuál es la diferencia entre infarto rojo y blanco?",
+      "alternativas": [
+        "El rojo es anémico: oclusión arterial en órgano sólido con estasis marcada; el blanco es hemorrágico: oclusión venosa en tejido laxo.",
+        "Ambos se producen por oclusión venosa; difieren solo en la velocidad de instalación.",
+        "El rojo ocurre en órganos con circulación terminal; el blanco, en órganos con doble circulación.",
+        "El blanco es siempre hemorrágico por reperfusión; el rojo nunca tiene sangre en su interior.",
+        "Rojo: oclusión venosa, tejido laxo o reperfusión (pulmón, intestino); blanco: oclusión arterial en órgano sólido (bazo, riñón)."
+      ],
+      "respuesta": 4,
+      "pista": "Rojos: pulmón, intestino, testículo; blancos: corazón, bazo, riñón.",
+      "argumento": "El infarto rojo (hemorrágico) se produce por oclusión venosa, en tejido laxo, con circulación doble o por reperfusión: pulmón, intestino, testículo. El blanco (anémico) se produce por oclusión arterial en un órgano sólido con circulación terminal: corazón, bazo, riñón.\nEl pulmón casi nunca infarta por su doble circulación; cuando lo hace, el infarto es rojo.\nLos órganos de cada tipo están invertidos en el distractor.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap04",
+        "hemodinamia"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 133-134"
+    },
+    {
+      "id": "ap-c1-100",
+      "enunciado": "Lactante con hipotonía generalizada, cardiomegalia masiva y fracaso cardiorrespiratorio. ¿Qué glucogenosis es y qué enzima falta?",
+      "alternativas": [
+        "Pompe: glucogenosis con cardiomegalia masiva y falla cardiorrespiratoria en 2 años",
+        "Enfermedad de von Gierke (tipo I) por déficit de glucosa-6-fosfatasa, con hepatomegalia e hipoglucemia",
+        "Enfermedad de McArdle (tipo V) por déficit de glucógeno fosforilasa muscular",
+        "Enfermedad de Cori (tipo III) por déficit de enzima desramificadora",
+        "Enfermedad de Hers (tipo VI) por déficit de fosforilasa hepática"
+      ],
+      "respuesta": 0,
+      "pista": "Fíjate en qué órgano domina el depósito de glucógeno y en qué compartimento celular ocurre.",
+      "argumento": "Pompe (tipo II) es la única glucogenosis lisosómica: la alfa-glucosidasa ácida falla y el glucógeno balona los lisosomas, con cardiomegalia masiva y muerte en 2 años.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap05",
+        "glucogenosis"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 161-162"
+    },
+    {
+      "id": "ap-c1-101",
+      "enunciado": "Además de la trisomía 21, ¿cuáles son las trisomías autosómicas viables y sus síndromes?",
+      "alternativas": [
+        "Trisomía 8, síndrome de Warkany y trisomía 9, síndrome mosaico",
+        "Monosomía 18, síndrome de Turner y monosomía 13, síndrome de Patau",
+        "Trisomía 12, síndrome de Kabuki y trisomía 16, aborto temprano",
+        "Trisomía 22, síndrome cat eye y trisomía 16p11.2, síndrome de deleción",
+        "Trisomía 18, síndrome de Edwards y trisomía 13, síndrome de Patau"
+      ],
+      "respuesta": 4,
+      "pista": "Solo dos autosomas aparte del 21 toleran una copia extra hasta el nacimiento.",
+      "argumento": "Las trisomías viables son la 18 (Edwards, 1/8.000) y la 13 (Patau, 1/15.000), con malformaciones más graves que la 21 y fallecimiento en meses.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap05",
+        "cromosomopatias"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 167-169"
+    },
+    {
+      "id": "ap-c1-102",
+      "enunciado": "En el síndrome de Prader-Willi, ¿qué alelo del cromosoma 15 falta o está inactivo?",
+      "alternativas": [
+        "Deleción o pérdida de expresión del cromosoma 15 paterno (15q11-q13)",
+        "Deleción o pérdida de expresión del cromosoma 15 materno (15q11-q13)",
+        "Disomía uniparental paterna del cromosoma 15 con impronta alterada",
+        "Deleción del cromosoma 22q11.2 de origen materno",
+        "Duplicación del brazo largo del cromosoma 15 de origen paterno"
+      ],
+      "respuesta": 0,
+      "pista": "El origen parental del alelo perdido define el diagnóstico: es un espejo con Angelman.",
+      "argumento": "Prader-Willi: falta el alelo paterno del 15q11-q13 (deleción paterna 70%, disomia uniparental materna 20-25%). Angelman es el espejo con el alelo materno de UBE3A.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap05",
+        "impronta"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 178-179"
+    },
+    {
+      "id": "ap-c1-127",
+      "enunciado": "Un paciente con esclerosis sistémica presenta un corazón con fibrosis miocárdica. En otra autopsia, un corazón con vegetaciones endocárdicas verrugosas en válvulas corresponde a qué entidad?",
+      "alternativas": [
+        "Fibrosis miocárdica y pericarditis; las vegetaciones verrugosas son Libman-Sacks del LES",
+        "Endocarditis trombótica no bacteriana de la caquexia",
+        "Endocarditis infecciosa por Streptococcus viridans",
+        "Valvulopatía reumática crónica con comisuras fusionadas",
+        "Degeneración mixomatosa de la válvula mitral"
+      ],
+      "respuesta": 0,
+      "pista": "Las vegetaciones no bacterianas sobre válvulas deformadas por inmunocomplejos son del LES.",
+      "argumento": "La esclerosis sistémica produce fibrosis miocárdica y de múltiples órganos; las vegetaciones verrugosas no bacterianas corresponden a Libman-Sacks del LES.\nTrombótica no bacteriana: vegetaciones sobre válvulas normales en estados de hipercoagulabilidad, no verrugosas del LES.\nInfecciosa y reumática: vegetaciones bacterianas o deformación por fibrosis con fusión de comisuras.\nMixomatosa: engrosamiento gelatinoso de cúspides, sin vegetaciones.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap06",
+        "autoinmunidad"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 228"
+    },
+    {
+      "id": "ap-c1-128",
+      "enunciado": "Un injerto renal se necrosa en pocas horas tras el trasplante, con necrosis fibrinoide y trombosis de vasos. ¿Cuál es el mecanismo?",
+      "alternativas": [
+        "Arterioesclerosis del injerto por proliferación intimal crónica",
+        "Reacción injerto contra huésped del injerto mismo",
+        "Infiltrado de linfocitos T CD8+ con tubulitis",
+        "Depósitos granulares de C4d en el endotelio",
+        "Anticuerpos preformados contra antígenos del donante"
+      ],
+      "respuesta": 4,
+      "pista": "Pocas horas: hay anticuerpos que ya estaban en el receptor antes del trasplante.",
+      "argumento": "El rechazo hiperagudo ocurre en pocas horas por anticuerpos preformados (grupos sanguíneos o HLA previos), con necrosis fibrinoide y trombosis; se previene con prueba cruzada.\nCrónico: arterioesclerosis del injerto, semanas a años.\nCelular agudo: días a semanas, tubulitis.\nC4d: rechazo agudo humoral, también días a semanas.\nEICH: los linfocitos del donante atacan al receptor, no aplica al injerto.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap06",
+        "trasplante"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 236-237"
+    },
+    {
+      "id": "ap-c1-129",
+      "enunciado": "¿Cuál es la función de los linfocitos T reguladores al término de la respuesta inmunitaria?",
+      "alternativas": [
+        "Producir anticuerpos contra el antígeno residual",
+        "Activar la vía clásica del complemento",
+        "Actuar como citolisis directa de células infectadas",
+        "Presentar antígenos a linfocitos T vírgenes",
+        "Limitan la respuesta inmunitaria e impiden reacciones contra antígenos propios"
+      ],
+      "respuesta": 4,
+      "pista": "Son CD4+ CD25+ FOXP3+, con IL-10 y TGF-beta: ponen el freno.",
+      "argumento": "Los Treg frenan o limitan la respuesta una vez eliminado el antígeno, impidiendo reacciones contra antígenos propios y así evitando autolesión, autoinmunidad y alergia.\nNo producen anticuerpos ni presentan antígeno (funciones de B y CPA).\nCitólisis directa es del CTL CD8+.\nComplemento no requiere Treg.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap06",
+        "regulacion"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 216-217"
+    },
+    {
+      "id": "ap-c1-131",
+      "enunciado": "Un paciente con rinitis y asma alérgica tiene sensibilización mediada por IgE sobre mastocitos. ¿Cómo se denomina esta forma de hipersensibilidad?",
+      "alternativas": [
+        "Tipo II por anticuerpos contra células propias",
+        "Tipo III por depósito de inmunocomplejos",
+        "Tipo I o sensibilidad inmediata",
+        "Tipo IV por citocinas de Th1 y Th17",
+        "Tipo IV por citólisis directa de CTL"
+      ],
+      "respuesta": 2,
+      "pista": "Inmediata equivale a alergia, mediada por IgE en FceRI de mastocitos.",
+      "argumento": "La sensibilidad inmediata es la hipersensibilidad tipo I (alergia): IgE unida a FceRI de mastocitos, con degranulación e histamina tras la reexposición al alérgeno.\nTipo II: anticuerpos contra células o matriz.\nTipo III: inmunocomplejos circulantes.\nTipo IV: mediada por células, sin anticuerpos.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap06",
+        "hipersensibilidad"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 204-205"
+    },
+    {
+      "id": "ap-c1-161",
+      "enunciado": "¿Cómo se caracterizan los tumores malignos?",
+      "alternativas": [
+        "Bien diferenciados, encapsulados y de crecimiento lento",
+        "Su velocidad de crecimiento es el eje que discrimina entre benigno y maligno",
+        "Anaplasia, polimorfismo, mitosis atípicas, pérdida de polaridad, invasión y metástasis",
+        "Siempre de crecimiento rápido, con cápsula verdadera bien delimitada",
+        "Benignos al inicio y malignizados solo si metastatizan"
+      ],
+      "respuesta": 2,
+      "pista": "El eje no es la velocidad de crecimiento, sino tres propiedades histológicas y biológicas.",
+      "argumento": "Los malignos son anaplásicos, con pleomorfismo, mitosis atípicas y pérdida de polaridad; infiltran sin cápsula verdadera y metastatizan con frecuencia.\nLa velocidad de crecimiento no discrimina de forma fiable: hay malignos lentos.\nEl resto de alternativas describe al benigno o le atribuye cápsula verdadera.\nFuente: Robbins 10e, p. 270, 276.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap07",
+        "neoplasias"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 270, 276"
+    },
+    {
+      "id": "ap-c1-162",
+      "enunciado": "¿Qué caracteriza la invasión tisular en el contexto de malignidad?",
+      "alternativas": [
+        "Infiltración progresiva sin planos de división ni cápsula",
+        "Expansión centrífuga lenta que comprime el estroma y forma una cápsula fibrosa",
+        "Crecimiento exclusivamente intraluminal sin afectar la membrana basal",
+        "Diseminación a sitios discontinuos con el primario",
+        "Cápsula aparente que separa al tumor del tejido sano y facilita la enucleación"
+      ],
+      "respuesta": 0,
+      "pista": "Es infiltración, no expansión; y ojo con la seudoencapsulación.",
+      "argumento": "La invasión maligna es infiltración progresiva sin planos de división, con penetración de estructuras adyacentes (patrón tipo cangrejo).\nLa cápsula aparente es seudoencapsulación de malignos lentos, no invasión.\nLa diseminación discontinua es metástasis, no invasión local.\nFuente: Robbins 10e, p. 273-274.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap07",
+        "neoplasias"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 273-274"
+    },
+    {
+      "id": "ap-c1-163",
+      "enunciado": "¿Cuál es el criterio que confirma inequívocamente la malignidad de un tumor?",
+      "alternativas": [
+        "La invasividad local demostrada en la histología",
+        "La anaplasia con pleomorfismo, mitosis atípicas y pérdida de polaridad",
+        "El crecimiento rápido con necrosis central",
+        "La metástasis a sitios discontinuos con el primario",
+        "La ausencia de cápsula en el estudio macroscópico"
+      ],
+      "respuesta": 3,
+      "pista": "Es la única señal que no admite excepciones, aunque existan tumores invasivos que nunca la presentan.",
+      "argumento": "La metástasis, diseminación a sitios discontinuos, confirma inequívocamente la malignidad.\nInvasión y metástasis son propiedades separables: gliomas y carcinomas basocelulares invaden y casi nunca metastatizan.\nLa anaplasia es altamente predictiva pero no inequívoca.\nFuente: Robbins 10e, p. 274.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap07",
+        "neoplasias"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 274"
+    },
+    {
+      "id": "ap-c1-218",
+      "enunciado": "¿Cuál es la diferencia central entre marasmo y kwashiorkor?",
+      "alternativas": [
+        "El kwashiorkor cursa con emaciación intensa sin edema y albúmina conservada",
+        "El marasmo es por exceso de calorías derivadas del catabolismo tumoral",
+        "El marasmo cursa con hipoalbuminemia grave y edema generalizado",
+        "El kwashiorkor es carencia dietética pura de calorías sin compromiso proteico",
+        "Marasmo: déficit grave de calorías; kwashiorkor: déficit proteico relativo con edema"
+      ],
+      "respuesta": 4,
+      "pista": "El eje que separa ambos es calorías versus proteínas, y el marcador es la albúmina.",
+      "argumento": "Kwashiorkor: privación de proteínas con calorías suficientes, hipoalbuminemia, edema e hígado graso; marasmo: falta de calorías con emaciación y albúmina normal [p. 434-435]. Las otras alternativas invierten los hallazgos.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap09",
+        "desnutricion"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 434-435"
+    },
+    {
+      "id": "ap-c1-240",
+      "enunciado": "¿Qué define el SMSL y qué lo diferencia de la muerte súbita inesperada del lactante (MSIL)?",
+      "alternativas": [
+        "Muerte súbita de un lactante menor de 1 año no explicada tras autopsia completa, investigación del lugar de la muerte e historia clínica; es diagnóstico de exclusión",
+        "Muerte súbita del lactante en la que la autopsia revela una causa anatómica o bioquímica, como infección, malformación o QT prolongado",
+        "Cualquier muerte inesperada de un lactante hallado muerto en la cuna, con o sin hallazgos en la autopsia",
+        "Muerte del lactante explicada por causas genéticas arrítmicas (QT prolongado) demostradas en estudio molecular postmortem",
+        "Muerte súbita que ocurre siempre durante el sueño y que representa la totalidad de las muertes inesperadas del lactante"
+      ],
+      "respuesta": 0,
+      "pista": "La clave está en lo que la investigación exhaustiva no encuentra.",
+      "argumento": "El SMSL exige que la investigación exhaustiva (autopsia, lugar, historia) no explique la muerte; es de exclusión. La MSIL con causa hallada (infección, malformación, QT prolongado) deja de ser SMSL; el SMSL es cerca de la mitad de las MSIL.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap10",
+        "smsl"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 473-474"
+    },
+    {
+      "id": "ap-c1-241",
+      "enunciado": "Lactante prematuro con cianosis progresiva antes de 30 minutos y radiografía en vidrio esmerilado. ¿Qué alteración etiopatogénica y qué morfología pulmonar caben esperar?",
+      "alternativas": [
+        "Infiltrado inflamatorio abundante con reacción neutrófila intensa y condensación lobular, por aspiración de líquido amniótico infectado",
+        "Pulmones sólidos, sin aire, que se hunden; membranas hialinas eosinófilas y alvéolos colapsados",
+        "Obstrucción mecánica de la vía aérea por líquido claro, con hiperinsuflación pulmonar y enfisema intersticial difuso",
+        "Hipoplasia pulmonar por oligohidramnios, con pulmón hipoplásico y neumotórax bilateral, sin membranas hialinas",
+        "Hemorragia alveolar masiva por hipoxia, con pulmón rojo-purpúreo que flota en el agua y edema masivo"
+      ],
+      "respuesta": 1,
+      "pista": "El dato radiológico orienta a una membrana que recubre los espacios aéreos.",
+      "argumento": "El SDR es un déficit de surfactante con atelectasia progresiva: pulmón sólido que se hunde, alveolos colapsados y membranas hialinas de fibrina. La reacción neutrófila es escasa, y las lesiones solo se ven en lactantes que han respirado, nunca en mortinatos.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap10",
+        "sdr"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 459-460"
+    },
+    {
+      "id": "ap-c1-242",
+      "enunciado": "¿Cuáles son los tres componentes de la combinación histológica clásica del tumor de Wilms y a qué estadio del desarrollo imita?",
+      "alternativas": [
+        "Blastema, cartílago y músculo liso; imita la metanefrogia y la diferenciación mesenquimática",
+        "Epitelio, estroma y células ganglionares; imita la migración de la cresta neural al riñón en desarrollo",
+        "Blastema, epitelio y estroma: combinación trifásica",
+        "Blastema, epitelio y anaplasia; los tres componentes obligatorios imitan el glomérulo fetal",
+        "Estroma schwanniano, neurópilo y seudorrosetas; imita la diferenciación de la cresta neural"
+      ],
+      "respuesta": 2,
+      "pista": "Histología trifásica que replica cómo se forma el riñón.",
+      "argumento": "El Wilms clásico es trifásico: blastema de células azules pequeñas, epitelio tubuloglomerular abortivo y estroma fibroblástico o mixoide, a veces con músculo esquelético; replica los estadios de la nefrogenia. La anaplasia (~5%, TP53) es un hallazgo de mal pronóstico, no un componente obligatorio.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap10",
+        "wilms"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 482"
+    },
+    {
+      "id": "ap-c1-243",
+      "enunciado": "¿Qué es el nefroblastoma y cómo se ve macroscópicamente?",
+      "alternativas": [
+        "Tumor maligno más diagnosticado en lactancia (mediana 18 meses), típico del mediastino posterior o la glándula suprarrenal, con hemorragia y calcificaciones",
+        "Tumor renal quístico bilateral de presentación neonatal, asociado a hipertensión grave y a la secuencia de Potter",
+        "Tumor renal viloso papilar de adultos que aparece antes de los 10 años en el 5% de los casos, con invasión de la vena renal",
+        "Tumor renal primario más frecuente de la infancia; masa bien delimitada y trifásica al corte",
+        "Masa renal indurada con carcinoma in situ multifocal bilateral, propia del síndrome de Denys-Drash, con necrosis extensa"
+      ],
+      "respuesta": 3,
+      "pista": "Pensar en el tumor renal pediátrico clásico y su supervivencia cercana al 90%.",
+      "argumento": "El nefroblastoma (Wilms) es el tumor renal primario más frecuente de la infancia, con pico a los 2-5 años y masa bien delimitada, solitaria (10% bilateral), grisácea, blanda y homogénea. La opción suprarrenal describe el neuroblastoma, su principal diferencial.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap10",
+        "wilms"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 480, 482"
+    },
+    {
+      "id": "ap-c1-268",
+      "enunciado": "Necrosis y semilunas glomerulares en nefritis lúpica, ¿a qué clase corresponden?",
+      "alternativas": [
+        "Clase VI, esclerosante avanzada",
+        "Clase IV, proliferativa difusa",
+        "Clase III, focal",
+        "Clase V, membranosa",
+        "Clase II, proliferativa mesangial"
+      ],
+      "respuesta": 1,
+      "pista": "Separe lo activo de lo quemado: necrosis y semilunas son lesiones agudas.",
+      "argumento": "La clase IV proliferativa difusa (mitad o más de los glomérulos, asas de alambre) es la que muestra necrosis y semilunas. La VI es esclerosante avanzada: más del 90% esclerosados, silente e irreversible, sin necrosis. La III es focal, la V membranosa con nefrótico y la II solo mesangial.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap20",
+        "rinon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 226, Cap. 6"
+    },
+    {
+      "id": "ap-c1-269",
+      "enunciado": "¿Qué morfología de la nefritis mesangial es observable en tinción de H&E?",
+      "alternativas": [
+        "Nada, el óptico es completamente normal",
+        "Solo los depósitos de IgA mesangiales",
+        "Sin cambios en microscopía óptica: se diagnostica por inmunofluorescencia y microscopía electrónica",
+        "Espículas de la membrana basal glomerular",
+        "Borramiento difuso de los pedicelos de los podocitos"
+      ],
+      "respuesta": 2,
+      "pista": "El nombre del patrón dice si el glomérulo se ve normal al microscopio óptico.",
+      "argumento": "La nefritis mesangial mínima lúpica no tiene cambios estructurales con microscopía óptica: el diagnóstico se hace con inmunofluorescencia y microscopía electrónica. La proliferativa mesangial sí muestra hipercelularidad en H&E, pero sin afectar los capilares glomerulares. Las demás opciones describen lesiones proliferativas, membranosas o esclerosantes, que sí se ven en H&E.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap20",
+        "rinon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 920-921"
+    },
+    {
+      "id": "ap-c1-270",
+      "enunciado": "¿Qué separa la nefropatía lúpica focal (clase III) de la difusa (clase IV)?",
+      "alternativas": [
+        "La presencia de asas de alambre solo en la clase IV",
+        "El tipo de depósito: subendotelial en la III y subepitelial en la IV, sin diferencias de gravedad por glomérulo",
+        "La clase III cursa con síndrome nefrótico y la IV con síndrome nefrítico",
+        "El porcentaje de glomérulos comprometidos: menos del 50% frente a mitad o más",
+        "La clase IV es siempre silente y irreversible, la III activa"
+      ],
+      "respuesta": 3,
+      "pista": "El corte es cuantitativo, sobre cuántos glomérulos.",
+      "argumento": "La clase III compromete menos del 50% de los glomérulos y la IV la mitad o más, siendo la más frecuente y grave, con asas de alambre por depósitos subendoteliales. El eje es el porcentaje, no la intensidad por glomérulo. Asas de alambre acompañan a la IV pero no la definen; la V es la membranosa nefrótica.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap20",
+        "rinon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 226, Cap. 6"
+    },
+    {
+      "id": "ap-c1-040",
+      "enunciado": "¿Cuáles son las células principales de la respuesta inflamatoria aguda y por qué los monocitos no son la respuesta correcta?",
+      "alternativas": [
+        "Los monocitos, porque llegan a las 24-48 h y dominan las reacciones prolongadas.",
+        "Los linfocitos, células centrales de toda respuesta inflamatoria inicial.",
+        "Los neutrófilos, que aparecen primero y son los más numerosos.",
+        "Los eosinófilos, por su predominio en las infecciones bacterianas agudas.",
+        "Los macrófagos activados M1, responsables de la fase precoz."
+      ],
+      "respuesta": 2,
+      "pista": "Fíjate en la cronología: 6-24 h frente a 24-48 h.",
+      "argumento": "Los neutrófilos dominan la fase aguda: llegan a las 6-24 h, son los más numerosos en sangre, responden antes a quimiocinas y se adhieren mejor a selectinas P y E.\nLos monocitos llegan a las 24-48 h y dominan reacciones prolongadas: son el casi-acierto clásico.\nLinfocitos caracterizan infecciones virales e hipersensibilidad.\nEosinófilos corresponden a alergias y helmintiasis.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap03",
+        "inflamacion"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 73, 79"
+    },
+    {
+      "id": "ap-c1-041",
+      "enunciado": "¿Cuál es el principal efecto de la prostaglandina D2?",
+      "alternativas": [
+        "El aumento de la permeabilidad vascular como efecto dominante.",
+        "La quimiotaxis selectiva de neutrófilos al foco inflamatorio.",
+        "La vasoconstricción intensa y el broncoespasmo, típicos de los cisteinil-leucotrienos sobre el músculo liso.",
+        "La activación del complemento por vía alternativa.",
+        "La vasodilatación, con contribución al edema junto a PGE2."
+      ],
+      "respuesta": 4,
+      "pista": "Producida por mastocitos; piensa en qué hace al vaso.",
+      "argumento": "La PGD2, de origen mastocitario, es vasodilatadora y contribuye al edema junto a la PGE2; es secundariamente quimiotáctica.\nEl aumento de permeabilidad es efecto menor: no es su papel principal.\nLa quimiotaxis leucocitaria principal corresponde al LTB4.\nVasoconstricción y broncoespasmo son de los cisteinil-leucotrienos (LTC4/D4/E4).",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap03",
+        "inflamacion"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 87"
+    },
+    {
+      "id": "ap-c1-069",
+      "enunciado": "¿Cuál es la complicación más importante de la trombocitopenia inducida por heparina?",
+      "alternativas": [
+        "La trombosis venosa o arterial, en cerca del 50% de los casos.",
+        "La hemorragia masiva por el descenso severo de plaquetas, que ocurre en más del 80% de los pacientes tratados.",
+        "La aplasia medular irreversible que obliga a trasplante de precursores.",
+        "La leucemia aguda promielocítica como complicación tardía.",
+        "La coagulación intravascular diseminada benigna y autolimitada."
+      ],
+      "respuesta": 0,
+      "pista": "El nombre engaña: lo que mata no es el sangrado.",
+      "argumento": "La complicación más importante de la TIH es la trombosis, venosa o arterial, en cerca del 50% de los casos; la embolia pulmonar es la más temida, pero también hay gangrena de extremidades, infarto de miocardio y ACV.\nEl nombre dice trombocitopenia, pero lo que mata es la trombosis; la trombocitopenia es solo la manifestación más frecuente.\nEl sangrado masivo no es la complicación característica.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap04",
+        "hemodinamia"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 127"
+    },
+    {
+      "id": "ap-c1-103",
+      "enunciado": "¿Cuáles son las indicaciones de estudio genético en pacientes adultos?",
+      "alternativas": [
+        "Malformaciones múltiples congénitas y retraso del desarrollo no explicado en el niño",
+        "Tamizaje universal de portadores antes del embarazo",
+        "Antecedente de un solo caso de cáncer de aparición tardía en la familia",
+        "Cáncer hereditario y trastornos neurodegenerativos familiares",
+        "Cualquier hipoacusia neurosensorial aislada del adulto"
+      ],
+      "respuesta": 3,
+      "pista": "Las indicaciones pediátricas no valen aquí: en adultos el peso está en la oncogenética y los neurodegenerativos.",
+      "argumento": "En adultos se estudia cáncer hereditario (familia, varios tipos, edad joven), monogénicas inusualmente leves (FQ atenuada) y neurodegenerativos (Alzheimer familiar, Huntington).",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap05",
+        "diagnostico_molecular"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 181"
+    },
+    {
+      "id": "ap-c1-130",
+      "enunciado": "¿Cuál es el primer paso para generar linfocitos Th1 a partir de un linfocito T CD4+ virgen?",
+      "alternativas": [
+        "Presentación por una CPA con coestimulación B7-CD28",
+        "Unión del antígeno nativo al receptor de célula B madura",
+        "Activación del complejo de ataque de membrana sobre la CPA",
+        "Recombinación somática de los genes del TCR en el timo",
+        "Secretión de IL-4 por células NK del tejido linfoide"
+      ],
+      "respuesta": 0,
+      "pista": "Señal 1 (TCR-CPA) más señal 2 (CD28-B7), sobre todo con célula dendrítica.",
+      "argumento": "La presentación del antígeno por una CPA (sobre todo dendrítica) al CD4+ virgen, con coestimuladores B7 que reconocen CD28, inicia la diferenciación a Th1.\nSin señal 2 hay anergia, no Th1.\nLa recombinación del TCR ocurre antes, en el timo, y no diferencia subtipos.\nIL-4 orienta a Th2, no a Th1.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap06",
+        "activacion_t"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 200"
+    },
+    {
+      "id": "ap-c1-186",
+      "enunciado": "¿Se ven las bacterias en un corte en H&E de rutina? ¿Qué sí se ve?",
+      "alternativas": [
+        "No se ven; solo se observa la inflamación y la necrosis que produce",
+        "Sí, se ven bacilos y cocos teñidos por la hematoxilina si la carga bacteriana del tejido es alta",
+        "Sí, pero solo bacterias Gram positivas, porque retienen el cristal violeta del H&E",
+        "No se ven y tampoco hay nada característico, por lo que el corte es inútil en bacteriología",
+        "Sí, si se usa contraste de fase sobre el corte en parafina"
+      ],
+      "respuesta": 0,
+      "pista": "Lo visible en H&E es el patrón inflamatorio del huésped, no el germen en sí.",
+      "argumento": "Las bacterias no se observan en H&E de rutina; requieren Gram, Ziehl-Neelsen, cultivo o PCR. Lo visible es la inflamación supurativa, la necrosis y a veces colonias basófilas.\nDistractores: afirmar que se ven bacilos o cocos en H&E es la trampa típica; el Gram no depende del H&E; negar todo hallazgo ignora el patrón inflamatorio; el contraste de fase no es técnica de rutina en parafina.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap08",
+        "tecnica"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 348, 403"
+    },
+    {
+      "id": "ap-c1-187",
+      "enunciado": "¿Qué se ve al microscopio en una infección viral y cómo se confirma el diagnóstico?",
+      "alternativas": [
+        "Exudado neutrófilico denso con colonias bacterianas basófilas, confirmado con tinción de Gram del tejido",
+        "Necrosis caseosa con granulomas epitelioides, confirmada con Ziehl-Neelsen",
+        "Endarteritis proliferativa con infiltrado plasmocítico, confirmada con serología treponémica",
+        "Infiltrado mononuclear con inclusiones y sincitios; confirmación con PCR o serología",
+        "Edema intersticial puro sin cambios celulares, confirmado por cultivo de tejido estándar"
+      ],
+      "respuesta": 3,
+      "pista": "Lo que se ve son los cambios celulares del huésped, no el virión.",
+      "argumento": "La infección viral muestra infiltrado mononuclear, inclusiones citoplasmáticas o nucleares y células multinucleadas (sincitios); se confirma con PCR, serología o inmunohistoquímica.\nDistractores: el exudado neutrófilico con colonias es bacteriano; la necrosis caseosa es TB; la endarteritis con plasmocitos es sífilis; el edema puro sin efecto citopático no describe infección viral.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap08",
+        "virus"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 348, 354-356"
+    },
+    {
+      "id": "ap-c1-188",
+      "enunciado": "Describa la sífilis y cómo se ve al microscopio.",
+      "alternativas": [
+        "ITS por Treponema pallidum; al microscopio endarteritis proliferativa con infiltrado plasmocítico",
+        "ITS con chancro doloroso y linfadenopatía supurativa; al microscopio infiltrado neutrófilico difuso con abscesos",
+        "Infección granulomatosa con necrosis caseosa y bacilos acidorresistentes en macrófagos",
+        "Infección viral con inclusiones tipo Cowdry A y células multinucleadas en la piel",
+        "Micosis con hifas angioinvasoras y exantema palmo-plantar en la fase aguda"
+      ],
+      "respuesta": 0,
+      "pista": "El plasmocito y la arteritis obliterante son la pista microscópica.",
+      "argumento": "Sífilis: ITS por T. pallidum con chancro duro, exantema palmo-plantar, latencia y gomas; al microscopio endoarteritis proliferativa con infiltrado plasmocítico denso.\nDistractores: el chancro doloroso con neutrófilos es chancroide; la necrosis caseosa con bacilos ácido-resistentes es TB; las inclusiones Cowdry A son VHS; las hifas angioinvasoras son mucormicosis.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap08",
+        "sifilis"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 376-379"
+    },
+    {
+      "id": "ap-c1-189",
+      "enunciado": "¿Cómo se ve Chlamydia trachomatis en la tinción de Gram?",
+      "alternativas": [
+        "Como cocos Gram negativos en diplococos extracelulares, el patrón clásico en el exudado uretral",
+        "Como bacilos Gram positivos intracelulares con cuerpos de inclusión basófilos",
+        "No se tiñe de forma fiable con Gram; se diagnostica por PCR o cultivo celular",
+        "Se ve como bacilos ácido-resistentes finos en la tinción de Gram modificada",
+        "Se tiñe bien con Gram pero solo en la fase de cuerpo reticular intracelular"
+      ],
+      "respuesta": 2,
+      "pista": "Está dentro de la célula: el Gram extracelular no la capta de forma confiable.",
+      "argumento": "C. trachomatis no se tiñe de forma fiable con Gram; es intracelular obligada. Se diagnostica por inmunofluorescencia, PCR o cultivo, viendo cuerpos de inclusión intracitoplasmáticos.\nDistractores: los diplococos gramnegativos extracelulares son Neisseria; los bacilos grampositivos intracelulares no corresponden; los ácido-resistentes son micobacterias; el cuerpo reticular no se tiñe con Gram tampoco.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap08",
+        "chlamydia"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 381-382, 403"
+    },
+    {
+      "id": "ap-c1-190",
+      "enunciado": "¿Qué forma microscópica presenta Cryptococcus neoformans?",
+      "alternativas": [
+        "Levadura de 4 a 6 µm con cápsula gruesa y gemación de base estrecha",
+        "Levadura de 8 a 15 µm con gemación de base ancha y pared doble contorno",
+        "Hifas con septos y ramificación en ángulo agudo",
+        "Hifas anchas sin septos con ramificación en ángulo recto",
+        "Quistes ovales que se tiñen con plata metenamina dentro de un exudado alveolar espumoso característico"
+      ],
+      "respuesta": 0,
+      "pista": "La clave del examen es la gemación: estrecha, no ancha.",
+      "argumento": "Cryptococcus: levadura esférica u oval de 4-6 µm con cápsula gruesa teñible con mucicarmín y gemación de base estrecha.\nDistractores: la gemación de base ancha y pared doble es Blastomyces; las hifas septadas en ángulo agudo son Aspergillus; las hifas sin septos en ángulo recto son Mucor; los quistes con plata en exudado espumoso son Pneumocystis.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap08",
+        "hongos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 386, 403"
+    },
+    {
+      "id": "ap-c1-191",
+      "enunciado": "¿A qué enfermedad corresponde la endarteritis proliferativa y dónde es clave?",
+      "alternativas": [
+        "Tuberculosis, en los focos de Ghon parenquimatosos",
+        "Lepra lepromatosa, en los nervios periféricos de la piel",
+        "Rickettsiosis, por daño directo del endotelio vascular del SNC tras la picadura del vector",
+        "Sífilis terciaria, en los vasa vasorum de la aortitis sifilítica",
+        "Sífilis primaria, exclusivamente en el chancro duro"
+      ],
+      "respuesta": 3,
+      "pista": "Piensa en los vasa vasorum y en las fases tardías de una espiroquetosis.",
+      "argumento": "La endoarteritis proliferativa es lesión característica de la sífilis terciaria en los vasa vasorum de la aortitis; produce isquemia de la pared y aneurisma, y también se ve en el chancro y las gomas.\nDistractores: la TB tiene granulomas caseosos; la lepra se asocia a neuritis, no a arteritis de vasa vasorum; las rickettsias dañan endotelio pero no producen endarteritis proliferativa; atribuirla solo a la primaria ignora gomas y aortitis.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap08",
+        "sifilis"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 376-379"
+    },
+    {
+      "id": "ap-c1-215",
+      "enunciado": "¿Qué hallazgo medular es prácticamente patognomónico de la anorexia nerviosa?",
+      "alternativas": [
+        "Médula aplásica vacía, con desaparición de todos los componentes hematopoyéticos y del estroma graso",
+        "Reemplazo de la médula por fibrosis de retícula densa, como en la mielofibrosis avanzada",
+        "Transformación gelatinosa: grasa aumentada con depósito de sustancia mucinosa",
+        "Infiltración por células hematopoyéticas inmaduras en focos compactos",
+        "Necrosis medular extensa con pérdida de arquitectura trabecular"
+      ],
+      "respuesta": 2,
+      "pista": "El nombre del hallazgo describe el aspecto que ve el patólogo en la biopsia.",
+      "argumento": "La transformación gelatinosa (grasa aumentada más sustancia mucinosa) es prácticamente patognomónica de la anorexia nerviosa [p. 435]. La aplasia y la fibrosis son diagnósticos distintos; la necrosis no forma parte del cuadro.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap09",
+        "anorexia"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 435"
+    },
+    {
+      "id": "ap-c1-216",
+      "enunciado": "¿Qué es la hipocelularidad medular y cuáles son causas posibles?",
+      "alternativas": [
+        "Disminución de los elementos hematopoyéticos, causada por anorexia, quimioterapia, radiación o aplasia medular",
+        "Aumento de la proporción de grasa medular por hiperplasia adiposa benigna del adulto mayor",
+        "Infiltración de la médula por células neoplásicas que desplazan la hematopoyesis normal",
+        "Médula de celularidad normal pero con maduración detenida en la línea eritroide",
+        "Aumento difuso de los precursores hematopoyéticos con dismielopoyesis asociada"
+      ],
+      "respuesta": 0,
+      "pista": "Es un hallazgo descriptivo, no una enfermedad: piensa en qué reduce los elementos hematopoyéticos.",
+      "argumento": "Hipocelularidad es la disminución de elementos hematopoyéticos; causas: anorexia (médula gelatinosa), quimioterapia, radiación y aplasia medular [p. 435, 431]. Las demás opciones describen hipercelularidad, infiltración o maduración normal.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap09",
+        "medula"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 435"
+    },
+    {
+      "id": "ap-c1-217",
+      "enunciado": "¿Qué lesión produce la deficiencia de vitamina A?",
+      "alternativas": [
+        "Escorbuto con hemorragias y mala cicatrización por defecto de hidroxilación del colágeno",
+        "Beriberi cardíaco y neuropatía periférica por falla de enzimas dependientes de tiamina",
+        "Osteomalacia en el adulto por exceso de osteoide no mineralizado",
+        "Ceguera nocturna y xeroftalmía con queratomalacia",
+        "Pelagra con dermatitis, diarrea y demencia por déficit de niacina"
+      ],
+      "respuesta": 3,
+      "pista": "Piensa en el epitelio y en la retina: qué tejido necesita esta vitamina como precursora.",
+      "argumento": "La vitamina A es esencial para los fotorreceptores y el epitelio: su déficit da ceguera nocturna y xeroftalmía con queratomalacia [p. 438]. Escorbuto es de vitamina C, beriberi de B1, pelagra de niacina y osteomalacia de vitamina D.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap09",
+        "vitaminas"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 438"
+    },
+    {
+      "id": "ap-c1-244",
+      "enunciado": "Considerando la frecuencia global y la mortalidad en menores de 15 años, ¿cuál es el cáncer más frecuente de la infancia?",
+      "alternativas": [
+        "Neuroblastoma",
+        "Tumor de Wilms",
+        "Linfoma no Hodgkin",
+        "Rabdomiosarcoma",
+        "Leucemia"
+      ],
+      "respuesta": 4,
+      "pista": "El eje del enunciado es frecuencia global y mortalidad, no tumores sólidos ni renales.",
+      "argumento": "La leucemia es el cáncer más frecuente del niño y causa más muertes antes de los 15 años que todos los demás tumores juntos. El neuroblastoma es el sólido extracraneal más frecuente y el Wilms el renal primario más frecuente, pero no el cáncer más frecuente global.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap10",
+        "tumores"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 477"
+    },
+    {
+      "id": "ap-c1-267",
+      "enunciado": "Defina nefritis y describa su morfología macroscópica y microscópica.",
+      "alternativas": [
+        "Inflamación del glomérulo con hipercelularidad endocapilar y depósitos inmunes",
+        "Inflamación tubulointersticial supurativa con abscesos corticales y neutrófilos intratubulares",
+        "Necrosis papilar con exudado fibrinoso y glomérulos esclerosados",
+        "Infiltración linfocitaria intersticial con fibrosis y túbulos atróficos",
+        "Trombosis de arteriolas con necrosis cortical y hemorragia"
+      ],
+      "respuesta": 0,
+      "pista": "El bloque del examen usa nefritis en el sentido glomerular, no tubulointersticial.",
+      "argumento": "En el contexto del examen, nefritis es inflamación del glomérulo (glomerulonefritis): macro con riñones pálidos y petequias corticales, micro con hipercelularidad endocapilar, neutrófilos, depósitos y semilunas en las formas graves. La segunda opción es pielonefritis, una nefritis tubulointersticial supurativa; las demás describen necrosis papilar, fibrosis intersticial o infarto cortical.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap20",
+        "rinon"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 900, 906, 909"
+    },
+    {
+      "id": "ap-c1-271",
+      "enunciado": "¿Cuáles son los hallazgos de la enfermedad con cambios mínimos en microscopía óptica?",
+      "alternativas": [
+        "Hipercelularidad endotelial y mesangial con neutrófilos",
+        "Espículas de MBG con tinción de plata",
+        "Depósitos granulares de IgG y C3",
+        "Sólo lipidosis tubular, los glomérulos son normales",
+        "Semilunas fibrocelulares en algunos glomérulos"
+      ],
+      "respuesta": 3,
+      "pista": "El nombre lo dice: el óptico no aporta; busque el único hallazgo indirecto permitido.",
+      "argumento": "Los glomérulos son normales al óptico; lo único visible puede ser lipidosis tubular por la proteinuria. El borramiento difuso de podocitos es de microscopía electrónica y la IF es negativa. Hipercelularidad con neutrófilos corresponde a la postinfecciosa y las espículas a la membranosa.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap20",
+        "rinon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 914"
+    },
+    {
+      "id": "ap-c1-291",
+      "enunciado": "¿Qué debe y qué no debe incluir el examen en el lugar del fallecimiento?",
+      "alternativas": [
+        "Registrar los hallazgos físicos del sitio sin explicar la causa de muerte",
+        "Registrar los hallazgos y además establecer la causa de muerte en el sitio",
+        "Reconstruir la historia clínica del paciente antes de mover el cuerpo",
+        "Registrar solo los signos de violencia, omitiendo el entorno y la data estimada",
+        "Determinar la manera de muerte y firmar el certificado en el escenario"
+      ],
+      "respuesta": 0,
+      "pista": "El rol en el sitio es registrar, no diagnosticar.",
+      "argumento": "Debe registrar los hallazgos físicos del sitio según la edad del individuo: posición del cuerpo, temperatura, livideces, rigidez, signos de violencia y características del entorno. No debe intentar explicar la causa de muerte ni reconstruir la historia clínica: eso corresponde a la autopsia.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "legal"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P2",
+      "fuente": "Base del certamen"
+    }
+  ]
+}
