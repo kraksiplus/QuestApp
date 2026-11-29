@@ -8,7 +8,7 @@
       "alternativas": [
         "Célula de menor tamaño con citoplasma denso y eosinófilo, condensación periférica de la cromatina, fragmentación en cuerpos apoptósicos rodeados de membrana y fagocitosis por macrófagos y células vecinas, sin inflamación",
         "Tumefacción celular, pérdida de ARN, picnosis y arquitectura conservada del tejido",
-        "Célula de mayor tamaño con citoplasma vacuolado, ruptura de membrana y reacción inflamación neutrofílica",
+        "Célula de mayor tamaño con citoplasma vacuolado, ruptura de la membrana plasmática y reacción inflamatoria neutrofílica, con núcleo que desaparece por cariólisis, arquitectura del tejido destruida y contenido que escapa al intersticio",
         "Condensación central de la cromatina con hinchazón mitocondrial y contenido que escapa al intersticio",
         "Degeneración vacuolar del RE con figuras de mielina y digestión licuefactiva del citoplasma"
       ],
@@ -30,7 +30,7 @@
       "enunciado": "¿Cuáles son los tipos de necrosis y un ejemplo de cada uno?",
       "alternativas": [
         "Coagulativa (isquemia, SNC), licuefactiva (tuberculosis), caseosa (pancreatitis), grasa (vasculitis), fibrinoide (gangrena seca) y gangrenosa (infarto renal)",
-        "Coagulativa (infarto isquémico), licuefactiva (infección bacteriana y SNC), caseosa (tuberculosis), grasa...",
+        "Coagulativa (infarto), licuefactiva (infección y SNC), caseosa (tuberculosis), grasa (pancreatitis), fibrinoide (vasculitis) y gangrenosa",
         "Coagulativa, licuefactiva, caseosa, grasa y fibrinoide; la gangrena es un quinto patrón específico de muerte celular, con su propia vía bioquímica",
         "Coagulativa (tuberculosis), caseosa (infarto), grasa (SNC), licuefactiva (pancreatitis) y fibrinoide (gangrena húmeda)",
         "Solo existen tres patrones: coagulativa, licuefactiva y caseosa; la grasa, la fibrinoide y la gangrenosa son variantes de la coagulativa"
@@ -54,7 +54,7 @@
       "alternativas": [
         "Basofilia citoplásmica por acumulación de ARN, hipercromasia nuclear persistente y arquitectura siempre destruida",
         "Cromatina condensada en la periferia nuclear con cuerpos rodeados de membrana y sin inflamación de tipo neutrofílico",
-        "Mayor eosinofilia citoplásmica (pérdida de ARN), pérdida progresiva del núcleo por picnosis, cariorexis y cariólisis...",
+        "Mayor eosinofilia citoplásmica por pérdida de ARN, núcleo con picnosis, cariorrexis y cariólisis, y arquitectura conservada o digerida",
         "Tumefacción con vacuolas del RE y cambio graso, reversibles al eliminar el estímulo",
         "Degeneración hialina del citoplasma con cuerpos de psamoma laminados"
       ],
