@@ -1,0 +1,754 @@
+{
+  "version": 1,
+  "titulo": "Anatomía Patológica C1: 06 Inmunología",
+  "preguntas": [
+    {
+      "id": "ap-c1-127",
+      "enunciado": "Un paciente con esclerosis sistémica presenta un corazón con fibrosis miocárdica. En otra autopsia, un corazón con vegetaciones endocárdicas verrugosas en válvulas corresponde a qué entidad?",
+      "alternativas": [
+        "Endocarditis de Libman-Sacks del LES",
+        "Endocarditis trombótica no bacteriana de la caquexia",
+        "Endocarditis infecciosa por Streptococcus viridans",
+        "Valvulopatía reumática crónica con comisuras fusionadas",
+        "Degeneración mixomatosa de la válvula mitral"
+      ],
+      "respuesta": 0,
+      "pista": "Las vegetaciones no bacterianas sobre válvulas deformadas por inmunocomplejos son del LES.",
+      "argumento": "La esclerosis sistémica produce fibrosis miocárdica y de múltiples órganos; las vegetaciones verrugosas no bacterianas corresponden a Libman-Sacks del LES.\nTrombótica no bacteriana: vegetaciones sobre válvulas normales en estados de hipercoagulabilidad, no verrugosas del LES.\nInfecciosa y reumática: vegetaciones bacterianas o deformación por fibrosis con fusión de comisuras.\nMixomatosa: engrosamiento gelatinoso de cúspides, sin vegetaciones.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap06",
+        "autoinmunidad"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 228"
+    },
+    {
+      "id": "ap-c1-128",
+      "enunciado": "Un injerto renal se necrosa en pocas horas tras el trasplante, con necrosis fibrinoide y trombosis de vasos. ¿Cuál es el mecanismo?",
+      "alternativas": [
+        "Arterioesclerosis del injerto por proliferación intimal crónica",
+        "Reacción injerto contra huésped del injerto mismo",
+        "Infiltrado de linfocitos T CD8+ con tubulitis",
+        "Depósitos granulares de C4d en el endotelio",
+        "Anticuerpos preformados contra antígenos del donante"
+      ],
+      "respuesta": 4,
+      "pista": "Pocas horas: hay anticuerpos que ya estaban en el receptor antes del trasplante.",
+      "argumento": "El rechazo hiperagudo ocurre en pocas horas por anticuerpos preformados (grupos sanguíneos o HLA previos), con necrosis fibrinoide y trombosis; se previene con prueba cruzada.\nCrónico: arterioesclerosis del injerto, semanas a años.\nCelular agudo: días a semanas, tubulitis.\nC4d: rechazo agudo humoral, también días a semanas.\nEICH: los linfocitos del donante atacan al receptor, no aplica al injerto.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap06",
+        "trasplante"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 236-237"
+    },
+    {
+      "id": "ap-c1-129",
+      "enunciado": "¿Cuál es la función de los linfocitos T reguladores al término de la respuesta inmunitaria?",
+      "alternativas": [
+        "Producir anticuerpos contra el antígeno residual",
+        "Activar la vía clásica del complemento",
+        "Actuar como citolisis directa de células infectadas",
+        "Presentar antígenos a linfocitos T vírgenes",
+        "Frenar la respuesta y evitar la autoinmunidad"
+      ],
+      "respuesta": 4,
+      "pista": "Son CD4+ CD25+ FOXP3+, con IL-10 y TGF-beta: ponen el freno.",
+      "argumento": "Los Treg frenan o limitan la respuesta una vez eliminado el antígeno, impidiendo reacciones contra antígenos propios y así evitando autolesión, autoinmunidad y alergia.\nNo producen anticuerpos ni presentan antígeno (funciones de B y CPA).\nCitólisis directa es del CTL CD8+.\nComplemento no requiere Treg.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap06",
+        "regulacion"
+      ],
+      "dificultad": "facil",
+      "fuente": "Robbins 10e, p. 216-217"
+    },
+    {
+      "id": "ap-c1-130",
+      "enunciado": "¿Cuál es el primer paso para generar linfocitos Th1 a partir de un linfocito T CD4+ virgen?",
+      "alternativas": [
+        "Presentación por una CPA con coestimulación B7-CD28",
+        "Unión del antígeno nativo al receptor de célula B madura",
+        "Activación del complejo de ataque de membrana sobre la CPA",
+        "Recombinación somática de los genes del TCR en el timo",
+        "Secretión de IL-4 por células NK del tejido linfoide"
+      ],
+      "respuesta": 0,
+      "pista": "Señal 1 (TCR-CPA) más señal 2 (CD28-B7), sobre todo con célula dendrítica.",
+      "argumento": "La presentación del antígeno por una CPA (sobre todo dendrítica) al CD4+ virgen, con coestimuladores B7 que reconocen CD28, inicia la diferenciación a Th1.\nSin señal 2 hay anergia, no Th1.\nLa recombinación del TCR ocurre antes, en el timo, y no diferencia subtipos.\nIL-4 orienta a Th2, no a Th1.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap06",
+        "activacion_t"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 200"
+    },
+    {
+      "id": "ap-c1-131",
+      "enunciado": "Un paciente con rinitis y asma alérgica tiene sensibilización mediada por IgE sobre mastocitos. ¿Cómo se denomina esta forma de hipersensibilidad?",
+      "alternativas": [
+        "Tipo II por anticuerpos contra células propias",
+        "Tipo III por depósito de inmunocomplejos",
+        "Tipo I o sensibilidad inmediata",
+        "Tipo IV por citocinas de Th1 y Th17",
+        "Tipo IV por citólisis directa de CTL"
+      ],
+      "respuesta": 2,
+      "pista": "Inmediata equivale a alergia, mediada por IgE en FceRI de mastocitos.",
+      "argumento": "La sensibilidad inmediata es la hipersensibilidad tipo I (alergia): IgE unida a FceRI de mastocitos, con degranulación e histamina tras la reexposición al alérgeno.\nTipo II: anticuerpos contra células o matriz.\nTipo III: inmunocomplejos circulantes.\nTipo IV: mediada por células, sin anticuerpos.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap06",
+        "hipersensibilidad"
+      ],
+      "dificultad": "facil",
+      "fuente": "Robbins 10e, p. 204-205"
+    },
+    {
+      "id": "ap-c1-132",
+      "enunciado": "¿Cuál es la diferencia esencial entre la inmunidad innata y la adaptativa?",
+      "alternativas": [
+        "La innata usa anticuerpos y la adaptativa fagocitos",
+        "La innata genera reordenamientos de receptor y la adaptativa no",
+        "La innata solo actúa contra virus y la adaptativa contra bacterias",
+        "La innata depende del timo y la adaptativa de la médula ósea",
+        "La innata responde al instante sin memoria; la adaptativa tarda y tiene memoria"
+      ],
+      "respuesta": 4,
+      "pista": "El eje es velocidad y memoria, no el tipo de microbio.",
+      "argumento": "La innata responde de inmediato, sin memoria ni especificidad fina (barreras, fagocitos, NK, complemento); la adaptativa tarda días, es más potente y tiene memoria (humoral B y celular T).\nLa innata no usa anticuerpos ni reordenamientos de receptor (eso es RAG en T y B).\nNinguna se restringe a un tipo de microbio.\nAmbos sistemas se estimulan mutuamente.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap06",
+        "inmunidad_basica"
+      ],
+      "dificultad": "facil",
+      "fuente": "Robbins 10e, p. 190"
+    },
+    {
+      "id": "ap-c1-133",
+      "enunciado": "El inflamasoma NLRP-3 es un complejo citosólico cuya activación produce qué evento clave?",
+      "alternativas": [
+        "Activación de NF-kB y producción de interferones tipo I",
+        "Activación de la caspasa 1 y de la IL-1",
+        "Degranulación del mastocito por C3a y C5a",
+        "Presentación de péptidos por clase II del CPH",
+        "Lisis celular por el complejo de ataque de membrana"
+      ],
+      "respuesta": 1,
+      "pista": "Inflamasoma: NLRP-3, adaptador y caspasa 1; el resultado es una citocina pirogénica.",
+      "argumento": "El inflamasoma (NLRP-3, adaptador y caspasa 1) activa la IL-1; sus alteraciones causan síndromes autoinflamatorios y participan en gota y ateroesclerosis.\nNF-kB e IRF son las vías de los TLR, no del inflamasoma.\nAnafilotoxinas y CAM son del complemento.\nClase II es de las CPA.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap06",
+        "inmunidad_innata"
+      ],
+      "dificultad": "dificil",
+      "fuente": "Robbins 10e, p. 191-192"
+    },
+    {
+      "id": "ap-c1-134",
+      "enunciado": "Una célula infectada por virus reduce la expresión de clase I del CPH. ¿Qué linfocito la reconoce y la mata?",
+      "alternativas": [
+        "Linfocito B mediante su BCR específico",
+        "Linfocito T CD4+ mediante sus receptores inhibidores",
+        "Linfocito NK porque predomina la señal activadora",
+        "Mastocito mediante FceRI",
+        "Linfocito Treg mediante FOXP3"
+      ],
+      "respuesta": 2,
+      "pista": "La clase I normal frena a esta célula; si baja, la señal activadora gana.",
+      "argumento": "El NK reconoce clase I del CPH con receptores inhibidores; si la clase I baja (infección, tumor), predomina la señal activadora y mata la célula. Secreta IFN-gamma y expresa CD16.\nEl B no mata células infectadas y el CD4 reconoce clase II en CPA.\nMastocito y Treg no son citotóxicos.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap06",
+        "inmunidad_innata"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 192-193"
+    },
+    {
+      "id": "ap-c1-135",
+      "enunciado": "¿Qué uso diagnóstico tiene la detección de los reordenamientos de los genes del receptor de antígeno?",
+      "alternativas": [
+        "Distinguir proliferación monoclonal de policlonal",
+        "Confirmar el diagnóstico de amiloidosis por biopsia",
+        "Identificar el rechazo agudo humoral del injerto",
+        "Tipificar el patrón de los anticuerpos antinucleares",
+        "Demostrar anticuerpos preformados en la prueba cruzada"
+      ],
+      "respuesta": 0,
+      "pista": "Solo T y B reordenan sus genes de receptor, mediante RAG-1 y RAG-2.",
+      "argumento": "Los reordenamientos mediados por RAG-1 y RAG-2 solo existen en linfocitos T y B: una población monoclonal (un solo reordenamiento) apoya neoplasia; la policlonal es reactiva.\nAmiloide se confirma con rojo Congo.\nRechazo humoral se marca con C4d.\nANA se tipifica por patrón de inmunofluorescencia.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap06",
+        "diagnostico"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 194"
+    },
+    {
+      "id": "ap-c1-136",
+      "enunciado": "¿Cuál de las siguientes describe correctamente la clase II del CPH?",
+      "alternativas": [
+        "HLA-A, B y C con beta2-microglobulina, en todas las células nucleadas, reconocida por CD8+",
+        "HLA-DP, DQ y DR, en macrófagos, linfocitos B y células dendríticas, reconocida por CD4+",
+        "Cadena gamma común compartida por varias citocinas, ligada al cromosoma X",
+        "Receptor de complemento CR2/CD21, usado por el virus de Epstein-Barr",
+        "Molécula coestimulatoria B7 (CD80/CD86) de la célula presentadora"
+      ],
+      "respuesta": 1,
+      "pista": "Clase II presenta péptidos extracelulares a CD4, solo en células presentadoras.",
+      "argumento": "La clase II (HLA-DP, DQ, DR) presenta péptidos endosomales extracelulares, es reconocida por CD4+ y está en macrófagos, linfocitos B y DC.\nHLA-A, B, C con beta2-microglobulina y reconocimiento por CD8 corresponde a clase I.\nCadena gamma común es de la IDCG.\nCR2 y B7 no son moléculas del CPH.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap06",
+        "cph"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 198-199"
+    },
+    {
+      "id": "ap-c1-137",
+      "enunciado": "Un paciente con infección por micobacteria intracelular requiere activación clásica del macrófago. ¿Qué subtipo de CD4+ domina esa respuesta?",
+      "alternativas": [
+        "Th2, con IL-4, IL-5 e IL-13",
+        "Th17, con IL-17 e IL-22",
+        "Th1, con IFN-gamma",
+        "Treg, con IL-10 y TGF-beta",
+        "TFH, con CD40L en el centro germinal"
+      ],
+      "respuesta": 2,
+      "pista": "IFN-gamma activa clásicamente al macrófago contra microbios intracelulares.",
+      "argumento": "Th1 secreta IFN-gamma y realiza la activación clásica del macrófago frente a microbios intracelulares.\nTh2 media IgE, eosinófilos y helmintos (y la vía alternativa de reparación).\nTh17 recluta neutrófilos contra bacterias extracelulares y hongos.\nTreg frena y TFH ayuda al linfocito B.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap06",
+        "subtipos_cd4"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 201-202"
+    },
+    {
+      "id": "ap-c1-138",
+      "enunciado": "¿En cuál de las siguientes lesiones participan los linfocitos T CD8+ citotóxicos como mecanismo principal?",
+      "alternativas": [
+        "Anemia hemolítica autoinmunitaria por opsonización de eritrocitos",
+        "Glomerulonefritis por inmunocomplejos con hipocomplementemia",
+        "Destrucción de células beta en la diabetes de tipo I",
+        "Urticaria y anafilaxis por degranulación de mastocitos",
+        "Angioedema hereditario por déficit del inhibidor de C1"
+      ],
+      "respuesta": 2,
+      "pista": "El CTL mata células del propio organismo que albergan antígeno citoplásmico.",
+      "argumento": "Los CD8+ diferenciados en CTL matan células con microbios citoplásmicos, tumorales o de injertos; participan en la diabetes de tipo I (células beta), hepatitis viral y rechazo del injerto.\nAnemia hemolítica y GMN por inmunocomplejos son mediadas por anticuerpos (tipos II y III).\nAnafilaxis es tipo I y el angioedema es déficit de C1-INH.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap06",
+        "citolisis"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 213"
+    },
+    {
+      "id": "ap-c1-139",
+      "enunciado": "¿Cuál es el papel del correceptor CD28 en la activación del linfocito T?",
+      "alternativas": [
+        "Unirse a la clase I del CPH para estabilizar el TCR",
+        "Reconocer los coestimuladores B7 de la APC y entregar la señal 2",
+        "Transducir la señal del TCR junto con el complejo CD3",
+        "Inhibir la activación y producir anergia al unirse a B7",
+        "Mediar la citólisis mediante granzimas y perforinas"
+      ],
+      "respuesta": 1,
+      "pista": "Sin esa señal 2, el T vírgene cae en anergia.",
+      "argumento": "CD28 reconoce los coestimuladores B7 (CD80/CD86) de la APC y entrega la señal 2 que complementa la señal 1 del TCR.\nCD8 se une a clase I y CD4 a clase II (correceptores estabilizadores).\nCD3 y zeta transducen la señal del TCR.\nEl receptor inhibidor de B7 es CTLA-4, no CD28.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap06",
+        "activacion_t"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 200"
+    },
+    {
+      "id": "ap-c1-140",
+      "enunciado": "¿Por qué puerta entra el virus de Epstein-Barr a los linfocitos B?",
+      "alternativas": [
+        "CD40, al unirse a su ligando CD40L en el linfocito T",
+        "Cadena gamma común de los receptores de citocinas",
+        "FceRI, receptor de alta afinidad para IgE",
+        "CR2/CD21, receptor del complemento de tipo 2",
+        "El correceptor CCR5 en la membrana del linfocito B"
+      ],
+      "respuesta": 3,
+      "pista": "Es el mismo receptor que une productos de fracción del complemento.",
+      "argumento": "El linfocito B expresa CR2/CD21 (receptor de complemento) y el VEB lo usa para infectarlo.\nCD40 recibe la ayuda del linfocito T vía CD40L, no al virus.\nFceRI es de mastocitos y la cadena gamma común de la IDCG.\nCCR5 es el correceptor del VIH, no del VEB.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap06",
+        "linfocito_b"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 196"
+    },
+    {
+      "id": "ap-c1-141",
+      "enunciado": "¿Dónde ocurren el cambio de isotipo y la maduración de la afinidad del linfocito B, y qué célula los dirige?",
+      "alternativas": [
+        "En la médula ósea, dirigidos por células estromales",
+        "En los centros germinales, dirigidos por linfocitos T foliculares vía CD40L y citocinas",
+        "En el timo, dirigidos por células epiteliales con AIRE",
+        "En el bazo, dirigidos por linfocitos NK y su IFN-gamma",
+        "En los folículos linfoides, de manera autónoma sin ayuda celular"
+      ],
+      "respuesta": 1,
+      "pista": "Se necesitan TFH con CD40L y citocinas, dentro del folículo activado.",
+      "argumento": "En respuestas dependientes de T, el B cambia de IgM a IgG, IgA o IgE y madura su afinidad en los centros germinales, dirigido por los TFH vía CD40L y citocinas.\nLa médula genera linfocitos vírgenes, no respuestas afines.\nEl timo y AIRE son tolerancia de T.\nAntígenos como polisacáridos inducen respuestas independientes de T, solo IgM.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap06",
+        "linfocito_b"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 203"
+    },
+    {
+      "id": "ap-c1-142",
+      "enunciado": "¿Cuál de las siguientes es una función de los anticuerpos según el capítulo?",
+      "alternativas": [
+        "Activación clásica del macrófago mediante IFN-gamma",
+        "Paso de IgE por la placenta para inmunidad pasiva",
+        "Neutralización de microbios y toxinas",
+        "Degranulación directa de células beta pancreáticas",
+        "Presentación de péptidos endosomales por clase II"
+      ],
+      "respuesta": 2,
+      "pista": "La primera línea contra toxinas como las de la difteria o el tétanos.",
+      "argumento": "Los anticuerpos neutralizan microbios y toxinas; además opsonizan por Fc, activan complemento (IgG, IgM), IgA protege mucosas, IgG cruza la placenta e IgE actúa contra helmintos con eosinófilos.\nLa activación clásica del macrófago es de Th1.\nQuien cruza la placenta es IgG, no IgE.\nPresentar por clase II es de las CPA.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap06",
+        "anticuerpos"
+      ],
+      "dificultad": "facil",
+      "fuente": "Robbins 10e, p. 202-203"
+    },
+    {
+      "id": "ap-c1-143",
+      "enunciado": "Un mastocito se desgranula sin intervención de IgE. ¿Qué fracciones del complemento lo explican?",
+      "alternativas": [
+        "C3b y C4b como opsoninas",
+        "C5b, C6, C7, C8 y C9 del complejo de ataque",
+        "C3a y C5a como anafilotoxinas",
+        "C1q unido a anticuerpo unido a antígeno",
+        "Factor B y factor D de la vía de la lectina"
+      ],
+      "respuesta": 2,
+      "pista": "Dos fracciones pequeñas con el mismo nombre de función: desgranulan sin IgE.",
+      "argumento": "Las anafilotoxinas C3a y C5a desgranulan mastocitos sin IgE y reclutan leucocitos; C3b opsoniza y el CAM lisa la célula.\nC3b y C4b opsonizan, no desgranulan.\nEl CAM es lisis directa, no degranulación.\nC1q inicia la vía clásica, ligada a anticuerpos.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap06",
+        "complemento"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 209"
+    },
+    {
+      "id": "ap-c1-144",
+      "enunciado": "¿Dónde se depositan preferentemente los inmunocomplejos de la hipersensibilidad tipo III y qué lesión producen?",
+      "alternativas": [
+        "Glomérulos, articulaciones y pequeños vasos, con vasculitis y necrosis fibrinoide",
+        "Mucosas respiratorias, con edema y espasmo del músculo liso",
+        "Uniones neuromusculares, con debilidad fluctuante",
+        "Piel y tracto gastrointestinal, con eczema y eosinofilia",
+        "Placas de ateroma, con infiltrado espumoso de lípidos"
+      ],
+      "respuesta": 0,
+      "pista": "Se depositan donde el suero se filtra a alta presión; la lesión es necrotizante.",
+      "argumento": "Los inmunocomplejos se depositan en glomérulos renales, articulaciones y pequeños vasos, con vasculitis aguda, necrosis fibrinoide y depósitos granulares de Ig y complemento con consumo de C3.\nEdema y espasmo es tipo I.\nUnión neuromuscular es miastenia (tipo II).\nEczema es tipo I y el ateroma no es depósito de inmunocomplejos.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap06",
+        "hipersensibilidad"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 211-212"
+    },
+    {
+      "id": "ap-c1-145",
+      "enunciado": "En la miastenia grave, ¿qué hace el anticuerpo contra el receptor y qué tipo de hipersensibilidad corresponde?",
+      "alternativas": [
+        "Estimula el receptor de TSH; tipo II por disfunción celular",
+        "Bloquea el receptor de acetilcolina; tipo II por disfunción sin lesión de la célula",
+        "Deposita inmunocomplejos en la unión neuromuscular; tipo III",
+        "Induce necrosis fibrinoide del músculo esquelético; tipo II por lesión de la matriz",
+        "Libera citocinas de Th17 que dañan la placa motora; tipo IV"
+      ],
+      "respuesta": 1,
+      "pista": "El receptor funciona mal, pero la célula muscular no muere.",
+      "argumento": "En la miastenia grave el anticuerpo bloquea el receptor de acetilcolina: hay disfunción sin muerte celular, dentro de la hipersensibilidad tipo II.\nEstimular el receptor de TSH corresponde a Graves.\nTipo III implica inmunocomplejos depositados y tipo IV células T.\nLa lesión de matriz no es el mecanismo de la miastenia.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap06",
+        "hipersensibilidad"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 209-210"
+    },
+    {
+      "id": "ap-c1-146",
+      "enunciado": "Un asmático presenta una crisis a los minutos del alérgeno y luego un nuevo deterioro a las 6 horas. ¿Cómo se explican ambas fases?",
+      "alternativas": [
+        "Inmediata por histamina en minutos; tardía a las 2-24 horas con eosinófilos y CD4+",
+        "Inmediata por inmunocomplejos; tardía por deposición granular de IgG",
+        "Ambas por leucotrienos, con identico perfil celular de neutrófilos",
+        "Inmediata por CTL CD8+; tardía por citocinas de Th1",
+        "Inmediata por IgM natural; tardía por anticuerpos IgA secretorios"
+      ],
+      "respuesta": 0,
+      "pista": "La fase tardía trae un infiltrado que los antihistamínicos no cubren.",
+      "argumento": "La reacción inmediata ocurre en minutos (vasodilatación, edema, espasmo del músculo liso, por histamina); la fase tardía aparece a las 2-24 horas, con infiltrado de eosinófilos y CD4+ y destrucción tisular.\nLos leucotrienos son más potentes, pero el perfil celular de la tardía es eosinófilo y CD4+.\nCTL, Th1, IgM e inmunocomplejos pertenecen a otros mecanismos.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap06",
+        "hipersensibilidad"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 205"
+    },
+    {
+      "id": "ap-c1-147",
+      "enunciado": "¿Qué citocina de los linfocitos Th2 induce el cambio de isotipo a IgE en la hipersensibilidad inmediata?",
+      "alternativas": [
+        "IL-4",
+        "IL-5",
+        "IL-13",
+        "IFN-gamma",
+        "IL-17"
+      ],
+      "respuesta": 0,
+      "pista": "Es la misma citocina que define al subtipo Th2 alérgico.",
+      "argumento": "IL-4 induce IgE; IL-5 activa eosinófilos e IL-13 aumenta IgE y moco, pero la que dirige el cambio a IgE es IL-4.\nIFN-gamma es de Th1 e inhibe Th2.\nIL-17 recluta neutrófilos y no participa en la vía IgE.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap06",
+        "hipersensibilidad"
+      ],
+      "dificultad": "facil",
+      "fuente": "Robbins 10e, p. 205-207"
+    },
+    {
+      "id": "ap-c1-148",
+      "enunciado": "Un paciente desarrolla induración cutánea 48 horas tras la prueba de tuberculina. ¿Cuál es el mecanismo de la lesión?",
+      "alternativas": [
+        "Degranulación de mastocitos sensibilizados por IgE",
+        "Inmunocomplejos circulantes depositados en dermis",
+        "Citólisis directa de queratinocitos por anticuerpos",
+        "Citocinas de Th1 y Th17 con infiltrado mononuclear CD4+",
+        "Opsonización de macrófagos por receptores del Fc"
+      ],
+      "respuesta": 3,
+      "pista": "Hipersensibilidad retardada de 24-48 horas, mediada por células, no por anticuerpos.",
+      "argumento": "La reacción de tuberculina es hipersensibilidad tipo IV por citocinas de Th1 y Th17, con infiltrado mononuclear perivascular de CD4+ a las 24-48 horas.\nMastocitos e IgE son tipo I (efluvio inmediato, no induración retardada).\nInmunocomplejos son tipo III y anticuerpos citotóxicos tipo II.\nOpsonizar no genera induración retardada.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap06",
+        "hipersensibilidad"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 213-214"
+    },
+    {
+      "id": "ap-c1-149",
+      "enunciado": "¿Qué papel cumple la proteína AIRE en la tolerancia central?",
+      "alternativas": [
+        "Edita el receptor del linfocito B autorreactivo en la médula",
+        "Hace expresar antígenos periféricos en el timo para la selección negativa",
+        "Inhibe la coestimulación B7-CD28 en los órganos linfoides periféricos",
+        "Transduce la señal apoptótica de Fas en linfocitos activados",
+        "Marca células propias con complemento para su fagocitosis"
+      ],
+      "respuesta": 1,
+      "pista": "Sin AIRE, antígenos periféricos nunca se muestran a los T inmaduros del timo.",
+      "argumento": "AIRE hace expresar antígenos periféricos en el timo, permitiendo la selección negativa de T autorreactivos; sus mutaciones causan el síndrome poliendocrino autoinmunitario.\nLa edición del receptor es del linfocito B en la médula y no depende de AIRE.\nCTLA-4 y PD-1 son anergia periférica.\nFas participa en apoptosis periférica.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap06",
+        "tolerancia"
+      ],
+      "dificultad": "dificil",
+      "fuente": "Robbins 10e, p. 216"
+    },
+    {
+      "id": "ap-c1-150",
+      "enunciado": "¿Cuál de los siguientes es un mecanismo de tolerancia periférica y no central?",
+      "alternativas": [
+        "Selección negativa de linfocitos T inmaduros en el timo",
+        "Edición del receptor en linfocitos B inmaduros de la médula",
+        "Anergia por antígeno presentado sin coestimulación B7-CD28",
+        "Expresión de antígenos periféricos en el timo por AIRE",
+        "Muerte por apoptosis de todo linfocito que reordenó su TCR"
+      ],
+      "respuesta": 2,
+      "pista": "Ocurre fuera del timo y la médula, sobre linfocitos ya maduros.",
+      "argumento": "La anergia por antígeno sin coestimulación (inhibida por CTLA-4 y PD-1), la supresión por Treg y la apoptosis por Bim o Fas/FasL son mecanismos de tolerancia periférica.\nSelección negativa, edición del receptor y AIRE son tolerancia central en timo y médula.\nNo todos los linfocitos con TCR reordenado mueren: solo los autorreactivos.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap06",
+        "tolerancia"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 216-217"
+    },
+    {
+      "id": "ap-c1-151",
+      "enunciado": "¿Qué autoanticuerpos son virtualmente diagnósticos de lupus eritematoso sistémico?",
+      "alternativas": [
+        "Anticentrómero y anti-topoisomerasa I",
+        "Anti-SS-A (Ro) y anti-SS-B (La)",
+        "Anti-ADN bicatenario y anti-Sm",
+        "Factor reumatoide y anti-CCP",
+        "Anticuerpos antifosfolípidos y antimitocondriales"
+      ],
+      "respuesta": 2,
+      "pista": "Dos anticuerpos, uno contra la cromatina y otro contra una proteína nuclear.",
+      "argumento": "El anti-ADN bicatenario y el anti-Sm son virtualmente diagnósticos de LES; los ANA son positivos en casi el 100% pero inespecíficos.\nAnticentrómero y Scl-70 son de esclerosis sistémica.\nSS-A y SS-B son de Sjögren.\nFactor reumatoide y anti-CCP son de artritis reumatoide.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap06",
+        "les"
+      ],
+      "dificultad": "facil",
+      "fuente": "Robbins 10e, p. 223-224"
+    },
+    {
+      "id": "ap-c1-152",
+      "enunciado": "¿Cuál de los siguientes hallazgos morfológicos es característico del lupus eritematoso sistémico?",
+      "alternativas": [
+        "Sinovitis erosiva con pannus que destruye el cartílago",
+        "Arterias esplénicas con pared en hojas de cebolla",
+        "Infiltrado linfocitario de glándulas salivales con islotes residuales",
+        "Esclerodactilia con telangiectasias y calcinosis cutánea",
+        "Tupida célula blanca con activación clásica del macrófago"
+      ],
+      "respuesta": 1,
+      "pista": "Es una arteriopatía del bazo, no de la articulación ni de la piel.",
+      "argumento": "El LES muestra arterias esplénicas en hojas de cebolla, además de nefritis lúpica con asas de alambre, Libman-Sacks, exantema en mariposa, vasculitis, serositis y sinovitis no erosiva.\nLa sinovitis erosiva con pannus es de la artritis reumatoide.\nEl infiltrado glandular es de Sjögren y la esclerodactilia de la esclerosis sistémica.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap06",
+        "les"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 225-228"
+    },
+    {
+      "id": "ap-c1-153",
+      "enunciado": "Un paciente con xerostomía y queratoconjuntivitis seca tiene anticuerpos anti-SS-A (Ro) y anti-SS-B (La). ¿Qué diagnóstico y qué riesgo adicional se asocian?",
+      "alternativas": [
+        "LES con nefritis lúpica clase IV",
+        "Síndrome de Sjögren con riesgo de linfoma marginal unas 40 veces mayor",
+        "Esclerosis sistémica limitada con crisis renal esclerodérmica",
+        "Artritis reumatoide con nódulos subcutáneos",
+        "Síndrome autoinmunitario poliendocrino por mutación de AIRE"
+      ],
+      "respuesta": 1,
+      "pista": "Síndrome seco más anticuerpos SS-A/SS-B, con infiltrado de CD4 y B.",
+      "argumento": "El síndrome de Sjögren se define por sequedad ocular y oral con anti-SS-A (Ro) y anti-SS-B (La); su riesgo de linfoma marginal es unas 40 veces mayor.\nNefritis clase IV y Libman-Sacks son de LES.\nAnticentrómero y CREST son de esclerosis limitada.\nEl factor reumatoide puede acompañar al Sjögren secundario, pero el riesgo destacado es el linfoma.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap06",
+        "sjogren"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 229-231"
+    },
+    {
+      "id": "ap-c1-154",
+      "enunciado": "¿Qué autoanticuerpo distingue a la esclerosis sistémica difusa de la limitada?",
+      "alternativas": [
+        "Anticentrómero",
+        "Anti-topoisomerasa I (anti-Scl-70)",
+        "Anti-SS-A (Ro)",
+        "Anti-ADN bicatenario",
+        "Antifosfolípido"
+      ],
+      "respuesta": 1,
+      "pista": "Afectación cutánea extensa precoz y visceral temprana van con este anticuerpo.",
+      "argumento": "La forma difusa se asocia a anti-topoisomerasa I (anti-Scl-70), con afectación cutánea extensa precoz y visceral temprana; la limitada se asocia a anticentrómero y síndrome CREST.\nAnticentrómero es de la limitada.\nSS-A es de Sjögren, ADNdc de LES y antifosfolípido de síndrome antifosfolípido.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap06",
+        "esclerosis_sistemica"
+      ],
+      "dificultad": "facil",
+      "fuente": "Robbins 10e, p. 231-234"
+    },
+    {
+      "id": "ap-c1-155",
+      "enunciado": "Un injerto renal con rechazo agudo muestra depósitos de C4d en la inmunofluorescencia. ¿Qué componente del rechazo queda documentado?",
+      "alternativas": [
+        "El componente celular por tubulitis de CD8+",
+        "El componente humoral por anticuerpos contra el endotelio",
+        "El rechazo crónico por arterioesclerosis del injerto",
+        "La recidiva de la enfermedad original del receptor",
+        "La infección oportunista por citomegalovirus"
+      ],
+      "respuesta": 1,
+      "pista": "C4d marca la activación del complemento por la vía clásica contra el endotelio.",
+      "argumento": "El depósito de C4d es el marcador inmunohistoquímico del rechazo agudo humoral, por anticuerpos del receptor contra el endotelio, con necrosis fibrinoide.\nEl celular muestra infiltrado intersticial con tubulitis y no se marca con C4d.\nEl crónico es arterioesclerosis del injerto a meses o años.\nNo señala recidiva ni infección viral.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap06",
+        "trasplante"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 236-237"
+    },
+    {
+      "id": "ap-c1-156",
+      "enunciado": "¿Qué es la enfermedad injerto contra huésped y en qué trasplante es la complicación típica?",
+      "alternativas": [
+        "Los linfocitos del receptor atacan el injerto en el trasplante renal",
+        "Los linfocitos T del donante atacan tejidos del receptor en el trasplante de células madre hematopoyéticas",
+        "Anticuerpos preformados del receptor necrosan el injerto hepático en horas",
+        "El injerto desarrolla arterioesclerosis propia a los años del trasplante cardíaco",
+        "El receptor rechaza el injerto por incompatibilidad del grupo sanguíneo"
+      ],
+      "respuesta": 1,
+      "pista": "Aquí la dirección del ataque se invierte: el injerto ataca al huésped.",
+      "argumento": "La EICH ocurre cuando los linfocitos T del injerto (donante) atacan tejidos del receptor; es la complicación del trasplante de células madre hematopoyéticas y exige compatibilidad HLA (25% entre hermanos).\nEl ataque del receptor al injerto es el rechazo convencional.\nAnticuerpos preformados corresponden al rechazo hiperagudo.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap06",
+        "trasplante"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 238"
+    },
+    {
+      "id": "ap-c1-157",
+      "enunciado": "Un niño con deleción 22q11 presenta infecciones por déficit del desarrollo del timo. ¿Qué inmunodeficiencia primaria corresponde?",
+      "alternativas": [
+        "Inmunodeficiencia combinada grave por cadena gamma común",
+        "Agammaglobulinemia de Bruton por mutación de BTK",
+        "Síndrome de DiGeorge",
+        "Síndrome de hiper-IgM por déficit de CD40L",
+        "Angioedema hereditario por déficit del inhibidor de C1"
+      ],
+      "respuesta": 2,
+      "pista": "Fallo de desarrollo de las bolsas faríngeas: falta el timo.",
+      "argumento": "El síndrome de DiGeorge corresponde al fallo del desarrollo del timo (deleción 22q11), con déficit de linfocitos T.\nLa IDCG es por cadena gamma común ligada al X.\nBruton es BTK sin células plasmáticas y el hiper-IgM es CD40L, sin cambio de isotipo.\nEl angioedema hereditario es déficit de C1-INH, no inmunodeficiencia celular.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap06",
+        "inmunodeficiencia"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 244-246"
+    },
+    {
+      "id": "ap-c1-158",
+      "enunciado": "¿Cómo entra el VIH a los linfocitos T CD4+?",
+      "alternativas": [
+        "Por gp120 unida a CD4 más correceptor CCR5 o CXCR4",
+        "Por CR2/CD21 sobre el linfocito B infectado",
+        "Por el receptor de la fracción del complemento C3b del macrófago",
+        "Por el TCR alfa-beta junto con el correceptor CD8",
+        "Por gp41 unida a la cadena gamma común del receptor de citocinas"
+      ],
+      "respuesta": 0,
+      "pista": "Gp120 reconoce CD4 y un correceptor de quimiocinas; otra glicoproteína fusiona.",
+      "argumento": "El VIH entra por gp120 unida a CD4 más un correceptor (CCR5 o CXCR4) y fusión mediada por gp41.\nCR2/CD21 es la puerta del VEB en el linfocito B.\nCCR5 con CD8 y cadena gamma común no son entradas descritas para el VIH.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap06",
+        "vih"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 247"
+    },
+    {
+      "id": "ap-c1-159",
+      "enunciado": "Un paciente con artritis reumatoide de larga data desarrolla depósitos de amiloide derivado de la proteína SAA de fase aguda. ¿Qué variante corresponde?",
+      "alternativas": [
+        "Amiloidosis AL por cadenas ligeras monoclonales",
+        "Amiloidosis AA secundaria a inflamación crónica",
+        "Amiloidosis ATTR por transtiretina",
+        "Amiloidosis por beta2-microglobulina de la hemodiálisis",
+        "Amiloidosis A-beta de la placa neurítica de Alzheimer"
+      ],
+      "respuesta": 1,
+      "pista": "SAA es producida por el hígado en la respuesta de fase aguda (IL-1 e IL-6).",
+      "argumento": "La amiloidosis AA (secundaria o reactiva) deriva de la proteína SAA de fase aguda, asociada a inflamación crónica como la artritis reumatoide.\nLa AL viene de cadenas ligeras de una proliferación monoclonal de células plasmáticas (mieloma).\nATTR, beta2-microglobulina y A-beta son otras formas distintas.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap06",
+        "amiloidosis"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 261"
+    },
+    {
+      "id": "ap-c1-160",
+      "enunciado": "Una biopsia renal muestra material eosinófilo amorfo que con rojo Congo y luz polarizada da birrefringencia verde manzana. ¿Qué concluye?",
+      "alternativas": [
+        "Depósitos granulares de inmunocomplejos por hipersensibilidad tipo III",
+        "Amiloidosis confirmada, con fibrillas de 7,5 a 10 nm en hoja beta",
+        "Necrosis fibrinoide de la pared arterial por tipo II",
+        "Nefritis lúpica clase IV con asas de alambre",
+        "Vacuolización hidrópica de los túbulos por hipokalemia"
+      ],
+      "respuesta": 1,
+      "pista": "Verde manzana con luz polarizada es la firma del depósito de hoja beta.",
+      "argumento": "El amiloide es eosinófilo amorfo que con rojo Congo muestra birrefringencia verde manzana con luz polarizada y, al microscopio electrónico, fibrillas de 7,5 a 10 nm en hoja beta; afecta riñón, bazo, hígado y corazón.\nLos depósitos granulares de inmunocomplejos no dan verde manzana.\nNecrosis fibrinoide y asas de alambre son lesiones distintas.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap06",
+        "amiloidosis"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 263-264"
+    }
+  ]
+}

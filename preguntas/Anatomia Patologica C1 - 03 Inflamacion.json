@@ -1,0 +1,600 @@
+{
+  "version": 1,
+  "titulo": "Anatomía Patológica C1: 03 Inflamación y reparación",
+  "preguntas": [
+    {
+      "id": "ap-c1-039",
+      "enunciado": "¿Cuál es la evolución habitual esperada en un proceso inflamatorio agudo?",
+      "alternativas": [
+        "Resolución, cicatrización o cronicidad, según el agente.",
+        "Progresión constante a inflamación crónica en todo proceso agudo, con fibrosis y destrucción tisular sostenida.",
+        "Necrosis tisular extensa y muerte como destino habitual.",
+        "Resolución espontánea sin posibilidad de cicatriz.",
+        "Conversión invariable en cicatriz queloideana."
+      ],
+      "respuesta": 0,
+      "pista": "Piensa en tres destinos posibles, no en uno solo.",
+      "argumento": "La inflamación aguda evoluciona a resolución (lesión breve y tejido regenerable), cicatrización (destrucción mayor o tejido no regenerativo) o cronicidad (agente persistente). Necrosis y muerte son consecuencias graves, no destinos normales.\nLa cronicidad exige que el agresor no se elimine: no es el destino normal.\nNecrosis y muerte corresponden a procesos descontrolados.\nResolución sin cicatriz solo si la lesión es breve y limitada.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap03",
+        "inflamacion"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 95, 102"
+    },
+    {
+      "id": "ap-c1-040",
+      "enunciado": "¿Cuáles son las células principales de la respuesta inflamatoria aguda y por qué los monocitos no son la respuesta correcta?",
+      "alternativas": [
+        "Los monocitos, porque llegan a las 24-48 h y dominan las reacciones prolongadas.",
+        "Los linfocitos, células centrales de toda respuesta inflamatoria inicial.",
+        "Los neutrófilos, que aparecen primero y son los más numerosos.",
+        "Los eosinófilos, por su predominio en las infecciones bacterianas agudas.",
+        "Los macrófagos activados M1, responsables de la fase precoz."
+      ],
+      "respuesta": 2,
+      "pista": "Fíjate en la cronología: 6-24 h frente a 24-48 h.",
+      "argumento": "Los neutrófilos dominan la fase aguda: llegan a las 6-24 h, son los más numerosos en sangre, responden antes a quimiocinas y se adhieren mejor a selectinas P y E.\nLos monocitos llegan a las 24-48 h y dominan reacciones prolongadas: son el casi-acierto clásico.\nLinfocitos caracterizan infecciones virales e hipersensibilidad.\nEosinófilos corresponden a alergias y helmintiasis.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap03",
+        "inflamacion"
+      ],
+      "dificultad": "facil",
+      "fuente": "Robbins 10e, p. 73, 79"
+    },
+    {
+      "id": "ap-c1-041",
+      "enunciado": "¿Cuál es el principal efecto de la prostaglandina D2?",
+      "alternativas": [
+        "El aumento de la permeabilidad vascular como efecto dominante.",
+        "La quimiotaxis selectiva de neutrófilos al foco inflamatorio.",
+        "La vasoconstricción intensa y el broncoespasmo, típicos de los cisteinil-leucotrienos sobre el músculo liso.",
+        "La activación del complemento por vía alternativa.",
+        "La vasodilatación, con contribución al edema junto a PGE2."
+      ],
+      "respuesta": 4,
+      "pista": "Producida por mastocitos; piensa en qué hace al vaso.",
+      "argumento": "La PGD2, de origen mastocitario, es vasodilatadora y contribuye al edema junto a la PGE2; es secundariamente quimiotáctica.\nEl aumento de permeabilidad es efecto menor: no es su papel principal.\nLa quimiotaxis leucocitaria principal corresponde al LTB4.\nVasoconstricción y broncoespasmo son de los cisteinil-leucotrienos (LTC4/D4/E4).",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap03",
+        "inflamacion"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 87"
+    },
+    {
+      "id": "ap-c1-042",
+      "enunciado": "¿Cuáles son los tres componentes de la inflamación aguda?",
+      "alternativas": [
+        "Vasodilatación, proliferación fibroblástica y deposición de colágeno nuevo por fibroblastos activados en la reparación.",
+        "Dilatación vascular, aumento de permeabilidad y migración de leucocitos.",
+        "Vasodilatación, necrosis coagulativa y migración de linfocitos.",
+        "Aumento de permeabilidad, formación de granulomas y fibrosis.",
+        "Estasis, apoptosis de neutrófilos y angiogenia."
+      ],
+      "respuesta": 1,
+      "pista": "Tres eventos: vasos, pared del vaso y células que salen de él.",
+      "argumento": "Los tres componentes son: dilatación de vasos con mayor flujo, aumento de la permeabilidad de la microvasculatura (sin él no hay exudado ni edema) y migración y activación de leucocitos, sobre todo neutrófilos.\nFibrosis, angiogenia y granulomas corresponden a la inflamación crónica.\nLa necrosis no es un componente definitorio.\nLa estasis es consecuencia vascular, no uno de los tres componentes.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap03",
+        "inflamacion"
+      ],
+      "dificultad": "facil",
+      "fuente": "Robbins 10e, p. 75"
+    },
+    {
+      "id": "ap-c1-043",
+      "enunciado": "¿Qué produce la vasodilatación en la inflamación aguda y qué mediador la causa?",
+      "alternativas": [
+        "Cianosis y frialdad, causados por la histamina sobre el endotelio.",
+        "Eritema y calor, causados por el LTB4 liberado de neutrófilos sobre el músculo liso.",
+        "Estasis inicial con adhesión leucocitaria, causada por la trombina.",
+        "Eritema y calor por aumento del flujo, causados por la histamina.",
+        "Edema de inicio, causado directamente por el TNF."
+      ],
+      "respuesta": 3,
+      "pista": "El primer signo visible de la inflamación y su mediador mastocitario.",
+      "argumento": "La vasodilatación produce eritema y calor por aumento del flujo; la causa es la histamina sobre el músculo liso vascular (arteriolas primero, luego lechos capilares). Después el flujo se ralentiza (estasis) con congestión.\nLa cianosis corresponde a congestión venosa, no a la vasodilatación activa.\nEl LTB4 es quimiotáctico, no el mediador de la vasodilatación.\nLa estasis es consecuencia posterior, no el primer evento.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap03",
+        "inflamacion"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 75, 76"
+    },
+    {
+      "id": "ap-c1-044",
+      "enunciado": "¿Cuáles son los tres mecanismos del aumento de permeabilidad y sus tiempos?",
+      "alternativas": [
+        "Retracción endotelial (15-30 min), extravasación tardía (latencia 2-12 h) y lesión directa (inmediata y prolongada).",
+        "Retracción endotelial (2-12 h), extravasación tardía (inmediata) y lesión directa (15-30 min).",
+        "Vasodilatación (inmediata), estasis con congestión (horas) y diapédesis leucocitaria tardía (días después del inicio del proceso).",
+        "Lesión directa (transitoria), retracción endotelial (tardía) y diapédesis (inmediata).",
+        "Extravasación tardía (15-30 min), retracción endotelial (2-12 h) y estasis (días)."
+      ],
+      "respuesta": 0,
+      "pista": "Asocia la quemadura solar al mecanismo de latencia prolongada.",
+      "argumento": "Los tres mecanismos: retracción de células endoteliales (histamina, bradicinina, leucotrienos; transitoria inmediata, 15-30 min), extravasación tardía (latencia 2-12 h, horas o días; ejemplo quemadura solar) y lesión endotelial directa (inmediata y prolongada).\nLos tiempos invertidos hacen fallar la pregunta de cinética.\nLa diapédesis es migración leucocitaria, no un mecanismo de permeabilidad.\nLa estasis es un cambio de flujo, no de permeabilidad.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap03",
+        "inflamacion"
+      ],
+      "dificultad": "dificil",
+      "fuente": "Robbins 10e, p. 76"
+    },
+    {
+      "id": "ap-c1-045",
+      "enunciado": "¿Cuál es la diferencia entre exudado, trasudado y pus?",
+      "alternativas": [
+        "Los tres son líquidos ricos en proteínas; difieren solo en su celularidad.",
+        "El trasudado es un exudado leve con menos proteínas, pocas células y turbidez intermedia.",
+        "Exudado: rico en proteínas por inflamación; trasudado: pobre en proteínas por Starling; pus: exudado con neutrófilos.",
+        "El exudado es un filtrado por desequilibrio hidrostático; el trasudado, por inflamación.",
+        "El pus es un trasudado con neutrófilos y restos celulares."
+      ],
+      "respuesta": 2,
+      "pista": "El eje diferencial es el contenido proteico y el mecanismo.",
+      "argumento": "El exudado es rico en proteínas y restos celulares e implica aumento de permeabilidad; el trasudado es un filtrado pobre en proteínas por desequilibrio hidrostático u osmótico (Starling), sin aumento de permeabilidad; el pus es un exudado purulento con neutrófilos.\nEl trasudado no es una forma leve de exudado: tiene otro mecanismo.\nInvertir los mecanismos confunde inflamación con Starling.\nEl pus es exudado, no trasudado.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap03",
+        "inflamacion"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 75"
+    },
+    {
+      "id": "ap-c1-046",
+      "enunciado": "¿Cuáles son las etapas del reclutamiento leucocitario y qué molécula media cada una?",
+      "alternativas": [
+        "Rodamiento por integrinas, adhesión por selectinas y diapédesis mediada por el ligando sialil-Lewis X sobre el endotelio activado.",
+        "Adhesión por CD31, rodamiento por integrinas, migración por selectinas.",
+        "Marginación por quimiocinas, rodamiento por PECAM-1, adhesión por selectinas.",
+        "Diapédesis por selectinas, rodamiento por CD31, adhesión por quimiocinas.",
+        "Marginación, rodamiento y adhesión (selectinas e integrinas); migración transendotelial (CD31) y luego quimiotaxia."
+      ],
+      "respuesta": 4,
+      "pista": "Pareja clásica: selectinas ruedan, integrinas pegan.",
+      "argumento": "El reclutamiento consta de marginación, rodamiento y adhesión (selectinas el rodamiento, integrinas la adhesión firme, activadas por quimiocinas endoteliales), migración transendotelial o diapédesis (CD31/PECAM-1) y migración en el tejido hacia el estímulo quimiotáctico.\nInvertir selectinas e integrinas es el error típico.\nEl sialil-Lewis X es el ligando de las selectinas, no media la diapédesis.\nLas quimiocinas activan integrinas, no producen marginación ni rodamiento.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap03",
+        "inflamacion"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 77-79"
+    },
+    {
+      "id": "ap-c1-047",
+      "enunciado": "¿Qué selectinas existen y de dónde salen?",
+      "alternativas": [
+        "Selectina L en el endotelio; E en leucocitos; P solo en plaquetas, desde gránulos densos.",
+        "Selectina L en leucocitos; E en el endotelio activado por TNF e IL-1; P en plaquetas y endotelio, desde los cuerpos de Weibel-Palade.",
+        "Selectina L en plaquetas; E en el músculo liso vascular; P en macrófagos.",
+        "Selectina L en hepatocitos; E en plaquetas; P en el endotelio, desde cuerpos de Weibel-Palade.",
+        "Selectina L en leucocitos; E en plaquetas y mastocitos; P en el endotelio, liberada desde los gránulos específicos de la plaqueta activada."
+      ],
+      "respuesta": 1,
+      "pista": "La P alude a plaquetas, pero no es exclusiva de ellas.",
+      "argumento": "Las selectinas son L (leucocitos), E (endotelio activado por TNF e IL-1) y P (plaquetas y endotelio, liberada desde los cuerpos de Weibel-Palade por histamina y trombina). Todas usan el sialil-Lewis X como ligando.\nLa selectina P también es endotelial: su nombre alude a plaquetas porque allí se describió primero.\nLas otras distribuciones celulares son incorrectas.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap03",
+        "inflamacion"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 78"
+    },
+    {
+      "id": "ap-c1-048",
+      "enunciado": "¿Qué es la quimiotaxia y cuáles son sus principales agentes en la inflamación aguda?",
+      "alternativas": [
+        "Movimiento aleatorio del leucocito por concentración química, mediado por integrinas; agentes: histamina, PGD2, TNF y leucotrienos cisteinil LTC4.",
+        "Movimiento direccional por gradiente químico vía receptores tirosina quinasa; agentes: C3b, IgG y manosa.",
+        "Adhesión firme del leucocito al endotelio por gradiente de selectinas; agentes: IL-1 y TNF.",
+        "Movimiento direccional por gradiente químico vía proteína G; agentes: C5a, LTB4, IL-8 y péptidos bacterianos.",
+        "Movimiento direccional por gradiente eléctrico, mediado por canales iónicos; agentes: superóxido e hipoclorito."
+      ],
+      "respuesta": 3,
+      "pista": "Gradiente químico, receptor de proteína G, cuatro agentes.",
+      "argumento": "La quimiotaxia es el movimiento direccional del leucocito a lo largo de un gradiente químico, mediante receptores acoplados a proteína G. Agentes principales: péptidos bacterianos con N-formilmetionina, quimiocinas como IL-8, C5a y LTB4.\nEs movimiento direccional, no aleatorio, y la vía es de proteína G, no de tirosina quinasa.\nC3b, IgG y la manosa son opsoninas, no quimiotácticos.\nLa histamina y la PGD2 no son quimiotácticas principales.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap03",
+        "inflamacion"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 79, 91"
+    },
+    {
+      "id": "ap-c1-049",
+      "enunciado": "¿Por qué los neutrófilos llegan antes que los monocitos y qué excepciones hay?",
+      "alternativas": [
+        "Por su número, su respuesta rápida a quimiocinas y su mejor adhesión a selectinas; hay excepciones en virus y helmintos.",
+        "Porque viven más que los monocitos y proliferan en el tejido inflamado; no se han descrito excepciones a esta cronología clásica.",
+        "Porque expresan receptores de proteína G que los monocitos carecen; excepción: solo Pseudomonas.",
+        "Porque los monocitos solo llegan por vía linfática; excepción: infecciones fúngicas.",
+        "Porque los monocitos necesitan anticuerpos IgG para salir del vaso; excepción: tuberculosis."
+      ],
+      "respuesta": 0,
+      "pista": "Pensar en apoptosis del neutrófilo y en qué infecciones rompen la cronología.",
+      "argumento": "Los neutrófilos dominan la fase precoz por su número, su respuesta rápida a quimiocinas y su mejor adhesión a selectinas P y E; luego sufren apoptosis. Los monocitos sobreviven más y proliferan.\nExcepciones: Pseudomonas (neutrófilos por días), virus e hipersensibilidad (linfocitos primeros), helmintiasis y alergias (eosinófilos).\nLos monocitos salen por el mismo circuito vascular, no solo por vía linfática.\nLa cronología clásica sí tiene excepciones descritas.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap03",
+        "inflamacion"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 79"
+    },
+    {
+      "id": "ap-c1-050",
+      "enunciado": "¿Cuáles son las diferencias clave entre neutrófilos y macrófagos?",
+      "alternativas": [
+        "Ambos producen iNOS de forma inmediata al reconocer el microbio.",
+        "Ambos dependen de transcripción nueva para sus respuestas antimicrobianas.",
+        "Neutrófilo: respuesta rápida, estallido inmediato y degranulación; macrófago: respuestas transcripcionales con iNOS y citocinas.",
+        "El neutrófilo produce citocinas intensas; el macrófago apenas degranula.",
+        "El macrófago tiene estallido respiratorio inmediato con TEN; el neutrófilo depende de transcripción nueva para producir su estallido."
+      ],
+      "respuesta": 2,
+      "pista": "El eje es instantáneo frente a transcripcional.",
+      "argumento": "El neutrófilo tiene respuesta rápida y corta: estallido respiratorio inmediato, degranulación intensa, TEN rápidas y citocinas bajas. El macrófago monta respuestas prolongadas dependientes de transcripción: iNOS y citocinas intensas como TNF e IL-1, con menos degranulación.\nEl NO del macrófago requiere transcripción de iNOS; el neutrófilo apenas produce NO.\nLas respuestas del macrófago no son inmediatas.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap03",
+        "inflamacion"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 81, 97"
+    },
+    {
+      "id": "ap-c1-051",
+      "enunciado": "¿Cuáles son los tres pasos de la fagocitosis y qué receptores participan?",
+      "alternativas": [
+        "Opsonización, lisis por el MAC del complemento y presentación antigénica en MHC II; receptores Fcγ, TLR y del componente C3.",
+        "Diapédesis, rodamiento y adhesión; receptores de selectinas e integrinas.",
+        "Estallido respiratorio, degranulación y formación de TEN; receptores de quimiocinas.",
+        "Reconocimiento, presentación en MHC II y activación de linfocitos T; receptores CD4.",
+        "Reconocimiento y fijación, atrapamiento en fagosoma y destrucción en el fagolisosoma; receptores de manosa, IgG y C3b."
+      ],
+      "respuesta": 4,
+      "pista": "Tres verbos: fijar, atrapar, destruir.",
+      "argumento": "La fagocitosis consta de reconocimiento y fijación, atrapamiento (fagosoma) y destrucción en el fagolisosoma. Participan receptores de manosa, depuradores, integrinas (MAC-1) y receptores de opsoninas (IgG, C3b, lectina de unión a manosa).\nEn la fagocitosis frustrada el contenido lisosómico sale al exterior y lesiona el tejido.\nEl MAC y la presentación antigénica no son pasos de la fagocitosis.\nRodamiento y diapédesis pertenecen al reclutamiento leucocitario.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap03",
+        "inflamacion"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 80"
+    },
+    {
+      "id": "ap-c1-052",
+      "enunciado": "¿Qué es el estallido respiratorio y cuál es el bactericida más potente del neutrófilo?",
+      "alternativas": [
+        "Producción de NO por la iNOS del macrófago: el peroxinitrito formado es el bactericida más potente del estallido.",
+        "Generación de ERO por la NADPH oxidasa; el H2O2 con MPO forma hipoclorito, el bactericida más potente.",
+        "Degranulación lisosómica masiva: las proteasas son el bactericida más potente.",
+        "Formación de TEN: la cromatina extracelular es el bactericida más potente.",
+        "Activación del complemento: el MAC C5b-9 es el bactericida más potente."
+      ],
+      "respuesta": 1,
+      "pista": "Pensar en NADPH oxidasa y en el sistema con MPO.",
+      "argumento": "El estallido respiratorio es la generación de ERO por la NADPH oxidasa (fagocito oxidasa): superóxido, que se dismuta a H2O2; la MPO con cloro forma hipoclorito. El sistema H2O2-MPO-haluro es el bactericida más potente.\nSu defecto causa enfermedad granulomatosa crónica; el H2O2 solo es poco activo sin MPO.\nEl NO y el peroxinitrito son del macrófago, no el bactericida principal del neutrófilo.\nEl MAC es del complemento, no del estallido respiratorio.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap03",
+        "inflamacion"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 82"
+    },
+    {
+      "id": "ap-c1-053",
+      "enunciado": "¿Qué son las trampas extracelulares de neutrófilos (TEN) y qué consecuencia autoinmune tienen?",
+      "alternativas": [
+        "Vesículas secretoras que liberan proteasas al exterior sin muerte celular; fuente de antígenos citoplasmáticos en vasculitis ANCA.",
+        "Fagolisosomas que expulsan su contenido hacia el exterior; fuente de autoanticuerpos antimitocondriales.",
+        "Redes de fibrina que atrapan microbios; fuente de anticuerpos antifosfolípidicos.",
+        "Redes de cromatina extracelular con proteínas antimicrobianas que atrapan microbios; fuente de antígenos nucleares en lupus.",
+        "Cuerpos de Weibel-Palade liberados al intersticio; fuente de anticuerpos anti-DNA en hepatitis."
+      ],
+      "respuesta": 3,
+      "pista": "La célula muere al formarla y deja su cromatina afuera.",
+      "argumento": "Las TEN son redes de cromatina extracelular con sustancias antimicrobianas que atrapan microbios; el neutrófilo muere al formirlas. La cromatina expuesta sirve de fuente de antígenos nucleares en autoinmunidad sistémica, como el lupus.\nNo es fagocitosis: el microbio se atrapa fuera de la célula.\nNo son vesículas ni cuerpos de Weibel-Palade.\nLos antígenos implicados son nucleares, no citoplasmáticos ni fosfolípidos.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap03",
+        "inflamacion"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 83"
+    },
+    {
+      "id": "ap-c1-054",
+      "enunciado": "¿Cómo termina la inflamación aguda?",
+      "alternativas": [
+        "Pasiva: los mediadores dejan de producirse y los neutrófilos sufren apoptosis; activa: lipoxinas, IL-10 y señales colinérgicas.",
+        "Terminación exclusivamente activa, mediada por el MAC del complemento C5b-9, que lisia los leucocitos reclutados al foco inflamatorio.",
+        "Terminación pasiva sola: los mediadores persisten hasta semanas en el tejido.",
+        "Terminación por depleción de proteínas de fase aguda sintetizadas en el hígado.",
+        "Terminación por conversión del proceso en cicatriz queloideana."
+      ],
+      "respuesta": 0,
+      "pista": "Dos vías: una pasiva y una activa con lipoxinas.",
+      "argumento": "La terminación es pasiva: los mediadores solo se producen mientras persiste el estímulo y viven poco, y los neutrófilos sufren apoptosis. Y activa: cambio del metabolismo del ácido araquidónico hacia lipoxinas antiinflamatorias, liberación de TGF-β e IL-10 y señales colinérgicas que inhiben el TNF.\nLa lipoxina proviene de una biosíntesis transcelular neutrófilo-plaqueta, no es un simple antileucotrieno.\nEl MAC no termina la inflamación por lisis leucocitaria.\nLa inflamación no termina en queloide.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap03",
+        "inflamacion"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 85, 88"
+    },
+    {
+      "id": "ap-c1-055",
+      "enunciado": "¿Qué libera la histamina, por qué se libera y qué efectos tiene?",
+      "alternativas": [
+        "Se sintetiza de novo en el endotelio activado; se libera por estallido respiratorio; vasoconstricción intensa y quimiotaxis directa de neutrófilos maduros.",
+        "Proviene de la degranulación del macrófago M1; se libera por LPS; broncoespasmo y quimiotaxis.",
+        "Preformada en gránulos del mastocito; se libera por lesión física, IgE y anafilotoxinas; dilata arteriolas y aumenta la permeabilidad.",
+        "Preformada en plaquetas exclusivamente; se libera por trombina; agrega plaquetas y vasoconstriñe.",
+        "Sintetizada por fibroblastos; se libera por IL-6; aumenta la permeabilidad capilar y la fiebre."
+      ],
+      "respuesta": 2,
+      "pista": "Gránulo mastocitario, tres disparadores, vasodilatación más permeabilidad.",
+      "argumento": "La histamina está preformada en gránulos del mastocito (también basófilos y plaquetas). Se libera por lesión física, unión de antígeno a IgE y anafilotoxinas (C3a, C5a). Dilata arteriolas y aumenta la permeabilidad de las vénulas: principal mediador de la fase transitoria inmediata.\nNo es quimiotáctica; los antihistamínicos bloquean sus receptores.\nNo se sintetiza de novo en endotelio ni proviene del macrófago.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap03",
+        "inflamacion"
+      ],
+      "dificultad": "facil",
+      "fuente": "Robbins 10e, p. 86"
+    },
+    {
+      "id": "ap-c1-056",
+      "enunciado": "¿Qué leucotrienos aumentan la permeabilidad y cuál es quimiotáctico?",
+      "alternativas": [
+        "El LTB4 aumenta la permeabilidad y produce broncoespasmo intenso; los cisteinil-leucotrienos son quimiotácticos y causan vasoconstricción selectiva.",
+        "El LTC4 es quimiotáctico; el LTD4 y el LTE4 agregan plaquetas.",
+        "Todos los leucotrienos son exclusivamente vasodilatadores.",
+        "El LTE4 es quimiotáctico y el LTB4 produce fiebre hipotalámica.",
+        "LTC4, LTD4 y LTE4: broncoespasmo y permeabilidad mayores que la histamina; LTB4: quimiotáctico y activador de neutrófilos."
+      ],
+      "respuesta": 4,
+      "pista": "B4 quimiotaxia; cisteinil-leucotrienos broncoespasmo y permeabilidad.",
+      "argumento": "LTC4, LTD4 y LTE4 (cisteinil-leucotrienos) producen vasoconstricción intensa, broncoespasmo y aumento de permeabilidad, más potentes que la histamina. El LTB4 es potente quimiotáctico y activador de neutrófilos.\nAsignar al LTB4 el broncoespasmo del asma es el error típico: ese papel es de los cisteinil-leucotrienos.\nNingún leucotrieno media la fiebre.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap03",
+        "inflamacion"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 88"
+    },
+    {
+      "id": "ap-c1-057",
+      "enunciado": "¿Qué hacen el TNF y la IL-1 a nivel local y sistémico?",
+      "alternativas": [
+        "Local: degranulación mastocitaria con liberación de histamina; sistémico: leucopenia, bradicardia y metabolismo enlentecido.",
+        "Local: activación endotelial y de leucocitos. Sistémica: fiebre, fase aguda e hipotensión; el TNF causa caquexia.",
+        "Local: lisis del MAC sobre el endotelio; sistémico: anafilaxis por C3a y C5a.",
+        "Local: bloqueo de la coagulación; sistémico: hipotermia y descenso de la VSE.",
+        "Local: quimiotaxis exclusiva de linfocitos; sistémico: amiloidosis primaria."
+      ],
+      "respuesta": 1,
+      "pista": "Activación endotelial local; fiebre y fase aguda sistémicas.",
+      "argumento": "Localmente, el TNF y la IL-1 activan el endotelio (más selectinas y ligandos de integrinas, mayor procoagulación) y activan leucocitos. Sistémicamente, con IL-6, causan fiebre, proteínas de fase aguda, anomalías metabólicas, hipotensión; el TNF causa caquexia.\nBloquear TNF o IL-1 no mejora el pronóstico de la sepsis; los antagonistas de TNF predisponen a infecciones bacterianas.\nNo liberan histamina ni producen anafilaxis.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap03",
+        "inflamacion"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 89, 90"
+    },
+    {
+      "id": "ap-c1-058",
+      "enunciado": "¿Cuáles son las tres vías de activación del complemento y sus tres funciones?",
+      "alternativas": [
+        "Vías: intrínseca, extrínseca y común del complemento. Funciones: coagulación, fibrinólisis, quininogénesis y control vascular.",
+        "Vías: clásica, alternativa y plaquetaria. Funciones: opsonización, vasoconstricción y agregación.",
+        "Vías: clásica, de la lectina y terminal. Funciones: anafilaxia, quimiotaxis y presentación antigénica.",
+        "Clásica (IgM o IgG), alternativa (superficie microbiana) y de la lectina; funciones: C3a y C5a, opsonización con C3b y MAC.",
+        "Vías: humoral, celular y mixta. Funciones: citotoxicidad, hipersensibilidad y memoria inmunitaria."
+      ],
+      "respuesta": 3,
+      "pista": "El C3 es el paso esencial común a las tres vías.",
+      "argumento": "Las tres vías son la clásica (anticuerpo IgM o IgG), la alternativa (superficie microbiana, sin anticuerpos) y la de la lectina (lectina de unión a manosa). Sus funciones: anafilotoxinas (C3a, C5a), opsonización (C3b) y lisis por el MAC C5b-9.\nLa vía de la lectina no requiere anticuerpos.\nLa carencia de componentes terminales del MAC predispone a infección por Neisseria.\nLas vías intrínseca y extrínseca son de la coagulación, no del complemento.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap03",
+        "inflamacion"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 91"
+    },
+    {
+      "id": "ap-c1-059",
+      "enunciado": "¿Cuál es el papel del óxido nítrico en la inflamación?",
+      "alternativas": [
+        "iNOS inducida en macrófagos: es microbicida, genera peroxinitrito con superóxido y relaja el músculo liso vascular.",
+        "Producido por la eNOS endotelial: su papel principal es microbicida, proinflamatorio y quimiotáctico sobre neutrófilos.",
+        "Producido por el neutrófilo en gran cantidad: es el bactericida más potente del estallido respiratorio.",
+        "Producido por los mastocitos: media la vasoconstricción y el broncoespasmo.",
+        "Producido por los linfocitos T: actúa como citocina proinflamatoria sistémica."
+      ],
+      "respuesta": 0,
+      "pista": "Tres sintasas con papeles distintos: iNOS, eNOS y nNOS.",
+      "argumento": "El NO inflamatorio se produce por la iNOS, inducida en macrófagos por IFN-γ y productos microbianos. Es microbicida; con superóxido genera peroxinitrito, que lesiona lípidos, proteínas y nucleótidos; además relaja el músculo liso vascular.\nNo confundir con eNOS (tono vascular) y nNOS (neurotransmisión).\nEl NO del neutrófilo es bajo o nulo.\nNo es una citocina ni un producto mastocitario.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap03",
+        "inflamacion"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 83"
+    },
+    {
+      "id": "ap-c1-060",
+      "enunciado": "¿Qué define la inflamación crónica y cuál es su infiltrado?",
+      "alternativas": [
+        "Respuesta de horas a días con infiltrado neutrofílico y exudado seroso.",
+        "Destrucción tisular sin reparación, con infiltrado de eosinófilos y mastocitos.",
+        "Respuesta de semanas o meses con inflamación, destrucción tisular y reparación; infiltrado mononuclear.",
+        "Respuesta exclusivamente granulomatosa, con necrosis caseosa obligatoria.",
+        "Reparación sin inflamación, mediada por fibroblastos, miofibroblastos y angiogenia nueva en el lecho reparado."
+      ],
+      "respuesta": 2,
+      "pista": "Coexistencia de tres procesos y célula mononuclear.",
+      "argumento": "La inflamación crónica es una respuesta de semanas o meses en la que coexisten inflamación, destrucción tisular e intento de reparación (angiogenia y fibrosis). Su infiltrado es mononuclear: macrófagos, linfocitos y células plasmáticas.\nPuede desarrollarse de novo y de forma gradual, sin fase aguda previa.\nNo siempre es granulomatosa ni con necrosis caseosa.\nEl infiltrado neutrofílico es de la fase aguda.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap03",
+        "inflamacion"
+      ],
+      "dificultad": "facil",
+      "fuente": "Robbins 10e, p. 96, 97"
+    },
+    {
+      "id": "ap-c1-061",
+      "enunciado": "¿Qué diferencia la activación M1 y M2 del macrófago?",
+      "alternativas": [
+        "M1 repara y fibrosa; M2 destruye microbios y promueve la inflamación.",
+        "M1 se activa por IL-4 e IL-13; M2, por IFN-γ y LPS.",
+        "Ambos fenotipos producen IL-10 y TGF-β como citocinas principales.",
+        "M1 y M2 son estados irreversibles y excluyentes que nunca coexisten en un mismo tejido inflamado en ningún momento.",
+        "M1 (IFN-γ): produce NO e IL-12, destruye microbios; M2 (IL-4): libera IL-10 y TGF-β, repara y fibrosa."
+      ],
+      "respuesta": 4,
+      "pista": "M1 mata, M2 repara; recuerda las citocinas que activan cada uno.",
+      "argumento": "El macrófago M1 (activación clásica, por IFN-γ y productos microbianos) produce NO, ERO, IL-1 e IL-12: destruye microbios y promueve la inflamación. El M2 (alternativa, por IL-4 e IL-13) libera IL-10, TGF-β y factores de crecimiento: termina la inflamación y promueve reparación y fibrosis.\nEl paso de M1 a M2 marca el tránsito hacia la reparación; ambos fenotipos pueden coexistir.\nLos disparadores están invertidos en el distractor.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap03",
+        "inflamacion"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 98"
+    },
+    {
+      "id": "ap-c1-062",
+      "enunciado": "¿Qué es un granuloma y qué lo hace caseoso o no caseoso?",
+      "alternativas": [
+        "Cúmulos de células plasmáticas con necrosis licuefactiva central; también se describe caseoso en la sarcoidosis granulomatosa avanzada.",
+        "Cúmulo de macrófagos activados (epitelioides) con células de Langhans; caseoso en tuberculosis, no caseoso en Crohn y sarcoidosis.",
+        "Cúmulos de neutrófilos con necrosis coagulativa; caseoso en la enfermedad de Crohn.",
+        "Cúmulos de linfocitos T con hiperplasia folicular; caseoso en la lepra tuberculoide.",
+        "Cúmulos de células epitelioides sin células gigantes; caseoso en el cuerpo extraño."
+      ],
+      "respuesta": 1,
+      "pista": "Necrosis central granular: piensa en tuberculosis y descártala siempre.",
+      "argumento": "El granuloma es un cúmulo de macrófagos activados (células epitelioides) con células gigantes de Langhans y a menudo linfocitos T; es un intento de contener agentes difíciles de erradicar. Es caseoso en la tuberculosis (necrosis granular por hipoxia y radicales libres) y no caseoso en Crohn, sarcoidosis, cuerpo extraño y lepra.\nAnte todo granuloma hay que descartar tuberculosis con tinciones acidorresistentes, cultivo, PCR o serología.\nEl caso de necrosis caseosa por excelencia es la tuberculosis, no la sarcoidosis.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap03",
+        "inflamacion"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 100, 101"
+    },
+    {
+      "id": "ap-c1-063",
+      "enunciado": "¿Cómo se produce la fiebre y qué la baja?",
+      "alternativas": [
+        "El microbio actúa directamente sobre el hipotálamo, sin citocinas intermedias; la fiebre baja con corticoides que inhiben la fosfolipasa A2.",
+        "Los pirógenos endógenos activan directamente la PGE2 sin citocinas; la baja la colchicina.",
+        "El LPS eleva la PGE2 hipotalámica sin intervención de citocinas; la baja la heparina.",
+        "LPS induce IL-1 y TNF, que elevan la PGE2 hipotalámica y el punto de ajuste térmico; los AINE la bajan.",
+        "Las proteínas de fase aguda elevan el punto de ajuste térmico; la baja la sulfasalazina."
+      ],
+      "respuesta": 3,
+      "pista": "Cadena: LPS, citocinas, prostaglandinas; el microbio no toca el hipotálamo.",
+      "argumento": "Los pirógenos exógenos (LPS) inducen IL-1 y TNF (pirógenos endógenos), que activan ciclooxigenasas y elevan la PGE2 en el hipotálamo: el punto de ajuste térmico sube 1 a 4 °C. Los AINE la reducen al inhibir las prostaglandinas.\nLa fiebre no la causa directamente el microbio: la cadena es LPS, citocinas, prostaglandinas.\nLos corticoides no son el antipirético del mecanismo descrito.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap03",
+        "inflamacion"
+      ],
+      "dificultad": "facil",
+      "fuente": "Robbins 10e, p. 101, 102"
+    },
+    {
+      "id": "ap-c1-064",
+      "enunciado": "¿Cuáles son las proteínas de fase aguda y qué produce cada una clínicamente?",
+      "alternativas": [
+        "Sintetizadas en hepatocitos por IL-6: CRP, fibrinógeno y SAA; el fibrinógeno eleva la VSE y la SAA prolongada da amiloidosis.",
+        "Sintetizadas por macrófagos (IL-12): CRP, albúmina y transferrina; la albúmina sube marcadamente.",
+        "Sintetizadas por la médula ósea estimulada por G-CSF: CRP, ferritina y hepcidina; la ferritina acumulada causa amiloidosis secundaria.",
+        "Sintetizadas por hepatocitos (IL-2): inmunoglobulinas y complemento; el complemento eleva la VSE.",
+        "Sintetizadas por el endotelio (TNF): selectinas y factor tisular; el factor tisular causa anemia."
+      ],
+      "respuesta": 0,
+      "pista": "Hígado e IL-6; tres proteínas con tres efectos.",
+      "argumento": "Las proteínas de fase aguda se sintetizan en hepatocitos, disparadas por IL-6, IL-1 y TNF, y pueden multiplicarse por cientos: CRP, fibrinógeno y SAA. La CRP y la SAA opsonizan y activan complemento; el fibrinógeno agrega eritrocitos y eleva la VSE; la SAA prolongada causa amiloidosis secundaria.\nLa hepcidina hepática reduce el hierro disponible y explica la anemia de la inflamación crónica.\nLa albúmina desciende, no sube, en la fase aguda.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap03",
+        "inflamacion"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 102"
+    },
+    {
+      "id": "ap-c1-065",
+      "enunciado": "¿Qué patrones de leucocitosis existen y qué es la desviación a la izquierda?",
+      "alternativas": [
+        "Linfocitosis por infección bacteriana aguda y neutrofilia por infección viral; la desviación a la izquierda corresponde siempre a una leucemia aguda.",
+        "Neutrofilia por helmintos y eosinofilia por bacterias; desviación a la izquierda es linfocitosis reactiva.",
+        "Neutrofilia, linfocitosis, eosinofilia y leucopenia según el agente; desviación a la izquierda: salida medular de neutrófilos maduros e inmaduros.",
+        "Monocitosis por bacterias y basofilia por virus; desviación a la izquierda es médula aplásica.",
+        "Neutrofilia por fiebre tifoidea y leucopenia por bacterias grampositivas; desviación a la derecha es leucocitosis."
+      ],
+      "respuesta": 2,
+      "pista": "La bacteria da neutrofilia; la reacción extrema no es leucemia.",
+      "argumento": "Los patrones son: neutrofilia (infección bacteriana), linfocitosis (mononucleosis, parotiditis, rubéola), eosinofilia (alergias, helmintos) y leucopenia (fiebre tifoidea, ciertas virales, rickettsias, protozoos). La desviación a la izquierda es la salida acelerada de la médula de neutrófilos maduros e inmaduros.\nEn casos extremos (40.000 a 100.000) hay reacción leucemoide, que no es leucemia.\nLa fiebre tifoidea da leucopenia, no neutrofilia.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap03",
+        "inflamacion"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 102"
+    }
+  ]
+}

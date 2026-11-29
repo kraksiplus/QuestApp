@@ -1,0 +1,556 @@
+{
+  "version": 1,
+  "titulo": "Anatomía Patológica C1: 07 Neoplasias",
+  "preguntas": [
+    {
+      "id": "ap-c1-161",
+      "enunciado": "¿Cómo se caracterizan los tumores malignos?",
+      "alternativas": [
+        "Bien diferenciados, encapsulados y de crecimiento lento",
+        "Su velocidad de crecimiento es el eje que discrimina entre benigno y maligno",
+        "Mal diferenciados o anaplásicos, invasivos y con frecuencia metastásicos",
+        "Siempre de crecimiento rápido, con cápsula verdadera bien delimitada",
+        "Benignos al inicio y malignizados solo si metastatizan"
+      ],
+      "respuesta": 2,
+      "pista": "El eje no es la velocidad de crecimiento, sino tres propiedades histológicas y biológicas.",
+      "argumento": "Los malignos son anaplásicos, con pleomorfismo, mitosis atípicas y pérdida de polaridad; infiltran sin cápsula verdadera y metastatizan con frecuencia.\nLa velocidad de crecimiento no discrimina de forma fiable: hay malignos lentos.\nEl resto de alternativas describe al benigno o le atribuye cápsula verdadera.\nFuente: Robbins 10e, p. 270, 276.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap07",
+        "neoplasias"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 270, 276"
+    },
+    {
+      "id": "ap-c1-162",
+      "enunciado": "¿Qué caracteriza la invasión tisular en el contexto de malignidad?",
+      "alternativas": [
+        "Infiltración progresiva sin planos de división ni cápsula",
+        "Expansión centrífuga lenta que comprime el estroma y forma una cápsula fibrosa",
+        "Crecimiento exclusivamente intraluminal sin afectar la membrana basal",
+        "Diseminación a sitios discontinuos con el primario",
+        "Cápsula aparente que separa al tumor del tejido sano y facilita la enucleación"
+      ],
+      "respuesta": 0,
+      "pista": "Es infiltración, no expansión; y ojo con la seudoencapsulación.",
+      "argumento": "La invasión maligna es infiltración progresiva sin planos de división, con penetración de estructuras adyacentes (patrón tipo cangrejo).\nLa cápsula aparente es seudoencapsulación de malignos lentos, no invasión.\nLa diseminación discontinua es metástasis, no invasión local.\nFuente: Robbins 10e, p. 273-274.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap07",
+        "neoplasias"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 273-274"
+    },
+    {
+      "id": "ap-c1-163",
+      "enunciado": "¿Cuál es el criterio que confirma inequívocamente la malignidad de un tumor?",
+      "alternativas": [
+        "La invasividad local demostrada en la histología",
+        "La anaplasia con pleomorfismo, mitosis atípicas y pérdida de polaridad",
+        "El crecimiento rápido con necrosis central",
+        "La metástasis a sitios discontinuos con el primario",
+        "La ausencia de cápsula en el estudio macroscópico"
+      ],
+      "respuesta": 3,
+      "pista": "Es la única señal que no admite excepciones, aunque existan tumores invasivos que nunca la presentan.",
+      "argumento": "La metástasis, diseminación a sitios discontinuos, confirma inequívocamente la malignidad.\nInvasión y metástasis son propiedades separables: gliomas y carcinomas basocelulares invaden y casi nunca metastatizan.\nLa anaplasia es altamente predictiva pero no inequívoca.\nFuente: Robbins 10e, p. 274.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap07",
+        "neoplasias"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 274"
+    },
+    {
+      "id": "ap-c1-164",
+      "enunciado": "¿Cómo se nombran los tumores benignos mesenquimatosos y epiteliales?",
+      "alternativas": [
+        "Carcinoma para los mesenquimatosos y sarcoma para los epiteliales malignos",
+        "Sufijo -oma para el mesénquima; adenoma o papiloma para el epitelio",
+        "Mesenquimatosos: hamartoma siempre; epiteliales: coristoma",
+        "Todos llevan el prefijo adeno-, por el origen glandular",
+        "Tumor indiferenciado cuando no se define el origen"
+      ],
+      "respuesta": 1,
+      "pista": "Sufijo -oma para el mesénquima; adenoma y papiloma para el epitelio.",
+      "argumento": "Los benignos mesenquimatosos llevan -oma (fibroma, condroma, lipoma); los epiteliales son adenoma, papiloma, cistoadenoma y pólipo adenomatoso.\nEl hamartoma es una entidad aparte y el coristoma ni siquiera es neoplasia.\nCarcinoma y sarcoma designan malignos.\nFuente: Robbins 10e, p. 268-269.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap07",
+        "nomenclatura"
+      ],
+      "dificultad": "facil",
+      "fuente": "Robbins 10e, p. 268-269"
+    },
+    {
+      "id": "ap-c1-165",
+      "enunciado": "¿Cuál es la diferencia entre carcinoma y sarcoma y por qué vía se disemina típicamente cada uno?",
+      "alternativas": [
+        "Carcinoma: mesenquimatoso, vía hematógena; sarcoma: epitelial, vía linfática",
+        "Carcinoma: epitelial, vía linfática; sarcoma: mesenquimatoso, vía hematógena",
+        "Ambos son epiteliales y se diseminan por vía hematógena",
+        "Carcinoma: benigno; sarcoma: maligno; ambos por siembra en cavidades",
+        "Ambos son malignos mesenquimatosos y la vía depende del tamaño del tumor"
+      ],
+      "respuesta": 1,
+      "pista": "Epitelio con linfa, mesénquima con sangre; vías típicas, no exclusivas.",
+      "argumento": "El carcinoma es maligno epitelial y se disemina típicamente por vía linfática; el sarcoma es maligno mesenquimatoso y lo hace por vía hematógena.\nLas vías son típicas, no exclusivas: hay cruzamientos.\nInvertir el par o llamr benigno al carcinoma son las trampas del ítem.\nFuente: Robbins 10e, p. 269, 275.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap07",
+        "nomenclatura"
+      ],
+      "dificultad": "facil",
+      "fuente": "Robbins 10e, p. 269, 275"
+    },
+    {
+      "id": "ap-c1-166",
+      "enunciado": "¿Qué nombres con sufijo -oma designan en realidad neoplasias malignas?",
+      "alternativas": [
+        "Hamartoma, coristoma y condroma, todos de crecimiento lento",
+        "Fibroma, lipoma y cistoadenoma del epitelio glandular",
+        "Linfoma, melanoma, mesotelioma y seminoma",
+        "Adenoma, papiloma y pólipo adenomatoso",
+        "Tumor indiferenciado y seudomixoma"
+      ],
+      "respuesta": 2,
+      "pista": "Cuatro falsos -oma benignos clásicos de examen.",
+      "argumento": "Linfoma, melanoma, mesotelioma y seminoma son malignos pese al sufijo -oma.\nEl hamartoma hoy se considera neoplasia benigna y el coristoma no es neoplasia.\nLos demás listados son benignos de verdad.\nFuente: Robbins 10e, p. 269.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap07",
+        "nomenclatura"
+      ],
+      "dificultad": "facil",
+      "fuente": "Robbins 10e, p. 269"
+    },
+    {
+      "id": "ap-c1-167",
+      "enunciado": "¿Por qué el tumor benigno suele estar encapsulado y el maligno no?",
+      "alternativas": [
+        "Porque el benigno secreta su propia membrana basal quística",
+        "Porque el estroma reacciona formando una cápsula fibrosa",
+        "Porque el maligno degrada la cápsula con metaloproteinasas desde su origen",
+        "Porque el benigno siempre es superficial y el maligno siempre profundo",
+        "Porque la cápsula es un signo de anaplasia residual del parénquima"
+      ],
+      "respuesta": 1,
+      "pista": "La cápsula la hace el estroma frente a un crecimiento lento y compresivo.",
+      "argumento": "El benigno en expansión lenta induce cápsula fibrosa del estroma: palpable, móvil y enucleable.\nEl maligno está mal delimitado, sin planos, y exige margen amplio.\nExcepción: hemangiomas benignos a menudo sin cápsula, infiltrantes e irresecables.\nFuente: Robbins 10e, p. 273.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap07",
+        "morfologia"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 273"
+    },
+    {
+      "id": "ap-c1-168",
+      "enunciado": "¿Qué es la anaplasia y cuáles son sus cambios morfológicos nucleares?",
+      "alternativas": [
+        "Ausencia de diferenciación, con pleomorfismo e hipercromatismo nuclear",
+        "Diferenciación exagerada hacia el tejido de origen, con RNC de 1:4 a 1:6",
+        "Crecimiento desordenado reversible del epitelio con mitosis solo basales",
+        "Presencia de células gigantes tipo Langhans derivadas de macrófagos",
+        "Metaplasia con hipercromatismo por inflamación crónica sostenida"
+      ],
+      "respuesta": 0,
+      "pista": "Es la pérdida, no el exceso, de diferenciación; y cuidado con las células gigantes.",
+      "argumento": "La anaplasia es ausencia de diferenciación, altamente predictiva de malignidad: núcleos desproporcionados, RNC cercana a 1:1 (normal 1:4 a 1:6), pleomorfismo, hipercromatismo y nucléolos grandes.\nLas células gigantes tumorales no se confunden con las de Langhans ni cuerpo extraño, de origen macrofágico.\nEl desorden reversible describe displasia.\nFuente: Robbins 10e, p. 270-271.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap07",
+        "morfologia"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 270-271"
+    },
+    {
+      "id": "ap-c1-169",
+      "enunciado": "¿La presencia de mitosis en un tejido equivale a malignidad?",
+      "alternativas": [
+        "Sí, cualquier cifra elevada de mitosis confirma malignidad",
+        "No; las mitosis anómalas y atípicas son las que delatan malignidad",
+        "Sí, pero solo si superan 10 mitoses por campo",
+        "No, porque la mitosis es exclusiva de tejidos benignos en recambio",
+        "Solo si las mitosis se localizan en la capa basal del epitelio"
+      ],
+      "respuesta": 1,
+      "pista": "Cuenta la morfología de la figura mitótica, no la cantidad.",
+      "argumento": "No: tejidos en recambio rápido (epitelio intestinal, hiperplasias) tienen muchas mitosis normales.\nLo revelador son las figuras mitóticas anómalas y atípicas.\nContar sin evaluar morfología no distingue hiperplasia de neoplasia.\nFuente: Robbins 10e, p. 272.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap07",
+        "morfologia"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 272"
+    },
+    {
+      "id": "ap-c1-170",
+      "enunciado": "¿Qué es la displasia y cómo se comporta?",
+      "alternativas": [
+        "Displasia grave de todo el espesor epitelial, siempre progresiva a carcinoma invasor",
+        "Sustitución de un tipo celular por otro normal, completamente benigna",
+        "Crecimiento desordenado del epitelio con atipia, reversible al retirar la causa",
+        "Neoplasia benigna de células autóctonas en masa desordenada",
+        "Carcinoma ya infiltrado a través de la membrana basal"
+      ],
+      "respuesta": 2,
+      "pista": "Es desorden con atipia, no sustitución; y no siempre progresa.",
+      "argumento": "La displasia es crecimiento desordenado del epitelio: pleomorfismo, núcleos hipercromáticos, RNC elevada y mitosis en todo el espesor, no solo basal.\nEs reversible al menos en grados moderados, y no siempre progresa.\nTodo el espesor sin invasión es carcinoma in situ; la metaplasia es sustitución celular.\nFuente: Robbins 10e, p. 272.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap07",
+        "displasia"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 272"
+    },
+    {
+      "id": "ap-c1-171",
+      "enunciado": "¿Qué es el carcinoma in situ y en qué se distingue de la displasia?",
+      "alternativas": [
+        "Displasia leve limitada a la capa basal, con buena respuesta al retirar la causa",
+        "Metaplasia con atipia que puede revertir espontáneamente",
+        "Displasia grave de todo el espesor, con membrana basal intacta",
+        "Carcinoma que ya invadió la membrana basal pero sin metástasis",
+        "Estado premaligno exclusivo del cérvix, sin citología de malignidad"
+      ],
+      "respuesta": 2,
+      "pista": "La membrana basal intacta es lo único que lo separa del carcinoma invasor.",
+      "argumento": "El carcinoma in situ es displasia grave de todo el espesor, con todas las citologías de malignidad, sin atravesar la membrana basal.\nSin tratamiento progresa con alta probabilidad a tumor invasivo.\nSe ve en piel, mama, vejiga y cérvix, y puede persistir años antes de infiltrar.\nFuente: Robbins 10e, p. 272.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap07",
+        "displasia"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 272"
+    },
+    {
+      "id": "ap-c1-172",
+      "enunciado": "¿Cuáles son las tres vías de diseminación tumoral y sus ejemplos clave?",
+      "alternativas": [
+        "Siembra en cavidades, linfática y hematógena",
+        "Linfática, hematógena y transplacentaria al feto",
+        "Contigüidad, linfática y hematógena, sin diseminación por cavidades",
+        "Hematógena (carcinomas), linfática (sarcomas) y neural perineural",
+        "Solo linfática y hematógena; la siembra en cavidades no existe"
+      ],
+      "respuesta": 0,
+      "pista": "Cavidades, linfa y sangre; los ganglios agrandados no siempre tienen metástasis.",
+      "argumento": "Las tres vías son siembra en cavidades (carcinoma de ovario, seudomixoma peritoneal), linfática (típica de carcinomas, mama a ganglios axilares) y hematógena (típica de sarcomas).\nExcepcionalmente hay diseminación yatrógena por instrumental.\nUn ganglio agrandado puede ser solo hiperplasia inmunitaria: la microscopía lo define.\nFuente: Robbins 10e, p. 274-275.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap07",
+        "metastasis"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 274-275"
+    },
+    {
+      "id": "ap-c1-173",
+      "enunciado": "¿Por qué el hígado y los pulmones son los sitios más frecuentes de metástasis hematógenas?",
+      "alternativas": [
+        "Porque expresan CXCL12, la quimiocina que atrae células tumorales",
+        "Porque su alta tasa de recambio celular favorece la colonización metastásica de esos órganos",
+        "Porque reciben el drenaje linfático de casi todo el organismo",
+        "Porque son los órganos con mayor riesgo angiogénico",
+        "Porque tras invadir venas las células se detienen en el primer lecho capilar"
+      ],
+      "respuesta": 4,
+      "pista": "Piensa en el camino que recorre la célula tras invadir una vena.",
+      "argumento": "Las células invaden venas y se detienen en el primer lecho capilar: hígado por vena porta y pulmones por circuito venoso sistémico.\nPor el plexo paravertebral, tiroides y próstata dan metástasis vertebrales.\nEl carcinoma de células renales puede invadir vena renal y cava hasta el corazón derecho sin diseminarse de forma generalizada.\nFuente: Robbins 10e, p. 275-276.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap07",
+        "metastasis"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 275-276"
+    },
+    {
+      "id": "ap-c1-174",
+      "enunciado": "¿Cuáles son las fases moleculares de la cascada de invasión y metástasis?",
+      "alternativas": [
+        "Neoangiogenia, intravasación, extravasación y anomalías de la apoptosis en el tumor primario ya establecido",
+        "Pérdida de cadherina E, invasión de membrana basal, migración, extravasación y colonización",
+        "Detención en G1, senescencia y apoptosis secuencial en el tumor primario",
+        "Adhesión a plaquetas como paso inicial y pérdida de MMP-9 al final",
+        "Dímeros de pirimidina, reparación por escisión y fallo de la colonización"
+      ],
+      "respuesta": 1,
+      "pista": "Parte con la pérdida de cadherina E y termina en la fase más difícil.",
+      "argumento": "Secuencia: desprendimiento (pérdida de cadherina E), invasión de membrana basal por proteasas (MMP-9), migración e intravasación, supervivencia en circulación (adhesión a plaquetas), extravasación y colonización con neoangiogenia (VEGF).\nLa colonización es la fase de máxima dificultad; la TEM controlada por SNAIL y TWIST da el fenotipo promigratorio.\nFuente: Robbins 10e, p. 307-308.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap07",
+        "metastasis"
+      ],
+      "dificultad": "dificil",
+      "fuente": "Robbins 10e, p. 307-308"
+    },
+    {
+      "id": "ap-c1-175",
+      "enunciado": "¿Qué explica la predilección de ciertos tumores por órganos específicos al metastatizar?",
+      "alternativas": [
+        "Solo el flujo sanguíneo y el tamaño de los émbolos tumorales",
+        "El azar: la distribución de metástasis es aleatoria",
+        "La hipótesis semilla y terreno de Paget, mediada por quimiocinas",
+        "La presión intratumoral que dirige los émbolos a órganos vecinos",
+        "La velocidad de duplicación del tumor primario"
+      ],
+      "respuesta": 2,
+      "pista": "Semilla y terreno; hay tropismo mediado por quimiocinas, no azar.",
+      "argumento": "La hipótesis semilla y terreno de Paget: la localización depende de la célula tumoral y del órgano receptor, mediada por quimiocinas CXCR4/CXCL12.\nMama y próstata van al hueso; pulmón al encéfalo y suprarrenales.\nLa metástasis no es azarosa ni depende solo del flujo sanguíneo.\nFuente: Robbins 10e, p. 309.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap07",
+        "metastasis"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 309"
+    },
+    {
+      "id": "ap-c1-176",
+      "enunciado": "¿Qué es RAS y cómo se convierte en oncogén?",
+      "alternativas": [
+        "Gen supresor que codifica una GAP; su pérdida activa la señalización de crecimiento",
+        "Factor de transcripción sobreexpresado por translocación t(8;14)",
+        "Proteína G pequeña con GTPasa reducida por una mutación puntual",
+        "Receptor tirosina cinasa activado por amplificación genómica",
+        "Inhibidor de CDK4/6 cuya inactivación libera E2F"
+      ],
+      "respuesta": 2,
+      "pista": "Alterado en 15-20% de los tumores; queda atrapado en una forma activa.",
+      "argumento": "RAS es una proteína G pequeña que alterna GTP (activo) y GDP (inactivo); su mutación puntual, el protooncogén alterado más común (15-20%), reduce la actividad GTPasa y la deja unida a GTP.\nNF1 es el supresor que codifica una GAP para RAS: su pérdida imita a RAS mutado sin mutarlo.\nFuente: Robbins 10e, p. 287.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap07",
+        "oncogenes"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 287"
+    },
+    {
+      "id": "ap-c1-177",
+      "enunciado": "¿Cómo funciona RB y qué dice la hipótesis de los dos golpes de Knudson?",
+      "alternativas": [
+        "RB hiperfosforilado retiene a E2F; basta una mutación somática única en la vida del paciente",
+        "RB hipofosforilado retiene a E2F; dos mutaciones, heredada más somática o ambas somáticas",
+        "RB se degrada por MDM2 tras daño del ADN, igual que p53",
+        "RB es un oncogén dominante: una copia mutada basta en nivel celular",
+        "RB inactivado por E6 viral activa la telomerasa"
+      ],
+      "respuesta": 1,
+      "pista": "Solo la forma sin fosfato frena el ciclo; el defecto es recesivo a nivel celular.",
+      "argumento": "RB hipofosforilado (activo) retiene E2F y bloquea la transición G1/S; la hiperfosforilación por ciclina D-CDK4/6 lo inactiva.\nKnudson: dos mutaciones; en la forma familiar una es heredada (bilateral, riesgo 10.000 veces mayor) y la otra somática; en el esporádico ambas ocurren en la misma célula.\nSe hereda como dominante aunque el defecto sea recesivo celularmente.\nFuente: Robbins 10e, p. 291, 294.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap07",
+        "supresores"
+      ],
+      "dificultad": "dificil",
+      "fuente": "Robbins 10e, p. 291, 294"
+    },
+    {
+      "id": "ap-c1-178",
+      "enunciado": "¿Por qué a p53 se le llama guardián del genoma y qué tres respuestas induce?",
+      "alternativas": [
+        "Detención del ciclo en G1 vía p21, senescencia y apoptosis vía BAX",
+        "Reparación directa del ADN dañado, angiogenia y senescencia simultánea",
+        "Detención en G2/M, proliferación clonal y metástasis",
+        "Degradación de beta-catenina, apoptosis y angiogenia",
+        "Activación de E2F, mitosis atípicas y necrosis"
+      ],
+      "respuesta": 0,
+      "pista": "El gen más mutado en tumores; la secuencia va de frenar el ciclo a matar la célula.",
+      "argumento": "TP53, el gen más mutado en tumores (más del 50%), integra daño del ADN, hipoxia y estrés oncógeno, e induce en orden detención en G1 vía p21, senescencia y apoptosis vía BAX y PUMA.\np53 también se pierde sin mutarse: MDM2 lo degrada (amplificado en el 33% de los sarcomas) y la E6 del VPH induce su degradación.\nFuente: Robbins 10e, p. 295-296.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap07",
+        "supresores"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 295-296"
+    },
+    {
+      "id": "ap-c1-179",
+      "enunciado": "¿Qué papel tiene APC en el carcinoma colorrectal?",
+      "alternativas": [
+        "Oncogén de fusión con actividad tirosina cinasa constitutiva",
+        "Forma parte del complejo de destrucción de beta-catenina",
+        "Supresor que codifica una GAP que frena RAS en el colon",
+        "Promotor de la proliferación clonal de células iniciadas en el colon",
+        "Reparador de dímeros de pirimidina en el epitelio colónico"
+      ],
+      "respuesta": 1,
+      "pista": "Pérdida necesaria para el adenoma, insuficiente para el cáncer.",
+      "argumento": "APC integra el complejo de destrucción que degrada beta-catenina; al perderse, la célula se comporta como estimulada por WNT en forma permanente, con aumento de MYC y ciclina D1.\nCausa poliposis adenomatosa familiar y está alterado en el 70-80% de los carcinomas colorrectales esporádicos.\nSu pérdida no basta para el cáncer: se requieren RAS y TP53 adicionales.\nFuente: Robbins 10e, p. 297.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap07",
+        "supresores"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 297"
+    },
+    {
+      "id": "ap-c1-180",
+      "enunciado": "¿Qué translocaciones caracterizan al linfoma de Burkitt, al linfoma folicular y a la leucemia mieloide crónica?",
+      "alternativas": [
+        "Burkitt t(14;18) con MYC sobreexpresado, folicular t(8;14) con BCL2, LMC t(9;22) con BCR-ABL",
+        "Burkitt t(9;22) con BCR-ABL, folicular t(8;14) con MYC, LMC t(14;18) con BCL2 antiapoptótico",
+        "Burkitt t(8;14) con MYC, folicular t(14;18) con BCL2, LMC t(9;22) con BCR-ABL",
+        "Las tres comparten t(9;22) con proteína de fusión quimérica",
+        "Burkitt t(11;18), folicular t(15;17), LMC t(8;21)"
+      ],
+      "respuesta": 2,
+      "pista": "MYC, BCL2 y BCR-ABL; dos mecanismos: potenciador o proteína quimérica.",
+      "argumento": "Burkitt: t(8;14), MYC junto al locus de inmunoglobulina. Folicular: t(14;18), sobreexpresión de BCL2 antiapoptótica. LMC: t(9;22), fusión BCR-ABL con tirosina cinasa constitutiva.\nDos mecanismos distintos: poner el gen bajo un potenciador de alta expresión o crear una proteína quimérica.\nFuente: Robbins 10e, p. 303, 317.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap07",
+        "oncogenes"
+      ],
+      "dificultad": "dificil",
+      "fuente": "Robbins 10e, p. 303, 317"
+    },
+    {
+      "id": "ap-c1-181",
+      "enunciado": "¿Qué diferencia a un iniciador de un promotor en la carcinogenia química?",
+      "alternativas": [
+        "El promotor daña el ADN de forma permanente; el iniciador solo prolifera",
+        "Ambos son mutagénicos, difieren solo en la dosis",
+        "El iniciador es siempre de acción directa; el promotor siempre requiere activación por P-450",
+        "El iniciador es reversible y el promotor irreversible",
+        "El iniciador produce daño permanente del ADN; el promotor solo prolifera"
+      ],
+      "respuesta": 4,
+      "pista": "Mutación frente a proliferación; el segundo no es tumorigénico solo.",
+      "argumento": "El iniciador produce daño permanente del ADN (aductos, mutaciones) y crea la célula iniciada.\nEl promotor no es tumorigénico por sí mismo: induce la proliferación clonal de las células iniciadas (estrógenos, inflamación crónica).\nOjo: los procarcinógenos de acción indirecta requieren activación por citocromo P-450; los de acción directa, como los agentes alquilantes, no.\nFuente: Robbins 10e, p. 321-322.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap07",
+        "carcinogenos"
+      ],
+      "dificultad": "dificil",
+      "fuente": "Robbins 10e, p. 321-322"
+    },
+    {
+      "id": "ap-c1-182",
+      "enunciado": "¿Qué lesiones del ADN producen la radiación ionizante y los rayos UV?",
+      "alternativas": [
+        "Ambas producen roturas de doble hebra",
+        "Ionizante: roturas de hebra y radicales libres; UVB: dímeros de pirimidina",
+        "Ionizante: dímeros de pirimidina; UVB: aductos que requieren activación por P-450",
+        "UVB: roturas de doble hebra con leucemias a 5-7 años",
+        "Ambas actúan solo como promotores, sin daño directo del ADN"
+      ],
+      "respuesta": 1,
+      "pista": "Roturas versus dímeros; la falla de la reparación por escisión explica la xerodermia pigmentaria.",
+      "argumento": "La radiación ionizante produce roturas de simple y doble hebra y radicales libres, con leucemias 5 a 7 años después.\nEl UVB forma dímeros de pirimidina, reparados por escisión de nucleótidos; su falla causa los cánceres cutáneos de la xerodermia pigmentaria.\nEl UV produce basocelulares, epidermoides y melanomas, no solo uno.\nFuente: Robbins 10e, p. 323.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap07",
+        "carcinogenos"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 323"
+    },
+    {
+      "id": "ap-c1-183",
+      "enunciado": "¿Cómo produce cáncer el VPH de alto riesgo?",
+      "alternativas": [
+        "Por inserción de BCL2 junto al locus de inmunoglobulina",
+        "Por formação de dímeros de pirimidina en las células infectadas",
+        "Solo produce lesión cervical, sin implicar otros sitios anatómicos",
+        "E6 degrada p53 y activa telomerasa; E7 inactiva RB",
+        "Por degradación de MDM2 y estabilización de p53"
+      ],
+      "respuesta": 3,
+      "pista": "E6 contra p53, E7 contra RB; la integración viral dispara la transformación.",
+      "argumento": "Las oncoproteínas E6 y E7 son la clave: E6 promueve la degradación de p53 y activa la telomerasa; E7 inactiva RB.\nLa integración viral en el genoma del huésped es el paso clave de la transformación.\nEl VPH causa carcinoma escamoso de cérvix, anogenital y orofaringe, no solo cervical.\nFuente: Robbins 10e, p. 324.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap07",
+        "virus"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 324"
+    },
+    {
+      "id": "ap-c1-184",
+      "enunciado": "¿Qué son los síndromes paraneoplásicos y cuáles son los ejemplos clásicos?",
+      "alternativas": [
+        "Efectos locales del tumor por compresión e infiltración de estructuras vecinas",
+        "Complicaciones de la quimioterapia en el 10% de los pacientes",
+        "Hiperplasias inmunitarias de ganglios de drenaje tumoral",
+        "Síndromes exclusivos de carcinomas epidermoides por osteólisis metastásica difusa",
+        "Signos no explicables por diseminación ni por hormonas del tejido de origen"
+      ],
+      "respuesta": 4,
+      "pista": "Ni diseminación ni hormona del tejido de origen lo explican; pueden revelar un tumor oculto.",
+      "argumento": "Son complejos de signos y síntomas no explicables por diseminación ni por hormonas del tejido de origen; ocurren en cerca del 10% y pueden ser la primera manifestación de tumor oculto.\nEjemplos: Cushing por ACTH ectópica y SIADH en el carcinoma pulmonar de células pequeñas; hipercalcemia por PTHRP en el escamoso; tromboflebitis migratoria de Trousseau en el de páncreas.\nLa hipercalcemia por PTHRP no requiere metástasis ósea.\nFuente: Robbins 10e, p. 328-329.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap07",
+        "paraneoplasicos"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 328-329"
+    },
+    {
+      "id": "ap-c1-185",
+      "enunciado": "¿En qué se diferencian gradación y estadificación?",
+      "alternativas": [
+        "Gradación: extensión anatómica TNM; estadificación: grado de diferenciación",
+        "La estadificación depende de marcadores tumorales como PSA y CEA",
+        "Ambas valoran el grado de diferenciación con igual valor pronóstico",
+        "Gradación: grado de diferenciación (anaplasia, mitosis), menor valor pronóstico independiente; estadificación: extensión TNM, mayor valor pronóstico y de planificación",
+        "La gradación se usa solo en necropsia y la estadificación solo en biopsia"
+      ],
+      "respuesta": 3,
+      "pista": "Diferenciación frente a extensión; TNM gana en valor pronóstico.",
+      "argumento": "La gradación valora el grado de diferenciación (mitosis, arquitectura) con menor valor pronóstico independiente.\nLa estadificación es la extensión anatómica TNM (tumor, ganglios, metástasis), de mayor valor pronóstico y planificación.\nLos marcadores tumorales (PSA, CEA, AFP) sirven sobre todo para el seguimiento de recidiva, no para tamizaje.\nFuente: Robbins 10e, p. 330-331, 335.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap07",
+        "diagnostico"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 330-331, 335"
+    }
+  ]
+}

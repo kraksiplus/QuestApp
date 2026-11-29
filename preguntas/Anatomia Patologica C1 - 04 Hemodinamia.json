@@ -1,0 +1,754 @@
+{
+  "version": 1,
+  "titulo": "Anatomía Patológica C1: 04 Hemodinamia, trombosis y shock",
+  "preguntas": [
+    {
+      "id": "ap-c1-066",
+      "enunciado": "¿Cuál es la diferencia entre hiperemia y congestión?",
+      "alternativas": [
+        "Hiperemia: pasiva, venosa, por obstrucción del drenaje linfático; congestión: activa, arteriolar, por inflamación aguda.",
+        "Ambas son pasivas; la hiperemia es capilar y la congestión es linfática.",
+        "Ambas son activas; la hiperemia es neural y la congestión es miogénica.",
+        "La hiperemia es cianótica por hemoglobina desoxigenada; la congestión es roja y cálida.",
+        "Hiperemia: activa, arteriolar, por aumento del aporte; congestión: pasiva, venosa, por dificultad del retorno."
+      ],
+      "respuesta": 4,
+      "pista": "Activo frente a pasivo; el pulmón rojo-azulado con macrófagos cargados orienta a una de ellas.",
+      "argumento": "La hiperemia es activa, arteriolar, por aumento del aporte (inflamación, músculo en ejercicio); la congestión es pasiva, venosa, por dificultad del retorno (insuficiencia cardiaca, obstrucción venosa).\nPulmón rojo-azulado con macrófagos cargados de hemosiderina es congestión crónica, no hiperemia.\nEl color cianótico se debe a hemoglobina desoxigenada.\nLos ejes invertidos son el error típico.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap04",
+        "hemodinamia"
+      ],
+      "dificultad": "facil",
+      "fuente": "Robbins 10e, p. 117"
+    },
+    {
+      "id": "ap-c1-067",
+      "enunciado": "¿Cuál es la diferencia entre embolia y trombosis, y cuál es el tipo de embolismo más frecuente?",
+      "alternativas": [
+        "La trombosis viaja por la sangre hasta impactar a distancia; la embolia se forma en el sitio mismo de la lesión endotelial.",
+        "Trombosis: coágulo formado en el sitio; embolia: masa desprendida que viaja; el tipo más frecuente es el tromboembolismo.",
+        "El embolismo más frecuente es el de líquido amniótico por su alta incidencia obstétrica.",
+        "El embolismo más frecuente es el graso, tras fracturas de huesos largos.",
+        "La embolia siempre es un coágulo post mortem desprendido de la pared."
+      ],
+      "respuesta": 1,
+      "pista": "Uno se forma y queda; el otro viaja e impacta.",
+      "argumento": "La trombosis es un coágulo formado en el vaso, en el sitio; la embolia es una masa desprendida que viaja por la sangre y se impacta en otro punto. El embolismo más frecuente es el tromboembolismo, un trombo desprendido.\nNo todo émbolo es un trombo: también hay grasa, aire, líquido amniótico, colesterol y tumor.\nLa embolia grasa y la amniótica son raras frente al tromboembolismo.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap04",
+        "hemodinamia"
+      ],
+      "dificultad": "facil",
+      "fuente": "Robbins 10e, p. 130"
+    },
+    {
+      "id": "ap-c1-068",
+      "enunciado": "¿Cuáles son los tres tipos de shock y un ejemplo de cada uno?",
+      "alternativas": [
+        "Obstructivo (anemia grave), hipovolémico (deshidratación leve) y séptico (quemadura extensa sin infección).",
+        "Cardiogénico (hemorragia digestiva), hipovolémico (taponamiento cardiaco) y séptico (neumotórax a tensión).",
+        "Neurógeno (infarto de miocardio), obstructivo (pérdida de volumen) y anafiláctico (arritmia).",
+        "Cardiogénico (infarto de miocardio, arritmia grave), hipovolémico (hemorragia masiva) y séptico o distributivo (infección bacteriana grave).",
+        "Cardiogénico (fibrilación auricular aislada sin falla), distributivo (estenosis valvular grave) y hipovolémico (embolia pulmonar masiva aguda)."
+      ],
+      "respuesta": 3,
+      "pista": "Asocia cada tipo a bomba, volumen o vasos.",
+      "argumento": "Los tres tipos clásicos son el cardiogénico (fallo de bomba: infarto, arritmia grave), el hipovolémico (pérdida de volumen: hemorragia masiva) y el séptico o distributivo (infección bacteriana grave con vasodilatación).\nLa clasificación actual agrega el obstructivo (taponamiento, embolia pulmonar masiva) y el neurógeno o anafiláctico.\nEl shock séptico no es hipovolémico: hay vasodilatación y fuga capilar, no solo pérdida de volumen.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap04",
+        "hemodinamia"
+      ],
+      "dificultad": "facil",
+      "fuente": "Robbins 10e, p. 134-135"
+    },
+    {
+      "id": "ap-c1-069",
+      "enunciado": "¿Cuál es la complicación más importante de la trombocitopenia inducida por heparina?",
+      "alternativas": [
+        "La trombosis venosa o arterial, en cerca del 50% de los casos.",
+        "La hemorragia masiva por el descenso severo de plaquetas, que ocurre en más del 80% de los pacientes tratados.",
+        "La aplasia medular irreversible que obliga a trasplante de precursores.",
+        "La leucemia aguda promielocítica como complicación tardía.",
+        "La coagulación intravascular diseminada benigna y autolimitada."
+      ],
+      "respuesta": 0,
+      "pista": "El nombre engaña: lo que mata no es el sangrado.",
+      "argumento": "La complicación más importante de la TIH es la trombosis, venosa o arterial, en cerca del 50% de los casos; la embolia pulmonar es la más temida, pero también hay gangrena de extremidades, infarto de miocardio y ACV.\nEl nombre dice trombocitopenia, pero lo que mata es la trombosis; la trombocitopenia es solo la manifestación más frecuente.\nEl sangrado masivo no es la complicación característica.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap04",
+        "hemodinamia"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 127"
+    },
+    {
+      "id": "ap-c1-070",
+      "enunciado": "¿Cuál es la tríada de Virchow?",
+      "alternativas": [
+        "Estasis venosa prolongada, hipoxia tisular y acidosis metabólica; el factor más importante es la hipoxia mantenida.",
+        "Vasodilatación, fuga capilar y activación de la coagulación; el más importante es el factor tisular.",
+        "Lesión endotelial, estasis o turbulencia del flujo e hipercoagulabilidad; el endotelio es el factor más importante.",
+        "Hipertensión, hiperlipidemia e hiperglicemia; el más importante es el daño vascular crónico.",
+        "Turbulencia arterial, bradicardia y leucopenia; el más importante es el flujo lento."
+      ],
+      "respuesta": 2,
+      "pista": "Tres factores; el endotelio manda. Explica la trombosis, no la embolia.",
+      "argumento": "La tríada de Virchow reúne lesión endotelial, alteración del flujo sanguíneo (estasis o turbulencia) e hipercoagulabilidad; la integridad del endotelio es el factor más importante.\nLa tríada explica la trombosis, no la embolia; la embolia es una consecuencia posible del trombo.\nVasodilatación y fuga capilar pertenecen al shock séptico.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap04",
+        "hemodinamia"
+      ],
+      "dificultad": "facil",
+      "fuente": "Robbins 10e, p. 125"
+    },
+    {
+      "id": "ap-c1-071",
+      "enunciado": "¿Cuál es la diferencia entre infarto rojo y blanco?",
+      "alternativas": [
+        "El rojo es anémico: oclusión arterial en órgano sólido con estasis marcada; el blanco es hemorrágico: oclusión venosa en tejido laxo.",
+        "Ambos se producen por oclusión venosa; difieren solo en la velocidad de instalación.",
+        "El rojo ocurre en órganos con circulación terminal; el blanco, en órganos con doble circulación.",
+        "El blanco es siempre hemorrágico por reperfusión; el rojo nunca tiene sangre en su interior.",
+        "Rojo: oclusión venosa, tejido laxo o reperfusión (pulmón, intestino); blanco: oclusión arterial en órgano sólido (bazo, riñón)."
+      ],
+      "respuesta": 4,
+      "pista": "Rojos: pulmón, intestino, testículo; blancos: corazón, bazo, riñón.",
+      "argumento": "El infarto rojo (hemorrágico) se produce por oclusión venosa, en tejido laxo, con circulación doble o por reperfusión: pulmón, intestino, testículo. El blanco (anémico) se produce por oclusión arterial en un órgano sólido con circulación terminal: corazón, bazo, riñón.\nEl pulmón casi nunca infarta por su doble circulación; cuando lo hace, el infarto es rojo.\nLos órganos de cada tipo están invertidos en el distractor.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap04",
+        "hemodinamia"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 133-134"
+    },
+    {
+      "id": "ap-c1-072",
+      "enunciado": "¿Qué es el edema y cuál es su mecanismo general?",
+      "alternativas": [
+        "Acumulación de líquido intracelular por falla de la bomba de sodio de la membrana; en las cavidades se llama exudado.",
+        "Acumulación de líquido intersticial por desequilibrio de Starling: la salida capilar supera el drenaje linfático.",
+        "Acumulación de linfa en el intersticio por hiperplasia de ganglios; en las cavidades se llama trasudado.",
+        "Acumulación de sangre en el intersticio por rotura capilar; en las cavidades se llama hematoma.",
+        "Acumulación de líquido solo por hipoalbuminemia; en las cavidades se llama anasarca."
+      ],
+      "respuesta": 1,
+      "pista": "Salida capilar mayor que drenaje linfático; piensa en Starling.",
+      "argumento": "El edema es la acumulación de líquido en el intersticio por un desequilibrio de Starling: la salida capilar supera el drenaje linfático. Cuando ocurre en las cavidades se llama derrame.\nEl edema no es un diagnóstico: es un signo de insuficiencia cardiaca, hepática, renal o malnutrición.\nNo es líquido intracelular ni sangre; el hematoma es sangrado extravascular.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap04",
+        "hemodinamia"
+      ],
+      "dificultad": "facil",
+      "fuente": "Robbins 10e, p. 115"
+    },
+    {
+      "id": "ap-c1-073",
+      "enunciado": "¿Cómo se diferencian un trasudado y un exudado en cavidades?",
+      "alternativas": [
+        "El trasudado es rico en proteínas y turbio; el exudado es pobre en proteínas, transparente y sin células inflamadas.",
+        "Ambos son ricos en proteínas; se distinguen por el número de eritrocitos.",
+        "El trasudado siempre contiene células neoplásicas; el exudado nunca las contiene.",
+        "Trasudado: pobre en proteínas, transparente y pajizo; exudado: rico en proteínas, turbio y con leucocitos.",
+        "El exudado es lechoso por lípidos; el trasudado es purulento por bacterias."
+      ],
+      "respuesta": 3,
+      "pista": "Proteínas y celularidad separan los dos; ojo con el derrame lechoso.",
+      "argumento": "El trasudado es pobre en proteínas, transparente y pajizo; se ve en insuficiencia cardiaca, cirrosis y nefropatía. El exudado es rico en proteínas, turbio y con leucocitos, por inflamación y aumento de permeabilidad.\nEl derrame quiloso es lechoso por lípidos, no por pus, y es una excepción a considerar.\nLos ejes de proteínas invertidos son el error típico.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap04",
+        "hemodinamia"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 116-117"
+    },
+    {
+      "id": "ap-c1-074",
+      "enunciado": "¿Cuáles son los cuatro mecanismos del edema?",
+      "alternativas": [
+        "Aumento de la presión hidrostática, descenso de la presión coloidosmótica, retención de sodio y agua, y obstrucción linfática.",
+        "Vasodilatación activa, congestión pasiva, diapédesis leucocitaria y estasis.",
+        "Aumento de la oncótica, descenso de la hidrostática, pérdida de sodio y linfangitis hipertrófica.",
+        "Hiperpermeabilidad capilar sostenida, hemólisis intravascular, hiperaldosteronismo suprimido e hiperventilación crónica por alcalosis.",
+        "Retención de potasio, alcalosis metabólica, vasoconstricción arterial y fuga linfática."
+      ],
+      "respuesta": 0,
+      "pista": "Cuatro: hidrostática, oncótica, renal y linfática.",
+      "argumento": "Los cuatro mecanismos del edema son: aumento de la presión hidrostática, descenso de la presión coloidosmótica, retención de sodio y agua, y obstrucción linfática.\nLa insuficiencia cardiaca combina hidrostática y retención renal; no es solo falta de bomba.\nLa vasodilatación y la congestión son cambios de flujo tisular, no mecanismos edematosos.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap04",
+        "hemodinamia"
+      ],
+      "dificultad": "facil",
+      "fuente": "Robbins 10e, p. 116"
+    },
+    {
+      "id": "ap-c1-075",
+      "enunciado": "¿Cuáles son los tres pasos de la hemostasia normal?",
+      "alternativas": [
+        "Vasodilatación reactiva sostenida, tapón de fibrina (hemostasia primaria) y agregación plaquetaria masiva (hemostasia secundaria).",
+        "Activación del complemento, tapón plaquetario y lisis por el MAC.",
+        "Vasoconstricción transitoria, tapón plaquetario (primaria) y depósito de fibrina (secundaria).",
+        "Vasoconstricción, coagulación intravascular diseminada y fibrinólisis masiva.",
+        "Adhesión por GpIIb/IIIa, agregación por GpIb y estabilización por lipoxinas."
+      ],
+      "respuesta": 2,
+      "pista": "Primero el vaso, luego la plaqueta, al final la fibrina.",
+      "argumento": "La hemostasia normal tiene tres pasos: vasoconstricción transitoria, tapón plaquetario (hemostasia primaria) y depósito de fibrina (hemostasia secundaria), con contrarregulación que limita el coágulo a la lesión.\nLa hemostasia primaria es plaquetaria y la secundaria es fibrina; confundirlas hace fallar las preguntas de tiempos de sangrado y coagulación.\nEl orden inverso plaqueta-fibrina es el error típico.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap04",
+        "hemodinamia"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 118-119"
+    },
+    {
+      "id": "ap-c1-076",
+      "enunciado": "¿Por qué se dice que el endotelio es el regulador central de la hemostasia?",
+      "alternativas": [
+        "Intacto es procoagulante: expone factor tisular en todo momento; lesionado se vuelve antitrombótico y secreta t-PA libre en gran cantidad.",
+        "Es una barrera pasiva que no participa en la coagulación; solo deja pasar el plasma.",
+        "Regula la hemostasia solo mediante la liberación de histamina desde sus cuerpos de Weibel-Palade.",
+        "Su papel central es la fibrinólisis: nunca participa en la formación del coágulo.",
+        "Intacto es antitrombótico (trombomodulina, TFPI, t-PA); lesionado se vuelve procoagulante: expone factor tisular y secreta PAI."
+      ],
+      "respuesta": 4,
+      "pista": "El mismo órgano cambia de fenotipo en minutos según su estado.",
+      "argumento": "El endotelio intacto es antitrombótico: expresa trombomodulina, proteína C, TFPI y t-PA. Activado o lesionado se vuelve procoagulante: baja la trombomodulina, expone factor tisular y secreta PAI.\nNo es una barrera pasiva: su activación cambia el fenotipo en minutos.\nInvertir los dos estados es el error típico.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap04",
+        "hemodinamia"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 123-126"
+    },
+    {
+      "id": "ap-c1-077",
+      "enunciado": "¿Qué receptores median la adhesión y la agregación plaquetaria?",
+      "alternativas": [
+        "La adhesión depende de GpIIb/IIIa con vWF; la agregación, de GpIb unido al fibrinógeno circulante.",
+        "Adhesión por GpIb y GpVI al colágeno y vWF; agregación por GpIIb/IIIa, que une fibrinógeno.",
+        "Ambos procesos dependen de la trombomodulina y de la proteína C endotelial.",
+        "La adhesión depende del receptor de C3b; la agregación, del receptor de IgG Fc.",
+        "La adhesión depende de la selectina P; la agregación, de la selectina L leucocitaria."
+      ],
+      "respuesta": 1,
+      "pista": "GpIb pega la plaqueta; GpIIb/IIIa pega plaquetas entre sí.",
+      "argumento": "La adhesión plaquetaria al colágeno y al factor de von Willebrand depende de GpIb y GpVI; la agregación depende de GpIIb/IIIa, que une moléculas de fibrinógeno entre plaquetas.\nBernard-Soulier es déficit de GpIb; Glanzmann es déficit de GpIIb/IIIa: no son lo mismo.\nTrombomodulina y proteína C son anticoagulantes endoteliales, no receptores plaquetarios.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap04",
+        "hemodinamia"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 120"
+    },
+    {
+      "id": "ap-c1-078",
+      "enunciado": "¿Por qué los trombos arteriales y cardiacos son ricos en plaquetas?",
+      "alternativas": [
+        "Porque la estasis venosa favorece la captación de plaquetas en la cola del trombo.",
+        "Porque el endotelio arterial secreta t-PA que concentra las plaquetas localmente en la placa rota de forma sostenida.",
+        "Porque la baja presión arterial impide que los eritrocitos entren en el trombo.",
+        "Por la alta velocidad del flujo y la lesión endotelial, que hacen la activación plaquetaria obligatoria.",
+        "Porque las plaquetas arteriales expresan selectinas que los eritrocitos carecen."
+      ],
+      "respuesta": 3,
+      "pista": "Flujo rápido frente a estasis: cada trombo tiene su composición.",
+      "argumento": "Los trombos arteriales y cardiacos son ricos en plaquetas porque la alta velocidad del flujo impide la coagulación clásica y el desencadenante es la lesión endotelial; la activación plaquetaria es requisito para la trombosis arterial.\nLos trombos venosos son rojos y ricos en eritrocitos por la estasis; no son iguales.\nLa estasis favorece el trombo venoso, no el arterial.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap04",
+        "hemodinamia"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 126"
+    },
+    {
+      "id": "ap-c1-079",
+      "enunciado": "¿Qué tipo de flujo anómalo predomina en la trombosis venosa y cuál en la arterial?",
+      "alternativas": [
+        "En la venosa predomina la estasis; en la arterial y cardiaca, la turbulencia.",
+        "En la venosa predomina la turbulencia arteriolar; en la arterial y cardiaca, la estasis con congestión pasiva.",
+        "Ambos territorios presentan estasis; la turbulencia no participa en la trombosis.",
+        "Ambos territorios presentan turbulencia; la estasis solo ocurre en capilares.",
+        "En la venosa predomina el flujo laminar acelerado; en la arterial, el flujo reverso diastólico."
+      ],
+      "respuesta": 0,
+      "pista": "Fibrilación auricular: piensa en qué cámara se estanca la sangre.",
+      "argumento": "En la trombosis venosa predomina la estasis; en la arterial y cardiaca, la turbulencia. Ambos patrones activan el endotelio y acercan las plaquetas a la pared.\nLa fibrilación auricular produce estasis en la aurícula izquierda, no turbulencia arterial.\nInvertir los patrones es el error típico.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap04",
+        "hemodinamia"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 126"
+    },
+    {
+      "id": "ap-c1-080",
+      "enunciado": "¿Cómo se clasifica la hipercoagulabilidad y cuál es su importancia?",
+      "alternativas": [
+        "Primaria o adquirida en el sistema arterial; secundaria o heredada en el sistema venoso profundo de las piernas, con flujo lento sostenido.",
+        "Aguda si dura menos de 6 meses y crónica si dura más; solo importa en la arteriosclerosis.",
+        "Primaria o genética (factor V de Leiden, déficit de antitrombina, proteína C o S) y secundaria o adquirida (cáncer, gestación, anticonceptivos).",
+        "Leve, moderada y severa según el recuento de plaquetas; solo afecta el sangrado.",
+        "Local o sistémica según el territorio; solo produce trombosis arterial."
+      ],
+      "respuesta": 2,
+      "pista": "Lo que nace con el paciente frente a lo que se adquiere; pesa más en un lecho.",
+      "argumento": "La hipercoagulabilidad se clasifica en primaria o genética (factor V de Leiden, protrombina G20210A, déficit de antitrombina, proteína C o S) y secundaria o adquirida (reposo, cáncer, gestación, anticonceptivos, síndrome antifosfolípidico).\nSu importancia es mayor en la trombosis venosa que en la arterial.\nNo se clasifica por duración ni por recuento plaquetario.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap04",
+        "hemodinamia"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 126-127"
+    },
+    {
+      "id": "ap-c1-081",
+      "enunciado": "¿Qué es el factor V de Leiden y qué riesgo confiere?",
+      "alternativas": [
+        "Déficit hereditario de factor V que impide la coagulación y produce sangrado espontáneo, con riesgo 5 veces mayor en heterocigotos.",
+        "Mutación que inactiva la proteína S y produce resistencia al factor V, con riesgo 50 veces menor de trombosis.",
+        "Mutación del gen de la protrombina G20210A que aumenta la trombosis solo en homocigotos.",
+        "Polimorfismo de la metilentetrahidrofolato reductasa que eleva la homocisteina y el riesgo arterial.",
+        "Mutación Arg506Gln que hace al factor V resistente a la proteína C; riesgo relativo 5 en heterocigotos."
+      ],
+      "respuesta": 4,
+      "pista": "No falta el factor V: no se lo puede apagar.",
+      "argumento": "El factor V de Leiden es la mutación Arg506Gln que hace al factor V resistente a la inactivación por la proteína C. Los heterocigotos tienen riesgo relativo 5 veces mayor de trombosis venosa; los homocigotos, 50 veces.\nNo es un déficit de factor V: es un factor V que no se puede inactivar.\nLa protrombina G20210A es una hipercoagulabilidad distinta.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap04",
+        "hemodinamia"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 127"
+    },
+    {
+      "id": "ap-c1-082",
+      "enunciado": "¿Cuál es la paradoja del síndrome por anticuerpos antifosfolípidicos?",
+      "alternativas": [
+        "In vivo produce hemorragia por el TTP prolongado; in vitro acorta el TTP por la activación de los fosfolípidos de membrana.",
+        "In vivo trombosis; in vitro prolonga el TTP por interferencia con los ensayos de fosfolípidos.",
+        "In vivo produce trombosis e in vitro trombocitosis reactiva con recuentos mayores a un millón.",
+        "In vivo produce hemólisis microangiopática e in vitro falso negativo en la serología de sífilis.",
+        "In vivo produce vasculitis e in vitro positividad directa de Coombs."
+      ],
+      "respuesta": 1,
+      "pista": "Trombótico en el cuerpo, largo en el laboratorio.",
+      "argumento": "El síndrome antifosfolípidico produce in vivo hipercoagulabilidad y trombosis; in vitro prolonga el TTP porque interfiere con los ensayos dependientes de fosfolípidos. También da falso positivo en la prueba serológica de sífilis.\nEl TTP prolongado no significa que el paciente sangre: significa que el ensayo está interferido.\nEl paciente está trombótico, no hemorrágico.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap04",
+        "hemodinamia"
+      ],
+      "dificultad": "dificil",
+      "fuente": "Robbins 10e, p. 128"
+    },
+    {
+      "id": "ap-c1-083",
+      "enunciado": "¿Qué son las líneas de Zahn y qué indican?",
+      "alternativas": [
+        "Hendiduras rojas que indican necrosis de la pared del vaso tras la trombosis.",
+        "Anillos concéntricos de colágeno que indican organización completa del trombo.",
+        "Bandas de hemociderina depositadas que indican un trombo antiguo ya recanalizado en su centro por la fibrosis.",
+        "Laminaciones claras de plaquetas y fibrina que alternan con capas de eritrocitos; indican flujo sanguíneo al formarse.",
+        "Líneas visibles solo con luz polarizada en trombos de cuerpo extraño."
+      ],
+      "respuesta": 3,
+      "pista": "Trombo formado en flujo frente a coágulo post mortem.",
+      "argumento": "Las líneas de Zahn son laminaciones de plaquetas y fibrina claras que alternan con capas oscuras de eritrocitos; indican que el trombo se formó en sangre que fluía.\nUn coágulo post mortem no tiene líneas de Zahn y no está adherido a la pared.\nNo son bandas de colágeno ni de hemociderina.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap04",
+        "hemodinamia"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 128-129"
+    },
+    {
+      "id": "ap-c1-084",
+      "enunciado": "¿Cómo se diferencian un trombo venoso y uno arterial?",
+      "alternativas": [
+        "El venoso es largo, rojo, con más eritrocitos y por estasis; el arterial es friable, rico en plaquetas y sobre placa rota.",
+        "El venoso es mural, friable y marcadamente plaquetario; el arterial es oclusivo, largo y rico en eritrocitos frescos.",
+        "Ambos son rojos y ricos en eritrocitos; se distinguen solo por su localización.",
+        "El venoso no se adhiere nunca a la pared; el arterial siempre es oclusivo total.",
+        "El venoso tiene líneas de Zahn marcadas; el arterial carece de ellas."
+      ],
+      "respuesta": 0,
+      "pista": "Rojo y largo frente a friable y plaquetario.",
+      "argumento": "El trombo venoso es oclusivo, largo, rojo, con más eritrocitos y pocas plaquetas, y se forma por estasis. El arterial es oclusivo o mural, friable, rico en plaquetas, y se forma sobre una placa rota o una lesión endotelial.\nEl trombo venoso también se adhiere focalmente a la pared; no es un coágulo suelto.\nAmbos pueden tener líneas de Zahn.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap04",
+        "hemodinamia"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 128-129"
+    },
+    {
+      "id": "ap-c1-085",
+      "enunciado": "¿Cuáles son los cuatro destinos de un trombo?",
+      "alternativas": [
+        "Vasoconstricción sostenida, necrosis caseosa, calcificación distrófica y apoptosis leucocitaria masiva.",
+        "Trombocitopenia, fibrinólisis masiva, leucocitosis y angiogenia patológica.",
+        "Propagación, embolización, disolución y organización con recanalización.",
+        "Hiperpermeabilidad, embolia grasa, organización y metaplasia escamosa.",
+        "Propagación, hemólisis, degeneración mixoide y fibrosis retráctil."
+      ],
+      "respuesta": 2,
+      "pista": "Crece, viaja, se disuelve o se organiza.",
+      "argumento": "Los cuatro destinos del trombo son: propagación, embolización, disolución por fibrinólisis y organización con recanalización.\nLa fibrinólisis solo es eficaz en trombos recientes; la fibrina antigua es resistente.\nNingún destino implica necrosis caseosa ni metaplasia.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap04",
+        "hemodinamia"
+      ],
+      "dificultad": "facil",
+      "fuente": "Robbins 10e, p. 129"
+    },
+    {
+      "id": "ap-c1-086",
+      "enunciado": "¿Qué es la coagulación intravascular diseminada?",
+      "alternativas": [
+        "Hemorragia generalizada por déficit aislado de factor VIII, sin trombosis previa.",
+        "Trombosis limitada a las venas profundas de las piernas, con embolia pulmonar frecuente y recurrente en los meses siguientes.",
+        "Activación local del complemento en un lecho vascular con depósito de inmunocomplejos.",
+        "Trombosis arterial extensa por hiperhomocisteinemia, sin consumo de factores.",
+        "Trombosis generalizada de la microcirculación por activación sistémica de la trombina, con consumo de plaquetas y factores."
+      ],
+      "respuesta": 4,
+      "pista": "Consumo: primero trombosis microvascular, luego puede sangrar.",
+      "argumento": "La CID es una trombosis generalizada de la microcirculación por activación sistémica de la trombina, con consumo de plaquetas y factores; puede evolucionar de trombosis a hemorragia catastrófica.\nNo es una enfermedad primaria: es una complicación de sepsis, urgencias obstétricas, cáncer o traumatismo.\nNo es una trombosis limitada ni un déficit aislado de un factor.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap04",
+        "hemodinamia"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 130"
+    },
+    {
+      "id": "ap-c1-087",
+      "enunciado": "¿Qué es un émbolo y cuáles son sus tipos?",
+      "alternativas": [
+        "Coágulo adherido a la pared que se organiza en el sitio mismo; puede ser rojo, blanco o mixto según su composición.",
+        "Masa intravascular desprendida que viaja y obstruye un vaso distinto; sólida, líquida o gaseosa.",
+        "Célula tumoral circulante que se implanta en el endotelio sin obstruir el vaso.",
+        "Depósito lipídico subendotelial que estrecha la luz arterial de forma progresiva.",
+        "Agregado de crioglobulinas que precipita en frío dentro de los capilares."
+      ],
+      "respuesta": 1,
+      "pista": "Viaja e impacta; su composición define el tipo.",
+      "argumento": "Un émbolo es una masa intravascular desprendida que viaja por la sangre y obstruye un vaso distinto del de origen. Puede ser sólida (trombo, tumor, colesterol), líquida (líquido amniótico) o gaseosa (aire).\nEl tromboembolismo es el tipo más frecuente, pero no el único.\nUn trombo adherido que se organiza en el sitio no es un émbolo.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap04",
+        "hemodinamia"
+      ],
+      "dificultad": "facil",
+      "fuente": "Robbins 10e, p. 130"
+    },
+    {
+      "id": "ap-c1-088",
+      "enunciado": "¿De dónde proviene la embolia pulmonar y por qué el pulmón con frecuencia no infarta?",
+      "alternativas": [
+        "Proviene de trombos murales del ventrículo izquierdo; el pulmón no infarta porque el émbolo se disuelve siempre de forma espontánea.",
+        "Proviene de trombosis de venas del hígado; el pulmón no infarta por su red linfática abundante.",
+        "Proviene de trombosis de venas renales; el pulmón no infarta porque su circulación es terminal.",
+        "De una trombosis venosa profunda de las piernas; el pulmón no infarta por su doble circulación.",
+        "Proviene de coágulos de la aurícula derecha; el pulmón no infarta por hipertensión pulmonar compensatoria."
+      ],
+      "respuesta": 3,
+      "pista": "TVP de piernas y doble circulación bronquial.",
+      "argumento": "La embolia pulmonar proviene de una trombosis venosa profunda de las piernas en más del 95% de los casos. El pulmón con frecuencia no infarta porque tiene doble circulación, pulmonar y bronquial, y la bronquial indemne suele perfundir la zona.\nSi hay insuficiencia cardiaca izquierda o se ocluyen arteriolas terminales, sí puede haber infarto pulmonar.\nLos émbolos sistémicos provienen del corazón, no del pulmón.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap04",
+        "hemodinamia"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 131"
+    },
+    {
+      "id": "ap-c1-089",
+      "enunciado": "¿De dónde provienen la mayoría de los émbolos sistémicos y dónde impactan?",
+      "alternativas": [
+        "El 80% proviene de trombos murales intracardiacos; impactan en extremidad inferior (75%) o encéfalo (10%).",
+        "El 80% proviene de trombosis venosa profunda de las piernas; impactan en el pulmón y en el encéfalo por igual.",
+        "El 80% proviene de placas ateroscleróticas de la aorta abdominal; impactan en pulmón (75%).",
+        "El 80% proviene de trombosis de las venas hepáticas; impactan en bazo y riñón.",
+        "El 80% proviene de vegetaciones valvulares derechas; impactan en el lecho coronario (75%)."
+      ],
+      "respuesta": 0,
+      "pista": "El corazón exporta; la pierna y el cerebro reciben.",
+      "argumento": "La mayoría de los émbolos sistémicos proviene de trombos murales intracardiacos (80%): dos tercios de un infarto del ventrículo izquierdo y una cuarta parte de dilatación auricular con fibrilación. Impactan en extremidad inferior (75%) o encéfalo (10%).\nLos émbolos venosos van al pulmón; los arteriales van a la circulación sistémica.\nLa TVP de piernas alimenta al pulmón, no a la circulación sistémica.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap04",
+        "hemodinamia"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 131"
+    },
+    {
+      "id": "ap-c1-090",
+      "enunciado": "¿Cuál es la tríada clínica del síndrome de embolia grasa y cómo se demuestra al microscopio?",
+      "alternativas": [
+        "Sangrado alveolar, insuficiencia renal y fiebre alta; se demuestra con H&E de rutina en bloques de parafina incluidos.",
+        "Ictericia, esplenomegalia y anemia hemolítica; se demuestra con tinción de Perls para hemosiderina.",
+        "Insuficiencia pulmonar, síntomas neurológicos, anemia y trombocitopenia tras fracturas de huesos largos; se demuestra con cortes congelados.",
+        "Hipertensión, bradicardia y leucocitosis; se demuestra con tinción de Gram en el trombo.",
+        "Trombosis venosa, dolor pleurítico y hemoptisis; se demuestra con cortes de parafina y tinción argéntica."
+      ],
+      "respuesta": 2,
+      "pista": "Fractura de hueso largo; la parafina se lleva la grasa.",
+      "argumento": "La embolia grasa cursa con insuficiencia pulmonar, síntomas neurológicos, anemia y trombocitopenia, tras fracturas de huesos largos. Se demuestra con cortes congelados y tinciones para grasa, porque la parafina disuelve los lípidos.\nEn H&E de rutina los glóbulos de grasa se pierden y no se ven.\nNo produce sangrado alveolar ni insuficiencia renal como tríada.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap04",
+        "hemodinamia"
+      ],
+      "dificultad": "dificil",
+      "fuente": "Robbins 10e, p. 131-132"
+    },
+    {
+      "id": "ap-c1-091",
+      "enunciado": "¿Cuál es la tríada de la embolia de líquido amniótico y qué se ve en la autopsia?",
+      "alternativas": [
+        "Disnea, edema periférico y coagulación normal durante el puerperio; se ven trombos frescos y organizados en venas uterinas.",
+        "Fiebre, hipotensión y leucopenia durante el parto; se ven colonias bacterianas en el intersticio pulmonar.",
+        "Convulsiones, proteinuria y trombocitosis durante el embarazo; se ven cuerpos de HELLP en la placenta.",
+        "Bradipsiquia, hiperreflexia y edema agudo post parto; se ven restos de hipófisis en la circulación renal.",
+        "Disnea, cianosis, shock y CID durante el parto; en arteriolas pulmonares maternas se ven restos fetales (escamas, lanugo, mucina)."
+      ],
+      "respuesta": 4,
+      "pista": "Durante el parto, con CID; busca restos fetales en las arteriolas pulmonares.",
+      "argumento": "La embolia de líquido amniótico produce disnea y cianosis bruscas, shock, alteraciones neurológicas y CID durante el parto. En la autopsia se ven en las arteriolas pulmonares maternas células escamosas fetales, lanugo, grasa de vernix y mucina.\nSu mortalidad supera el 80%: no es una embolia benigna por líquido.\nNo cursa con coagulación normal ni con restos hipofisarios.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap04",
+        "hemodinamia"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 132"
+    },
+    {
+      "id": "ap-c1-092",
+      "enunciado": "¿Qué es un infarto y cuáles son sus causas más frecuentes?",
+      "alternativas": [
+        "Necrosis coagulativa extensa por apoplejía hipertensiva; la causa más frecuente descrita es la vasculitis infecciosa.",
+        "Necrosis isquémica por oclusión arterial o venosa; la causa más frecuente es trombosis o embolia arterial.",
+        "Necrosis caseosa por isquemia crónica; la causa más frecuente es la arteritis de células gigantes.",
+        "Apoptosis masiva por reperfusión; la causa más frecuente es el espasmo venoso.",
+        "Necrosis licuefactiva por congestión venosa; la causa más frecuente es la linfangitis."
+      ],
+      "respuesta": 1,
+      "pista": "Necrosis isquémica; trombosis o embolia arterial encabezan las causas.",
+      "argumento": "El infarto es un área de necrosis isquémica producida por oclusión arterial o del drenaje venoso. La causa más frecuente es la trombosis o embolia arterial; menos frecuentes son el vasoespasmo, la hemorragia de placa y la compresión extrínseca.\nLa trombosis venosa suele causar congestión, no infarto, salvo en órganos con una sola vena eferente, como testículo u ovario.\nEl tipo de necrosis depende del órgano, no siempre es caseosa ni licuefactiva.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap04",
+        "hemodinamia"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 133"
+    },
+    {
+      "id": "ap-c1-093",
+      "enunciado": "¿Cuáles son los cuatro factores que determinan si una oclusión produce infarto?",
+      "alternativas": [
+        "Presión arterial, frecuencia cardiaca, hematocrito y temperatura corporal del paciente al momento de la oclusión vascular.",
+        "Edad del paciente, tabaquismo, dislipidemia y diabetes de larga data.",
+        "Tipo de necrosis, duración del dolor, recuento leucocitario y VSE.",
+        "Anatomía de la vascularización, velocidad de instalación de la oclusión y vulnerabilidad del tejido a la hipoxia.",
+        "Calibre del vaso ocluido, colesterol sérico, tensión del oxígeno y hemoglobina."
+      ],
+      "respuesta": 3,
+      "pista": "Colaterales, tiempo, tejido y oxígeno; el anatómico manda.",
+      "argumento": "Los cuatro factores son: anatomía de la vascularización (el más importante), velocidad de instalación de la oclusión, vulnerabilidad del tejido a la hipoxia e hipoxemia.\nUna oclusión lenta permite desarrollar colaterales y puede no infartar; una oclusión súbita no da tiempo.\nNo dependen de factores de riesgo ni de parámetros hemodinámicos generales.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap04",
+        "hemodinamia"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 134"
+    },
+    {
+      "id": "ap-c1-094",
+      "enunciado": "¿Cuánto tarda en verse la necrosis al microscopio y cuál es la excepción del sistema nervioso central?",
+      "alternativas": [
+        "Se necesitan 4 a 12 horas; en el SNC el infarto produce necrosis licuefactiva.",
+        "La necrosis se ve de inmediato al microscopio; en el SNC produce necrosis caseosa.",
+        "La necrosis se ve recién a las 24-48 horas del episodio; en el SNC produce necrosis fibrinoide difusa.",
+        "La necrosis es visible solo a partir del tercer día; en el SNC produce necrosis grasa.",
+        "La necrosis se demora 1 hora en aparecer; en el SNC siempre es hemorrágica."
+      ],
+      "respuesta": 0,
+      "pista": "Las neuronas mueren en minutos, pero la morfología tarda horas.",
+      "argumento": "Para que el tejido muerto muestre necrosis al microscopio se necesitan 4 a 12 horas; en el SNC el infarto produce necrosis licuefactiva, no coagulativa.\nLas neuronas mueren a los 3-4 minutos y los miocardiocitos a los 20-30, pero el cambio morfológico tarda horas.\nLa necrosis no es visible de inmediato.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap04",
+        "hemodinamia"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 134"
+    },
+    {
+      "id": "ap-c1-095",
+      "enunciado": "¿Qué es el shock y cuáles son sus tres fases?",
+      "alternativas": [
+        "Hipotensión sostenida por pérdida de volumen masivo; fases: compensada, descompensada y terminal irreversible.",
+        "Falla renal aguda con oliguria; fases: prerenal, renal y postrenal.",
+        "Insuficiencia circulatoria con hipoperfusión sistémica; fases: no progresiva, progresiva e irreversible.",
+        "Infección sistémica con hipotermia; fases: bacteriemia, sepsis y sepsis grave.",
+        "Hipoxia celular aislada del lecho esplácnico; fases: isquemia, necrosis y fibrosis."
+      ],
+      "respuesta": 2,
+      "pista": "Hipoperfusión sistémica, no solo hipotensión; tres fases secuenciales.",
+      "argumento": "El shock es una insuficiencia circulatoria con hipoperfusión tisular sistémica e hipoxia celular; sus fases son no progresiva, progresiva e irreversible.\nLa presión arterial puede ser normal en la fase inicial: el shock no se define solo por hipotensión.\nNo equivale a falla renal ni a infección sistémica aislada.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap04",
+        "hemodinamia"
+      ],
+      "dificultad": "facil",
+      "fuente": "Robbins 10e, p. 134-138"
+    },
+    {
+      "id": "ap-c1-096",
+      "enunciado": "¿Cuál es el mecanismo central del shock séptico?",
+      "alternativas": [
+        "Vasoconstricción arterial generalizada por descarga catecolamínica masiva, con retención de sodio y oliguria asociada al proceso.",
+        "Pérdida directa de volumen intravascular por hemorragia, con hipoperfusión secundaria.",
+        "Obstrucción mecánica del gasto cardiaco por taponamiento, con hipoperfusión difusa.",
+        "Hipoperfusión exclusiva del lecho esplácnico por vasoconstricción esplácnica.",
+        "Vasodilatación y extravasación por liberación masiva de mediadores inflamatorios; el óxido nítrico y la fuga capilar son claves."
+      ],
+      "respuesta": 4,
+      "pista": "Vasos abiertos y fugaces: vasodilatación más fuga capilar.",
+      "argumento": "El mecanismo central del shock séptico es la vasodilatación arterial, la extravasación vascular y la estasis venosa por liberación masiva de mediadores inflamatorios, con hipoperfusión e isquemia tisular; el óxido nítrico y la fuga capilar son claves.\nNo es solo infección en la sangre: es una respuesta inflamatoria desregulada con disfunción orgánica.\nLa vasoconstricción catecolamínica y la pérdida hemorrágica corresponden a otros shocks.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap04",
+        "hemodinamia"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 135-136"
+    },
+    {
+      "id": "ap-c1-097",
+      "enunciado": "¿Qué órganos son los más afectados por el shock y qué lesión produce?",
+      "alternativas": [
+        "Corazón, bazo y páncreas; produce necrosis caseosa, fibrinoide y granulomatosa difusa en todos los órganos.",
+        "Encéfalo, corazón, pulmón, riñón e hígado; produce necrosis tubular aguda y daño alveolar difuso.",
+        "Solo el pulmón y el riñón; produce edema intersticial limitado y proteinuria leve.",
+        "Hígado, tiroides y ovario; produce necrosis hemorrágica bilateral.",
+        "Encéfalo y piel; produce únicamente apoplejía y livedo reticularis."
+      ],
+      "respuesta": 1,
+      "pista": "Lesión multiorgánica: piensa en tubular, alveolar y centrolobulillar.",
+      "argumento": "El shock afecta encéfalo, corazón, pulmón, riñón, hígado y tubo digestivo. La hipoperfusión produce isquemia, necrosis tubular aguda, daño alveolar difuso y necrosis centrolobulillar hepática.\nEl pulmón en shock no solo se edematiza: puede desarrollar SDRA.\nLa lesión es multiorgánica, no limitada a dos órganos.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap04",
+        "hemodinamia"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 138"
+    },
+    {
+      "id": "ap-c1-098",
+      "enunciado": "¿Cuál es la diferencia entre sepsis y síndrome de respuesta inflamatoria sistémica?",
+      "alternativas": [
+        "La sepsis es la respuesta inflamatoria sistémica a cualquier causa conocida; el SRIS exige una infección demostrada en el hemocultivo previo.",
+        "La sepsis es siempre bacteriemia documentada; el SRIS es la fase terminal de toda sepsis.",
+        "La sepsis es una entidad clínica sin criterios; el SRIS, un hallazgo de autopsia.",
+        "Sepsis: disfunción orgánica por respuesta desregulada a la infección; SRIS: respuesta inflamatoria también por causas no infecciosas.",
+        "La sepsis solo ocurre en inmunosuprimidos; el SRIS solo en sanos."
+      ],
+      "respuesta": 3,
+      "pista": "Infección frente a inflamación estéril; no todo SRIS es séptico.",
+      "argumento": "La sepsis es disfunción orgánica por una respuesta desregulada a la infección. El SRIS es una respuesta inflamatoria sistémica que puede tener causas no microbianas: quemaduras, traumatismos o pancreatitis.\nTodo shock séptico es sepsis, pero no todo SRIS es séptico.\nLa sepsis no exige hemocultivo positivo ni inmunosupresión previa.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap04",
+        "hemodinamia"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 135"
+    },
+    {
+      "id": "ap-c1-099",
+      "enunciado": "¿Por qué el shock prolongado se vuelve irreversible?",
+      "alternativas": [
+        "Porque la hipoperfusión sostenida produce lesión celular multiorgánica y un círculo de vasoconstricción, microtrombosis y acidosis.",
+        "Porque el volumen de reposición administrado satura el lecho capilar y agrava el edema pulmonar ya instalado en el paciente crítico.",
+        "Porque la hipotensión sostenida desencadena bradicardia refleja y paro cardiaco súbito.",
+        "Porque las bacterias resistentes colonizan el lecho vascular y producen endotoxina crónica.",
+        "Porque la acidosis se corrige antes que la hipoperfusión y produce alcalosis de rebote."
+      ],
+      "respuesta": 0,
+      "pista": "La lesión celular instalada ya no revierte con la presión arterial.",
+      "argumento": "El shock prolongado se vuelve irreversible porque la hipoperfusión sostenida produce lesión celular y disfunción multiorgánica: necrosis tubular, daño alveolar, falla hepática y encefalopatía. Se instala un círculo de vasoconstricción, microtrombosis y acidosis.\nRevertir la presión arterial no siempre revierte la lesión celular ya instalada.\nNo es un problema de reposición de volumen ni de colonización bacteriana crónica.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap04",
+        "hemodinamia"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 138"
+    }
+  ]
+}

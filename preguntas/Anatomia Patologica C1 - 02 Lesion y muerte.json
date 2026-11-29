@@ -1,0 +1,622 @@
+{
+  "version": 1,
+  "titulo": "Anatomía Patológica C1: 02 Lesión, muerte y adaptaciones",
+  "preguntas": [
+    {
+      "id": "ap-c1-011",
+      "enunciado": "¿Cuál es la morfología de la apoptosis?",
+      "alternativas": [
+        "Célula de menor tamaño con citoplasma denso y eosinófilo, condensación periférica de la cromatina, fragmentación en cuerpos apoptósicos rodeados de membrana y fagocitosis por macrófagos y células vecinas, sin inflamación",
+        "Tumefacción celular, pérdida de ARN, picnosis y arquitectura conservada del tejido",
+        "Célula de mayor tamaño con citoplasma vacuolado, ruptura de membrana y reacción inflamación neutrofílica",
+        "Condensación central de la cromatina con hinchazón mitocondrial y contenido que escapa al intersticio",
+        "Degeneración vacuolar del RE con figuras de mielina y digestión licuefactiva del citoplasma"
+      ],
+      "respuesta": 0,
+      "pista": "Es la muerte que encoge la célula y no avisa al sistema inmune.",
+      "argumento": "La apoptosis muestra reducción del tamaño celular con citoplasma denso y eosinófilo, condensación periférica de la cromatina (hallazgo más distintivo), cuerpos apoptósicos rodeados de membrana y fagocitosis, sin inflamación.\nLa necrosis comienza con tumefacción, no con reducción del tamaño; invertir esa dirección es la trampa clásica.\nLa membrana apoptósica permanece intacta y no hay escape de contenido ni inflamación.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap02",
+        "muerte_celular"
+      ],
+      "dificultad": "facil",
+      "fuente": "Robbins 10e, p. 43"
+    },
+    {
+      "id": "ap-c1-012",
+      "enunciado": "¿Cuáles son los tipos de necrosis y un ejemplo de cada uno?",
+      "alternativas": [
+        "Coagulativa (isquemia, SNC), licuefactiva (tuberculosis), caseosa (pancreatitis), grasa (vasculitis), fibrinoide (gangrena seca) y gangrenosa (infarto renal)",
+        "Coagulativa (infarto isquémico), licuefactiva (infección bacteriana y SNC), caseosa (tuberculosis), grasa...",
+        "Coagulativa, licuefactiva, caseosa, grasa y fibrinoide; la gangrena es un quinto patrón específico de muerte celular, con su propia vía bioquímica",
+        "Coagulativa (tuberculosis), caseosa (infarto), grasa (SNC), licuefactiva (pancreatitis) y fibrinoide (gangrena húmeda)",
+        "Solo existen tres patrones: coagulativa, licuefactiva y caseosa; la grasa, la fibrinoide y la gangrenosa son variantes de la coagulativa"
+      ],
+      "respuesta": 1,
+      "pista": "Empareja cada patrón con su ejemplar clásico; uno de los seis es más un término clínico que un patrón.",
+      "argumento": "Coagulativa: infarto isquémico (todos los órganos menos encéfalo); licuefactiva: infección bacteriana y SNC; caseosa: tuberculosis; grasa: pancreatitis; fibrinoide: vasculitis inmunitaria; gangrenosa: isquemia de extremidad, húmeda si sobreinfección.\nEl SNC y la tuberculosis están en los pares opuestos de la lista correcta.\nLa gangrena es término clínico, normalmente necrosis coagulativa, no un patrón específico ni otro ejemplar.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap02",
+        "necrosis"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 40-41"
+    },
+    {
+      "id": "ap-c1-013",
+      "enunciado": "¿Cómo se ve una necrosis al microscopio?",
+      "alternativas": [
+        "Basofilia citoplásmica por acumulación de ARN, hipercromasia nuclear persistente y arquitectura siempre destruida",
+        "Cromatina condensada en la periferia nuclear con cuerpos rodeados de membrana y sin inflamación de tipo neutrofílico",
+        "Mayor eosinofilia citoplásmica (pérdida de ARN), pérdida progresiva del núcleo por picnosis, cariorexis y cariólisis...",
+        "Tumefacción con vacuolas del RE y cambio graso, reversibles al eliminar el estímulo",
+        "Degeneración hialina del citoplasma con cuerpos de psamoma laminados"
+      ],
+      "respuesta": 2,
+      "pista": "Tres cambios nucleares en secuencia y un citoplasma que se vuelve rosa.",
+      "argumento": "La necrosis muestra mayor eosinofilia citoplásmica, pérdida progresiva del núcleo por picnosis, cariorexis y cariólisis (desaparece en 1-2 días) y arquitectura conservada (coagulativa) o digerida (licuefactiva); puede haber figuras de mielina y citoplasma vacuolado.\nLa eosinofilia reemplaza a la basofilia por pérdida de ARN.\nPicnosis, cariorexis y cariólisis son cambios de degradación del ADN, no causas distintas.\nLa condensación periférica y los cuerpos membranosos son de apoptosis.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap02",
+        "necrosis"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 40"
+    },
+    {
+      "id": "ap-c1-014",
+      "enunciado": "¿Cuáles son las principales causas de lesión celular?",
+      "alternativas": [
+        "Solo hipoxia e isquemia, agentes físicos y agentes infecciosos",
+        "Privación de oxígeno (hipoxia e isquemia), agentes físicos, químicos y fármacos, infecciosos, reacciones inmunitarias...",
+        "Anomalías genéticas hereditarias, inmunodeficiencias adquiridas, atrofia por desuso prolongado, metaplasia escamosa y envejecimiento telomérico acelerado",
+        "Isquemia, radicales libres, ERO, catalasa y glutatión peroxidasa",
+        "Necrosis, apoptosis, necroptosis, piroptosis y ferroptosis"
+      ],
+      "respuesta": 1,
+      "pista": "Son siete categorías de causas externas o internas; la más importante es la falta de oxígeno.",
+      "argumento": "Las causas principales son privación de oxígeno (hipoxia e isquemia), agentes físicos, sustancias químicas y fármacos, agentes infecciosos, reacciones inmunitarias, anomalías genéticas y desequilibrios nutricionales.\nLimitarlas a tres omite inmunitarias, genéticas y nutricionales.\nRadicales libres y enzimas antioxidantes son mecanismos, no causas; los patrones de muerte tampoco son causas.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap02",
+        "causas"
+      ],
+      "dificultad": "facil",
+      "fuente": "Robbins 10e, p. 36"
+    },
+    {
+      "id": "ap-c1-015",
+      "enunciado": "¿Qué es la anatomía patológica y qué cuatro aspectos la conforman?",
+      "alternativas": [
+        "Estudio de los cambios estructurales, bioquímicos y funcionales de la enfermedad: etiología, patogenia, cambios morfológicos y manifestaciones clínicas",
+        "Estudio de la patogenia en sentido estricto, o sea la secuencia de la enfermedad; los otros aspectos son la morfología y la clínica del paciente",
+        "Estudio de los cambios estructurales, bioquímicos y funcionales de la enfermedad",
+        "Estudio de las manifestaciones clínicas y su correlación con laboratorio; aspectos: anamnesis, examen físico, morfología y etiología",
+        "Estudio de la enfermedad dividido solo en general; los cuatro aspectos son causa, diagnóstico, tratamiento y pronóstico"
+      ],
+      "respuesta": 0,
+      "pista": "Cuatro pilares que van de la causa a cómo se ve el paciente.",
+      "argumento": "La anatomía patológica estudia los cambios estructurales, bioquímicos y funcionales que subyacen a la enfermedad; se divide en general y sistémica, y comprende etiología, patogenia, cambios morfológicos y manifestaciones clínicas.\nLa patogenia es la secuencia que conecta la causa con las manifestaciones, no la causa en sí (esa es la etiología).\nDiagnóstico, tratamiento y pronóstico no son los cuatro aspectos clásicos.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap02",
+        "conceptos"
+      ],
+      "dificultad": "facil",
+      "fuente": "Robbins 10e, p. 33-34"
+    },
+    {
+      "id": "ap-c1-016",
+      "enunciado": "¿Por qué hay desfase entre el estrés bioquímico y los cambios morfológicos visibles?",
+      "alternativas": [
+        "Los cambios bioquímicos tardan días y los morfológicos aparecen primero, en minutos",
+        "Porque el microscopio óptico no distingue RE, Golgi ni lisosomas, por lo que la lesión ultraestructural solo se ve a simple vista ya avanzada",
+        "Porque la necrosis requiere siempre 1-2 días de picnosis antes de ser visible",
+        "Porque la lesión celular es siempre reversible durante las primeras 24 horas",
+        "Bioquímicos y ultraestructurales: minutos a horas"
+      ],
+      "respuesta": 4,
+      "pista": "Lo molecular ocurre primero; el ojo llega tarde.",
+      "argumento": "El orden es inverso al de la alternativa errónea: bioquímico primero (minutos a horas) y morfología visible después (horas a días); en la isquemia miocárdica la necrosis inequívoca tarda 4-12 h.\nVer normal no significa estar sana: puede haber lesión a nivel molecular.\nLa ventana de 1-2 días corresponde a la desaparición del núcleo, no al primer cambio visible.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap02",
+        "tiempos"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 36"
+    },
+    {
+      "id": "ap-c1-017",
+      "enunciado": "¿Cuáles son las dos características morfológicas de la lesión celular reversible?",
+      "alternativas": [
+        "Necrosis coagulativa y licuefactiva, según la arquitectura del tejido se conserve o se destruya por el tipo de enzima liberada",
+        "Tumefacción celular por falla de la bomba Na+-K+-ATPasa, y cambio graso (esteatosis) con vacuolas lipídicas, sobre todo...",
+        "Eosinofilia intensa y desaparición del núcleo por cariólisis",
+        "Apoptosis con cuerpos apoptósicos y eferocitosis por macrófagos",
+        "Acumulación de glucógeno y cuerpos de Mallory en hepatocitos"
+      ],
+      "respuesta": 1,
+      "pista": "Una es la primera manifestación de casi toda lesión y la otra se ve sobre todo en el hígado.",
+      "argumento": "La lesión reversible muestra tumefacción celular (cambio hidrópico o degeneración vacuolar del RE por fallo de la bomba Na+-K+-ATPasa) y cambio graso o esteatosis con vacuolas lipídicas.\nCoagulativa y licuefactiva son patrones de necrosis, es decir lesión irreversible.\nLa desaparición nuclear también pertenece a la necrosis.\nAl eliminar el estímulo, la lesión reversible se corrige por completo.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap02",
+        "lesion_reversible"
+      ],
+      "dificultad": "facil",
+      "fuente": "Robbins 10e, p. 37"
+    },
+    {
+      "id": "ap-c1-018",
+      "enunciado": "¿Por qué el citoplasma de la célula lesionada se ve más eosinófilo en H-E?",
+      "alternativas": [
+        "Porque acumula ARN citoplásmico, que capta la eosina",
+        "Porque la hematoxilina se une a las proteínas desnaturalizadas del citoplasma",
+        "Pierde ARN citoplásmico (que capta hematoxilina) y acumula proteínas desnaturalizadas que captan eosina",
+        "Porque la calcificación distrófica tiñe el citoplasma de rosa al depositar sales de calcio insolubles",
+        "Porque el cambio hialino añade colágeno tipo IV al citoplasma"
+      ],
+      "respuesta": 2,
+      "pista": "Uno de los dos tintes pierde su sustrato y el otro gana el suyo.",
+      "argumento": "La eosinofilia aumenta porque se pierde el ARN citoplásmico (que captaba hematoxilina) y se acumulan proteínas desnaturalizadas que captan eosina; es progresiva hacia la necrosis.\nEl ARN se pierde, no se acumula.\nLa hematoxilina es basófila; no tiñe proteínas desnaturalizadas de rosa.\nLa eosinofilia se ve también en lesión reversible, no es exclusiva de la necrosis.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap02",
+        "tecnica"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 37, 40"
+    },
+    {
+      "id": "ap-c1-019",
+      "enunciado": "¿Qué ocurre con la reducción del ATP al 5-10% de lo normal?",
+      "alternativas": [
+        "Se activa la cascada de caspasas por oligomerización de BAX/BAK en la membrana mitocondrial y la célula muere por apoptosis regulada",
+        "Fracasa la bomba Na+-K+-ATPasa (tumefacción, RE dilatado), glucólisis anaerobia con acidosis láctica, ribosomas desprendidos del RE y daño de membranas que culmina en necrosis",
+        "Se activan fosfolipasas que regeneran la membrana y la célula se recupera sin secuelas",
+        "Fracasa la bomba Na+-K+-ATPasa (tumefacción y dilatación del RE), el metabolismo pasa a glucólisis anaerobia con...",
+        "Se acumula calcio en el RE y desaparece la señal de manosa-6-fosfato de las enzimas lisosomales"
+      ],
+      "respuesta": 3,
+      "pista": "La primera víctima es una bomba de la membrana y el final depende del daño a organelos.",
+      "argumento": "Con ATP al 5-10%, fracasa la bomba Na+-K+-ATPasa con tumefacción, hay glucólisis anaerobia con acidosis láctica, los ribosomas se desprenden del RE rugoso y el daño de membranas mitocondriales y lisosómicas termina en necrosis.\nLa glucólisis genera poco ATP y el glucógeno se agota rápido; no compensa.\nEl resultado del agotamiento de ATP es necrosis, no apoptosis por caspasas.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap02",
+        "atp"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 50-51"
+    },
+    {
+      "id": "ap-c1-020",
+      "enunciado": "¿Qué es el poro de transición de la permeabilidad mitocondrial y qué consecuencia tiene?",
+      "alternativas": [
+        "Canal que permite la salida de citocromo C hacia el citosol para activar el apoptosoma con APAF-1 y la caspasa 9",
+        "Canal de alta conductancia que se abre con el daño mitocondrial: se pierde el potencial, fracasa la fosforilación...",
+        "Poro formado por MLKL fosforilada que rompe la membrana plasmática en la necroptosis",
+        "Poro nuclear que permite la entrada de endonucleasas que fragmentan el ADN",
+        "Canal formado por conexones que conecta el citoplasma con el espacio intermembrana"
+      ],
+      "respuesta": 1,
+      "pista": "Es un canal de alta conductancia que se abre con el daño mitocondrial y cuesta ATP.",
+      "argumento": "El poro de transición es un canal de alta conductancia que se abre con el daño mitocondrial; su apertura pierde el potencial de membrana, fracasa la fosforilación oxidativa y el ATP se agota progresivamente hasta la necrosis.\nEl poro puede acompañar la fuga de citocromo C, pero su consecuencia descrita es la pérdida de ATP hacia necrosis.\nMLKL corresponde a la necroptosis, no a este poro.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap02",
+        "mitocondria"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 50"
+    },
+    {
+      "id": "ap-c1-021",
+      "enunciado": "¿Qué activa el exceso de calcio citosólico dentro de la célula?",
+      "alternativas": [
+        "Activación de catalasa, SOD y glutatión peroxidasa para eliminar los radicales libres derivados del oxígeno molecular",
+        "Aumento de chaperonas del RE y aceleración de la degradación proteosómica",
+        "Se acumula en mitocondrias (abre el poro, fracasa el ATP) y activa fosfolipasas, proteasas, endonucleasas y ATPasas",
+        "Oligomerización de BAX/BAK y liberación de citocromo C",
+        "Formación del apoptosoma con APAF-1 y activación de la caspasa 3 directamente"
+      ],
+      "respuesta": 2,
+      "pista": "Enzimas que degradan membrana, citoesqueleto y ADN, más una que gasta el ATP restante.",
+      "argumento": "El Ca2+ excesivo se acumula en mitocondrias (abre el poro y fracasa el ATP) y activa fosfolipasas (daño de membrana), proteasas (citoesqueleto), endonucleasas (fragmentación del ADN) y ATPasas (gastan más ATP).\nCatalasa, SOD y glutatión peroxidasa eliminan radicales, no son activadas por calcio.\nLa endonucleasa fragmenta el ADN por calcio, pero sin pasar por el apoptosoma como paso descrito.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap02",
+        "calcio"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 54"
+    },
+    {
+      "id": "ap-c1-022",
+      "enunciado": "¿Qué son los radicales libres y qué daño causan?",
+      "alternativas": [
+        "Moléculas estables con dos electrones emparejados que oxidan proteínas de forma aislada, sin propagación en cadena ni lesión del ADN",
+        "Químico con un electrón no emparejado muy reactivo (ERO: superóxido, H2O2, radical hidroxilo) que daña por peroxidación...",
+        "Proteasas que escinden en residuos de ácido aspártico y fragmentan la membrana plasmática",
+        "Cationes como el calcio que se acumulan en mitocondrias y abren el poro de transición",
+        "Metales libres como el hierro férrico que catalizan la reacción de Fenton sin generar radicales"
+      ],
+      "respuesta": 1,
+      "pista": "Un electrón solo y una reacción en cadena sobre membranas, proteínas y ADN.",
+      "argumento": "Los radicales libres tienen un electrón no emparejado muy reactivo; las ERO son superóxido, peróxido de hidrógeno y radical hidroxilo, y dañan por peroxidación de lípidos, oxidación de proteínas y lesión del ADN.\nSus reacciones son autocatalíticas, en cadena, no eventos aislados.\nEn la reacción de Fenton el hierro debe estar ferroso, no férrico.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap02",
+        "radicales"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 52-53"
+    },
+    {
+      "id": "ap-c1-023",
+      "enunciado": "¿Cómo se eliminan los radicales libres de la célula?",
+      "alternativas": [
+        "Solo mediante la glucólisis anaerobia, que consume el superóxido como sustrato",
+        "Mediante la señal de manosa-6-fosfato, que los dirige a los lisosomas",
+        "Por secuestro de calcio y hierro en la matriz mitocondrial, sin intervención enzimática",
+        "Por descomposición espontánea, antioxidantes (vitaminas E y A, ácido ascórbico, glutatión), secuestro de hierro y...",
+        "Mediante el inflamasoma y la caspasa 1, que liberan IL-1 para neutralizar los radicales libres en el espacio extracelular"
+      ],
+      "respuesta": 3,
+      "pista": "Tres niveles de defensa: química, secuestro de metales y enzimas específicas.",
+      "argumento": "Las defensas son descomposición espontánea, antioxidantes (vitaminas E y A, ácido ascórbico, glutatión), secuestro de hierro y cobre (transferrina, ferritina, lactoferrina, ceruloplasmina) y enzimas: catalasa, SOD y glutatión peroxidasa.\nSecuestrar hierro ferroso evita la reacción de Fenton, que genera radical hidroxilo; no es solo un asunto de calcio.\nLa caspasa 1 pertenece a la piroptosis, no a la defensa antioxidante.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap02",
+        "antioxidantes"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 53"
+    },
+    {
+      "id": "ap-c1-024",
+      "enunciado": "¿Qué es la respuesta a las proteínas no plegadas y cuándo induce apoptosis?",
+      "alternativas": [
+        "Acumulación de proteínas mal plegadas en el Golgi; se corrige añadiendo más ribosomas rugosos y culmina siempre en necrosis de coagulación",
+        "Respuesta del lisosoma a enzimas sin señal de manosa-6-fosfato; induce apoptosis cuando se secreten al medio extracelular",
+        "Proteínas mal plegadas en el RE: más chaperonas, degradación proteosómica acelerada y traducción frenada",
+        "Proceso exclusivo de la vía mitocondrial: BAX/BAK abren el poro y se fuga citocromo C",
+        "Degeneración vacuolar del RE por tumefacción reversible que no se relaciona con proteínas mal plegadas"
+      ],
+      "respuesta": 2,
+      "pista": "Es una adaptación citoprotectora del RE que puede fracasar.",
+      "argumento": "Ante proteínas mal plegadas en el RE se aumentan las chaperonas, se acelera la degradación proteosómica y se frena la traducción; si la respuesta fracasa, se activan caspasas y sobreviene la apoptosis (estrés del RE).\nExplica el daño por proteínas mal plegadas en Creutzfeldt-Jakob y el déficit de alfa-1-antitripsina, no la esteatosis ni la calcificación.\nEl apoptosoma es la vía mitocondrial clásica, no la respuesta al estrés del RE.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap02",
+        "estres_re"
+      ],
+      "dificultad": "dificil",
+      "fuente": "Robbins 10e, p. 54-55"
+    },
+    {
+      "id": "ap-c1-025",
+      "enunciado": "¿Por qué la isquemia es más rápida y grave que la hipoxia pura?",
+      "alternativas": [
+        "Porque la isquemia genera radicales libres de forma inmediata y la hipoxia pura no los genera en ningún momento del curso",
+        "Porque la hipoxia pura fracasa antes por apertura del poro de transición mitocondrial",
+        "Porque la isquemia es siempre arterial y la hipoxia pura solo venosa",
+        "Porque la hipoxia pura activa más el sistema inmunitario innato",
+        "Porque priva de glucosa (sustrato glucolítico) y del drenaje de metabolitos acumulados, mientras la hipoxia pura..."
+      ],
+      "respuesta": 4,
+      "pista": "No es solo la falta de oxígeno: también falta algo que entra y algo que sale.",
+      "argumento": "La isquemia priva del flujo sanguíneo, de la glucosa (sustrato glucolítico) y del drenaje de metabolitos; la hipoxia pura mantiene el aporte de sustratos. Es la causa más frecuente de lesión celular en la medicina clínica.\nLa isquemia suele ser por obstrucción arterial, pero también por falta de drenaje venoso, no solo arterial.\nEl poro de transición y los radicales aparecen después en ambas; el punto diferencial son los sustratos y el drenaje.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap02",
+        "isquemia"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 55"
+    },
+    {
+      "id": "ap-c1-026",
+      "enunciado": "¿Qué es la lesión por isquemia-reperfusión y cuáles son sus cuatro mecanismos?",
+      "alternativas": [
+        "Recuperación completa del tejido al restablecer el flujo, con mejoría del ATP y desaparición completa de los radicales libres generados",
+        "Necrosis que solo se ve si la reperfusión se hace dentro de los primeros 4-12 minutos",
+        "Daño atribuido a la trombólisis mecánica que rompe membranas de células ya necróticas",
+        "Apoptosis mediada por caspasas que se dispara al normalizarse el calcio intracelular",
+        "Agravamiento paradójico al restablecer el flujo: estrés oxidativo por ERO, sobrecarga de calcio, inflamación con..."
+      ],
+      "respuesta": 4,
+      "pista": "Restaurar el flujo puede empeorar las cosas; piensa en oxígeno, calcio y células del sistema inmune.",
+      "argumento": "La lesión por reperfusión es un agravamiento paradójico al restablecer el flujo: estrés oxidativo por ERO, sobrecarga de calcio que abre el poro mitocondrial, inflamación con neutrófilos y activación del complemento sobre IgM depositadas.\nReperfundir no siempre salva: puede matar células todavía viables; explica parte del daño en el infarto revascularizado.\nLa ventana de 4-12 h es la aparición morfológica de la necrosis, no la reperfusión.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap02",
+        "reperfusion"
+      ],
+      "dificultad": "dificil",
+      "fuente": "Robbins 10e, p. 56"
+    },
+    {
+      "id": "ap-c1-027",
+      "enunciado": "¿Cuál es la diferencia entre necrosis y apoptosis?",
+      "alternativas": [
+        "Necrosis: célula de menor tamaño, membrana intacta, sin inflamación, muerte fisiológica regulada por caspasas ejecutoras del ADN",
+        "Necrosis: tumefacción, membrana rota, inflamación frecuente, muerte accidental; apoptosis: célula encogida, membrana intacta, cuerpos fagocitados, sin inflamación, regulada por caspasas",
+        "Ambas son reguladas por caspasas; la diferencia es la velocidad de la condensación de la cromatina",
+        "La apoptosis siempre es patológica y la necrosis siempre fisiológica",
+        "Necrosis: tumefacción, membrana rota, contenido escapado e inflamación frecuente, muerte accidental por lesión..."
+      ],
+      "respuesta": 4,
+      "pista": "Una rompe y avisa con inflamación; la otra empaqueta y desaparece en silencio.",
+      "argumento": "La necrosis es tumefacción con membrana rota, contenido escapado e inflamación frecuente, muerte accidental por lesión irreversible; la apoptosis encoge la célula, mantiene la membrana intacta, forma cuerpos apoptósicos fagocitados y no induce inflamación, mediada por caspasas y a menudo fisiológica.\nLa apoptosis también es patológica: daño del ADN e infecciones víricas la desencadenan.\nSolo la apoptosis depende de caspasas.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap02",
+        "muerte_celular"
+      ],
+      "dificultad": "facil",
+      "fuente": "Robbins 10e, p. 39, 42-43"
+    },
+    {
+      "id": "ap-c1-028",
+      "enunciado": "¿Qué son las caspasas y en qué dos fases actúan en la apoptosis?",
+      "alternativas": [
+        "Lipasas de membrana activadas por calcio en fase de iniciación (fosfolipasas de membrana) y de ejecución (endonucleasas del ADN nuclear)",
+        "Enzimas del lisosoma activadas en fase de iniciación (manosa-6-fosfato) y de ejecución (autofagia)",
+        "Proteasas que escinden en residuos de glutamina y actúan solo en la necroptosis",
+        "Proteasas con cisteína que escinden en ácido aspártico, como proenzimas",
+        "Enzimas antioxidantes que se organizan en dos fases: superóxido dismutasa primero y catalasa después"
+      ],
+      "respuesta": 3,
+      "pista": "Proteasas con un aminoácido específico en su punto de corte; hay iniciadoras y ejecutoras.",
+      "argumento": "Las caspasas son proteasas con cisteína en el sitio activo que escinden en ácido aspártico, existen como proenzimas; fase de iniciación (caspasa 9 en la vía mitocondrial, caspasas 8 y 10 en la extrínseca) y fase de ejecución (caspasa 3 fragmenta la célula y activa ADNasas).\nLa presencia de caspasas activas marca apoptosis; la necroptosis es independiente de caspasas.\nFosfolipasas y endonucleasas son enzimas del daño por calcio, no caspasas.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap02",
+        "caspasas"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 44, 46"
+    },
+    {
+      "id": "ap-c1-029",
+      "enunciado": "¿Cómo funciona la vía mitocondrial (intrínseca) de la apoptosis?",
+      "alternativas": [
+        "El ligando FasL agrupa receptores de muerte y sus dominios de muerte reclutan la adaptadora FADD, que activa la caspasa 8 ejecutora",
+        "El inflamasoma activa la caspasa 1, que libera IL-1 y desata la cascada de caspasas ejecutoras",
+        "RIPK1 y RIPK3 fosforilan MLKL, que rompe la membrana plasmática sin caspasas",
+        "Oligomerización de BAX/BAK aumenta la permeabilidad de la membrana externa, escapa el citocromo c y forma el apoptosoma...",
+        "La telomerasa activa BAX/BAK, que abren el poro de transición y liberan ubicuitina al citoplasma"
+      ],
+      "respuesta": 3,
+      "pista": "Parte en la mitocondria con un par de efectores y una proteína de transporte de electrones como señal.",
+      "argumento": "La vía intrínseca: BAX/BAK oligomerizan y aumentan la permeabilidad de la membrana externa, escapa el citocromo c, se une a APAF-1 formando el apoptosoma que activa la caspasa 9 y desata las caspasas ejecutoras; la familia BCL2 la regula (antiapoptóticas: BCL2, BCL-XL, MCL1).\nLas proteínas solo BH3 (BAD, BIM, BID) son iniciadoras, no antiapoptóticas.\nFasL-FADD-caspasa 8 es la vía extrínseca; RIPK1-RIPK3-MLKL es necroptosis.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap02",
+        "apoptosis_intrinseca"
+      ],
+      "dificultad": "dificil",
+      "fuente": "Robbins 10e, p. 44-45"
+    },
+    {
+      "id": "ap-c1-030",
+      "enunciado": "¿Cómo funciona la vía extrínseca (receptor de muerte) de la apoptosis?",
+      "alternativas": [
+        "El citocromo c escapa por BAX/BAK y forma el apoptosoma con APAF-1 que activa la caspasa 9",
+        "Las chaperonas del RE activan la caspasa 12, que desata las caspasas ejecutoras",
+        "El ligando FasL agrupa Fas/CD95 o TNFR1",
+        "La fosfatidilserina externa es reconocida por macrófagos y activa la caspasa 8 por eferocitosis",
+        "La caspasa 1 del inflamasoma escinde BID y conecta directamente con la vía mitocondrial del citocromo c"
+      ],
+      "respuesta": 2,
+      "pista": "Empieza en la superficie celular, con un receptor que agrupa dominios de muerte.",
+      "argumento": "En la vía extrínseca el ligando FasL agrupa Fas/CD95 o TNFR1; los dominios de muerte reclutan FADD, que activa la caspasa 8 (o 10) y desata las ejecutoras. FLIP bloquea la procaspasa 8 y lo inhibe.\nEn hepatocitos y células beta, la caspasa 8 activa BID y conecta con la vía mitocondrial: las vías se cruzan.\nEl apoptosoma es la vía intrínseca; la eferocitosis es el final de la apoptosis, no su inicio.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap02",
+        "apoptosis_extrinseca"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 45-46"
+    },
+    {
+      "id": "ap-c1-031",
+      "enunciado": "¿Qué es la eferocitosis y por qué evita la inflamación?",
+      "alternativas": [
+        "Fagocitosis de cuerpos apoptósicos por macrófagos: la fosfatidilserina externa es reconocida por sus receptores y...",
+        "Degradación de neutrofilos muertos por el complemento, con activación de IgM sobre los cuerpos necróticos",
+        "Secreción de IL-1 por macrófagos, que marca los cuerpos apoptósicos para su destrucción lisosomal",
+        "Fagocitosis de células necróticas que expone ADN nuclear en la superficie externa de la membrana",
+        "Ingestión de cuerpos apoptósicos por células T reguladoras, sin que participen macrófagos ni otro fagocito profesional"
+      ],
+      "respuesta": 0,
+      "pista": "Un lípido de membrana da la señal de come-me y silencia al fagocito.",
+      "argumento": "La eferocitosis es la fagocitosis de cuerpos apoptósicos por macrófagos; la fosfatidilserina se voltea desde la hoja interna a la superficie externa, es reconocida por receptores de macrófagos y estos producen menos citocinas inflamatorias.\nLa fosfatidilserina externa es la señal del come-me de la apoptosis, no un signo de necrosis.\nLa activación del complemento sobre IgM pertenece a la lesión por reperfusión.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap02",
+        "eferocitosis"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 46"
+    },
+    {
+      "id": "ap-c1-032",
+      "enunciado": "¿Qué son la necroptosis, la piroptosis y la ferroptosis?",
+      "alternativas": [
+        "Necroptosis: sin caspasas, vía RIPK1-RIPK3 que fosforila MLKL; piroptosis: inflamasoma y caspasa 1, libera IL-1; ferroptosis: peroxidación lipídica por hierro",
+        "Las tres son independientes de caspasas y comparten la ruptura de membrana mediada por la proteína MLKL fosforilada",
+        "Necroptosis: independiente de caspasas, por TNFR1-RIPK1-RIPK3 que fosforila MLKL",
+        "Las tres dependen del inflamasoma y se activan por exceso de hierro intracelular",
+        "Necroptosis y piroptosis son formas de necrosis accidental; la ferroptosis depende de caspasas ejecutoras"
+      ],
+      "respuesta": 2,
+      "pista": "Solo una de las tres depende de una caspasa, y no es la que llama a los neutrofilos por hierro.",
+      "argumento": "Necroptosis: programada, independiente de caspasas, vía TNFR1-RIPK1-RIPK3 que fosforila MLKL y rompe la membrana. Piroptosis: dependiente del inflamasoma y la caspasa 1, libera IL-1. Ferroptosis: peroxidación lipídica por hierro o ERO, sin caspasas.\nLa piroptosis sí depende de caspasas (caspasa 1); solo necroptosis y ferroptosis son independientes.\nMLKL es exclusiva de la necroptosis.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap02",
+        "muerte_regulada"
+      ],
+      "dificultad": "dificil",
+      "fuente": "Robbins 10e, p. 47"
+    },
+    {
+      "id": "ap-c1-033",
+      "enunciado": "¿Qué son hipertrofia, hiperplasia, atrofia y metaplasia?",
+      "alternativas": [
+        "Hipertrofia: mayor tamaño celular; hiperplasia: más células, solo en tejidos que se dividen",
+        "Hipertrofia: aumento del número de células; hiperplasia: aumento del tamaño celular; atrofia: aumento del tamaño por sobretrabajo; metaplasia: muerte programada de un tipo celular",
+        "Las cuatro son aumentos de masa del órgano; la metaplasia es la única reversible",
+        "Hipertrofia: solo en tejidos capaces de dividirse; hiperplasia: solo en miocardio y músculo esquelético; atrofia: por aumento de síntesis proteica; metaplasia: cambio irreversible de fenotipo",
+        "Hipertrofia e hiperplasia nunca coexisten; la atrofia se define por aumento de autofagia exclusivamente"
+      ],
+      "respuesta": 0,
+      "pista": "Cada adaptación cambia algo distinto: tamaño, número, tamaño o fenotipo.",
+      "argumento": "Hipertrofia: aumento del tamaño celular (más proteínas contráctiles); hiperplasia: aumento del número de células, solo en tejidos que se dividen; atrofia: reducción por menor tamaño o número celular; metaplasia: cambio reversible de un tipo celular por otro.\nEn células que no se dividen (miocardio, músculo esquelético) el órgano solo crece por hipertrofia, no por hiperplasia.\nInvertir hipertrofia con hiperplasia es la trampa clásica.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap02",
+        "adaptaciones"
+      ],
+      "dificultad": "facil",
+      "fuente": "Robbins 10e, p. 35, 57-61"
+    },
+    {
+      "id": "ap-c1-034",
+      "enunciado": "¿Por qué la hipertrofia cardiaca termina en insuficiencia cardiaca?",
+      "alternativas": [
+        "Porque la hipertrofia aumenta indefinidamente el número de miocitos hasta agotar el capital proliferativo de todo el corazón",
+        "Porque la hipertrofia tiene un límite: los cambios regresivos pierden elementos contráctiles y el miocito puede morir...",
+        "Porque la metaplasia del miocardio reemplaza el miocito por fibroblastos secretadores de colágeno tipo IV",
+        "Porque el ANF aumenta la carga del ventrículo al elevar el volumen intravascular",
+        "Porque la isoforma beta de la cadena pesada de miosina, más rápida, consume ATP en exceso"
+      ],
+      "respuesta": 1,
+      "pista": "La adaptación alcanza un techo y se pagan los costos de mantenerla.",
+      "argumento": "La hipertrofia tiene un límite: los cambios regresivos degradan y pierden elementos contráctiles y el miocito puede morir; el resultado neto es insuficiencia cardiaca si el estrés (hipertensión, valvulopatía) persiste.\nEl miocito no se divide: la adaptación es por hipertrofia, no por hiperplasia.\nSe cambia la isoforma alfa por la beta, más lenta y eficiente; el ANF es gen de estrés para bajar la carga.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap02",
+        "hipertrofia"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 58-59"
+    },
+    {
+      "id": "ap-c1-035",
+      "enunciado": "¿Cuáles son las seis causas clásicas de atrofia patológica?",
+      "alternativas": [
+        "Desuso, desnervación, isquemia, nutrición inadecuada (caquexia), pérdida de estimulación endocrina (menopausia) y...",
+        "Desuso, hipoxia, necrosis coagulativa, acidosis láctica, metaplasia escamosa y desnervación periférica",
+        "Isquemia, reperfusión, radicales libres, Fenton, calcio y glucólisis anaerobia",
+        "Carga de trabajo aumentada, hiperestimulación endocrina, hipertrofia compensadora, metaplasia, descamación y presión",
+        "Solo cuatro: desuso, desnervación, caquexia y presión; la isquemia y las hormonas no atrofian tejido alguno en el adulto"
+      ],
+      "respuesta": 0,
+      "pista": "Seis situaciones donde el órgano recibe menos de algo que necesita, o demasiado de algo que comprime.",
+      "argumento": "Las seis causas clásicas son carga de trabajo reducida (desuso), pérdida de inervación, isquemia, nutrición inadecuada (caquexia por TNF), pérdida de estimulación endocrina (menopausia) y presión (compresión por tumor).\nEl mecanismo no es solo menos síntesis: también hay mayor degradación por ubiquitina-proteosoma y autofagia aumentada.\nHipoxia y radicales son mecanismos de lesión, no causas clásicas de atrofia.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap02",
+        "atrofia"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 59-60"
+    },
+    {
+      "id": "ap-c1-036",
+      "enunciado": "¿Qué es la metaplasia y por qué el ejemplo del fumador es un cambio indeseable?",
+      "alternativas": [
+        "Cambio reversible de un tipo celular por otro más resistente, por reprogramación de células madre; en el fumador pierde moco y cilia y puede iniciar carcinoma epidermoide",
+        "Aumento del número de células escamosas por hiperplasia compensatoria ante el humo del tabaco",
+        "Muerte programada del epitelio cilíndrico con reposición por células escamosas ya diferenciadas que migran desde la dermis",
+        "Cambio adaptativo siempre beneficioso, porque el escamoso estratificado resiste mejor que el cilíndrico ciliado",
+        "Cambio adaptativo siempre beneficioso, porque el escamoso estratificado resiste mejor que el cilíndrico ciliado ante..."
+      ],
+      "respuesta": 0,
+      "pista": "Un tejido gana resistencia pero pierde una defensa móvil y húmeda.",
+      "argumento": "La metaplasia es un cambio reversible de un tipo celular diferenciado por otro más resistente, por reprogramación de células madre tisulares; en el fumador el cilíndrico ciliado se vuelve escamoso estratificado, pierde moco y cilia, y el estímulo persistente puede iniciar carcinoma epidermoide.\nEl riesgo de cáncer depende de que la influencia que la causó persista; el cambio en sí es reversible.\nNo es cambio de fenotipo in situ ni hiperplasia.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap02",
+        "metaplasia"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 61"
+    },
+    {
+      "id": "ap-c1-037",
+      "enunciado": "¿Qué es la calcificación distrófica y cuál la metastásica?",
+      "alternativas": [
+        "Distrófica: calcio en tejido muerto o dañado con calcio sérico normal; metastásica: en tejidos normales por hipercalcemia (hiperparatiroidismo, vitamina D)",
+        "Ambas dependen de hipercalcemia; la diferencia es la distribución por vasos y mucosas",
+        "Distrófica: solo válvulas y ateromas; metastásica: cualquier necrosis con calcio normal",
+        "La metastásica predomina en tejidos que excretan ácido como mucosa gástrica, riñón, pulmón y vasos, y ocurre con calcio sérico normal",
+        "La metastásica predomina en tejidos que excretan ácido como mucosa gástrica, riñón, pulmón y vasos, y ocurre con calcio..."
+      ],
+      "respuesta": 0,
+      "pista": "Una calcifica lo que ya está muerto con calcio normal; la otra calcifica lo sano con calcio alto.",
+      "argumento": "La calcificación distrófica es un depósito local de calcio en tejido muerto o dañado con calcio sérico normal (ateromas, válvulas, necrosis); la metastásica se deposita en tejidos normales por hipercalcemia (hiperparatiroidismo, resorción ósea, vitamina D, insuficiencia renal).\nLa metastásica predomina en mucosa gástrica, riñón, pulmón y vasos, tejidos que excretan ácido.\nLos cuerpos de psamoma son calcificaciones laminadas de carcinomas papilares, no calcificación metastásica.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap02",
+        "calcificacion"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 65-66"
+    },
+    {
+      "id": "ap-c1-038",
+      "enunciado": "¿Cuáles son los cuatro mecanismos del envejecimiento celular?",
+      "alternativas": [
+        "Acumulación de daño del ADN, senectud replicativa por acortamiento de telómeros, homeostasis defectuosa de las proteínas y desregulación de la detección de nutrientes (sirtuinas, restricción calórica, IGF-1)",
+        "Acumulación de lipofuscina, calcificación metastásica, atrofia parda y desnervación progresiva",
+        "Daño del ADN, apertura del poro de transición, fracaso de la bomba de sodio y estrés del RE",
+        "Acumulación de daño del ADN, senectud replicativa por acortamiento de telómeros, homeostasis defectuosa de proteínas y...",
+        "Solo tres: daño del ADN, telómeros y proteínas mal plegadas; la nutrición no regula en modo alguno el envejecimiento celular"
+      ],
+      "respuesta": 3,
+      "pista": "Cuatro frentes: el genoma, el reloj de los extremos de los cromosomas, las proteínas y el combustible.",
+      "argumento": "Los cuatro mecanismos son acumulación de daño del ADN (Werner, Bloom, ataxia-telangiectasia), senectud replicativa por acortamiento de telómeros, homeostasis defectuosa de proteínas y desregulación de la detección de nutrientes (sirtuinas, restricción calórica, IGF-1).\nLa telomerasa se expresa en células germinativas, algo en células madre y se reactiva en células cancerosas; está ausente en la mayoría de los tejidos somáticos.\nLa lipofuscina y la atrofia parda son marcadores morfológicos, no mecanismos.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap02",
+        "envejecimiento"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 67"
+    }
+  ]
+}

@@ -1,0 +1,216 @@
+{
+  "version": 1,
+  "titulo": "Anatomía Patológica C1: 12 Medicina legal",
+  "preguntas": [
+    {
+      "id": "ap-c1-291",
+      "enunciado": "¿Qué debe y qué no debe incluir el examen en el lugar del fallecimiento?",
+      "alternativas": [
+        "Registrar los hallazgos físicos del sitio sin explicar la causa de muerte",
+        "Registrar los hallazgos y además establecer la causa de muerte en el sitio",
+        "Reconstruir la historia clínica del paciente antes de mover el cuerpo",
+        "Registrar solo los signos de violencia, omitiendo el entorno y la data estimada",
+        "Determinar la manera de muerte y firmar el certificado en el escenario"
+      ],
+      "respuesta": 0,
+      "pista": "El rol en el sitio es registrar, no diagnosticar.",
+      "argumento": "Debe registrar los hallazgos físicos del sitio según la edad del individuo: posición del cuerpo, temperatura, livideces, rigidez, signos de violencia y características del entorno. No debe intentar explicar la causa de muerte ni reconstruir la historia clínica: eso corresponde a la autopsia.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "legal"
+      ],
+      "dificultad": "facil",
+      "fuente": "Base del certamen"
+    },
+    {
+      "id": "ap-c1-292",
+      "enunciado": "¿Cuál es la diferencia entre causa, mecanismo y manera de muerte?",
+      "alternativas": [
+        "Causa: el trastorno fisiológico final; mecanismo: la enfermedad inicial; manera: la data estimada",
+        "Causa: enfermedad inicial; mecanismo: trastorno final; manera: circunstancia",
+        "Causa: la clasificación circunstancial; mecanismo: la enfermedad de base; manera: el paro cardíaco",
+        "Causa y mecanismo son sinónimos y solo la manera difiere",
+        "Causa: siempre violenta; mecanismo: siempre natural; manera: siempre judicial"
+      ],
+      "respuesta": 1,
+      "pista": "El paro cardíaco no es una causa; piense en qué es cada nivel.",
+      "argumento": "Causa: la enfermedad o lesión que inició la secuencia (ej: infarto); mecanismo: el trastorno fisiológico final provocado por la causa (ej: arritmia); manera: la clasificación circunstancial. El paro cardíaco es un mecanismo común a casi todas las muertes, no una causa.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "legal"
+      ],
+      "dificultad": "media",
+      "fuente": "Medicina legal, concepto general"
+    },
+    {
+      "id": "ap-c1-293",
+      "enunciado": "¿Qué es la data de muerte y cómo se estima?",
+      "alternativas": [
+        "La hora exacta del fallecimiento, determinada por el rigor cadavérico",
+        "El intervalo aproximado desde el fallecimiento, estimado combinando signos post mortem",
+        "El tiempo desde la última comida, medido por vaciamiento gástrico",
+        "Un rango fijo de 12 horas aplicable a todo cadáver",
+        "La fecha del certificado de defunción, validada por autopsia"
+      ],
+      "respuesta": 1,
+      "pista": "Ningún signo post mortem es preciso por sí solo.",
+      "argumento": "Es el intervalo aproximado desde el fallecimiento; se estima con signos post mortem (temperatura, livideces, rigidez, deshidratación y hallazgos del entorno) cruzándolos entre sí, porque ninguno es preciso por sí solo. Dar una hora exacta es el error clásico; el rango depende de temperatura ambiental, ropa y constitución.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "legal"
+      ],
+      "dificultad": "facil",
+      "fuente": "Medicina legal, concepto general"
+    },
+    {
+      "id": "ap-c1-294",
+      "enunciado": "¿Qué son las livideces cadavéricas y qué utilidad tienen?",
+      "alternativas": [
+        "Rigidización muscular por metabolismo post mortem que sirve para data",
+        "Enfriamiento del cuerpo hacia la temperatura ambiental",
+        "Sangre decantada por gravedad en zonas declives; sirve para data y posición",
+        "Espuma en vías aéreas que demuestra vitalidad en la sumersión",
+        "Hemorragia con reacción inflamatoria en las zonas de apoyo"
+      ],
+      "respuesta": 2,
+      "pista": "Gravedad y decantación; piense qué revelan las zonas blancas.",
+      "argumento": "Son el depósito de sangre decantada por gravedad en las zonas declives, que fija un color violáceo horas después de la muerte; sirven para estimar data y detectar cambios de posición (zonas blancas donde el peso impidió la coloración). Una vez fijadas no desaparecen con la presión y no aparecen en zonas de compresión.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "legal"
+      ],
+      "dificultad": "media",
+      "fuente": "Medicina legal, concepto general"
+    },
+    {
+      "id": "ap-c1-295",
+      "enunciado": "¿Qué son el algor mortis y la rigidez cadavérica y qué limitaciones tienen?",
+      "alternativas": [
+        "Enfriamiento hacia la temperatura ambiental y rigidización muscular post mortem",
+        "Enfriamiento y coloración violácea; ambos desaparecen definitivamente con la presión",
+        "Rigidización y descomposición; ambos son fijos e independientes del ambiente",
+        "Enfriamiento y rigidización; el rigor roto por manipulación se recupera al cabo de horas",
+        "Decantación sanguínea y rigidización; ambos dependen solo del peso del cuerpo"
+      ],
+      "respuesta": 0,
+      "pista": "Uno enfría, el otro rigida; y ninguno tiene fórmula fija.",
+      "argumento": "Algor mortis: enfriamiento progresivo del cuerpo hacia la temperatura ambiental; rigidez: rigidización muscular por metabolismo post mortem que se instala y luego se resuelve. Ambos estiman data pero varían con temperatura ambiental, actividad previa y masa corporal; el rigor roto por manipulación no se recupera.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "legal"
+      ],
+      "dificultad": "media",
+      "fuente": "Medicina legal, concepto general"
+    },
+    {
+      "id": "ap-c1-296",
+      "enunciado": "¿Cuáles son los tipos de autopsia y en qué se diferencian?",
+      "alternativas": [
+        "Clínica con consentimiento; médico-legal por orden judicial; parcial limitada",
+        "Clínica y médico-legal son sinónimos y ambas requieren consentimiento familiar",
+        "Médico-legal: en hospital con autorización familiar; clínica: ordenada por el juez",
+        "Solo existe la autopsia médico-legal, siempre obligatoria",
+        "Parcial: siempre judicial; clínica: limitada a un órgano sin consentimiento"
+      ],
+      "respuesta": 0,
+      "pista": "Compare quién autoriza: la familia o la autoridad.",
+      "argumento": "Clínica: en hospital, para estudiar la enfermedad y validar diagnósticos, con autorización familiar; médico-legal: ordenada por la autoridad judicial ante muerte violenta, sospechosa o súbita no aclarada, obligatoria; parcial: limitada a un órgano o región, con consentimiento. La médico-legal no requiere consentimiento familiar.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "legal"
+      ],
+      "dificultad": "media",
+      "fuente": "Medicina legal, concepto general"
+    },
+    {
+      "id": "ap-c1-297",
+      "enunciado": "¿Cuál es la importancia de la cadena de custodia en la muerte médico-legal?",
+      "alternativas": [
+        "Permite estimar la data de muerte con precisión de horas",
+        "Registro documentado de la cadena de custodia",
+        "Es el protocolo de levantamiento del cuerpo ante la autoridad judicial",
+        "Es el consentimiento informado firmado por la familia",
+        "Es el estudio histopatológico de las muestras en la autopsia"
+      ],
+      "respuesta": 1,
+      "pista": "Lo que está en juego es la trazabilidad y el valor probatorio.",
+      "argumento": "Es el registro documentado de quién obtuvo, manipuló, trasladó y almacenó cada elemento (muestras, vestimentas, objetos) desde su hallazgo hasta su análisis; garantiza la integridad y la admisibilidad como prueba. Un elemento sin registro de transferencias pierde valor probatorio aunque el hallazgo sea válido.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "legal"
+      ],
+      "dificultad": "facil",
+      "fuente": "Medicina legal, concepto general"
+    },
+    {
+      "id": "ap-c1-298",
+      "enunciado": "¿Qué responsabilidades tiene el médico en el levantamiento del cadáver?",
+      "alternativas": [
+        "Practicar maniobras de reanimación y reconstruir los hechos en el sitio",
+        "Mover el cuerpo para mejor fotografía y recoger elementos sin registro",
+        "Constatar la muerte, describir el escenario y documentar sin alterarlo",
+        "Establecer la causa de muerte y la manera en el acta del levantamiento",
+        "Realizar la autopsia médico-legal en el lugar del hallazgo"
+      ],
+      "respuesta": 2,
+      "pista": "Constatar, describir, documentar; nada que altere el escenario.",
+      "argumento": "Debe verificar y constatar la muerte, describir el escenario y el cuerpo, realizar el levantamiento según protocolo, documentar todo por escrito y coordinar con la autoridad correspondiente; no practica maniobras que alteren el sitio ni emite conclusiones no respaldadas. Mover u ordenar el cuerpo o recoger elementos sin registrarlos rompe la cadena de custodia.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "legal"
+      ],
+      "dificultad": "media",
+      "fuente": "Medicina legal, concepto general"
+    },
+    {
+      "id": "ap-c1-299",
+      "enunciado": "¿Qué es la muerte súbita e inesperada y qué caracteriza su estudio?",
+      "alternativas": [
+        "Muerte violenta en persona sana que exige investigación policial",
+        "Muerte lenta y esperada en un paciente terminal sin diagnóstico previo",
+        "Muerte rápida e inesperada en quien aparentaba estar sana, sin diagnóstico previo",
+        "Cualquier muerte con causa natural ya conocida y certificada",
+        "Muerte por asfixia mecánica que siempre es homicida"
+      ],
+      "respuesta": 2,
+      "pista": "Lo súbito es el tiempo y la falta de anticipación, no la violencia.",
+      "argumento": "Es la muerte rápida e inesperada en una persona que aparentaba estar sana o estable, sin diagnóstico previo que la explique; exige autopsia médico-legal y estudio macro y microscópico para establecer la causa subyacente, frecuentemente cardiovascular. La mayoría son muertes naturales, por enfermedad cardíaca o del SNC no diagnosticada.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "legal"
+      ],
+      "dificultad": "media",
+      "fuente": "Medicina legal, concepto general"
+    },
+    {
+      "id": "ap-c1-300",
+      "enunciado": "En ahogamiento, ahorcadura y otras asfixias, ¿qué distingue los hallazgos de lesiones vitales de los post mortem?",
+      "alternativas": [
+        "Reacción vital, hemorragia y signos de vitalidad frente a ausencia de reacción",
+        "Vitales: solo las visibles a simple vista; post mortem: las que la autopsia descubre",
+        "Vitales: las que sangran; post mortem: las que no sangran, sin más criterios",
+        "No hay forma de distinguirlas en el cadáver fresco",
+        "Vitales: aparecen en la zona de apoyo del cuerpo; post mortem: en zonas declives"
+      ],
+      "respuesta": 0,
+      "pista": "El criterio es la reacción vital del organismo, no el tamaño de la lesión.",
+      "argumento": "Los hallazgos vitales (hemorragia con reacción inflamatoria, espuma en vías aéreas, ingesta de agua, congestión y petequias) demuestran que la persona estaba viva al momento del evento; los post mortem no presentan reacción vital y pueden deberse a manipulación del cadáver. Sin reacción inflamatoria ni hemorragia organizada, la lesión puede ser post mortem.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "legal"
+      ],
+      "dificultad": "dificil",
+      "fuente": "Medicina legal, concepto general"
+    }
+  ]
+}

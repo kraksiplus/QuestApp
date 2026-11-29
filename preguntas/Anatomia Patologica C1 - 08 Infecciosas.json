@@ -1,0 +1,644 @@
+{
+  "version": 1,
+  "titulo": "Anatomía Patológica C1: 08 Infecciosas",
+  "preguntas": [
+    {
+      "id": "ap-c1-186",
+      "enunciado": "¿Se ven las bacterias en un corte en H&E de rutina? ¿Qué sí se ve?",
+      "alternativas": [
+        "No se ven; solo se observa la inflamación y la necrosis que produce",
+        "Sí, se ven bacilos y cocos teñidos por la hematoxilina si la carga bacteriana del tejido es alta",
+        "Sí, pero solo bacterias Gram positivas, porque retienen el cristal violeta del H&E",
+        "No se ven y tampoco hay nada característico, por lo que el corte es inútil en bacteriología",
+        "Sí, si se usa contraste de fase sobre el corte en parafina"
+      ],
+      "respuesta": 0,
+      "pista": "Lo visible en H&E es el patrón inflamatorio del huésped, no el germen en sí.",
+      "argumento": "Las bacterias no se observan en H&E de rutina; requieren Gram, Ziehl-Neelsen, cultivo o PCR. Lo visible es la inflamación supurativa, la necrosis y a veces colonias basófilas.\nDistractores: afirmar que se ven bacilos o cocos en H&E es la trampa típica; el Gram no depende del H&E; negar todo hallazgo ignora el patrón inflamatorio; el contraste de fase no es técnica de rutina en parafina.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap08",
+        "tecnica"
+      ],
+      "dificultad": "facil",
+      "fuente": "Robbins 10e, p. 348, 403"
+    },
+    {
+      "id": "ap-c1-187",
+      "enunciado": "¿Qué se ve al microscopio en una infección viral y cómo se confirma el diagnóstico?",
+      "alternativas": [
+        "Exudado neutrófilico denso con colonias bacterianas basófilas, confirmado con tinción de Gram del tejido",
+        "Necrosis caseosa con granulomas epitelioides, confirmada con Ziehl-Neelsen",
+        "Endarteritis proliferativa con infiltrado plasmocítico, confirmada con serología treponémica",
+        "Infiltrado mononuclear con inclusiones y sincitios; confirmación con PCR o serología",
+        "Edema intersticial puro sin cambios celulares, confirmado por cultivo de tejido estándar"
+      ],
+      "respuesta": 3,
+      "pista": "Lo que se ve son los cambios celulares del huésped, no el virión.",
+      "argumento": "La infección viral muestra infiltrado mononuclear, inclusiones citoplasmáticas o nucleares y células multinucleadas (sincitios); se confirma con PCR, serología o inmunohistoquímica.\nDistractores: el exudado neutrófilico con colonias es bacteriano; la necrosis caseosa es TB; la endarteritis con plasmocitos es sífilis; el edema puro sin efecto citopático no describe infección viral.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap08",
+        "virus"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 348, 354-356"
+    },
+    {
+      "id": "ap-c1-188",
+      "enunciado": "Describa la sífilis y cómo se ve al microscopio.",
+      "alternativas": [
+        "ITS por Treponema pallidum; al microscopio endarteritis proliferativa con infiltrado plasmocítico",
+        "ITS con chancro doloroso y linfadenopatía supurativa; al microscopio infiltrado neutrófilico difuso con abscesos",
+        "Infección granulomatosa con necrosis caseosa y bacilos acidorresistentes en macrófagos",
+        "Infección viral con inclusiones tipo Cowdry A y células multinucleadas en la piel",
+        "Micosis con hifas angioinvasoras y exantema palmo-plantar en la fase aguda"
+      ],
+      "respuesta": 0,
+      "pista": "El plasmocito y la arteritis obliterante son la pista microscópica.",
+      "argumento": "Sífilis: ITS por T. pallidum con chancro duro, exantema palmo-plantar, latencia y gomas; al microscopio endoarteritis proliferativa con infiltrado plasmocítico denso.\nDistractores: el chancro doloroso con neutrófilos es chancroide; la necrosis caseosa con bacilos ácido-resistentes es TB; las inclusiones Cowdry A son VHS; las hifas angioinvasoras son mucormicosis.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap08",
+        "sifilis"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 376-379"
+    },
+    {
+      "id": "ap-c1-189",
+      "enunciado": "¿Cómo se ve Chlamydia trachomatis en la tinción de Gram?",
+      "alternativas": [
+        "Como cocos Gram negativos en diplococos extracelulares, el patrón clásico en el exudado uretral",
+        "Como bacilos Gram positivos intracelulares con cuerpos de inclusión basófilos",
+        "No se tiñe de forma fiable con Gram; se diagnostica por PCR o cultivo celular",
+        "Se ve como bacilos ácido-resistentes finos en la tinción de Gram modificada",
+        "Se tiñe bien con Gram pero solo en la fase de cuerpo reticular intracelular"
+      ],
+      "respuesta": 2,
+      "pista": "Está dentro de la célula: el Gram extracelular no la capta de forma confiable.",
+      "argumento": "C. trachomatis no se tiñe de forma fiable con Gram; es intracelular obligada. Se diagnostica por inmunofluorescencia, PCR o cultivo, viendo cuerpos de inclusión intracitoplasmáticos.\nDistractores: los diplococos gramnegativos extracelulares son Neisseria; los bacilos grampositivos intracelulares no corresponden; los ácido-resistentes son micobacterias; el cuerpo reticular no se tiñe con Gram tampoco.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap08",
+        "chlamydia"
+      ],
+      "dificultad": "dificil",
+      "fuente": "Robbins 10e, p. 381-382, 403"
+    },
+    {
+      "id": "ap-c1-190",
+      "enunciado": "¿Qué forma microscópica presenta Cryptococcus neoformans?",
+      "alternativas": [
+        "Levadura de 4 a 6 µm con cápsula gruesa y gemación de base estrecha",
+        "Levadura de 8 a 15 µm con gemación de base ancha y pared doble contorno",
+        "Hifas con septos y ramificación en ángulo agudo",
+        "Hifas anchas sin septos con ramificación en ángulo recto",
+        "Quistes ovales que se tiñen con plata metenamina dentro de un exudado alveolar espumoso característico"
+      ],
+      "respuesta": 0,
+      "pista": "La clave del examen es la gemación: estrecha, no ancha.",
+      "argumento": "Cryptococcus: levadura esférica u oval de 4-6 µm con cápsula gruesa teñible con mucicarmín y gemación de base estrecha.\nDistractores: la gemación de base ancha y pared doble es Blastomyces; las hifas septadas en ángulo agudo son Aspergillus; las hifas sin septos en ángulo recto son Mucor; los quistes con plata en exudado espumoso son Pneumocystis.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap08",
+        "hongos"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 386, 403"
+    },
+    {
+      "id": "ap-c1-191",
+      "enunciado": "¿A qué enfermedad corresponde la endarteritis proliferativa y dónde es clave?",
+      "alternativas": [
+        "Tuberculosis, en los focos de Ghon parenquimatosos",
+        "Lepra lepromatosa, en los nervios periféricos de la piel",
+        "Rickettsiosis, por daño directo del endotelio vascular del SNC tras la picadura del vector",
+        "Sífilis terciaria, en los vasa vasorum de la aortitis sifilítica",
+        "Sífilis primaria, exclusivamente en el chancro duro"
+      ],
+      "respuesta": 3,
+      "pista": "Piensa en los vasa vasorum y en las fases tardías de una espiroquetosis.",
+      "argumento": "La endoarteritis proliferativa es lesión característica de la sífilis terciaria en los vasa vasorum de la aortitis; produce isquemia de la pared y aneurisma, y también se ve en el chancro y las gomas.\nDistractores: la TB tiene granulomas caseosos; la lepra se asocia a neuritis, no a arteritis de vasa vasorum; las rickettsias dañan endotelio pero no producen endarteritis proliferativa; atribuirla solo a la primaria ignora gomas y aortitis.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap08",
+        "sifilis"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 376-379"
+    },
+    {
+      "id": "ap-c1-192",
+      "enunciado": "¿Cómo se clasifica morfológicamente a las bacterias y qué distingue a un Gram positivo de un Gram negativo?",
+      "alternativas": [
+        "La forma determina la tinción: los cocos son siempre Gram positivos y los bacilos siempre Gram negativos",
+        "El Gram positivo tiene membrana externa con LPS y el Gram negativo peptidoglicano grueso con ácido teicoico",
+        "Gram positivo retiene el violeta por peptidoglicano grueso; Gram negativo se tiñe rojo por su membrana externa",
+        "La tinción de Gram solo diferencia bacterias de hongos, sin reflejar la estructura de la pared celular bacteriana",
+        "Gram positivo se tiñe rojo por su pared delgada y Gram negativo retiene el violeta por su cápsula polisacárida"
+      ],
+      "respuesta": 2,
+      "pista": "El teñido depende de la estructura de la pared, no de la forma de la bacteria.",
+      "argumento": "Cocos y bacilos se clasifican por forma; el Gram positivo retiene el cristal violeta por su peptidoglicano grueso con ácido teicoico y el Gram negativo se tiñe rojo por su membrana externa con LPS.\nDistractores: forma y tinción son independientes (hay bacilos Gram positivos y cocos Gram negativos); la opción B invierte las paredes; el Gram sí refleja la pared; la opción E invierte ambos colores.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap08",
+        "bacteriologia"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 346, 403"
+    },
+    {
+      "id": "ap-c1-193",
+      "enunciado": "¿Qué agentes se identifican con la tinción acidorresistente (Ziehl-Neelsen) y qué variante existe?",
+      "alternativas": [
+        "Micobacterias, por su pared rica en ácidos micólicos; Nocardia requiere Fite-Faraco",
+        "Espiroquetas por su pared delgada; Nocardia se tiñe bien con el Ziehl-Neelsen estándar sin modificación",
+        "Hongos levaduriformes por sus paredes ricas en quitina; la variante es mucicarmín",
+        "Clamidias intracelulares; la variante es inmunofluorescencia directa",
+        "Bacterias piógenas encapsuladas; la variante es la tinción de Gram con safranina prolongada"
+      ],
+      "respuesta": 0,
+      "pista": "El ácido micólico de la pared resiste la decoloración con ácido-alcohol.",
+      "argumento": "Ziehl-Neelsen tiñe micobacterias (M. tuberculosis, M. leprae, complejo M. avium) por su pared rica en ácidos micólicos; Nocardia es acidorresistente modificada y requiere Fite-Faraco.\nDistractores: las espiroquetas se tiñen con plata o inmunotinción; el mucicarmín es para la cápsula de Cryptococcus; las clamidias se ven con inmunofluorescencia; los piógenos se ven con Gram.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap08",
+        "tecnica"
+      ],
+      "dificultad": "dificil",
+      "fuente": "Robbins 10e, p. 364, 371, 403"
+    },
+    {
+      "id": "ap-c1-194",
+      "enunciado": "¿Qué define la inflamación supurativa y qué gérmenes la causan?",
+      "alternativas": [
+        "Exudado rico en neutrófilos que puede formar abscesos; causado por bacterias piógenas",
+        "Infiltrado mononuclear perivascular con inclusiones virales en las células epiteliales infectadas",
+        "Granulomas epitelioides con células gigantes y necrosis central caseosa",
+        "Exudado rico en eosinófilos asociado a reacciones de hipersensibilidad frente a helmintos",
+        "Infiltrado plasmocítico denso con arteritis obliterante de pequeñas ramas"
+      ],
+      "respuesta": 0,
+      "pista": "El pus no identifica al agente; para eso se necesita Gram o cultivo.",
+      "argumento": "La inflamación supurativa es un exudado rico en neutrófilos y líquido que puede coleccionarse como absceso; la causan bacterias piógenas (estafilococos, estreptococos, N. gonorrhoeae, E. coli).\nDistractores: el infiltrado mononuclear con inclusiones es viral; los granulomas caseosos son TB; el exudado eosinofílico es de hipersensibilidad o parásitos; el infiltrado plasmocítico con arteritis es sífilis.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap08",
+        "inflamacion"
+      ],
+      "dificultad": "facil",
+      "fuente": "Robbins 10e, p. 348"
+    },
+    {
+      "id": "ap-c1-195",
+      "enunciado": "¿Qué patógenos producen granulomas y qué implica este patrón?",
+      "alternativas": [
+        "Agentes piógenos extracelulares de eliminación rápida mediante mecanismos neutrófilicos",
+        "Agentes virales que producen inclusiones y sincitios en células epiteliales",
+        "Agentes intracelulares de eliminación lenta; respuesta Th1 que confina el germen pero también lesiona",
+        "Parásitos intestinales que inducen eosinofilia y abscesos viscerales",
+        "Hongos angioinvasores que producen infartos hemorrágicos en huéspedes neutropénicos severos"
+      ],
+      "respuesta": 2,
+      "pista": "Es una respuesta del huésped, no del microbio, y puede dañar mientras protege.",
+      "argumento": "Los granulomas corresponden a infecciones por agentes intracelulares persistentes (tuberculosis, lepra, sífilis, hongos, cuerpos extraños); reflejan una respuesta Th1 con macrófagos activados que confina el germen pero también lesiona.\nDistractores: los piógenos producen supuración, no granulomas; las inclusiones virales no son granulomas; la eosinofilia es de parásitos y alergia; la angioinvasión fúngica no define granuloma.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap08",
+        "inflamacion"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 344, 348"
+    },
+    {
+      "id": "ap-c1-196",
+      "enunciado": "¿Qué factores de virulencia explican los cuadros de Staphylococcus aureus?",
+      "alternativas": [
+        "Toxina que bloquea la liberación de acetilcolina y produce parálisis flácida",
+        "Toxina A-B que ADP-ribosila el factor de elongación 2 e inhibe la síntesis proteica del huésped",
+        "Proteína A antifagocítica, toxinas exfoliativas y superantígenos del shock tóxico",
+        "Endotoxina de la membrana externa con LPS que activa masivamente la cascada del complemento",
+        "Proteína M antifagocítica y estreptolisina O que lisa los eritrocitos del huésped infectado"
+      ],
+      "respuesta": 2,
+      "pista": "El SST es un superantígeno que activa masivamente los linfocitos T, no un shock hipovolémico.",
+      "argumento": "S. aureus tiene proteína A (une Fc, inhibe fagocitosis), toxinas exfoliativas (escinden desmogleína 1: escaldadura estafilocócica) y superantígenos (shock tóxico), más cápsula, toxinas membranolíticas y SARM.\nDistractores: el bloqueo de acetilcolina es botulismo; la toxina que ADP-ribosila EF-2 es difteria; el LPS es endotoxina de gramnegativas; la proteína M y la estreptolisina O son de S. pyogenes.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap08",
+        "bacterias"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 359-360"
+    },
+    {
+      "id": "ap-c1-197",
+      "enunciado": "¿Cuál es el mecanismo de la toxina diftérica y su lesión típica?",
+      "alternativas": [
+        "Toxina alfa fosfolipasa que destruye membranas y produce gangrena gaseosa",
+        "Toxina A-B que ADP-ribosila el EF-2, inhibe la síntesis proteica y forma una seudomembrana faríngea",
+        "Superantígeno que activa masivamente los linfocitos T y produce shock hipovolémico",
+        "Toxina que bloquea la liberación presináptica de acetilcolina con parálisis flácida descendente progresiva",
+        "Toxina que bloquea la inhibición sináptica mediada por GABA con espasmos musculares"
+      ],
+      "respuesta": 1,
+      "pista": "El dato que discrimina es el daño miocárdico y neurológico, no solo la seudomembrana.",
+      "argumento": "La toxina diftérica es A-B, ADP-ribosila el EF-2 e inhibe la síntesis proteica; forma una seudomembrana faríngea y daña corazón y nervios.\nDistractores: la fosfolipasa con gangrena gaseosa es C. perfringens; el superantígeno con shock es S. aureus; el bloqueo de acetilcolina es botulismo; el bloqueo del GABA es tétanos.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap08",
+        "bacterias"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 362"
+    },
+    {
+      "id": "ap-c1-198",
+      "enunciado": "¿Qué toxina y cuadro caracteriza a cada clostridio principal?",
+      "alternativas": [
+        "C. perfringens: toxina alfa con gangrena gaseosa; C. tetani: bloquea el GABA; C. botulinum: bloquea la acetilcolina; C. difficile: colitis seudomembranosa",
+        "C. perfringens: bloquea el GABA con espasmos; C. tetani: fosfolipasa con gangrena gaseosa; C. botulinum: colitis seudomembranosa; C. difficile: bloquea la acetilcolina con parálisis",
+        "C. botulinum: toxina alfa con gangrena gaseosa; C. tetani: bloquea la acetilcolina con parálisis espástica; C. difficile: bloquea el GABA; C. perfringens: seudomembrana faríngea",
+        "C. tetani: toxina exfoliativa con escaldadura; C. botulinum: superantígeno con shock; C. perfringens: endotoxina con sepsis; C. difficile: toxina que ADP-ribosila EF-2",
+        "Todos los clostridios comparten la misma toxina alfa fosfolipasa y solo difieren en el órgano diana"
+      ],
+      "respuesta": 0,
+      "pista": "No inviertas tétanos y botulismo: espasmos frente a parálisis flácida.",
+      "argumento": "C. perfringens: toxina alfa (fosfolipasa) y gangrena gaseosa; C. tetani: bloquea el GABA (tétanos); C. botulinum: bloquea la acetilcolina (botulismo); C. difficile: colitis seudomembranosa tras antibióticos.\nDistractores: invertir tétanos y botulismo es el error clásico; las demás opciones mezclan toxinas de estafilococo, difteria y coliformes.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap08",
+        "bacterias"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 380-381"
+    },
+    {
+      "id": "ap-c1-199",
+      "enunciado": "¿Cómo evade Mycobacterium tuberculosis y por qué la respuesta Th1 es un arma de doble filo?",
+      "alternativas": [
+        "Se camufla dentro de los eritrocitos circulantes y evade por completo la respuesta inmune",
+        "Anticapa antifagocítica que impide la unión del complemento al bacilo",
+        "Produce una cápsula de LPS que impide la fusión del fagosoma con el lisosoma",
+        "Bloquea la fusión fagosoma-lisosoma; la respuesta Th1 forma granulomas que confinan pero también lesionan",
+        "Se une al Fc de la IgG y se replica dentro de los neutrófilos del huésped, evadiendo la inmunidad humoral específica"
+      ],
+      "respuesta": 3,
+      "pista": "El TNF mantiene el granuloma: los anti-TNF reactivan la TB latente.",
+      "argumento": "M. tuberculosis bloquea la fusión fagosoma-lisosoma y se replica en el macrófago; la respuesta Th1 (IFN-gamma, IL-12) activa macrófagos y produce granulomas caseosos que confinan pero lesionan; el TNF es crucial.\nDistractores: no infecta eritrocitos ni neutrófilos; la cápsula de LPS es de gramnegativas; la evasión no depende de cápsula anticomplemento.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap08",
+        "tuberculosis"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 369, 344"
+    },
+    {
+      "id": "ap-c1-200",
+      "enunciado": "¿Qué diferencia a la tuberculosis primaria de la secundaria?",
+      "alternativas": [
+        "Primaria: complejo de Ghon, controlada en el 95%; secundaria: afecta los vértices con cavitación y contagio",
+        "Primaria: cavitación apical bilateral con diseminación broncógena; secundaria: complejo de Ghon en pacientes virgen",
+        "Primaria: siempre miliar con meningitis; secundaria: siempre gomas y endarteritis",
+        "Primaria: macrófagos repletos de bacilos con pocos granulomas; secundaria: granulomas bien formados",
+        "Primaria y secundaria comparten idéntica presentación clínica y radiológica; solo cambia la edad del paciente infectado"
+      ],
+      "respuesta": 0,
+      "pista": "La cavitación es de la secundaria; el complejo de Ghon, de la primaria.",
+      "argumento": "La TB primaria forma el complejo de Ghon (foco parenquimatoso más ganglios caseificados) y se controla en cerca del 95%; la secundaria, en sensibilizados, afecta los vértices con cavitación y el paciente se vuelve contagioso.\nDistractores: invertir Ghon y cavitación es la trampa; la miliar es diseminación hematógena de cualquier fase; los macrófagos llenos de bacilos corresponden al complejo M. avium en sida.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap08",
+        "tuberculosis"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 370, 372"
+    },
+    {
+      "id": "ap-c1-201",
+      "enunciado": "¿Cómo se disemina la tuberculosis y con qué se diagnostica?",
+      "alternativas": [
+        "Diseminación broncógena a la forma miliar, renal y ósea; el diagnóstico se hace solo mediante cultivo del esputo",
+        "Diseminación linfática exclusiva con escrófula; diagnóstico solo por tuberculina",
+        "Diseminación por vía aérea a la forma miliar y a la enfermedad ósea; diagnóstico por tinción de Gram del esputo",
+        "Diseminación por sangre (miliar, Pott, escrófula); diagnóstico con acidorresistente, cultivo y PCR",
+        "Diseminación hematógena exclusiva al pulmón; diagnóstico solo por PCR en esputo"
+      ],
+      "respuesta": 3,
+      "pista": "La forma miliar es hematógena, no broncógena.",
+      "argumento": "La TB se disemina por sangre (miliar, meningitis, renal, suprarrenal, Pott, escrófula); el diagnóstico combina acidorresistente, cultivo, PCR y pruebas de inmunidad (IGRA, tuberculina), con falsos negativos en inmunodeprimidos.\nDistractores: la diseminación miliar es hematógena, no broncógena ni linfática exclusiva; el Gram no tiñe micobacterias; limitarse a un solo método excluye los demás.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap08",
+        "tuberculosis"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 371, 373"
+    },
+    {
+      "id": "ap-c1-202",
+      "enunciado": "¿Cómo se presenta el complejo Mycobacterium avium en el sida avanzado?",
+      "alternativas": [
+        "Granulomas caseosos bien formados con cavitación apical",
+        "Infección diseminada con macrófagos repletos de bacilos acidorresistentes y pocos granulomas",
+        "Neumonía lobar con exudado espumoso alveolar y quistes con tinción de plata",
+        "Colitis seudomembranosa con placas amarillas adheridas a la mucosa",
+        "Endoftalmitis y abscesos renales por diseminación hematógena desde un foco pulmonar cavitado previo"
+      ],
+      "respuesta": 1,
+      "pista": "En inmunodepresión el granuloma escasea y los bacilos abundan.",
+      "argumento": "En el sida avanzado el complejo M. avium produce infección diseminada con macrófagos repletos de bacilos acidorresistentes y pocos granulomas, por la respuesta Th1 deficiente; riesgo adicional en daño pulmonar estructural.\nDistractores: los granulomas caseosos con cavitación son TB clásica; el exudado espumoso con plata es Pneumocystis; la colitis seudomembranosa es C. difficile; la opción E describe diseminación piógena, no micobacteriana.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap08",
+        "micobacterias"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 374"
+    },
+    {
+      "id": "ap-c1-203",
+      "enunciado": "¿Qué distingue la lepra tuberculoide de la lepromatosa?",
+      "alternativas": [
+        "Tuberculoide: respuesta Th1 débil, multibacilar, con facies leonina; lepromatosa: Th1 fuerte, paucibacilar, con granulomas bien formados",
+        "Tuberculoide: Th1 fuerte y paucibacilar; lepromatosa: Th1 débil, multibacilar y con facies leonina",
+        "Ambas son multibacilares y se diferencian únicamente por el sitio anatómico donde asienta la lesión cutánea",
+        "Tuberculoide: incluye palmas y plantas y se transmite por vectores; lepromatosa: chancro indoloro en la piel",
+        "Lepromatosa: paucibacilar con necrosis caseosa central; tuberculoide: bacilos abundantes dentro de células espumosas"
+      ],
+      "respuesta": 1,
+      "pista": "La lepromatosa es la más contagiosa y de peor pronóstico, con muchos bacilos y pocos linfocitos.",
+      "argumento": "Lepra tuberculoide: Th1 fuerte, paucibacilar, granulomas bien formados y nervios asimétricos. Lepromatosa: Th1 débil, multibacilar, células de la lepra llenas de lípidos, facies leonina y afectación testicular.\nDistractores: la opción A invierte ambos polos; B niega el eje Th1; C confunde con exantema de rickettsias o chancro sifilítico; D invierte la carga bacilar y agrega necrosis caseosa.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap08",
+        "lepra"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 375"
+    },
+    {
+      "id": "ap-c1-204",
+      "enunciado": "¿Cuáles son las fases de la sífilis y con qué pruebas se diagnostica?",
+      "alternativas": [
+        "Primaria con chancro duro, secundaria con exantema palmo-plantar, latente y terciaria con gomas; diagnóstico con RPR y VDRL",
+        "Primaria con chancro doloroso supurativo, secundaria con linfogranuloma venéreo, latente y terciaria con tracoma; diagnóstico solo con cultivo celular del germen",
+        "Solo dos fases: primaria y terciaria, sin exantema ni periodo latente; diagnóstico con inmunofluorescencia directa",
+        "Primaria con exantema palmo-plantar, secundaria con chancro doloroso y terciaria con nódulos tifoideos; diagnóstico con tinción de Gram",
+        "Primaria con condilomas planos, secundaria con gomas aórticas, latente y terciaria con queratitis intersticial; diagnóstico con mucicarmín"
+      ],
+      "respuesta": 0,
+      "pista": "El chancro duro es indoloro; el doloroso es el chancroide por H. ducreyi.",
+      "argumento": "Sífilis: primaria (chancro duro indoloro), secundaria (exantema palmo-plantar, condilomas planos, adenopatías), latente y terciaria (aortitis, neurosífilis, gomas); serología no treponémica (RPR, VDRL) y treponémica.\nDistractores: el chancro doloroso es chancroide; el linfogranuloma venéreo y el tracoma son clamidias; los nódulos tifoideos son rickettsias; el mucicarmín es para Cryptococcus.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap08",
+        "sifilis"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 376-379"
+    },
+    {
+      "id": "ap-c1-205",
+      "enunciado": "¿Qué lesiones causa la sífilis congénita?",
+      "alternativas": [
+        "Solo lesiones hepáticas: cirrosis y fibrosis portal en el recién nacido",
+        "Temprana: rinitis y osteocondritis; tardía: queratitis, dientes de Hutchinson y sordera del octavo par",
+        "Chancro duro placentario, exantema palmo-plantar neonatal y endarteritis de los vasa vasorum de la placenta",
+        "Meningitis aséptica neonatal con nódulos tifoideos y exantema palmo-plantar del lactante",
+        "Conjuntivitis neonatal de inclusión y neumonía intersticial afebril en las primeras semanas de vida"
+      ],
+      "respuesta": 1,
+      "pista": "La tríada tardía es de la forma congénita, no de la secundaria.",
+      "argumento": "Sífilis congénita temprana: rinitis, exantema y osteocondritis; tardía: tríada de queratitis intersticial, dientes de Hutchinson y sordera del octavo par.\nDistractores: el chancro no existe en la forma congénita; los nódulos tifoideos son rickettsias; la conjuntivitis de inclusión es clamidia neonatal; la opción A no corresponde a ninguna fase.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap08",
+        "sifilis"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 376-379"
+    },
+    {
+      "id": "ap-c1-206",
+      "enunciado": "¿Qué tipos de cuerpo tiene Chlamydia trachomatis y qué serotipos causan qué?",
+      "alternativas": [
+        "Cuerpo elemental infeccioso y cuerpo reticular replicativo; D-K causan ITS, L1-L3 linfogranuloma venéreo y A-C tracoma",
+        "Cuerpo elemental replicativo intracelular y cuerpo reticular infeccioso extracelular; serotipos A-C causan ITS y L1-L3 el tracoma endémico",
+        "Cuerpo elemental quiescente intracelular y cuerpo reticular activo extracelular; los tres grupos causan el mismo cuadro clínico",
+        "Cuerpo elemental con cápsula de LPS y cuerpo reticular con ácidos micólicos; los serotipos no tienen correlación clínica",
+        "Solo existe el cuerpo reticular, que infecta y replica alternadamente según el pH del medio"
+      ],
+      "respuesta": 0,
+      "pista": "El elemental es el que circula e infecta; el reticular replica dentro de la célula.",
+      "argumento": "C. trachomatis tiene cuerpo elemental (infeccioso, extracelular) y cuerpo reticular (replicativo, intracelular); D-K: ITS y conjuntivitis neonatal; L1-L3: linfogranuloma venéreo; A-C: tracoma. Es la ITS bacteriana más frecuente.\nDistractores: invertir las funciones de los cuerpos es la trampa; LPS y ácidos micólicos pertenecen a gramnegativas y micobacterias; la opción E niega el ciclo bifásico.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap08",
+        "chlamydia"
+      ],
+      "dificultad": "dificil",
+      "fuente": "Robbins 10e, p. 381-382"
+    },
+    {
+      "id": "ap-c1-207",
+      "enunciado": "¿Qué células infectan las rickettsias y qué hallazgo las caracteriza en el SNC?",
+      "alternativas": [
+        "Neuronas sensoriales, con inclusiones tipo Cowdry A y encefalitis temporal",
+        "Macrófagos alveolares, con granulomas caseosos y necrosis central",
+        "Células endoteliales, con nódulos tifoideos en el SNC, exantema palmo-plantar y transmisión por vectores",
+        "Células epiteliales escamosas, con cuerpos de inclusión intracitoplasmáticos y conjuntivitis neonatal del lactante",
+        "Linfocitos T CD4+, con inmunodepresión progresiva e infecciones oportunistas"
+      ],
+      "respuesta": 2,
+      "pista": "El exantema palmo-plantar también se ve en sífilis secundaria; el vector y el daño endotelial orientan aquí.",
+      "argumento": "Las rickettsias infectan células endoteliales (garrapatas, piojos, ácaros); causan tifus, fiebre tsutsugamushi y fiebre de las Montañas Rocosas, con exantema palmo-plantar y nódulos tifoideos en el SNC.\nDistractores: las neuronas con Cowdry A son VHS; los macrófagos con granulomas caseosos son TB; los cuerpos de inclusión y la conjuntivitis son clamidias; el tropismo por CD4 es del VIH.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap08",
+        "rickettsias"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 382-383"
+    },
+    {
+      "id": "ap-c1-208",
+      "enunciado": "¿Cuándo Candida albicans se vuelve patógena y qué lesiones produce?",
+      "alternativas": [
+        "Siempre patógena en huéspedes sanos; produce neumonía lobar franja y empiema",
+        "Solo produce infección superficial; nunca causa enfermedad invasora",
+        "Comensal que se patogeniza con neutropenia o antibióticos; causa muguet y enfermedad invasiva",
+        "Patógena solo en diabéticos con cetoacidosis; produce rinocerebritis y rinorrea negra por invasión sinusal",
+        "Patógena por transmisión vectorial; produce exantema palmo-plantar con nódulos tifoideos diseminados"
+      ],
+      "respuesta": 2,
+      "pista": "La vaginitis tras antibióticos se explica por la pérdida de lactobacilos y el alza del pH vaginal.",
+      "argumento": "C. albicans es un comensal que se patogeniza con alteración de barrera o inmunidad (neutropenia, Th17, antibióticos que eliminan lactobacilos); produce muguet, esofagitis, vaginitis y, en neutropénicos, enfermedad invasiva.\nDistractores: no es siempre patógena ni limitada a lo superficial; la rinocerebritis con rinorrea negra es Mucor; no se transmite por vectores.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap08",
+        "hongos"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 341, 384-385"
+    },
+    {
+      "id": "ap-c1-209",
+      "enunciado": "¿Cómo se reconocen las hifas de Aspergillus al microscopio y qué cuadros produce?",
+      "alternativas": [
+        "Hifas anchas sin septos con ramificación en ángulo recto, angioinvasoras; produce rinocerebritis en diabéticos",
+        "Hifas con septos y ramificación en ángulo agudo, angioinvasoras; produce aspergiloma y aspergilosis invasora",
+        "Levaduras con cápsula gruesa y gemación de base estrecha; produce meningitis crónica en inmunodeprimidos",
+        "Seudohifas y blastoconidias en las mucosas; produce muguet y esofagitis",
+        "Células levaduriformes dentro de macrófagos con cisura transversal; produce lesiones cutáneas verrugosas diseminadas"
+      ],
+      "respuesta": 1,
+      "pista": "El eje diferenciador es septos y ángulo frente a Mucor.",
+      "argumento": "Aspergillus: hifas septadas con ramificación en ángulo agudo (cerca de 40 grados), angioinvasoras; produce aspergiloma, aspergilosis broncopulmonar alérgica e infección invasiva en neutropénicos; la aflatoxina es hepatotóxica y carcinógena.\nDistractores: las hifas sin septos en ángulo recto son Mucor; la levadura capsulada es Cryptococcus; las seudohifas con muguet son Candida.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap08",
+        "hongos"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 387-388"
+    },
+    {
+      "id": "ap-c1-210",
+      "enunciado": "¿Qué distingue a la mucormicosis microscópicamente y en quién se presenta?",
+      "alternativas": [
+        "Hifas septadas con ramificación en ángulo agudo; se presenta en pacientes con aspergilosis previa",
+        "Levaduras encapsuladas con gemación de base estrecha; se presenta en pacientes con sida",
+        "Hifas anchas, sin septos y en ángulo recto, angioinvasoras; se presenta en diabéticos con cetoacidosis",
+        "Quistes ovales con tinción de plata dentro de un exudado alveolar espumoso; se presenta en pacientes con sida avanzado",
+        "Cuerpos de inclusión intranucleares con células gigantes; se presenta en huéspedes inmunocompetentes"
+      ],
+      "respuesta": 2,
+      "pista": "El diabético en cetoacidosis con rinorrea negra y necrosis palatal es la presentación clásica.",
+      "argumento": "Mucor: hifas anchas, sin septos, en ángulo recto y angioinvasoras; afecta a diabéticos en cetoacidosis, neutropénicos y con sobrecarga de hierro; forma rinocerebral.\nDistractores: las hifas septadas en ángulo agudo son Aspergillus; la levadura capsulada es Cryptococcus; los quistes con plata son Pneumocystis; las inclusiones nucleares son virales.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap08",
+        "hongos"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 388-389"
+    },
+    {
+      "id": "ap-c1-211",
+      "enunciado": "¿Qué morfología tiene la neumonía por Pneumocystis jiroveci?",
+      "alternativas": [
+        "Cavitación apical bilateral con granulomas caseosos bien formados y necrosis de esquirla",
+        "Abscesos pulmonares múltiples con colonias bacterianas basófilas y exudado neutrófilico denso perilesional",
+        "Consolidación lobar con exudado fibrino-leucocitario y pleuritis fibrinosa",
+        "Neumonía bilateral con exudado espumoso alveolar; los quistes se demuestran con tinción de plata",
+        "Nódulos subpleurales confluentes con hifas angioinvasoras e infarto hemorrágico pulmonar masivo"
+      ],
+      "respuesta": 3,
+      "pista": "Sin la tinción de plata el exudado espumoso se confunde con edema.",
+      "argumento": "Pneumocystis jiroveci produce en el sida una neumonía bilateral con exudado espumoso alveolar; los quistes se demuestran con tinción de plata (Grocott); en H&E el patrón puede pasar por edema.\nDistractores: la cavitación apical es TB; los abscesos con colonias son bacterianos; la consolidación lobar es neumonía clásica; las hifas angioinvasoras con infarto son Aspergillus o Mucor.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap08",
+        "hongos"
+      ],
+      "dificultad": "facil",
+      "fuente": "Robbins 10e, p. 387, 403"
+    },
+    {
+      "id": "ap-c1-212",
+      "enunciado": "¿Qué hallazgos son patognomónicos del sarampión y cuál es su complicación tardía?",
+      "alternativas": [
+        "Manchas de Koplik y células de Warthin-Finkeldey; tardía: panencefalitis esclerosante subaguda",
+        "Exantema palmo-plantar con nódulos tifoideos; complicación tardía: endarteritis de vasa vasorum",
+        "Parotiditis y meningitis aséptica; complicación tardía: infertilidad por orquitis postpuberal",
+        "Parálisis flácida asimétrica; complicación tardía: síndrome postpolio con amiotrofia progresiva del miembro afectado",
+        "Muguet y esofagitis ulcerada; complicación tardía: carcinoma esofágico"
+      ],
+      "respuesta": 0,
+      "pista": "El exantema depende de la inmunidad T y puede faltar en inmunodeprimidos.",
+      "argumento": "Sarampión: manchas de Koplik en la mucosa oral y células gigantes de Warthin-Finkeldey con inclusiones al microscopio; complicación tardía: panencefalitis esclerosante subaguda; además produce inmunodepresión transitoria.\nDistractores: el exantema con nódulos tifoideos es rickettsia; la parotiditis con meningitis es parotiditis; la parálisis flácida es polio; el muguet es candidiasis.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap08",
+        "virus"
+      ],
+      "dificultad": "facil",
+      "fuente": "Robbins 10e, p. 350"
+    },
+    {
+      "id": "ap-c1-213",
+      "enunciado": "¿Qué inclusiones producen VHS y CMV al microscopio?",
+      "alternativas": [
+        "VHS: células gigantes con inclusión nuclear en ojo de búho; CMV: inclusiones tipo Cowdry A con sincitios",
+        "VHS: inclusiones tipo Cowdry A y sincitios; CMV: células gigantes con inclusión en ojo de búho",
+        "Ambos producen inclusiones citoplasmáticas acidófilas (cuerpos de Guarnieri) sin formación de sincitios",
+        "VHS: cuerpos de inclusión intracitoplasmáticos con base estrecha; CMV: inclusiones que se tiñen con mucicarmín",
+        "Ambos producen células de Warthin-Finkeldey en la mucosa oral con panencefalitis tardía progresiva"
+      ],
+      "respuesta": 1,
+      "pista": "La encefalitis por VHS es temporal y necrosante hemorrágica, no la meningoencefalitis del CMV.",
+      "argumento": "VHS: inclusiones intranucleares tipo Cowdry A, sincitios, latencia en neuronas sensoriales y encefalitis temporal necrosante hemorrágica. CMV: células gigantes con inclusión nuclear en ojo de búho y enfermedad de inclusiones citomegálicas congénita.\nDistractores: la opción A invierte ambas inclusiones; los cuerpos de Guarnieri son poxvirus; el mucicarmín es para Cryptococcus; las células de Warthin-Finkeldey son del sarampión.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap08",
+        "virus"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 354-356"
+    },
+    {
+      "id": "ap-c1-214",
+      "enunciado": "¿A qué célula se une el VIH y qué métodos diagnostican las infecciones en general?",
+      "alternativas": [
+        "Se une por gp120 a CD4 con CXCR4/CCR5 y destruye los linfocitos T CD4+; el diagnóstico combina serología y PCR",
+        "Se une por gp41 a CD8 con correceptores CXCR2 y destruye los linfocitos T citotóxicos; el diagnóstico se basa solo en cultivo celular",
+        "Se une por proteína A al Fc de la IgG y destruye los neutrófilos; el diagnóstico se basa solo en tinción de Gram",
+        "Se une por hemaglutinina a receptores de la mucosa oral y destruye los macrófagos; el diagnóstico se basa solo en la prueba de tuberculina",
+        "Se une por gp120 a CD4 pero conserva los linfocitos T CD4+; el diagnóstico se basa solo en la serología de IgG no treponémica"
+      ],
+      "respuesta": 0,
+      "pista": "La serología mide respuesta (IgM o alza de 4 veces); la PCR detecta el genoma.",
+      "argumento": "El VIH se une por gp120 a CD4 con CXCR4/CCR5 y destruye los linfocitos T CD4+, predisponiendo a oportunistas; el diagnóstico combina cultivo, serología (IgM o alza de 4 veces) y PCR, con tinciones según el agente.\nDistractores: gp41 y CD8 no son el receptor; la proteína A y los neutrófilos son de S. aureus; la hemaglutinina es del virus influenza; sin destrucción de CD4 no hay inmunodepresión.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap08",
+        "vih"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 344-345, 374, 387, 400, 402-403"
+    }
+  ]
+}

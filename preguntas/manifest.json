@@ -1,6 +1,84 @@
 {
   "quizzes": [
     {
+      "archivo": "Anatomia Patologica C1 - 01 Celula.json",
+      "titulo": "Anatomía Patológica C1: 01 Célula",
+      "total": 10,
+      "descartadas": 0
+    },
+    {
+      "archivo": "Anatomia Patologica C1 - 02 Lesion y muerte.json",
+      "titulo": "Anatomía Patológica C1: 02 Lesión, muerte y adaptaciones",
+      "total": 28,
+      "descartadas": 0
+    },
+    {
+      "archivo": "Anatomia Patologica C1 - 03 Inflamacion.json",
+      "titulo": "Anatomía Patológica C1: 03 Inflamación y reparación",
+      "total": 27,
+      "descartadas": 0
+    },
+    {
+      "archivo": "Anatomia Patologica C1 - 04 Hemodinamia.json",
+      "titulo": "Anatomía Patológica C1: 04 Hemodinamia, trombosis y shock",
+      "total": 34,
+      "descartadas": 0
+    },
+    {
+      "archivo": "Anatomia Patologica C1 - 05 Genetica.json",
+      "titulo": "Anatomía Patológica C1: 05 Genética",
+      "total": 27,
+      "descartadas": 0
+    },
+    {
+      "archivo": "Anatomia Patologica C1 - 06 Inmunologia.json",
+      "titulo": "Anatomía Patológica C1: 06 Inmunología",
+      "total": 34,
+      "descartadas": 0
+    },
+    {
+      "archivo": "Anatomia Patologica C1 - 07 Neoplasias.json",
+      "titulo": "Anatomía Patológica C1: 07 Neoplasias",
+      "total": 25,
+      "descartadas": 0
+    },
+    {
+      "archivo": "Anatomia Patologica C1 - 08 Infecciosas.json",
+      "titulo": "Anatomía Patológica C1: 08 Infecciosas",
+      "total": 29,
+      "descartadas": 0
+    },
+    {
+      "archivo": "Anatomia Patologica C1 - 09 Ambientales.json",
+      "titulo": "Anatomía Patológica C1: 09 Ambientales y nutricionales",
+      "total": 25,
+      "descartadas": 0
+    },
+    {
+      "archivo": "Anatomia Patologica C1 - 10 Infancia.json",
+      "titulo": "Anatomía Patológica C1: 10 Infancia",
+      "total": 27,
+      "descartadas": 0
+    },
+    {
+      "archivo": "Anatomia Patologica C1 - 11 Rinon.json",
+      "titulo": "Anatomía Patológica C1: 11 Riñón",
+      "total": 24,
+      "descartadas": 0
+    },
+    {
+      "archivo": "Anatomia Patologica C1 - 12 Medicina legal.json",
+      "titulo": "Anatomía Patológica C1: 12 Medicina legal",
+      "total": 10,
+      "descartadas": 0
+    },
+    {
+      "archivo": "Anatomia Patologica C1 - Banco 300.json",
+      "titulo": "Anatomía Patológica C1: banco completo (300 preguntas)",
+      "total": 300,
+      "descartadas": 0
+    },
+    {
       "archivo": "Cronobiología C2 - Cuestionario.json",
       "titulo": "Cronobiología C2 — Aspectos moleculares y clínicos",
       "total": 30,

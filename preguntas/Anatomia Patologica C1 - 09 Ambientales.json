@@ -1,0 +1,556 @@
+{
+  "version": 1,
+  "titulo": "Anatomía Patológica C1: 09 Ambientales y nutricionales",
+  "preguntas": [
+    {
+      "id": "ap-c1-215",
+      "enunciado": "¿Qué hallazgo medular es prácticamente patognomónico de la anorexia nerviosa?",
+      "alternativas": [
+        "Médula aplásica vacía, con desaparición de todos los componentes hematopoyéticos y del estroma graso",
+        "Reemplazo de la médula por fibrosis de retícula densa, como en la mielofibrosis avanzada",
+        "Transformación gelatinosa: grasa aumentada con depósito de sustancia mucinosa",
+        "Infiltración por células hematopoyéticas inmaduras en focos compactos",
+        "Necrosis medular extensa con pérdida de arquitectura trabecular"
+      ],
+      "respuesta": 2,
+      "pista": "El nombre del hallazgo describe el aspecto que ve el patólogo en la biopsia.",
+      "argumento": "La transformación gelatinosa (grasa aumentada más sustancia mucinosa) es prácticamente patognomónica de la anorexia nerviosa [p. 435]. La aplasia y la fibrosis son diagnósticos distintos; la necrosis no forma parte del cuadro.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap09",
+        "anorexia"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 435"
+    },
+    {
+      "id": "ap-c1-216",
+      "enunciado": "¿Qué es la hipocelularidad medular y cuáles son causas posibles?",
+      "alternativas": [
+        "Disminución de los elementos hematopoyéticos, causada por anorexia, quimioterapia, radiación o aplasia medular",
+        "Aumento de la proporción de grasa medular por hiperplasia adiposa benigna del adulto mayor",
+        "Infiltración de la médula por células neoplásicas que desplazan la hematopoyesis normal",
+        "Médula de celularidad normal pero con maduración detenida en la línea eritroide",
+        "Aumento difuso de los precursores hematopoyéticos con dismielopoyesis asociada"
+      ],
+      "respuesta": 0,
+      "pista": "Es un hallazgo descriptivo, no una enfermedad: piensa en qué reduce los elementos hematopoyéticos.",
+      "argumento": "Hipocelularidad es la disminución de elementos hematopoyéticos; causas: anorexia (médula gelatinosa), quimioterapia, radiación y aplasia medular [p. 435, 431]. Las demás opciones describen hipercelularidad, infiltración o maduración normal.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap09",
+        "medula"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 435"
+    },
+    {
+      "id": "ap-c1-217",
+      "enunciado": "¿Qué lesión produce la deficiencia de vitamina A?",
+      "alternativas": [
+        "Escorbuto con hemorragias y mala cicatrización por defecto de hidroxilación del colágeno",
+        "Beriberi cardíaco y neuropatía periférica por falla de enzimas dependientes de tiamina",
+        "Osteomalacia en el adulto por exceso de osteoide no mineralizado",
+        "Ceguera nocturna y xeroftalmía con queratomalacia",
+        "Pelagra con dermatitis, diarrea y demencia por déficit de niacina"
+      ],
+      "respuesta": 3,
+      "pista": "Piensa en el epitelio y en la retina: qué tejido necesita esta vitamina como precursora.",
+      "argumento": "La vitamina A es esencial para los fotorreceptores y el epitelio: su déficit da ceguera nocturna y xeroftalmía con queratomalacia [p. 438]. Escorbuto es de vitamina C, beriberi de B1, pelagra de niacina y osteomalacia de vitamina D.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap09",
+        "vitaminas"
+      ],
+      "dificultad": "facil",
+      "fuente": "Robbins 10e, p. 438"
+    },
+    {
+      "id": "ap-c1-218",
+      "enunciado": "¿Cuál es la diferencia central entre marasmo y kwashiorkor?",
+      "alternativas": [
+        "El kwashiorkor cursa con emaciación intensa sin edema y albúmina conservada",
+        "El marasmo es por exceso de calorías derivadas del catabolismo tumoral",
+        "El marasmo cursa con hipoalbuminemia grave y edema generalizado",
+        "El kwashiorkor es carencia dietética pura de calorías sin compromiso proteico",
+        "El kwashiorkor es por privación de proteínas con calorías relativamente preservadas, con hipoalbuminemia, edema e hígado graso"
+      ],
+      "respuesta": 4,
+      "pista": "El eje que separa ambos es calorías versus proteínas, y el marcador es la albúmina.",
+      "argumento": "Kwashiorkor: privación de proteínas con calorías suficientes, hipoalbuminemia, edema e hígado graso; marasmo: falta de calorías con emaciación y albúmina normal [p. 434-435]. Las otras alternativas invierten los hallazgos.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap09",
+        "desnutricion"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 434-435"
+    },
+    {
+      "id": "ap-c1-219",
+      "enunciado": "¿Cuál es el principal contaminante gaseoso del aire externo formado por la acción de la luz solar sobre óxidos de nitrógeno, y cómo daña?",
+      "alternativas": [
+        "Dióxido de azufre, que se deposita en la parte alta del árbol bronquial formando bisulfato ácido",
+        "Monóxido de carbono, que desplaza al oxígeno de la hemoglobina",
+        "Radón, gas radiactivo que emite partículas alfa al epitelio bronquial",
+        "Ozono a nivel del suelo, que genera radicales libres que lesionan el epitelio respiratorio",
+        "Partículas menores de 10 µm, que alcanzan los alvéolos y desencadenan inflamación"
+      ],
+      "respuesta": 3,
+      "pista": "Ojo: el contaminante dañino es el que se forma a nivel del suelo, no el de la capa protectora.",
+      "argumento": "El ozono del suelo se forma por luz solar sobre óxidos de nitrógeno y lesiona el epitelio respiratorio con radicales libres [p. 409]. El ozono estratosférico protege; el SO₂, CO, radón y partículas son contaminantes distintos.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap09",
+        "contaminacion"
+      ],
+      "dificultad": "dificil",
+      "fuente": "Robbins 10e, p. 409"
+    },
+    {
+      "id": "ap-c1-220",
+      "enunciado": "¿Por qué el monóxido de carbono es tóxico y cómo se reconoce la intoxicación aguda?",
+      "alternativas": [
+        "Porque se une a la hemoglobina con una afinidad 200 veces mayor que el oxígeno, y la intoxicación aguda da color rojo cereza en piel y mucosas",
+        "Porque irrita directamente el epitelio respiratorio formando ácidos que lesionan la vía aérea",
+        "Porque bloquea la fosforilación oxidativa al unirse al citocromo oxidasa mitocondrial",
+        "Porque genera radicales libres en los ganglios basales, con hemorragia cortical aguda",
+        "Porque produce metahemoglobina, con cianosis gris-ardosa de piel y mucosas"
+      ],
+      "respuesta": 0,
+      "pista": "Un gas incoloro e inodoro cuyo mecanismo es competitivo con el oxígeno.",
+      "argumento": "La hemoglobina tiene 200 veces más afinidad por el CO; la carboxihemoglobina no transporta O₂ y da color rojo cereza [p. 410]. No es un irritante ácido, ni bloquea la cadena respiratoria como el cianuro, ni produce metahemoglobina.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap09",
+        "monoxido"
+      ],
+      "dificultad": "facil",
+      "fuente": "Robbins 10e, p. 410"
+    },
+    {
+      "id": "ap-c1-221",
+      "enunciado": "¿Cuál es la segunda causa de cáncer de pulmón y la primera en no fumadores?",
+      "alternativas": [
+        "Amianto en techumbres y aislamientos domésticos deteriorados",
+        "Humo de segunda mano en hogares y lugares de trabajo cerrados",
+        "Formaldehído liberado por materiales de construcción",
+        "Partículas menores de 10 µm de la combustión de biomasa",
+        "Radón, gas radiactivo de origen interno y natural"
+      ],
+      "respuesta": 4,
+      "pista": "Es un contaminante del aire interno, natural y no industrial.",
+      "argumento": "El radón, gas radiactivo natural del aire interno, es la segunda causa de cáncer de pulmón y la primera en no fumadores; sus productos de desintegración son polonio 214 y 218 [p. 410, 432]. Los demás son factores de riesgo reconocidos pero no ocupan el primer lugar en no fumadores.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap09",
+        "contaminacion"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 410"
+    },
+    {
+      "id": "ap-c1-222",
+      "enunciado": "¿Qué proporción de los cánceres de pulmón causa el tabaco y cómo depende del consumo?",
+      "alternativas": [
+        "Cerca del 50%, con riesgo independiente de la cantidad consumida",
+        "El 90%, con riesgo proporcional a los paquetes/año",
+        "El 75%, con riesgo limitado a fumadores de más de un paquete diario",
+        "Más del 95%, con riesgo que se estanca tras 20 años de consumo",
+        "Cerca del 60%, con riesgo determinado principalmente por factores genéticos"
+      ],
+      "respuesta": 1,
+      "pista": "Busca la cifra que refleje dosis-respuesta en paquetes/año.",
+      "argumento": "El tabaco causa el 90% de los cánceres de pulmón, con riesgo proporcional a los paquetes/año [p. 416]. El efecto con alcohol y amianto es multiplicativo, no aditivo.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap09",
+        "tabaco"
+      ],
+      "dificultad": "facil",
+      "fuente": "Robbins 10e, p. 416-417"
+    },
+    {
+      "id": "ap-c1-223",
+      "enunciado": "¿Cuáles son los principales efectos del plomo en niños y en adultos?",
+      "alternativas": [
+        "Neuropatía sensitivomotora con hiperqueratosis palmo-plantar en ambas edades",
+        "Necrosis tubular renal y síndrome nefrótico por depósito tubular del metal",
+        "Anemia hemolítica microangiopática con insuficiencia renal aguda",
+        "En niños encefalopatía y déficit cognitivo; en adultos neuropatía periférica con mano y pie caídos, más anemia microcítica con punteado basófilo",
+        "Osteoporosis y osteomalacia dolorosa por alteración del metabolismo óseo del calcio"
+      ],
+      "respuesta": 3,
+      "pista": "El plomo altera grupos sulfhidrilo y el metabolismo del calcio; la edad cambia el órgano diana.",
+      "argumento": "Plomo: en niños encefalopatía y déficit cognitivo; en adultos neuropatía motora (mano y pie caídos), anemia microcítica con punteado basófilo, líneas en encías, nefropatía y gota saturnina [p. 411-414]. La hiperqueratosis es del arsénico; el itai-itai del cadmio.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap09",
+        "metales"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 411-414"
+    },
+    {
+      "id": "ap-c1-224",
+      "enunciado": "¿Qué forma de mercurio produce la enfermedad de Minamata y en qué consiste?",
+      "alternativas": [
+        "Vapores de mercurio elemental de amalgamas dentales, con necrosis tubular renal",
+        "Metilmercurio orgánico por pescado contaminado, con parálisis cerebral, sordera y ceguera",
+        "Mercurio inorgánico de amalgamas, con hepatitis aguda fulminante",
+        "Vapores elementales industriales, con temblor cerebeloso y eretismo mental",
+        "Metilmercurio de pescado contaminado, con neuropatía sensitivomotora dolorosa y líneas de deposición oscuras en las encías"
+      ],
+      "respuesta": 1,
+      "pista": "La forma liposoluble que se acumula en el cerebro llega por la dieta marina.",
+      "argumento": "El metilmercurio orgánico, liposoluble, se acumula en el cerebro y por pescado contaminado causa Minamata: parálisis cerebral, sordera y ceguera; también lesiona el riñón [p. 411-414]. El vapor elemental no es la forma de la enfermedad neurológica por pescado.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap09",
+        "metales"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 411-414"
+    },
+    {
+      "id": "ap-c1-225",
+      "enunciado": "¿Cómo se diferencian los efectos del arsénico y del cadmio?",
+      "alternativas": [
+        "Arsénico: interfiere la fosforilación oxidativa y da neuropatía sensitivomotora, hiperqueratosis palmo-plantar y cáncer de pulmón, vejiga y piel; cadmio: EPOC, lesión tubular renal y osteoporosis (itai-itai)",
+        "Arsénico: encefalopatía infantil con punteado basófilo; cadmio: hiperqueratosis y cáncer de piel",
+        "Arsénico: EPOC y itai-itai; cadmio: neuropatía y carcinoma de vejiga",
+        "Arsénico: necrosis tubular renal y síndrome nefrótico; cadmio: encefalopatía y anemia microcítica",
+        "Arsénico: cirrosis y carcinoma hepatocelular; cadmio: pancreatitis y síndrome nefrótico"
+      ],
+      "respuesta": 0,
+      "pista": "Uno se asocia a piel y cáncer; el otro a pulmón, riñón y hueso en Japón.",
+      "argumento": "Arsénico bloquea la fosforilación oxidativa: neuropatía, hiperqueratosis y cáncer de pulmón, vejiga y piel. Cadmio: EPOC, lesión tubular y itai-itai (osteoporosis/osteomalacia), más cáncer de pulmón [p. 413-414]. El itai-itai es del cadmio, no del arsénico.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap09",
+        "metales"
+      ],
+      "dificultad": "dificil",
+      "fuente": "Robbins 10e, p. 413-414"
+    },
+    {
+      "id": "ap-c1-226",
+      "enunciado": "¿En qué consisten las dos fases del metabolismo de los xenobióticos?",
+      "alternativas": [
+        "Fase I: conjugación inicial con ácido glucurónico en el retículo endoplásmico hepático; fase II: excreción biliar del conjugado hidrosoluble resultante",
+        "Fase I: absorción intestinal del tóxico; fase II: captación hepática por transportadores",
+        "Fase I: oxidación, reducción o hidrólisis por el citocromo P-450; fase II: conjugación con glucuronidación, sulfatación o glutatión",
+        "Fase I: unión a proteínas plasmáticas; fase II: filtración glomerular del complejo",
+        "Fase I: detoxificación por glutatión; fase II: oxidación por el citocromo P-450"
+      ],
+      "respuesta": 2,
+      "pista": "Primero se modifica la molécula, después se le agrega un grupo; el resultado puede ser detoxificación o activación.",
+      "argumento": "Fase I: oxidación, reducción o hidrólisis por CYP hepático; fase II: conjugación (glucuronidación, sulfatación, glutatión). El resultado puede detoxificar o activar a metabolitos reactivos, como el tetracloruro de carbono y el benzo[a]pireno [p. 408].",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap09",
+        "xenobioticos"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 408"
+    },
+    {
+      "id": "ap-c1-227",
+      "enunciado": "¿Qué enzimas oxidan el etanol y qué significa la variante ALDH2*2?",
+      "alternativas": [
+        "Alcohol deshidrogenasa y catalasa a acetaldehído; ALDH2*2 es la forma inducida por el tabaco",
+        "Alcohol deshidrogenasa (citosol), CYP2E1 y catalasa, todas a acetaldehído; la ALDH2*2, de baja actividad, está en cerca del 50% de los asiáticos",
+        "CYP2E1 únicamente, a acetato directo; ALDH2*2 duplica la velocidad de eliminación",
+        "Alcohol deshidrogenasa y aldehído deshidrogenasa actúan secuencialmente sobre el etanol; la ALDH2*2 corresponde a la isoforma normal de alta actividad, presente en la mayoría de la población",
+        "Catalasa peroxisomal y oxidasa microsomal a acetaldehído; ALDH2*2 aumenta la tolerancia al alcohol"
+      ],
+      "respuesta": 1,
+      "pista": "Tres enzimas llevan el etanol a un intermediario tóxico; una variante enzimática frena el paso siguiente.",
+      "argumento": "ADH (principal), CYP2E1 y catalasa oxidan etanol a acetaldehído; la ALDH lo pasa a acetato. Cerca del 50% de los asiáticos tiene ALDH2*2, de baja actividad [p. 419]. El CYP2E1 es inducible por alcohol y tabaco.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap09",
+        "alcohol"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 419"
+    },
+    {
+      "id": "ap-c1-228",
+      "enunciado": "¿Por qué el alcohólico desarrolla esteatosis hepática?",
+      "alternativas": [
+        "Porque la endotoxina intestinal aumentada activa las células de Kupffer, que liberan TNF y detienen la beta-oxidación de los ácidos grasos en el hepatocito",
+        "Porque el NAD se reduce con la oxidación por la ADH, lo que favorece la acumulación de grasa hepática, a lo que se suman ERO del CYP2E1 y TNF por endotoxina",
+        "Porque el CYP2E1 genera NAPQI, que agota el glutatión y produce necrosis centrolobulillar",
+        "Porque la deficiencia de tiamina bloquea el metabolismo de lípidos en los hepatocitos",
+        "Porque el acetaldehído forma aductos con las apolipoproteínas y bloquea la secreción biliar"
+      ],
+      "respuesta": 1,
+      "pista": "La clave es un cofactor cuyo estado de oxidación cambia cuando la ADH trabaja.",
+      "argumento": "La oxidación por la ADH reduce el NAD, favoreciendo la acumulación de grasa y la acidosis láctica; se suman las ERO del CYP2E1 y el TNF por endotoxina [p. 419-420]. La esteatosis es reversible; el NAPQI es del paracetamol.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap09",
+        "alcohol"
+      ],
+      "dificultad": "dificil",
+      "fuente": "Robbins 10e, p. 419-420"
+    },
+    {
+      "id": "ap-c1-229",
+      "enunciado": "¿Qué deficiencia vitamínica explica el síndrome de Wernicke-Kórsakov del alcohólico crónico?",
+      "alternativas": [
+        "Deficiencia de vitamina B12 por gastritis atrófica asociada",
+        "Deficiencia de folato por dieta pobre y malabsorción intestinal",
+        "Deficiencia de niacina por dieta monótona a base de alcohol",
+        "Deficiencia de vitamina B6 por interferencia directa del etanol sobre el metabolismo hepático de las piridoxinas y sus coenzimas",
+        "Deficiencia de tiamina (vitamina B1) por dieta deficiente y mala absorción"
+      ],
+      "respuesta": 4,
+      "pista": "La misma vitamina que causa beriberi en dietas de arroz pulido.",
+      "argumento": "El déficit de tiamina (B1) del alcohólico crónico explica el Wernicke-Kórsakov y la atrofia cerebelosa [p. 420]. B12 y folato dan anemia y neuropatía, no este cuadro; la niacina da pelagra.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap09",
+        "alcohol"
+      ],
+      "dificultad": "facil",
+      "fuente": "Robbins 10e, p. 420"
+    },
+    {
+      "id": "ap-c1-230",
+      "enunciado": "¿Cuál es el mecanismo de la hepatotoxicidad por paracetamol y su tratamiento?",
+      "alternativas": [
+        "El paracetamol se acumula como fármaco intacto y produce colestasis intrahepática reversible",
+        "La sobredosis genera NAPQI por el CYP2E1, agota el glutatión y forma aductos proteicos con necrosis centrolobulillar; se trata con N-acetilcisteína precoz",
+        "El metabolito reactivo produce esteatosis microvesicular difusa por bloqueo de la beta-oxidación de los ácidos grasos mitocondriales, con hinchazón difusa del hepatocito",
+        "El fármaco induce una hepatitis autoinmune con infiltrado eosinofílico portal",
+        "La hepatotoxicidad se debe a hipoperfusión portal por shock asociado a la sobredosis"
+      ],
+      "respuesta": 1,
+      "pista": "Un metabolito del CYP2E1 agota una reserva antioxidante celular; el antídoto repone esa reserva.",
+      "argumento": "La sobredosis genera NAPQI por CYP2E1, agota el glutatión, forma aductos proteicos y causa necrosis centrolobulillar; causa el 50% de las insuficiencias hepáticas agudas en EE. UU. y se trata con N-acetilcisteína precoz [p. 421-423].",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap09",
+        "farmacos"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 421-423"
+    },
+    {
+      "id": "ap-c1-231",
+      "enunciado": "¿Qué diferencia a la radiación ionizante de la no ionizante y qué tejidos son más sensibles?",
+      "alternativas": [
+        "La ionizante (rayos X y γ, partículas α y β) desprende electrones y daña el ADN con radicales libres; son más sensibles los tejidos de división rápida: gónadas, médula, tejido linfoide y mucosa digestiva",
+        "La radiación ionizante incluye a los ultravioletas y al infrarrojo, que solo hacen vibrar los átomos sin desprender electrones; los tejidos más sensibles son el pulmón, el hígado y el riñón por su riego abundante",
+        "La ionizante solo daña tejidos en reposo; son más sensibles el músculo esquelético y el hueso cortical",
+        "La no ionizante desprende electrones del agua tisular; son más sensibles las gónadas y el miocardio",
+        "La ionizante daña exclusivamente por calor acumulado; son más sensibles la piel y el tejido adiposo"
+      ],
+      "respuesta": 0,
+      "pista": "El efecto fundamental es la ionización del agua y el daño directo al material genético.",
+      "argumento": "La radiación ionizante (rayos X, γ, α, β) desprende electrones, genera radicales libres y daña el ADN; los tejidos de división rápida (gónadas, médula, linfoide, mucosa digestiva) son los más sensibles [p. 429]. Cerca del 50% de la dosis poblacional en EE. UU. es médica, sobre todo por TC.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap09",
+        "radiacion"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 429"
+    },
+    {
+      "id": "ap-c1-232",
+      "enunciado": "¿Qué son los síndromes agudos por radiación y qué aparece primero en sangre?",
+      "alternativas": [
+        "Cuadros por dosis mayores de 100 mSv administradas de forma aguda, que comprometen primero la mucosa digestiva con diarrea profusa, vómitos, deshidratación grave y dolor abdominal cólico",
+        "Cuadros por dosis menores de 10 mSv, con catarata tardía como primer signo",
+        "Cuadros exclusivamente neurológicos por dosis mayores de 1 Sv, con convulsiones iniciales",
+        "Cuadros agudos limitados a la piel, con alopecia como marcador hematológico",
+        "Cuadros por dosis corporales totales mayores de 1 Sv que afectan en secuencia a los sistemas hematopoyético, digestivo y nervioso central, con linfopenia en horas"
+      ],
+      "respuesta": 4,
+      "pista": "Tres sistemas en secuencia con dosis corporal total; en sangre el primer cambio es una línea celular que cae rápido.",
+      "argumento": "Con dosis corporales totales mayores de 1 Sv los síndromes agudos afectan sucesivamente al sistema hematopoyético, digestivo y nervioso central; la linfopenia aparece en horas y la aplasia medular puede ser transitoria o permanente [p. 431-432]. El riesgo de cáncer aumenta sobre 100 mSv.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap09",
+        "radiacion"
+      ],
+      "dificultad": "dificil",
+      "fuente": "Robbins 10e, p. 431-432"
+    },
+    {
+      "id": "ap-c1-233",
+      "enunciado": "¿Qué tienen en común el golpe de calor y la hipertermia maligna?",
+      "alternativas": [
+        "Ambos son cuadros ambientales desencadenados por exposición prolongada al sol y cursan con colapso hipovolémico",
+        "Ambos implican una alteración del receptor de rianodina RYR1 con liberación masiva de calcio del retículo sarcoplásmico",
+        "Ambos cursan con temperatura mayor de 40 °C y son debidos a defectos de la termorregulación hipotalámica",
+        "Ambos son trastornos genéticos desencadenados por anestésicos halogenados",
+        "Ambos producen rabdomiólisis por actividad muscular descontrolada de origen tóxico"
+      ],
+      "respuesta": 1,
+      "pista": "Dos cuadros de origen distinto (ambiental y genético) convergen en una misma vía intracelular.",
+      "argumento": "Ambos implican alteración del receptor de rianodina RYR1: el golpe de calor es un fallo de termorregulación ambiental (>40 °C) con fallo multiorgánico y rabdomiólisis; la hipertermia maligna es genética, desencadenada por anestésicos, con 80% de mortalidad sin tratamiento [p. 428].",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap09",
+        "termicos"
+      ],
+      "dificultad": "dificil",
+      "fuente": "Robbins 10e, p. 428"
+    },
+    {
+      "id": "ap-c1-234",
+      "enunciado": "¿En qué se diferencia la bulimia de la anorexia nerviosa y cuáles son sus complicaciones?",
+      "alternativas": [
+        "La bulimia cursa con inanición autoinducida, amenorrea y emaciación progresiva; mata por arritmia y por infecciones en ausencia de vómito inducido y de atracones",
+        "La bulimia tiene peor pronóstico que la anorexia y sus complicaciones son cutáneas",
+        "La bulimia cursa con atracones seguidos de vómito inducido, peso generalmente mantenido y mejor pronóstico; complica con hipopotasemia, aspiración pulmonar y rotura esofágica o gástrica",
+        "La bulimia se distingue por hiperalbuminemia y estreñimiento refractario",
+        "La bulimia cursa con hiperpotasemia por realimentación y fístulas digestivas"
+      ],
+      "respuesta": 2,
+      "pista": "En la bulimia el peso se conserva y el peligro viene del vómito y sus electrolitos.",
+      "argumento": "La bulimia cursa con atracones y vómito inducido, peso mantenido y mejor pronóstico; sus complicaciones son hipopotasemia, aspiración y rotura esofágica o gástrica [p. 435-436]. En la anorexia la mortalidad es mayor y mata por arritmia e infecciones.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap09",
+        "bulimia"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 435-436"
+    },
+    {
+      "id": "ap-c1-235",
+      "enunciado": "¿Cuáles son los efectos de la toxicidad de la vitamina A?",
+      "alternativas": [
+        "Ceguera nocturna, manchas de Bitot y queratomalacia progresiva por metaplasia escamosa de la superficie ocular",
+        "Hipopotasemia con debilidad y arritmias cardíacas",
+        "Hiperpotasemia con calcificaciones vasculares metastásicas",
+        "Metaplasia escamosa respiratoria con aumento de infecciones",
+        "Seudotumor cerebral, dolor óseo con fracturas y teratogenicidad de los retinoides"
+      ],
+      "respuesta": 4,
+      "pista": "Pensemos en el exceso, no en el déficit: se almacena en células de Ito y daña hueso y feto.",
+      "argumento": "La toxicidad de la vitamina A da seudotumor cerebral, dolor óseo, fracturas y teratogenicidad de los retinoides; se almacena en las células de Ito hepáticas [p. 438]. Las opciones oculares y la metaplasia escamosa corresponden al déficit.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap09",
+        "vitaminas"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 438"
+    },
+    {
+      "id": "ap-c1-236",
+      "enunciado": "¿Cómo se activa la vitamina D y qué produce su deficiencia en el adulto?",
+      "alternativas": [
+        "Se sintetiza en la piel desde el 7-deshidrocolesterol por UVB, se hidroxila en el hígado a 25-OH-D y en el riñón por la 1-hidroxilasa a 1,25-(OH)2-D; su déficit causa osteomalacia en el adulto",
+        "Se activa exclusivamente en el hígado por la 25-hidroxilasa, sin paso renal posterior alguno; su déficit en el adulto causa hipercalcemia con calcificaciones metastásicas difusas",
+        "Se absorbe directa del intestino en su forma activa; su déficit causa hiperparatiroidismo primario",
+        "Se activa en el riñón por la calcitriol sintasa, sin paso hepático; su déficit causa osteoporosis",
+        "Se sintetiza en el hígado desde la vitamina A; su déficit causa osteopetrosis en el adulto"
+      ],
+      "respuesta": 0,
+      "pista": "Tres pasos y tres órganos: piel, hígado y riñón; en el adulto el hueso queda con osteoide sin mineralizar.",
+      "argumento": "La vitamina D se sintetiza en la piel desde el 7-deshidrocolesterol por UVB (90% de los requerimientos), se hidroxila en hígado (25-OH-D) y en riñón por la 1-hidroxilasa (1,25-(OH)2-D); su déficit causa osteomalacia en adultos [p. 439-440].",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap09",
+        "vitaminas"
+      ],
+      "dificultad": "dificil",
+      "fuente": "Robbins 10e, p. 439-440"
+    },
+    {
+      "id": "ap-c1-237",
+      "enunciado": "¿Por qué falla el colágeno en el escorbuto?",
+      "alternativas": [
+        "Porque la vitamina C hidroxila la prolina y la lisina del colágeno; sin ella hay mala cicatrización y hemorragias",
+        "Porque la vitamina C activa la transglutaminasa que estabiliza la matriz del vaso",
+        "Porque la vitamina C inhibe la colagenasa que degrada la matriz extracelular",
+        "Porque la vitamina C mineraliza el osteoide recién depositado en el periostio",
+        "Porque la vitamina C sintetiza de novo la cadena alfa del colágeno tipo I dentro del osteoblasto y del fibroblasto en formación"
+      ],
+      "respuesta": 0,
+      "pista": "Un paso químico postraduccional sobre dos aminoácidos concretos.",
+      "argumento": "La vitamina C hidroxila prolina y lisina del colágeno; su déficit produce mala cicatrización y hemorragia (encías, piel, periostio) [p. 442-443]. Las megadosis no previenen el resfriado y pueden causar cálculos de oxalato.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap09",
+        "vitaminas"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 442-443"
+    },
+    {
+      "id": "ap-c1-238",
+      "enunciado": "¿Qué señales regulan el balance energético en el hipotálamo?",
+      "alternativas": [
+        "Aferentes: leptina, grelina, insulina, PYY y GLP-1; procesamiento: neuronas POMC/CART anorexígenas y NPY/AgRP orexígenas",
+        "Aferentes exclusivamente endocrinas: insulina, cortisol y hormona del crecimiento; el procesamiento depende de neuronas dopaminérgicas del núcleo arqueado hipotalámico",
+        "Aferentes: grelina y endocannabinoides; procesamiento: solo neuronas NPY/AgRP anorexígenas",
+        "Aferentes: leptina y adiponectina únicamente; procesamiento: neuronas melanocortinérgicas orexígenas",
+        "Aferentes: AMPc y calcio intracelular; procesamiento: neuronas del núcleo ventromedial y del tracto solitario"
+      ],
+      "respuesta": 0,
+      "pista": "Una hormona gástrica empuja la ingesta y las demás la frenan; dos poblaciones neuronales se contraponen.",
+      "argumento": "Las aferentes son leptina (adipocitos), grelina (estómago, la única orexígena), insulina, PYY y GLP-1; el procesamiento corre por neuronas POMC/CART anorexígenas y NPY/AgRP orexígenas [p. 444-447]. En la obesidad hay resistencia a la leptina; el MC4R explica el 4-5% de las obesidades masivas.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap09",
+        "obesidad"
+      ],
+      "dificultad": "dificil",
+      "fuente": "Robbins 10e, p. 444-447"
+    },
+    {
+      "id": "ap-c1-239",
+      "enunciado": "¿Por qué la obesidad aumenta el riesgo de cáncer?",
+      "alternativas": [
+        "Porque el tejido adiposo libera radicales libres que dañan el ADN de los adipocitos vecinos y del epitelio circundante",
+        "Porque la hiperinsulinemia eleva el IGF-1, aumentan los estrógenos libres por menor SHBG, baja la adiponectina y hay inflamación crónica",
+        "Porque la esteatosis hepática genera metabolitos carcinógenos en la circulación portal",
+        "Porque la apnea del sueño produce hipoxia crónica que activa oncogenes en la médula ósea",
+        "Porque el aumento de SHBG eleva los estrógenos biodisponibles en mama y endometrio"
+      ],
+      "respuesta": 1,
+      "pista": "Cuatro vías: una hormona de crecimiento, los estrógenos libres, una adipocina que cae y la inflamación.",
+      "argumento": "La obesidad aumenta el riesgo de cáncer por hiperinsulinemia con IGF-1 elevado, más estrógenos libres por menor SHBG, menor adiponectina e inflamación crónica [p. 448-449]. La obesidad visceral confiere más riesgo que la subcutánea; IMC de obesidad sobre 30 kg/m².",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap09",
+        "obesidad"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 448-449"
+    }
+  ]
+}

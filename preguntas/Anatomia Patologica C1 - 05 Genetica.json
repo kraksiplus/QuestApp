@@ -1,0 +1,600 @@
+{
+  "version": 1,
+  "titulo": "Anatomía Patológica C1: 05 Genética",
+  "preguntas": [
+    {
+      "id": "ap-c1-100",
+      "enunciado": "Lactante con hipotonía generalizada, cardiomegalia masiva y fracaso cardiorrespiratorio. ¿Qué glucogenosis es y qué enzima falta?",
+      "alternativas": [
+        "Pompe (tipo II) por déficit de alfa-glucosidasa ácida lisosómica",
+        "Enfermedad de von Gierke (tipo I) por déficit de glucosa-6-fosfatasa hepática",
+        "Enfermedad de McArdle (tipo V) por déficit de glucógeno fosforilasa muscular",
+        "Enfermedad de Cori (tipo III) por déficit de enzima desramificadora",
+        "Enfermedad de Hers (tipo VI) por déficit de fosforilasa hepática"
+      ],
+      "respuesta": 0,
+      "pista": "Fíjate en qué órgano domina el depósito de glucógeno y en qué compartimento celular ocurre.",
+      "argumento": "Pompe (tipo II) es la única glucogenosis lisosómica: la alfa-glucosidasa ácida falla y el glucógeno balona los lisosomas, con cardiomegalia masiva y muerte en 2 años.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap05",
+        "glucogenosis"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 161-162"
+    },
+    {
+      "id": "ap-c1-101",
+      "enunciado": "Además de la trisomía 21, ¿cuáles son las trisomías autosómicas viables y sus síndromes?",
+      "alternativas": [
+        "Trisomía 8, síndrome de Warkany y trisomía 9, síndrome mosaico",
+        "Monosomía 18, síndrome de Turner y monosomía 13, síndrome de Patau",
+        "Trisomía 12, síndrome de Kabuki y trisomía 16, aborto temprano",
+        "Trisomía 22, síndrome cat eye y trisomía 16p11.2, síndrome de deleción",
+        "Trisomía 18, síndrome de Edwards y trisomía 13, síndrome de Patau"
+      ],
+      "respuesta": 4,
+      "pista": "Solo dos autosomas aparte del 21 toleran una copia extra hasta el nacimiento.",
+      "argumento": "Las trisomías viables son la 18 (Edwards, 1/8.000) y la 13 (Patau, 1/15.000), con malformaciones más graves que la 21 y fallecimiento en meses.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap05",
+        "cromosomopatias"
+      ],
+      "dificultad": "facil",
+      "fuente": "Robbins 10e, p. 167-169"
+    },
+    {
+      "id": "ap-c1-102",
+      "enunciado": "En el síndrome de Prader-Willi, ¿qué alelo del cromosoma 15 falta o está inactivo?",
+      "alternativas": [
+        "El alelo paterno de 15q11-q13",
+        "El alelo materno de 15q11-q13",
+        "El gen UBE3A de origen paterno",
+        "Ambos alelos del cromosoma 15",
+        "El fragmento 22q11.2 de origen materno"
+      ],
+      "respuesta": 0,
+      "pista": "El origen parental del alelo perdido define el diagnóstico: es un espejo con Angelman.",
+      "argumento": "Prader-Willi: falta el alelo paterno del 15q11-q13 (deleción paterna 70%, disomia uniparental materna 20-25%). Angelman es el espejo con el alelo materno de UBE3A.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap05",
+        "impronta"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 178-179"
+    },
+    {
+      "id": "ap-c1-103",
+      "enunciado": "¿Cuáles son las indicaciones de estudio genético en pacientes adultos?",
+      "alternativas": [
+        "Malformaciones múltiples congénitas y retraso del desarrollo no explicado en el niño",
+        "Tamizaje universal de portadores antes del embarazo",
+        "Antecedente de un solo caso de cáncer de aparición tardía en la familia",
+        "Cáncer hereditario y trastornos neurodegenerativos familiares",
+        "Cualquier hipoacusia neurosensorial aislada del adulto"
+      ],
+      "respuesta": 3,
+      "pista": "Las indicaciones pediátricas no valen aquí: en adultos el peso está en la oncogenética y los neurodegenerativos.",
+      "argumento": "En adultos se estudia cáncer hereditario (familia, varios tipos, edad joven), monogénicas inusualmente leves (FQ atenuada) y neurodegenerativos (Alzheimer familiar, Huntington).",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap05",
+        "diagnostico_molecular"
+      ],
+      "dificultad": "facil",
+      "fuente": "Robbins 10e, p. 181"
+    },
+    {
+      "id": "ap-c1-104",
+      "enunciado": "¿Qué diferencia a una mutación de sentido erróneo de una mutación sin sentido?",
+      "alternativas": [
+        "La de sentido erróneo desplaza la pauta; la sin sentido cambia un aminoácido",
+        "Ambas truncan la proteína; solo cambia la posición del codón afectado dentro de la secuencia",
+        "Erróneo: cambia un aminoácido; sin sentido: crea un codón de terminación",
+        "La de sentido erróneo ocurre en intrones; la sin sentido, en exones",
+        "La de sentido erróneo siempre es silenciosa; la sin sentido siempre es dominante"
+      ],
+      "respuesta": 2,
+      "pista": "Piensa si el codón resultante codifica un aminoácido distinto o un codón de parada.",
+      "argumento": "Sentido erróneo: sustitución de aminoácido (conservadora o no). Sin sentido: codón de parada prematuro que trunca la proteína (beta-talasemia por cambio C a U en el codón 39).",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap05",
+        "mutaciones"
+      ],
+      "dificultad": "facil",
+      "fuente": "Robbins 10e, p. 142"
+    },
+    {
+      "id": "ap-c1-105",
+      "enunciado": "¿Cuándo una deleción o inserción conserva la pauta de lectura?",
+      "alternativas": [
+        "Cuando el número de bases es tres o múltiplo de tres",
+        "Cuando ocurre en un intrón cerca del sitio de splicing",
+        "Cuando la base perdida es una purina",
+        "Cuando la mutación cae en el codón de inicio",
+        "Cuando se trata de una repetición de trinucleótidos expandida"
+      ],
+      "respuesta": 0,
+      "pista": "Cuenta bases: si el codón sigue leyéndose de tres en tres, no hay desplazamiento.",
+      "argumento": "Con tres bases o múltiplo de tres se pierden o ganan aminoácidos sin desplazar la lectura, como la deleción de F508 en CFTR. Si no es múltiplo de tres hay desplazamiento y truncamiento prematuro.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap05",
+        "mutaciones"
+      ],
+      "dificultad": "facil",
+      "fuente": "Robbins 10e, p. 143"
+    },
+    {
+      "id": "ap-c1-106",
+      "enunciado": "¿Qué mutaciones en secuencias no codificantes causan enfermedad?",
+      "alternativas": [
+        "Ninguna: las zonas no codificantes no generan proteína",
+        "Solo las inserciones de un base en el codón de inicio",
+        "Únicamente las deleciones grandes detectables por cariotipado convencional",
+        "Mutaciones de promotores o potenciadores y mutaciones intrónicas de splicing",
+        "Solo las expansiones de trinucleótidos en exones"
+      ],
+      "respuesta": 3,
+      "pista": "Un intrón mutado no es silencioso: puede dejar la proteína en cero.",
+      "argumento": "Promotores y potenciadores mutados impiden la unión de factores de transcripción (algunas talasemias); las mutaciones intrónicas generan splicing defectuoso sin ARNm maduro ni producto génico.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap05",
+        "mutaciones"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 142"
+    },
+    {
+      "id": "ap-c1-107",
+      "enunciado": "¿Qué es una mutación dinámica y qué ejemplo se cita con sus cifras?",
+      "alternativas": [
+        "Reparación defectuosa del ADN por exposeras; ejemplo, xeroderma pigmentoso",
+        "Mutación que cambia de tipo con cada ciclo celular; ejemplo, inestabilidad de microsatélites",
+        "Deleción que se agranda mitóticamiente; ejemplo, el X frágil citogenético",
+        "Sustitución somática progresiva en tumores; ejemplo, la inestabilidad cromosómica",
+        "Amplificación progresiva de repeticiones de trinucleótidos en la gametogenia; ejemplo, X frágil con 250-4.000 CGG en FMR1"
+      ],
+      "respuesta": 4,
+      "pista": "La mutación no es estable: empeora de generación en generación y depende del sexo del progenitor.",
+      "argumento": "Mutación dinámica: expansión de repeticiones de trinucleótidos durante la gametogenia, base de la anticipación. En el X frágil hay 250-4.000 repeticiones CGG en FMR1 frente a una media de 29 normal.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap05",
+        "mutaciones"
+      ],
+      "dificultad": "dificil",
+      "fuente": "Robbins 10e, p. 143"
+    },
+    {
+      "id": "ap-c1-108",
+      "enunciado": "Compara la herencia autosómica dominante y la recesiva: riesgo por hijo y tipo de proteína afectada.",
+      "alternativas": [
+        "Dominante: 25% y enzimas; recesiva: 50% y proteínas estructurales",
+        "Ambas: 50% de riesgo y siempre enzimas",
+        "Dominante: 100% y enzimas; recesiva: 25% y receptores",
+        "Recesiva: 50% y proteínas estructurales; dominante: 25% y enzimas",
+        "Dominante: 50%, proteínas estructurales; recesiva: 25%, enzimas"
+      ],
+      "respuesta": 4,
+      "pista": "Una enzima al 50% de actividad basta; media cadena anormal de colágeno no.",
+      "argumento": "Dominante: expresión en heterocigoto, riesgo 50%, receptores y proteínas estructurales (nunca enzimas). Recesiva: padres sanos, riesgo 25%, enzimas con el 50% de actividad como margen de seguridad.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap05",
+        "herencia_mendeliana"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 145-146"
+    },
+    {
+      "id": "ap-c1-109",
+      "enunciado": "¿Cuál es el patrón de la herencia ligada al X recesivo y por qué no existe herencia ligada al Y?",
+      "alternativas": [
+        "Padre afectado transmite a todos sus hijos varones; el Y porta genes de la testosterona",
+        "Mujeres hemicigóticas enferman siempre; el Y no porta genes",
+        "Sin transmisión varón-varón; el Y porta genes de la espermatogenia",
+        "Los hijos varones de portadoras tienen 25% de riesgo; el Y carece de mutaciones",
+        "Padre afectado transmite a todas sus hijas enfermas; el Y se hereda matrilinealmente"
+      ],
+      "respuesta": 2,
+      "pista": "El varón es hemicigótico: mira quién transmite y a quién.",
+      "argumento": "X recesivo: varón hemicigótico enfermo, sin transmisión varón-varón, hijas portadoras, 50% de riesgo en hijos de portadoras. No hay herencia ligada al Y porque sus genes de la espermatogenia, si fallan, producen infertilidad.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap05",
+        "herencia_mendeliana"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 145-146"
+    },
+    {
+      "id": "ap-c1-110",
+      "enunciado": "Define penetrancia, expresividad variable, pleotropismo y heterogeneidad genética.",
+      "alternativas": [
+        "Pleotropismo: muchos genes producen un rasgo; heterogeneidad: un gen produce muchos efectos",
+        "Penetrancia: gravedad variable entre afectados; expresividad: portadores sin fenotipo",
+        "Los cuatro términos son sinónimos de variabilidad fenotípica",
+        "Pleotropismo: un gen produce múltiples efectos; heterogeneidad: loci distintos producen el mismo rasgo; penetrancia: portadores sin fenotipo; expresividad: gravedad variable",
+        "Penetrancia: solo se expresa en homocigotos; heterogeneidad: genes del mismo locus"
+      ],
+      "respuesta": 3,
+      "pista": "Pleotropismo y heterogeneidad son conceptos opuestos: un gen muchos efectos frente a muchos genes un rasgo.",
+      "argumento": "Penetrancia: portadores del gen sin fenotipo; expresividad: gravedad distinta entre afectados; pleotropismo: un gen, múltiples efectos (drepanocitosis); heterogeneidad: loci distintos, mismo rasgo (sordera infantil grave).",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap05",
+        "herencia_mendeliana"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 144-145"
+    },
+    {
+      "id": "ap-c1-111",
+      "enunciado": "¿Qué significan hereditario y congénito? ¿Son sinónimos?",
+      "alternativas": [
+        "Sí: toda enfermedad congénita es hereditaria",
+        "Hereditario significa causada por fármacos en el embarazo; congénito, por mutaciones de novo",
+        "No: hereditario es de la línea germinal; congénito solo presente al nacer",
+        "Sí, pero solo cuando hay antecedentes familiares documentados",
+        "Hereditario se usa solo para enfermedades ligadas al X; congénito, para autosómicas"
+      ],
+      "respuesta": 2,
+      "pista": "Nacer con algo no implica que venga de los genes.",
+      "argumento": "No son sinónimos. Hereditario: transmitido por la línea germinal generación a generación. Congénito: presente al nacer; la sífilis congénita es congénita y no genética, y la Huntington es genética pero se manifiesta en la tercera o cuarta década.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap05",
+        "herencia_mendeliana"
+      ],
+      "dificultad": "facil",
+      "fuente": "Robbins 10e, p. 144"
+    },
+    {
+      "id": "ap-c1-112",
+      "enunciado": "¿Cuál es el defecto genético del síndrome de Marfan y su complicación letal?",
+      "alternativas": [
+        "Mutación de COL3A1 con rotura de grandes arterias",
+        "Mutación de FBN1 (fibrilina 1) con disección aórtica",
+        "Déficit de lisil hidroxilasa con cifoescoliosis y disección aórtica",
+        "Mutación del gen SHOX con necrosis quística de la media",
+        "Defecto de la proteína de membrana interna mitocondrial con miocardiopatía restrictiva"
+      ],
+      "respuesta": 1,
+      "pista": "Busca la proteína de las microfibrillas y dónde falla la pared aórtica.",
+      "argumento": "Marfan: mutaciones de FBN1 (fibrilina 1, 15q21.1), autosómicas dominantes, con pérdida de secuestro de TGF-beta. La complicación letal es la disección aórtica por necrosis quística de la media.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap05",
+        "tejido_conjuntivo"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 148-149"
+    },
+    {
+      "id": "ap-c1-113",
+      "enunciado": "¿Cuáles son los rasgos generales de los síndromes de Ehlers-Danlos y qué variante es la más peligrosa?",
+      "alternativas": [
+        "Ectopia lentis y aorta dilatada; la variante clásica (tipo I) es la más peligrosa",
+        "Piernas largas y ginecomastia; la variante kyphoscoliotic es la más peligrosa",
+        "Opacidad corneal y excreción urinaria de mucopolisacáridos; la variante lisosomal es la más peligrosa",
+        "Piel hiperextensible e hipermovilidad articular; la más peligrosa es la vascular (COL3A1)",
+        "Xantomas tendinosos y ateroesclerosis prematura; la variante metatrófica es la más peligrosa"
+      ],
+      "respuesta": 3,
+      "pista": "Piensa en qué tipo de colágeno sostiene paredes vasculares y de colon.",
+      "argumento": "SED: piel hiperextensible y frágil, hipermovilidad articular con luxaciones, equimosis y cicatrización deficiente. La variante vascular (tipo IV, COL3A1, autosómica dominante) es la más peligrosa por rotura de colon y grandes arterias.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap05",
+        "tejido_conjuntivo"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 150"
+    },
+    {
+      "id": "ap-c1-114",
+      "enunciado": "¿Qué genes causan hipercolesterolemia familiar y con qué frecuencia relativa?",
+      "alternativas": [
+        "PCSK9 en el 80-85%, LDLR en el 5-10% y ApoB-100 en el 1-2%",
+        "ApoB-100 en el 80-85%, PCSK9 inactivadoras en el 5-10% y NPC1 en el 1-2%",
+        "NPC1 en el 95% y NPC2 en el 5%",
+        "HEXA en el 80-85%, CFTR en el 5-10% y FBN1 en el 1-2%",
+        "LDLR en el 80-85%, ApoB-100 en el 5-10% y PCSK9 activadoras en el 1-2%"
+      ],
+      "respuesta": 4,
+      "pista": "El gen principal codifica el receptor hepático que retira el LDL plasmático.",
+      "argumento": "Autosómica dominante: LDLR en el 80-85%, apolipoproteína B-100 (ligando) en el 5-10% y PCSK9 con mutaciones activadoras en el 1-2%; causa ateroesclerosis prematura por falla de la eliminación hepática de LDL.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap05",
+        "receptores_ldl"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 151-152"
+    },
+    {
+      "id": "ap-c1-115",
+      "enunciado": "Nombra las seis clases de mutaciones del receptor de LDL.",
+      "alternativas": [
+        "Nula, hipomórfica, hipermórfica, dominante negativa, haploinsuficiente y de ganancia de función",
+        "I: no se sintetiza; II: mal plegado en el RE; III: no une LDL; IV: sin fositas; V: no se disocia del ligando; VI: sin direccionamiento",
+        "Leve, moderada, grave, muy grave, fulminante y atenuada",
+        "I: une LDL en exceso; II: se degrada en el lisosoma; III: se acumula en el Golgi; IV: no sale del núcleo; V: no se sintetiza; VI: no se pliega",
+        "I: defecto de promotor; II: defecto de splicing; III: sentido erróneo; IV: sin sentido; V: deleción in frame; VI: inserción desplazante"
+      ],
+      "respuesta": 1,
+      "pista": "Las clases siguen el ciclo del receptor: síntesis, plegamiento, unión, localización, reciclaje y direccionamiento.",
+      "argumento": "Las seis clases son etapas del ciclo del receptor, no grados de gravedad: no se sintetiza (nula), mal plegado en RE, en superficie sin unir LDL, sin localización en fositas, sin disociar del ligando en el endosoma y sin direccionamiento basolateral.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap05",
+        "receptores_ldl"
+      ],
+      "dificultad": "dificil",
+      "fuente": "Robbins 10e, p. 153"
+    },
+    {
+      "id": "ap-c1-116",
+      "enunciado": "Diferencia clínica entre el heterocigoto y el homocigoto de hipercolesterolemia familiar.",
+      "alternativas": [
+        "Heterocigoto: colesterol 5-6 veces lo normal e infartos en la infancia; homocigoto: xantomas aislados en la adultez",
+        "Heterocigoto: colesterol normal con xantomas palpebrales; homocigoto: no presenta xantomas",
+        "Heterocigoto: solo elevación de triglicéridos; homocigoto: elevación de HDL",
+        "Ambos son indistinguibles: el fenotipo depende de la dieta",
+        "Heterocigoto: colesterol doble o triple y ateroesclerosis prematura; homocigoto: 5-6 veces y xantomas"
+      ],
+      "respuesta": 4,
+      "pista": "Compara la dosis del defecto: frecuencia 1 de 200 frente a formas graves infantiles.",
+      "argumento": "Heterocigoto (1/200): colesterol al doble o triple desde el nacimiento, xantomas tendinosos y ateroesclerosis prematura. Homocigoto: colesterol 5-6 veces mayor, xantomas e infartos antes de los 20 años.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap05",
+        "receptores_ldl"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 151"
+    },
+    {
+      "id": "ap-c1-117",
+      "enunciado": "¿Cómo se etiquetan las hidrolasas ácidas y qué tipos de depósito existen en las enfermedades de depósito lisosomal?",
+      "alternativas": [
+        "Se etiquetan con fucosa en el RE; depósito único citoplasmático",
+        "Etiquetadas con manosa-6-fosfato en el Golgi; depósito primario y secundario por autofagia",
+        "Se etiquetan con galactosa en el lisosoma; depósito primario nuclear y secundario mitocondrial",
+        "Se etiquetan con manosa-6-fosfato en el Golgi; depósito solo intralisosomal de lípidos",
+        "Se etiquetan con N-acetilglucosamina en el retículo endoplásmico; depósito por fallo de exportación nuclear"
+      ],
+      "respuesta": 1,
+      "pista": "El sello de direccionamiento lisosomal falla y da otra enfermedad por depósito.",
+      "argumento": "Las hidrolasas ácidas se marcan con manosa-6-fosfato en el Golgi; su error causa mucolipidosis. Depósito primario: sustrato no degradado; secundario: autofagia defectuosa con mitocondrias disfuncionales y acumulación de alfa-sinucleína y huntingtina.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap05",
+        "deposito_lisosomal"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 154-156"
+    },
+    {
+      "id": "ap-c1-118",
+      "enunciado": "¿Qué enzima falta en la enfermedad de Tay-Sachs y cuál es el hallazgo en el fondo de ojo?",
+      "alternativas": [
+        "Esfingomielinasa ácida; mancha rojo cereza constante",
+        "Glucocerebrosidasa; células de papel arrugado en retina",
+        "Alfa-L-iduronidasa; opacidad corneal",
+        "Iduronato 2-sulfatasa; papiledema bilateral",
+        "Hexosaminidasa A; acumulación de gangliósido GM2 con mancha rojo cereza de la mácula"
+      ],
+      "respuesta": 4,
+      "pista": "El sustrato acumulado es un gangliósido y la mácula cambia de color.",
+      "argumento": "Tay-Sachs: déficit de hexosaminidasa A (subunidad alfa del gen HEXA, cromosoma 15) con acumulación de gangliósido GM2; hallazgo: mancha rojo cereza por células ganglionares retinianas tumefactas, no patognomónica.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap05",
+        "deposito_lisosomal"
+      ],
+      "dificultad": "facil",
+      "fuente": "Robbins 10e, p. 156-157"
+    },
+    {
+      "id": "ap-c1-119",
+      "enunciado": "¿Qué diferencia al Niemann-Pick tipo C de los tipos A y B?",
+      "alternativas": [
+        "El tipo C es la forma grave infantil de déficit de esfingomielinasa",
+        "El tipo C cursa sin depósito de colesterol",
+        "Los tipos A y B son defectos del transporte de colesterol; el tipo C es un déficit enzimático",
+        "Es un defecto no enzimático del transporte de colesterol lisosomal por NPC1 y NPC2",
+        "El tipo C es una mucopolisacaridosis ligada al X"
+      ],
+      "respuesta": 3,
+      "pista": "Uno de los dos grupos no es un problema de enzima, sino de transporte.",
+      "argumento": "Tipos A y B: déficit de esfingomielinasa ácida con acumulación de esfingomielina (A neuronopático extenso, B sin afectación del SNC). El tipo C es un defecto de transporte de colesterol lisosomal por NPC1 (95%) y NPC2, y es el más frecuente.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap05",
+        "deposito_lisosomal"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 157-158"
+    },
+    {
+      "id": "ap-c1-120",
+      "enunciado": "Describe los tres subtipos de Gaucher y la célula característica.",
+      "alternativas": [
+        "Tipo I: neuronopático agudo del lactante; tipo II: crónico no neuronopático; tipo III: con opacidad corneal; célula espumosa PAS negativa",
+        "Tipo I: crónico no neuronopático (99%); tipo II: agudo neuronopático del lactante; tipo III: intermedio con compromiso del SNC desde la adolescencia; célula de Gaucher PAS positiva con citoplasma de papel arrugado",
+        "Tipo I: ligada al X; tipo II: autosómica dominante; tipo III: mitocondrial; célula de Gaucher con depósito de gangliósido GM2",
+        "Los tres subtipos tienen la misma gravedad; la célula característica es el mastocito",
+        "Tipo I: solo hepático; tipo II: solo esplénico; tipo III: solo óseo; célula de papel arrugado PAS negativa"
+      ],
+      "respuesta": 0,
+      "pista": "Fíjate en la actividad enzimática residual y si hay compromiso del SNC.",
+      "argumento": "Tipo I: crónico no neuronopático, 99% de los casos, con actividad residual. Tipo II: agudo neuronopático del lactante, sin actividad detectable. Tipo III: intermedio, SNC desde la adolescencia. Célula de Gaucher: fagocito de hasta 100 micras, citoplasma fibrilar de papel arrugado, PAS positivo.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap05",
+        "deposito_lisosomal"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 158-159"
+    },
+    {
+      "id": "ap-c1-121",
+      "enunciado": "¿Qué diferencia a Hurler de Hunter dentro de las mucopolisacaridosis?",
+      "alternativas": [
+        "Hurler es ligada al X y Hunter autosómica recesiva",
+        "Ambas son autosómicas recesivas con opacidad corneal",
+        "Hurler carece de excreción urinaria de mucopolisacáridos",
+        "Hunter es autosómica dominante y cursa con opacidad corneal",
+        "Hurler (MPS I): alfa-L-iduronidasa, recesiva, con opacidad corneal y muerte a los 6-10 años; Hunter (MPS II): iduronato 2-sulfatasa, ligada al X, sin opacidad corneal y evolución más leve"
+      ],
+      "respuesta": 4,
+      "pista": "Una es la única MPS ligada al X y la otra es la que da opacidad corneal.",
+      "argumento": "Hurler (MPS I): déficit de alfa-L-iduronidasa, autosómica recesiva, opacidad corneal, muerte entre los 6 y 10 años. Hunter (MPS II): déficit de iduronato 2-sulfatasa, ligada al X, sin opacidad corneal, evolución más leve.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap05",
+        "deposito_lisosomal"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 160"
+    },
+    {
+      "id": "ap-c1-122",
+      "enunciado": "¿Cómo se forma una aneuploidía y qué es el mosaicismo?",
+      "alternativas": [
+        "Aneuploidía por recombinación homóloga; mosaicismo por fusiones celulares",
+        "Aneuploidía por no disyunción meiótica; mosaicismo: dos o más poblaciones celulares en el mismo individuo",
+        "Aneuploidía por translocación robertsoniana; mosaicismo por inactivación del X",
+        "Aneuploidía por impronta defectuosa; mosaicismo por deleciones de kilobases",
+        "Aneuploidía por mutaciones dinámicas; mosaicismo por heteroplasmia mitocondrial"
+      ],
+      "respuesta": 1,
+      "pista": "Un error es meiótico y el otro mitótico y precoz.",
+      "argumento": "Aneuploidía: no disyunción meiótica o retraso de la anafase, gametos n+1 o n-1. Mosaicismo: dos o más poblaciones celulares con complementos distintos por errores mitóticos precoces; en Turner la gravedad depende del porcentaje de células 45,X.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap05",
+        "cromosomopatias"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 165"
+    },
+    {
+      "id": "ap-c1-123",
+      "enunciado": "En el síndrome de Down, ¿cuál es el tipo más frecuente y qué riesgo leucémico existe?",
+      "alternativas": [
+        "El 95% es translocación robertsoniana; riesgo leucémico x2 para LMA",
+        "95% trisomías libres por no disyunción (cromosoma extra materno); riesgo x20 para LLA y x500 para LMA",
+        "El 50% es mosaico; riesgo leucémico x500 para LLA y x20 para LMA",
+        "El 95% son trisomías libres de origen paterno; riesgo leucémico x20 solo en la adultez",
+        "El 4% es trisomía libre; riesgo leucémico solo para linfomas"
+      ],
+      "respuesta": 1,
+      "pista": "Recuerda la tríada 95-4-1 y que la megacarioblástica es la cifra extrema.",
+      "argumento": "95% trisomías libres (47) por no disyunción meiótica, con el cromosoma extra materno en el 95% y correlación con la edad materna; 4% translocación robertsoniana y 1% mosaico. Riesgo leucémico: x20 para LLA-B y x500 para LMA megacarioblástica.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap05",
+        "cromosomopatias"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 166-167"
+    },
+    {
+      "id": "ap-c1-124",
+      "enunciado": "Compara Klinefelter y Turner en cariotipo, estatura y gónadas.",
+      "alternativas": [
+        "Klinefelter: 45,X, talla baja, cintillas ováricas; Turner: 47,XXY, eunucoide con piernas largas",
+        "Klinefelter: 47,XXY, eunucoide y testículos atróficos; Turner: 45,X, talla baja, cuello alado y cintillas ováricas",
+        "Ambos presentan talla baja y estéril con gónadas en banda",
+        "Klinefelter: 46,XY con hipegonadismo hipogonadotrófico; Turner: 46,XX con amenorrea primaria",
+        "Klinefelter: coartación aórtica en el 25-50%; Turner: ginecomastia y piernas largas"
+      ],
+      "respuesta": 1,
+      "pista": "Un varón con un X extra queda alto y estéril; la mujer con un solo X queda baja sin gónadas funcionales.",
+      "argumento": "Klinefelter: 47,XXY (90%), eunucoide, piernas largas por SHOX extra, testículos atróficos e infertilidad. Turner: 45,X (57%), talla baja por haploinsuficiencia de SHOX, cuello alado, amenorrea y cintillas ováricas; coartación aórtica o válvula bicúspide en el 25-50%.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap05",
+        "cromosomopatias"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 170-173"
+    },
+    {
+      "id": "ap-c1-125",
+      "enunciado": "¿Cuáles son los cuatro tipos de herencia no clásica y los tres mecanismos de enfermedad por expansión de tripletes?",
+      "alternativas": [
+        "Trinucleótidos, ADNmt, impronta y mosaicismo gonadal; silenciamiento, poliglutamina y ARN tóxico",
+        "Dominante, recesiva, ligada al X y mitocondrial; mecanismos: pérdida, ganancia y neutralidad",
+        "Trinucleótidos, ADNmt, cariotipo y FISH; mecanismos: promotor, intrón y exón",
+        "Impronta, mosaicismo, disomia y translocación; mecanismos: metilación, acetilación y ubiquitinación",
+        "Trinucleótidos, ADNmt, impronta y mosaicismo gonadal; mecanismos: tres tipos de talasemia"
+      ],
+      "respuesta": 0,
+      "pista": "Un mecanismo actúa sobre la proteína con repeticiones CAG y otro solo sobre el ARN.",
+      "argumento": "Tipos: trinucleótidos, ADN mitocondrial, impronta genómica y mosaicismo gonadal. Mecanismos: pérdida de función por silenciamiento (X frágil, Friedreich), ganancia tóxica proteica CAG (Huntington) y ganancia tóxica por ARN (distrofia miotónica).",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap05",
+        "herencia_no_clasica"
+      ],
+      "dificultad": "dificil",
+      "fuente": "Robbins 10e, p. 144, 174"
+    },
+    {
+      "id": "ap-c1-126",
+      "enunciado": "¿Qué características define la herencia mitocondrial y qué método se usa para X frágil, Prader-Willi y Angelman?",
+      "alternativas": [
+        "Herencia paterna con homoplasmia; diagnóstico por cultivo sin folato",
+        "Herencia materna, heteroplasmia y efecto umbral; en esos cuadros, análisis de metilación con bisulfito",
+        "Herencia materna con transmisión solo a hijas; diagnóstico por cariotipado convencional",
+        "Herencia autosómica recesiva con heteroplasmia; diagnóstico por FISH",
+        "Herencia paterna con efecto umbral; diagnóstico por PCR de repeticiones en ADN fetal libre"
+      ],
+      "respuesta": 1,
+      "pista": "El ADNmt viene del óvulo y el método distingue citosinas metiladas.",
+      "argumento": "Herencia mitocondrial: materna (el ADNmt deriva del óvulo), heteroplasmia, efecto umbral, órganos dependientes de fosforilación oxidativa; prototipo: neuropatía óptica de Leber. Para X frágil, Prader-Willi y Angelman es indispensable el análisis de metilación con bisulfito sódico.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap05",
+        "herencia_mitocondrial"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 177-178, 185"
+    }
+  ]
+}

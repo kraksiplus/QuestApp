@@ -1,0 +1,600 @@
+{
+  "version": 1,
+  "titulo": "Anatomía Patológica C1: 10 Infancia",
+  "preguntas": [
+    {
+      "id": "ap-c1-240",
+      "enunciado": "¿Qué define el SMSL y qué lo diferencia de la muerte súbita inesperada del lactante (MSIL)?",
+      "alternativas": [
+        "Muerte súbita de un lactante menor de 1 año no explicada tras autopsia completa, investigación del lugar de la muerte e historia clínica; es diagnóstico de exclusión",
+        "Muerte súbita del lactante en la que la autopsia revela una causa anatómica o bioquímica, como infección, malformación o QT prolongado",
+        "Cualquier muerte inesperada de un lactante hallado muerto en la cuna, con o sin hallazgos en la autopsia",
+        "Muerte del lactante explicada por causas genéticas arrítmicas (QT prolongado) demostradas en estudio molecular postmortem",
+        "Muerte súbita que ocurre siempre durante el sueño y que representa la totalidad de las muertes inesperadas del lactante"
+      ],
+      "respuesta": 0,
+      "pista": "La clave está en lo que la investigación exhaustiva no encuentra.",
+      "argumento": "El SMSL exige que la investigación exhaustiva (autopsia, lugar, historia) no explique la muerte; es de exclusión. La MSIL con causa hallada (infección, malformación, QT prolongado) deja de ser SMSL; el SMSL es cerca de la mitad de las MSIL.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap10",
+        "smsl"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 473-474"
+    },
+    {
+      "id": "ap-c1-241",
+      "enunciado": "Lactante prematuro con cianosis progresiva antes de 30 minutos y radiografía en vidrio esmerilado. ¿Qué alteración etiopatogénica y qué morfología pulmonar caben esperar?",
+      "alternativas": [
+        "Infiltrado inflamatorio abundante con reacción neutrófila intensa y condensación lobular, por aspiración de líquido amniótico infectado",
+        "Déficit de surfactante por inmadurez, con alveolos colapsados y membranas hialinas eosinófilas en conductos alveolares",
+        "Obstrucción mecánica de la vía aérea por líquido claro, con hiperinsuflación pulmonar y enfisema intersticial difuso",
+        "Hipoplasia pulmonar por oligohidramnios, con pulmón hipoplásico y neumotórax bilateral, sin membranas hialinas",
+        "Hemorragia alveolar masiva por hipoxia, con pulmón rojo-purpúreo que flota en el agua y edema masivo"
+      ],
+      "respuesta": 1,
+      "pista": "El dato radiológico orienta a una membrana que recubre los espacios aéreos.",
+      "argumento": "El SDR es un déficit de surfactante con atelectasia progresiva: pulmón sólido que se hunde, alveolos colapsados y membranas hialinas de fibrina. La reacción neutrófila es escasa, y las lesiones solo se ven en lactantes que han respirado, nunca en mortinatos.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap10",
+        "sdr"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 459-460"
+    },
+    {
+      "id": "ap-c1-242",
+      "enunciado": "¿Cuáles son los tres componentes de la combinación histológica clásica del tumor de Wilms y a qué estadio del desarrollo imita?",
+      "alternativas": [
+        "Blastema, cartílago y músculo liso; imita la metanefrogia y la diferenciación mesenquimática",
+        "Epitelio, estroma y células ganglionares; imita la migración de la cresta neural al riñón en desarrollo",
+        "Blastema, epitelio y estroma; imita los estadios de la nefrogenia embrionaria",
+        "Blastema, epitelio y anaplasia; los tres componentes obligatorios imitan el glomérulo fetal",
+        "Estroma schwanniano, neurópilo y seudorrosetas; imita la diferenciación de la cresta neural"
+      ],
+      "respuesta": 2,
+      "pista": "Histología trifásica que replica cómo se forma el riñón.",
+      "argumento": "El Wilms clásico es trifásico: blastema de células azules pequeñas, epitelio tubuloglomerular abortivo y estroma fibroblástico o mixoide, a veces con músculo esquelético; replica los estadios de la nefrogenia. La anaplasia (~5%, TP53) es un hallazgo de mal pronóstico, no un componente obligatorio.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap10",
+        "wilms"
+      ],
+      "dificultad": "facil",
+      "fuente": "Robbins 10e, p. 482"
+    },
+    {
+      "id": "ap-c1-243",
+      "enunciado": "¿Qué es el nefroblastoma y cómo se ve macroscópicamente?",
+      "alternativas": [
+        "Tumor maligno más diagnosticado en lactancia (mediana 18 meses), típico del mediastino posterior o la glándula suprarrenal, con hemorragia y calcificaciones",
+        "Tumor renal quístico bilateral de presentación neonatal, asociado a hipertensión grave y a la secuencia de Potter",
+        "Tumor renal viloso papilar de adultos que aparece antes de los 10 años en el 5% de los casos, con invasión de la vena renal",
+        "Tumor renal primario más frecuente de la infancia (pico 2-5 años): masa bien delimitada, solitaria, blanda y homogénea, con necrosis o quistes",
+        "Masa renal indurada con carcinoma in situ multifocal bilateral, propia del síndrome de Denys-Drash, con necrosis extensa"
+      ],
+      "respuesta": 3,
+      "pista": "Pensar en el tumor renal pediátrico clásico y su supervivencia cercana al 90%.",
+      "argumento": "El nefroblastoma (Wilms) es el tumor renal primario más frecuente de la infancia, con pico a los 2-5 años y masa bien delimitada, solitaria (10% bilateral), grisácea, blanda y homogénea. La opción suprarrenal describe el neuroblastoma, su principal diferencial.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap10",
+        "wilms"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 480, 482"
+    },
+    {
+      "id": "ap-c1-244",
+      "enunciado": "Considerando la frecuencia global y la mortalidad en menores de 15 años, ¿cuál es el cáncer más frecuente de la infancia?",
+      "alternativas": [
+        "Neuroblastoma",
+        "Tumor de Wilms",
+        "Linfoma no Hodgkin",
+        "Rabdomiosarcoma",
+        "Leucemia"
+      ],
+      "respuesta": 4,
+      "pista": "El eje del enunciado es frecuencia global y mortalidad, no tumores sólidos ni renales.",
+      "argumento": "La leucemia es el cáncer más frecuente del niño y causa más muertes antes de los 15 años que todos los demás tumores juntos. El neuroblastoma es el sólido extracraneal más frecuente y el Wilms el renal primario más frecuente, pero no el cáncer más frecuente global.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap10",
+        "tumores"
+      ],
+      "dificultad": "facil",
+      "fuente": "Robbins 10e, p. 477"
+    },
+    {
+      "id": "ap-c1-245",
+      "enunciado": "Diferencie malformación, disrupción y deformación según su mecanismo y riesgo de recurrencia.",
+      "alternativas": [
+        "Malformación: error intrínseco de la morfogenia; disrupción: destrucción extrínseca de un órgano ya formado, sin riesgo de recurrencia; deformación: compresión mecánica (2% de los recién nacidos)",
+        "Malformación: compresión mecánica intrauterina, no hereditaria; disrupción: error intrínseco de la morfogenia con alta recurrencia; deformación: destrucción de un órgano ya formado por bridas amnióticas",
+        "Malformación: destrucción de un órgano ya formado, siempre hereditaria; disrupción: alteración de la forma por compresión, con recurrencia de 2%; deformación: error génico de la morfogenia",
+        "Malformación: constelación de anomalías a partir de un defecto único; disrupción: malformación hereditaria con riesgo aumentado; deformación: destrucción extrínseca por agentes infecciosos",
+        "Malformación, disrupción y deformación son sinónimos de anomalía estructural, y las tres comparten el mismo riesgo de recurrencia familiar"
+      ],
+      "respuesta": 0,
+      "pista": "El eje es error intrínseco del desarrollo frente a daño o compresión externos.",
+      "argumento": "La malformación es un error intrínseco primario de la morfogenia; la disrupción es destrucción extrínseca de un órgano formado (bridas amnióticas), no hereditaria y sin recurrencia; la deformación es compresión mecánica (2% de los recién nacidos). El pie zambo por oligohidramnios es deformación de la secuencia de Potter, no malformación.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap10",
+        "malformaciones"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 454-455"
+    },
+    {
+      "id": "ap-c1-246",
+      "enunciado": "Defina secuencia y síndrome malformativo, con sus ejemplos típicos.",
+      "alternativas": [
+        "Secuencia: constelación de malformaciones de causa cromosómica común; síndrome: cascada de anomalías a partir de un defecto único, como la agenesia renal de la secuencia de Potter",
+        "Secuencia: cascada de anomalías desde un defecto único, como la de Potter por oligohidramnios; síndrome: constelación de malformaciones con causa única, como una cromosomopatía",
+        "Secuencia: anomalías múltiples sin causa identificable; síndrome: anomalías causadas por fuga crónica de líquido amniótico con cara aplanada y pie zambo",
+        "Secuencia: malformaciones causadas por teratógenos en la organogenia; síndrome: anomalías causadas por teratógenos en el periodo fetal",
+        "Secuencia y síndrome son equivalentes, y ambos se definen por la presencia de amnios nudoso, hipoplasia pulmonar y luxación de cadera"
+      ],
+      "respuesta": 1,
+      "pista": "Un defecto inicial que arrastra una cascada frente a una constelación sin eje único.",
+      "argumento": "La secuencia es una cascada desde un defecto único (Potter: cara aplanada, pie zambo, luxación de cadera, hipoplasia pulmonar, amnios nudoso); el síndrome es una constelación sin defecto inicial único, con causa única (cromosómica, vírica). En Potter la causa más frecuente es la fuga crónica de líquido amniótico, no la agenesia renal.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap10",
+        "malformaciones"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 455"
+    },
+    {
+      "id": "ap-c1-247",
+      "enunciado": "¿En qué periodo es máxima la sensibilidad a los teratógenos y qué produce la exposición durante el periodo fetal?",
+      "alternativas": [
+        "Máxima sensibilidad en las 3 primeras semanas, cuando el daño causa malformaciones mayores; en el periodo fetal el efecto es exclusivamente abortivo",
+        "Máxima sensibilidad entre las semanas 9 y 20, durante el crecimiento fetal; en la organogenia solo hay retraso del crecimiento",
+        "Máxima sensibilidad entre las semanas 3 y 9, en la organogenia; en el periodo fetal hay retraso del crecimiento y lesiones de órganos ya formados",
+        "Máxima sensibilidad en el tercer trimestre, cuando los órganos ya formados son vulnerables; antes de la semana 3 no hay ningún efecto",
+        "La sensibilidad es constante durante toda la gestación, y el mismo teratógeno produce siempre el mismo defecto"
+      ],
+      "respuesta": 2,
+      "pista": "Organogenia es la palabra clave del periodo crítico.",
+      "argumento": "El periodo crítico son las semanas 3-9 (máximo en 4-5), durante la organogenia: malformaciones. Las 3 primeras semanas causan aborto o recuperación sin malformación; el periodo fetal causa retraso del crecimiento y lesiones de órganos formados. El tipo de defecto depende del momento de la exposición.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap10",
+        "teratogenos"
+      ],
+      "dificultad": "facil",
+      "fuente": "Robbins 10e, p. 456"
+    },
+    {
+      "id": "ap-c1-248",
+      "enunciado": "Relacione ciclopamina, ácido valproico y ácido retinoico con la vía alterada y sus defectos característicos.",
+      "alternativas": [
+        "Ciclopamina: altera genes HOX con defectos vertebrales; valproico: inhibe Hedgehog y produce holoprosencefalia; retinoico: altera la vía Wnt con defectos renales",
+        "Ciclopamina: activa la vía TGF-beta con paladar hendido; valproico: inhibe Hedgehog con ciclopía; retinoico: altera genes HOX con holoprosencefalia",
+        "Ciclopamina: altera la vía Wnt con defectos cardiacos; valproico: altera la vía TGF-beta con defectos de tubo neural; retinoico: inhibe Hedgehog con defectos de miembros",
+        "Ciclopamina: inhibe Hedgehog (holoprosencefalia y ciclopía); valproico: altera genes HOX (miembros, vértebras, cara); retinoico: vía TGF-beta (SNC, corazón, cara)",
+        "Las tres sustancias actúan sobre la vía Hedgehog, y todas producen holoprosencefalia indistinguible de la forma familiar"
+      ],
+      "respuesta": 3,
+      "pista": "Tres vías distintas: una da ciclopía, otra afecta HOX y la tercera se asocia a paladar hendido.",
+      "argumento": "Ciclopamina inhibe Hedgehog (holoprosencefalia, ciclopía); el valproico altera HOX (miembros, vértebras, craneofacial); el ácido retinoico actúa por TGF-beta (SNC, corazón, cara). Las mutaciones familiares de Hedgehog también causan holoprosencefalia; el ratón Tgfb3 señala TGF-beta en el paladar.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap10",
+        "teratogenos"
+      ],
+      "dificultad": "dificil",
+      "fuente": "Robbins 10e, p. 457"
+    },
+    {
+      "id": "ap-c1-249",
+      "enunciado": "Enumere los factores de riesgo de prematuridad y las complicaciones típicas del recién nacido prematuro.",
+      "alternativas": [
+        "Gestación múltiple, tabaquismo materno y decúbito prono; complicaciones: retinopatía del prematuro, kernícter y anemia eritroide por parvovirus B19",
+        "Infección intrauterina por TORCH e incompatibilidad Rh; complicaciones: membranas hialinas, hidropesía fetal y sepsis por estreptococo del grupo B",
+        "RPM después de la semana 37, oligohidramnios por agenesia renal y bridas amnióticas; complicaciones: neumatosis intestinal y fibroplasia retrolental",
+        "Malformaciones fetales con FGR simétrico y cromosomopatías; complicaciones: hipoplasia pulmonar, amnios nudoso y luxación de cadera",
+        "RPMPT, infección intrauterina, malformaciones uterinas y gestación múltiple; complicaciones: SDR, ECN, sepsis y hemorragia intraventricular"
+      ],
+      "respuesta": 4,
+      "pista": "La rotura premembranas antes de la semana 37 es el factor mayor.",
+      "argumento": "RPMPT (3% de embarazos, un tercio de los partos pretérmino), infección intrauterina (25%), malformaciones uterinas, cervicales y placentarias y gestación múltiple; en el prematuro: SDR, ECN, sepsis y hemorragia intraventricular. RPMPT es rotura antes de la semana 37; la RPM es después de la 37.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap10",
+        "prematuridad"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 457-458"
+    },
+    {
+      "id": "ap-c1-250",
+      "enunciado": "¿Qué orientan el FGR simétrico y el FGR asimétrico como causas?",
+      "alternativas": [
+        "Simétrico: causa fetal, como cromosomopatías (hasta 17%) o TORCH; asimétrico: insuficiencia uteroplacentaria, con conservación relativa del encéfalo",
+        "Simétrico: insuficiencia uteroplacentaria por preeclampsia o desprendimiento, con ahorramiento cerebral; asimétrico: causa fetal como cromosomopatías o TORCH",
+        "Simétrico: prematuridad asociada a RPMPT; asimétrico: malformación uterina con compresión placentaria crónica",
+        "Simétrico: baja talla familiar constitucional de los padres; asimétrico: diabetes gestacional mal controlada con macrosomía segmentaria",
+        "Ambos patrones orientan siempre a causa placentaria, y solo difieren en el peso estimado por ultrasonido"
+      ],
+      "respuesta": 0,
+      "pista": "La conservación del encéfalo distingue el patrón desproporcionado.",
+      "argumento": "El FGR simétrico (proporcionado) refleja causa fetal intrínseca: cromosomopatías hasta en 17% y TORCH. El asimétrico (desproporcionado, con encéfalo conservado) refleja insuficiencia uteroplacentaria: preeclampsia, desprendimiento, infartos. Un tercio de los menores de 2.500 g son PEG a término por FGR, no prematuros.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap10",
+        "fgr"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 458"
+    },
+    {
+      "id": "ap-c1-251",
+      "enunciado": "Explique el círculo vicioso del SDR que termina formando las membranas hialinas y qué factores modifican la síntesis de surfactante.",
+      "alternativas": [
+        "La inflamación neutrófila difusa destruye el surfactante y forma abscesos pulmonares; la hiperóxia inicial suprime el VEGF y los glucocorticoides empeoran el cuadro",
+        "Déficit de surfactante con atelectasia, hipoxemia y acidosis; se exuda fibrina que forma las membranas; la insulina suprime la síntesis y los glucocorticoides la aumentan",
+        "La hipoxemia produce vasoconstricción que rompe el endotelio alveolar y genera edema de alta presión; el exceso de oxígeno repone la función alveolar y la insulina protege al pulmón fetal",
+        "El déficit de surfactante origina hemorragia alveolar masiva con depósito de fibrina; la cesárea previa al trabajo de parto protege porque aumenta la síntesis de surfactante",
+        "El exceso de insulina materna estimula la síntesis de surfactante y produce atelectasia por hiperinsuflación; los glucocorticoides suprimen la maduración pulmonar"
+      ],
+      "respuesta": 1,
+      "pista": "Surfactante insuficiente, alveolo que colapsa y fibrina que se deposita.",
+      "argumento": "Déficit de surfactante, atelectasia, hipoxemia, acidosis y vasoconstricción pulmonar; exudación de proteínas y fibrina forma las membranas hialinas, y la hipoxemia agrava el déficit. La insulina suprime la síntesis (hijos de diabéticas) y los glucocorticoides la aumentan; la cesárea electiva eleva el riesgo.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap10",
+        "sdr"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 459"
+    },
+    {
+      "id": "ap-c1-252",
+      "enunciado": "¿Cuál es la patogenia en dos fases de la retinopatía del prematuro?",
+      "alternativas": [
+        "Fase hipóxica inicial con sobreproducción de VEGF y proliferación endotelial; luego la hiperóxia del incubador produce apoptosis retiniana y cicatriz",
+        "Lesión directa del oxígeno sobre el epitelio pigmentario, con desprendimiento retiniano y hemorragias sin participación de factores de crecimiento",
+        "Fase hiperóxica con caída del VEGF y vaso-obliteración; luego sube el VEGF en hipoxia relativa y hay neovascularización retiniana con fibroplasia",
+        "Neovascularización dependiente de FGF en ambas fases, desencadenada por la inmadurez retiniana y agravada por la fototerapia prolongada",
+        "Metaplasia del cristalino por hiperóxia, con cataratas posteriores y desprendimiento secundario de retina"
+      ],
+      "respuesta": 2,
+      "pista": "El VEGF baja primero y sube después.",
+      "argumento": "Fase 1 hiperóxica: cae el VEGF, apoptosis endotelial y vaso-obliteración. Fase 2, en hipoxia relativa: sube el VEGF y hay neovascularización (fibroplasia retrolental). El oxígeno no solo ayuda: la hiperóxia inicial desencadena la primera fase.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap10",
+        "prematuridad"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 460"
+    },
+    {
+      "id": "ap-c1-253",
+      "enunciado": "Lactante de muy bajo peso con heces sanguinolentas, distensión abdominal y gas en la pared intestinal en la radiografía. ¿Diagnóstico, segmentos afectados y morfología?",
+      "alternativas": [
+        "Enfermedad de Hirschsprung con enterocolitis asociada: colon izquierdo y recto agangliónicos, con dilatación proximal masiva y necrosis transmural",
+        "Vólvulo neonatal con isquemia del colon ascendente y transverso, con infarto hemorrágico y perforación sin gas en la pared",
+        "Colitis alérgica por proteínas de la leche: inflamación eosinófila difusa del colon izquierdo, con ulceración superficial y sin gas parietal",
+        "Enterocolitis necrosante: necrosis coagulativa mucosa o transmural, ulceración y burbujas de gas submucosas en íleon terminal y colon derecho",
+        "Enfermedad inflamatoria intestinal neonatal tipo Crohn: granulomas epitelioides y fibrosis transmural del íleon distal"
+      ],
+      "respuesta": 3,
+      "pista": "El gas en la pared intestinal es el hallazgo radiológico decisivo.",
+      "argumento": "Es enterocolitis necrosante: neumatosis intestinal, necrosis coagulativa mucosa o transmural, ulceración, colonización bacteriana y burbujas de gas, sobre todo en íleon terminal, ciego y colon derecho. No existe un patógeno único: prematuridad, alimentación enteral, microbioma alterado y PAF son los factores implicados.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap10",
+        "ecn"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 461"
+    },
+    {
+      "id": "ap-c1-254",
+      "enunciado": "Compare la vía transcervical (ascendente) y la vía transplacentaria de infección perinatal, con sus secuelas típicas.",
+      "alternativas": [
+        "Transcervical: solo infecciones víricas como TORCH, con malformaciones congénitas; transplacentaria: bacterias y herpes simple, con corioamnionitis y funisitis",
+        "Transcervical: parasitosis hematogenas con anemia fetal; transplacentaria: gérmenes ascendentes que producen parto pretérmino por corrosión de las membranas",
+        "Ambas vías producen el mismo cuadro de corioamnionitis y funisitis, y solo difieren en el momento de la gestación en que ocurren",
+        "Transcervical: infección por vía sanguínea de la placenta, con funisitis; transplacentaria: infección ascendente con neumonía por aspiración de líquido amniótico",
+        "Transcervical: bacterias y herpes simple, con corioamnionitis, funisitis, neumonía y sepsis; transplacentaria: TORCH, Listeria, Treponema y parvovirus B19"
+      ],
+      "respuesta": 4,
+      "pista": "Una vía sube por el canal, la otra cruza la placenta por sangre.",
+      "argumento": "La vía ascendente (transcervical) es bacteriana y por herpes simple II: corioamnionitis, funisitis, neumonía por aspiración, sepsis y meningitis; además favorece el parto pretérmino. La transplacentaria es hematológica: TORCH, Listeria, Treponema y parvovirus B19.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap10",
+        "torch"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 461"
+    },
+    {
+      "id": "ap-c1-255",
+      "enunciado": "¿Qué produce el parvovirus B19 en el feto, qué hallazgo histológico lo delata y qué secuelas dejan las infecciones TORCH tempranas?",
+      "alternativas": [
+        "Parvovirus B19 infecta precursores eritroides con inclusiones intranucleares, causando anemia e hidropesía fetal; las TORCH tempranas dejan retraso del crecimiento, cataratas y cardiopatías",
+        "Tropismo por hepatocitos con inclusiones citomegálicas nucleares, causando hepatitis neonatal e hidropesía; las TORCH tempranas causan solo corioamnionitis y funisitis sin secuelas del sistema nervioso",
+        "Tropismo por precursores eritroides con inclusiones citoplasmáticas, causando anemia hemolítica por incompatibilidad Rh; las TORCH tempranas dejan esclerosis mesangial difusa y disgenesia gonadal",
+        "Tropismo por tejido nervioso con neurópilo y seudorrosetas, causando encefalitis congénita; las TORCH tempranas solo producen prematuridad y bajo peso al nacer",
+        "Tropismo por el endotelio vascular con vasculitis necrosante, causando trombosis fetal; las TORCH tempranas dejan calcificaciones corticales exclusivamente"
+      ],
+      "respuesta": 0,
+      "pista": "Inclusiones intranucleares en eritroblastos y un cuadro multisistémico congénito clásico.",
+      "argumento": "El parvovirus B19 infecta precursores eritroides y produce aplasia eritroide con inclusiones intranucleares: anemia, hidropesía, aborto o mortinato. Las TORCH tempranas causan retraso del crecimiento, discapacidad intelectual, cataratas, cardiopatías y defectos óseos. Solo se infecta al 1-5% de fetos de gestantes seronegativas.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap10",
+        "torch"
+      ],
+      "dificultad": "dificil",
+      "fuente": "Robbins 10e, p. 462"
+    },
+    {
+      "id": "ap-c1-256",
+      "enunciado": "¿Qué germen domina la sepsis neonatal precoz y en qué se diferencian la forma precoz y la tardía?",
+      "alternativas": [
+        "Listeria monocitogenes domina la precoz por colonización del canal del parto; la tardía es por estreptococo del grupo B transmitido por personal sanitario",
+        "Estreptococo del grupo B domina la precoz (primeros 7 días: neumonía, sepsis y meningitis); la tardía (7 días a 3 meses) es por Listeria y Candida",
+        "Escherichia coli domina la precoz por vía transplacentaria; la tardía es por virus sincicial respiratorio con neumonía y apnea",
+        "Estafilococo coagulasa negativo domina la precoz; la tardía se caracteriza por neumonía y meningitis en las primeras 48 horas de vida",
+        "Herpes simple II domina la precoz por vía ascendente; la tardía es por parvovirus B19 con anemia e hidropesía"
+      ],
+      "respuesta": 1,
+      "pista": "El germen que se tamiza en el embarazo por colonización vaginal.",
+      "argumento": "La sepsis precoz (primeros 7 días, adquirida en el parto) es dominada por estreptococos del grupo B: neumonía, sepsis y a veces meningitis a los 4-5 días. La tardía (7 días a 3 meses) es sobre todo por Listeria y Candida, con mayor latencia.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap10",
+        "infeccion"
+      ],
+      "dificultad": "facil",
+      "fuente": "Robbins 10e, p. 462"
+    },
+    {
+      "id": "ap-c1-257",
+      "enunciado": "¿Por qué la enfermedad hemolítica por Rh rara vez aparece en el primer embarazo y cómo se previene?",
+      "alternativas": [
+        "La primera exposición induce IgG de baja avidez que no daña al feto; se previene con exanguinotransfusión materna antes de la semana 28",
+        "El feto del primer embarazo es siempre Rh negativo por herencia paterna, por lo que nunca hay sensibilización; la prevención es solo el tamizaje de anticuerpos",
+        "La primera exposición induce IgM que no cruza la placenta; luego la IgG sí cruza; se previene con anti-D a las 28 semanas y 72 h del parto",
+        "La respuesta inmunitaria materna requiere al menos tres embarazos para alcanzar títulos peligrosos; se previene con fototerapia fetal profiláctica",
+        "La inmunización depende de la carga antígenica del parto y no puede prevenirse; solo se trata la anemia con transfusión intrauterina repetida"
+      ],
+      "respuesta": 2,
+      "pista": "El tipo de anticuerpo y su capacidad de cruzar la placenta marcan la diferencia.",
+      "argumento": "La primera exposición produce IgM, que no cruza la placenta; en una gestación posterior la respuesta de IgG es rápida y causa hemólisis. Se previene con RhIg a las 28 semanas, a las 72 h del parto y tras abortos. Los anticuerpos anti-A/B maternos, de tipo IgM, además protegen de la inmunización Rh.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap10",
+        "hidropesia"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 462-463"
+    },
+    {
+      "id": "ap-c1-258",
+      "enunciado": "Explique la anasarca, la hidropesía y el kernícter en la eritroblastosis fetal y dónde se ve la bilirrubina del kernícter.",
+      "alternativas": [
+        "La hemólisis libera bilirrubina conjugada que deposita en la corteza cerebral y produce convulsiones; la anasarca se debe a obstrucción del drenaje linfático cervical",
+        "La anemia causa trombosis venosa hepática con ascitis masiva; el kernícter se ve como depósito de bilirrubina solo en la corteza frontal y occipital",
+        "La insuficiencia cardiaca fetal eleva la presión oncótica y produce edema generalizado; el kernícter afecta exclusivamente la sustancia blanca subcortical",
+        "La anemia produce hipoalbuminemia e insuficiencia cardiaca con anasarca; la bilirrubina no conjugada tiñe ganglios basales, tálamo y cerebelo",
+        "El paso de IgG fetal al torrente materno causa edema por inmunocomplejos; el kernícter es la tinción amarilla del líquido cefalorraquídeo sin daño encefálico"
+      ],
+      "respuesta": 3,
+      "pista": "Presión oncótica baja, presión hidrostática alta y bilirrubina libre en un encéfalo inmaduro.",
+      "argumento": "La anemia produce lesión hepática hipóxica (proteínas a 2-2,5 g/dl, menor presión oncótica) y falla cardiaca (mayor presión hidrostática): anasarca e hidropesía. La bilirrubina no conjugada cruza la BHE inmadura y tiñe de amarillo ganglios basales, tálamo, cerebelo, sustancia gris y médula, no la corteza. Tratamiento: fototerapia y exanguinotransfusión.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap10",
+        "hidropesia"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 463-464"
+    },
+    {
+      "id": "ap-c1-259",
+      "enunciado": "Enumere las tres causas más importantes de hidropesía fetal no inmunitaria y un ejemplo de cada una.",
+      "alternativas": [
+        "Incompatibilidad Rh y ABO, hepatitis neonatal por TORCH y diabetes materna mal controlada, en ese orden de frecuencia",
+        "Sepsis neonatal precoz, enterocolitis necrosante perforada y síndrome de aspiración meconial",
+        "Malformaciones urinarias con secuencia de Potter, agenesia pulmonar y fístulas traqueoesofágicas",
+        "Deficit de GALT, déficit de PAH y fibrosis quística con íleo meconial, por insuficiencia cardiaca metabólica",
+        "Malformaciones cardiovasculares, cromosomopatías (45,X, trisomías 21 y 18) y anemia fetal (parvovirus B19)"
+      ],
+      "respuesta": 4,
+      "pista": "Bomba que falla, cromosomas alterados y sangre que falta; hoy es más frecuente que la Rh.",
+      "argumento": "Las tres grandes causas son cardiopatía estructural o arritmia, cromosomopatías (45,X con higroma quístico, trisomías 21 y 18) y anemia fetal (alfa-talasemia, parvovirus B19, transfusión fetofetal); en el 20% la causa es desconocida. Hoy la no inmunitaria supera a la Rh gracias a la profilaxis con RhIg.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap10",
+        "hidropesia"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 462-463"
+    },
+    {
+      "id": "ap-c1-260",
+      "enunciado": "¿Qué defecto enzimático, hallazgos clínicos y variante teratógena caracterizan a la fenilcetonuria?",
+      "alternativas": [
+        "Autosómica recesiva por déficit de PAH, con discapacidad intelectual, hipopigmentación, olor a moho y eccema; la FCN materna causa hijos con microcefalia",
+        "Autosómica dominante por déficit de fenilalanina hidroxilasa, con cataratas, catarata hepática y sepsis fulminante por E. coli; la variante teratógena depende de la galactitoluria materna",
+        "Autosómica recesiva por déficit de GALT, con hipopigmentación, olor a moho y hepatomegalia; la forma teratógena solo afecta a hijos homocigotos de madres con dieta abandonada",
+        "Recesiva ligada al X por déficit de BH4, con hipopigmentación y convulsiones; la FCN materna produce cataratas y seudocirrosis en el recién nacido",
+        "Autosómica recesiva por déficit de PAH, con hiperfenilalaninemia leve que no requiere dieta y que produce solo eccema; no existe variante materna descrita"
+      ],
+      "respuesta": 0,
+      "pista": "Pensar en la fenilalanina como teratógeno materno aunque los hijos sean heterocigotos.",
+      "argumento": "FCN por déficit de PAH, autosómica recesiva, 1/10.000 en raza blanca, con hiperfenilalaninemia >=5 veces lo normal: discapacidad intelectual a los 6 meses, hipopigmentación por déficit de tirosina, olor a moho y eccema. El 2% es por déficit de BH4; la FCN materna (dieta abandonada) causa hijos con discapacidad intelectual y microcefalia.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap10",
+        "metabolismo"
+      ],
+      "dificultad": "dificil",
+      "fuente": "Robbins 10e, p. 465-466"
+    },
+    {
+      "id": "ap-c1-261",
+      "enunciado": "¿Qué enzima falta en la galactosemia clásica, qué metabolitos se acumulan y qué órganos se dañan?",
+      "alternativas": [
+        "Falta la galactocinasa; se acumula galactosa libre exclusivamente, con cataratas aisladas y sin daño hepático ni neurológico",
+        "Falta la GALT; se acumulan galactosa-1-fosfato y galactitol; hay daño hepático, cataratas por galactitol, daño cerebral y sepsis por E. coli",
+        "Falta la uridil transferasa; se acumula solo galactosa-1-fosfato, que produce cataratas, y el daño hepático es por hepatotoxicidad directa del galactonato",
+        "Falta la fenilalanina hidroxilasa; se acumula galactitol por vía alternativa, con daño hepático, cataratas y discapacidad intelectual",
+        "Falta la aldolasa B fructosa; se acumulan galactosa y galactonato, con cataratas, sepsis por E. coli y fibrosis pulmonar"
+      ],
+      "respuesta": 1,
+      "pista": "Las cataratas no las produce el metabolito principal de la vía glicolítica.",
+      "argumento": "Déficit de GALT, autosómico recesivo, 1/60.000: se acumulan galactosa-1-fosfato, galactitol y galactonato; daño hepático (seudocirrosis), cataratas por galactitol (vía alternativa), daño cerebral y sepsis fulminante por E. coli. Tratamiento: dieta sin galactosa.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap10",
+        "metabolismo"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 466"
+    },
+    {
+      "id": "ap-c1-262",
+      "enunciado": "Explique el modelo de triple riesgo del SMSL, su ventana de máxima incidencia y los factores modificables que lo previenen.",
+      "alternativas": [
+        "Intersección de prematuridad, infección respiratoria y arritmia genética demostrable; el pico está en los 9-12 meses y la prevención exige monitorización cardiorrespiratoria domiciliaria en todos los lactantes",
+        "Intersección de cromosomopatía, kernícter y bajo peso; el pico ocurre entre los 4 y 6 meses y la prevención depende de la suplementación con hierro y vitamina D",
+        "Lactante vulnerable, periodo crítico de desarrollo homeostático y factor estresante exógeno; 90% en los primeros 6 meses, con pico a los 2-4 meses; prevención con decúbito supino",
+        "Intersección de tabaquismo paterno, lactancia artificial y sueño compartido; el 90% ocurre después de los 6 meses y la postura lateral es una alternativa aceptada al supino",
+        "Modelo bifactorial de vulnerabilidad genética y muerte en la cuna, con pico a los 12 meses; los factores modificables son solo los ambientales del hospital de nacimiento"
+      ],
+      "respuesta": 2,
+      "pista": "Tres círculos que se cruzan y una postura que la American Academy of Pediatrics recomienda.",
+      "argumento": "Triple riesgo: lactante vulnerable, periodo crítico de desarrollo homeostático y factor estresante exógeno; 90% en los primeros 6 meses, pico a los 2-4 meses. Prevención: decúbito supino (la postura lateral no es alternativa fiable), evitar superficie blanda, compartir cama, hipertermia y tabaco.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap10",
+        "smsl"
+      ],
+      "dificultad": "dificil",
+      "fuente": "Robbins 10e, p. 474-475"
+    },
+    {
+      "id": "ap-c1-263",
+      "enunciado": "¿Qué hallazgos sugiere la autopsia en un SMSL y cuál es su valor real?",
+      "alternativas": [
+        "Hallazgos diagnósticos constantes de inflamación viral del tronco encefálico, con neurópilo y seudorrosetas; su valor es confirmar el SMSL por histología",
+        "Petéquias masivas de la pleura y el epicardio presentes en el 100% de los casos, cuyo número establece la certeza diagnóstica de SMSL",
+        "Signos específicos de asfixia mecánica, con petequias conjuntivales y hemorragia del tímpano que confirmar la compresión externa del tórax",
+        "Hallazgos sutiles y no constantes (petequias en el 80%, pulmones congestivos, astrogliosis); sirven para descartar otras causas, no para confirmar",
+        "Membranas hialinas pulmonares y necrosis coagulativa hepática, que descartan el SMSL y orientan a sepsis bacteriana precoz"
+      ],
+      "respuesta": 3,
+      "pista": "La autopsia no confirma nada: lo que hace es excluir.",
+      "argumento": "Los hallazgos son sutiles y no constantes: petequias (80%, timo, pleura, epicardio), pulmones congestivos con edema, infección respiratoria alta reciente, astrogliosis del tronco y cerebelo, posible hipoplasia del núcleo arciforme y hematopoyesis extramedular hepática. Sirven para descartar otras causas de MSIL, no para confirmar el SMSL.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap10",
+        "smsl"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 474"
+    },
+    {
+      "id": "ap-c1-264",
+      "enunciado": "¿Cuál es la histología del neuroblastoma, sus marcadores, qué produce el 90% de los casos y qué es el estadio 4S?",
+      "alternativas": [
+        "Células fusoideas en haces entrecruzados con neurópilo y rosetas perivasculares; sinaptofisina y cromogranina; produce serotonina; el estadio 4S es el tumor bilateral suprarrenal con invasión de vena cava en lactantes",
+        "Células epitelioides con puentes intercelulares y queratinización; enolasa neuronal y WT1; produce aldosterona; el estadio 4S es la diseminación peritoneal masiva en niños mayores de 5 años",
+        "Células grandes claras con neurópilo basal; marcadores de estirpe mesenquimática; produce catecolaminas en el 100%; el estadio 4S equivale al tumor bilateral con metástasis óseas múltiples",
+        "Células redondas azules con rosetas de Flexner-Wintersteiner; marcadores fotoreceptores; produce dopamina libre; el estadio 4S es tumor suprarrenal bilateral con regresión espontánea en adolescentes",
+        "Células primitivas pequeñas con neurópilo y seudorrosetas de Homer-Wright; enolasa y PHOX2B; 90% produce catecolaminas; el 4S es tumor localizado con metástasis en piel, hígado y/o médula <10% en lactantes"
+      ],
+      "respuesta": 4,
+      "pista": "Maligno más diagnosticado en lactancia, de la cresta neural, con buen pronóstico metastásico peculiar.",
+      "argumento": "Neuroblastoma de cresta neural (40% suprarrenal): células pequeñas en láminas con neurópilo y seudorrosetas de Homer-Wright; enolasa neuronal específica y PHOX2B; 90% produce catecolaminas (AVM, AHV). Estadio 4S: tumor localizado con metástasis en piel, hígado y/o médula <10% en lactantes <1 año, con regresión. MYCN amplificado (20-30%) es alto riesgo independiente.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap10",
+        "neuroblastoma"
+      ],
+      "dificultad": "dificil",
+      "fuente": "Robbins 10e, p. 477-480"
+    },
+    {
+      "id": "ap-c1-265",
+      "enunciado": "Compare los tres síndromes con riesgo aumentado de tumor de Wilms: WAGR, Denys-Drash y Beckwith-Wiedemann.",
+      "alternativas": [
+        "WAGR: deleción 11p13 (WT1, PAX6), aniridia, riesgo ~33%; Denys-Drash: mutación dominante negativa de WT1, esclerosis mesangial, riesgo ~90%; Beckwith-Wiedemann: 11p15.5, IGF2, macroglosia y organomegalia",
+        "WAGR: mutación del dedo de zinc de WT1 con disgenesia gonadal, riesgo ~90%; Denys-Drash: deleción 11p15.5 con macroglosia y onfalocele, riesgo ~33%; Beckwith-Wiedemann: deleción de PAX6 con aniridia aislada, sin riesgo tumoral",
+        "WAGR: alteración de la impronta con sobreexpresión de IGF2 y organomegalia, riesgo ~90%; Denys-Drash: deleción de WT1 y PAX6 con aniridia, riesgo ~33%; Beckwith-Wiedemann: mutación dominante negativa de WT1 con esclerosis mesangial difusa",
+        "Los tres síndromes son deleciones contiguas del cromosoma 11p13 con igual mecanismo y riesgo de Wilms cercano al 90%",
+        "WAGR: trisomía 18 con esclerosis mesangial; Denys-Drash: trisomía 21 con organomegalia; Beckwith-Wiedemann: monosomía 45,X con higroma quístico y riesgo tumoral"
+      ],
+      "respuesta": 0,
+      "pista": "Dos tocan WT1 en 11p13 y uno toca la impronta de IGF2 en 11p15.5.",
+      "argumento": "WAGR: deleción 11p13 (WT1, PAX6), aniridia, GU, discapacidad intelectual, riesgo ~33%. Denys-Drash: dominante negativo del dedo de zinc de WT1, disgenesia gonadal y esclerosis mesangial difusa, riesgo ~90%. Beckwith-Wiedemann: 11p15.5 (WT2), impronta con IGF2, organomegalia, macroglosia, hemihipertrofia, onfalocele. Solo el 10% de los Wilms esporádicos muta WT1.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap10",
+        "wilms"
+      ],
+      "dificultad": "dificil",
+      "fuente": "Robbins 10e, p. 480-481"
+    },
+    {
+      "id": "ap-c1-266",
+      "enunciado": "¿Cuáles son los tipos de teratoma, dónde se localizan los más frecuentes en la infancia y qué son los tumores de células azules redondas pequeñas?",
+      "alternativas": [
+        "Teratomas benignos (75%), premalignos (12%) y metastásicos; los más frecuentes en la infancia son los ováricos en niñas y los mediastínicos en niños; los tumores de células azules son siempre carcinomas indiferenciados de células grandes",
+        "Teratomas maduros (benignos, 75%), inmaduros o malignos (12%); los sacrococcígeos son los más frecuentes; las células azules redondas pequeñas son tumores embrionarios como neuroblastoma, Wilms, linfoma, rabdomiosarcoma y Ewing",
+        "Teratomas maduros, inmaduros y mixtos; los más frecuentes en la infancia son los intracraneales; los tumores de células azules redondas pequeñas incluyen solo neuroblastoma y rabdomiosarcoma",
+        "Teratomas quísticos (75%), sólidos y degenerados; la localización pediátrica más frecuente es el estroma gonadal, y los tumores de células azules incluyen teratoma inmaduro, Wilms y coriocarcinoma",
+        "Todos los teratomas pediátricos son malignos (75%) y maduros (12%); los tumores de células azules redondas pequeñas son metástasis de tumores de adultos indiferenciados"
+      ],
+      "respuesta": 1,
+      "pista": "La malignidad pediátrica correlaciona con la proporción de tejido inmaduro, sobre todo neuroepitelial.",
+      "argumento": "Teratomas: maduros (benignos, 75%), inmaduros (potencial indeterminado) y malignos (12%); los sacrococcígeos son los más frecuentes en la infancia (40% o más), 4 veces más en niñas, con picos a los 2 años y en la adolescencia. Las células azules redondas pequeñas son tumores embrionarios indiferenciados: neuroblastoma, Wilms, linfoma, rabdomiosarcoma, Ewing/PNET, meduloblastoma y retinoblastoma.",
+      "tipo": "directa",
+      "tags": [
+        "c1",
+        "cap10",
+        "teratomas"
+      ],
+      "dificultad": "media",
+      "fuente": "Robbins 10e, p. 476-477"
+    }
+  ]
+}
