@@ -22,6 +22,7 @@
         "muerte_celular"
       ],
       "dificultad": "facil",
+      "prioridad": "P1",
       "fuente": "Robbins 10e, p. 43"
     },
     {
@@ -44,6 +45,7 @@
         "necrosis"
       ],
       "dificultad": "media",
+      "prioridad": "P1",
       "fuente": "Robbins 10e, p. 40-41"
     },
     {
@@ -66,6 +68,7 @@
         "necrosis"
       ],
       "dificultad": "media",
+      "prioridad": "P1",
       "fuente": "Robbins 10e, p. 40"
     },
     {
@@ -88,6 +91,7 @@
         "causas"
       ],
       "dificultad": "facil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 36"
     },
     {
@@ -110,6 +114,7 @@
         "conceptos"
       ],
       "dificultad": "facil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 33-34"
     },
     {
@@ -132,6 +137,7 @@
         "tiempos"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 36"
     },
     {
@@ -154,6 +160,7 @@
         "lesion_reversible"
       ],
       "dificultad": "facil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 37"
     },
     {
@@ -176,6 +183,7 @@
         "tecnica"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 37, 40"
     },
     {
@@ -198,6 +206,7 @@
         "atp"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 50-51"
     },
     {
@@ -220,6 +229,7 @@
         "mitocondria"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 50"
     },
     {
@@ -242,6 +252,7 @@
         "calcio"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 54"
     },
     {
@@ -264,6 +275,7 @@
         "radicales"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 52-53"
     },
     {
@@ -286,6 +298,7 @@
         "antioxidantes"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 53"
     },
     {
@@ -308,6 +321,7 @@
         "estres_re"
       ],
       "dificultad": "dificil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 54-55"
     },
     {
@@ -330,6 +344,7 @@
         "isquemia"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 55"
     },
     {
@@ -352,6 +367,7 @@
         "reperfusion"
       ],
       "dificultad": "dificil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 56"
     },
     {
@@ -374,6 +390,7 @@
         "muerte_celular"
       ],
       "dificultad": "facil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 39, 42-43"
     },
     {
@@ -396,6 +413,7 @@
         "caspasas"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 44, 46"
     },
     {
@@ -418,6 +436,7 @@
         "apoptosis_intrinseca"
       ],
       "dificultad": "dificil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 44-45"
     },
     {
@@ -440,6 +459,7 @@
         "apoptosis_extrinseca"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 45-46"
     },
     {
@@ -462,6 +482,7 @@
         "eferocitosis"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 46"
     },
     {
@@ -484,6 +505,7 @@
         "muerte_regulada"
       ],
       "dificultad": "dificil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 47"
     },
     {
@@ -506,6 +528,7 @@
         "adaptaciones"
       ],
       "dificultad": "facil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 35, 57-61"
     },
     {
@@ -528,6 +551,7 @@
         "hipertrofia"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 58-59"
     },
     {
@@ -550,6 +574,7 @@
         "atrofia"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 59-60"
     },
     {
@@ -572,6 +597,7 @@
         "metaplasia"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 61"
     },
     {
@@ -594,6 +620,7 @@
         "calcificacion"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 65-66"
     },
     {
@@ -616,13 +643,14 @@
         "envejecimiento"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 67"
     },
     {
       "id": "ap-c1-039",
       "enunciado": "¿Cuál es la evolución habitual esperada en un proceso inflamatorio agudo?",
       "alternativas": [
-        "Resolución, cicatrización o cronicidad, según el agente.",
+        "Resolución completa, curación por reposición de tejido conjuntivo o progresión a inflamación crónica",
         "Progresión constante a inflamación crónica en todo proceso agudo, con fibrosis y destrucción tisular sostenida.",
         "Necrosis tisular extensa y muerte como destino habitual.",
         "Resolución espontánea sin posibilidad de cicatriz.",
@@ -638,6 +666,7 @@
         "inflamacion"
       ],
       "dificultad": "media",
+      "prioridad": "P1",
       "fuente": "Robbins 10e, p. 95, 102"
     },
     {
@@ -660,6 +689,7 @@
         "inflamacion"
       ],
       "dificultad": "facil",
+      "prioridad": "P2",
       "fuente": "Robbins 10e, p. 73, 79"
     },
     {
@@ -682,6 +712,7 @@
         "inflamacion"
       ],
       "dificultad": "media",
+      "prioridad": "P2",
       "fuente": "Robbins 10e, p. 87"
     },
     {
@@ -704,6 +735,7 @@
         "inflamacion"
       ],
       "dificultad": "facil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 75"
     },
     {
@@ -726,6 +758,7 @@
         "inflamacion"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 75, 76"
     },
     {
@@ -748,6 +781,7 @@
         "inflamacion"
       ],
       "dificultad": "dificil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 76"
     },
     {
@@ -770,6 +804,7 @@
         "inflamacion"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 75"
     },
     {
@@ -792,6 +827,7 @@
         "inflamacion"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 77-79"
     },
     {
@@ -814,6 +850,7 @@
         "inflamacion"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 78"
     },
     {
@@ -836,6 +873,7 @@
         "inflamacion"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 79, 91"
     },
     {
@@ -858,6 +896,7 @@
         "inflamacion"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 79"
     },
     {
@@ -880,6 +919,7 @@
         "inflamacion"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 81, 97"
     },
     {
@@ -902,6 +942,7 @@
         "inflamacion"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 80"
     },
     {
@@ -924,6 +965,7 @@
         "inflamacion"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 82"
     },
     {
@@ -946,6 +988,7 @@
         "inflamacion"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 83"
     },
     {
@@ -968,6 +1011,7 @@
         "inflamacion"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 85, 88"
     },
     {
@@ -990,6 +1034,7 @@
         "inflamacion"
       ],
       "dificultad": "facil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 86"
     },
     {
@@ -1012,6 +1057,7 @@
         "inflamacion"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 88"
     },
     {
@@ -1034,6 +1080,7 @@
         "inflamacion"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 89, 90"
     },
     {
@@ -1056,6 +1103,7 @@
         "inflamacion"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 91"
     },
     {
@@ -1078,6 +1126,7 @@
         "inflamacion"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 83"
     },
     {
@@ -1100,6 +1149,7 @@
         "inflamacion"
       ],
       "dificultad": "facil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 96, 97"
     },
     {
@@ -1122,6 +1172,7 @@
         "inflamacion"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 98"
     },
     {
@@ -1144,6 +1195,7 @@
         "inflamacion"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 100, 101"
     },
     {
@@ -1166,6 +1218,7 @@
         "inflamacion"
       ],
       "dificultad": "facil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 101, 102"
     },
     {
@@ -1188,6 +1241,7 @@
         "inflamacion"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 102"
     },
     {
@@ -1210,6 +1264,7 @@
         "inflamacion"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 102"
     },
     {
@@ -1220,7 +1275,7 @@
         "Ambas son pasivas; la hiperemia es capilar y la congestión es linfática.",
         "Ambas son activas; la hiperemia es neural y la congestión es miogénica.",
         "La hiperemia es cianótica por hemoglobina desoxigenada; la congestión es roja y cálida.",
-        "Hiperemia: activa, arteriolar, por aumento del aporte; congestión: pasiva, venosa, por dificultad del retorno."
+        "Hiperemia: proceso activo por dilatación arteriolar; congestión: proceso pasivo por menor flujo de salida venoso"
       ],
       "respuesta": 4,
       "pista": "Activo frente a pasivo; el pulmón rojo-azulado con macrófagos cargados orienta a una de ellas.",
@@ -1232,6 +1287,7 @@
         "hemodinamia"
       ],
       "dificultad": "facil",
+      "prioridad": "P1",
       "fuente": "Robbins 10e, p. 117"
     },
     {
@@ -1239,7 +1295,7 @@
       "enunciado": "¿Cuál es la diferencia entre embolia y trombosis, y cuál es el tipo de embolismo más frecuente?",
       "alternativas": [
         "La trombosis viaja por la sangre hasta impactar a distancia; la embolia se forma en el sitio mismo de la lesión endotelial.",
-        "Trombosis: coágulo formado en el sitio; embolia: masa desprendida que viaja; el tipo más frecuente es el tromboembolismo.",
+        "Trombosis: se forma en el sitio; embolia: masa desprendida que migra. La más frecuente es el tromboembolismo",
         "El embolismo más frecuente es el de líquido amniótico por su alta incidencia obstétrica.",
         "El embolismo más frecuente es el graso, tras fracturas de huesos largos.",
         "La embolia siempre es un coágulo post mortem desprendido de la pared."
@@ -1254,6 +1310,7 @@
         "hemodinamia"
       ],
       "dificultad": "facil",
+      "prioridad": "P1",
       "fuente": "Robbins 10e, p. 130"
     },
     {
@@ -1263,7 +1320,7 @@
         "Obstructivo (anemia grave), hipovolémico (deshidratación leve) y séptico (quemadura extensa sin infección).",
         "Cardiogénico (hemorragia digestiva), hipovolémico (taponamiento cardiaco) y séptico (neumotórax a tensión).",
         "Neurógeno (infarto de miocardio), obstructivo (pérdida de volumen) y anafiláctico (arritmia).",
-        "Cardiogénico (infarto de miocardio, arritmia grave), hipovolémico (hemorragia masiva) y séptico o distributivo (infección bacteriana grave).",
+        "Cardiogénico por falla de bomba, hipovolémico por volumen reducido y séptico por vasodilatación periférica",
         "Cardiogénico (fibrilación auricular aislada sin falla), distributivo (estenosis valvular grave) y hipovolémico (embolia pulmonar masiva aguda)."
       ],
       "respuesta": 3,
@@ -1276,6 +1333,7 @@
         "hemodinamia"
       ],
       "dificultad": "facil",
+      "prioridad": "P1",
       "fuente": "Robbins 10e, p. 134-135"
     },
     {
@@ -1298,6 +1356,7 @@
         "hemodinamia"
       ],
       "dificultad": "media",
+      "prioridad": "P2",
       "fuente": "Robbins 10e, p. 127"
     },
     {
@@ -1306,7 +1365,7 @@
       "alternativas": [
         "Estasis venosa prolongada, hipoxia tisular y acidosis metabólica; el factor más importante es la hipoxia mantenida.",
         "Vasodilatación, fuga capilar y activación de la coagulación; el más importante es el factor tisular.",
-        "Lesión endotelial, estasis o turbulencia del flujo e hipercoagulabilidad; el endotelio es el factor más importante.",
+        "Lesión endotelial, flujo anómalo (estasis o turbulencia) e hipercoagulabilidad",
         "Hipertensión, hiperlipidemia e hiperglicemia; el más importante es el daño vascular crónico.",
         "Turbulencia arterial, bradicardia y leucopenia; el más importante es el flujo lento."
       ],
@@ -1320,6 +1379,7 @@
         "hemodinamia"
       ],
       "dificultad": "facil",
+      "prioridad": "P1",
       "fuente": "Robbins 10e, p. 125"
     },
     {
@@ -1342,6 +1402,7 @@
         "hemodinamia"
       ],
       "dificultad": "media",
+      "prioridad": "P1",
       "fuente": "Robbins 10e, p. 133-134"
     },
     {
@@ -1364,6 +1425,7 @@
         "hemodinamia"
       ],
       "dificultad": "facil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 115"
     },
     {
@@ -1386,6 +1448,7 @@
         "hemodinamia"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 116-117"
     },
     {
@@ -1408,6 +1471,7 @@
         "hemodinamia"
       ],
       "dificultad": "facil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 116"
     },
     {
@@ -1430,6 +1494,7 @@
         "hemodinamia"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 118-119"
     },
     {
@@ -1452,6 +1517,7 @@
         "hemodinamia"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 123-126"
     },
     {
@@ -1474,6 +1540,7 @@
         "hemodinamia"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 120"
     },
     {
@@ -1496,6 +1563,7 @@
         "hemodinamia"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 126"
     },
     {
@@ -1518,6 +1586,7 @@
         "hemodinamia"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 126"
     },
     {
@@ -1540,6 +1609,7 @@
         "hemodinamia"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 126-127"
     },
     {
@@ -1562,6 +1632,7 @@
         "hemodinamia"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 127"
     },
     {
@@ -1584,6 +1655,7 @@
         "hemodinamia"
       ],
       "dificultad": "dificil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 128"
     },
     {
@@ -1606,6 +1678,7 @@
         "hemodinamia"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 128-129"
     },
     {
@@ -1628,6 +1701,7 @@
         "hemodinamia"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 128-129"
     },
     {
@@ -1650,6 +1724,7 @@
         "hemodinamia"
       ],
       "dificultad": "facil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 129"
     },
     {
@@ -1672,6 +1747,7 @@
         "hemodinamia"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 130"
     },
     {
@@ -1694,6 +1770,7 @@
         "hemodinamia"
       ],
       "dificultad": "facil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 130"
     },
     {
@@ -1716,6 +1793,7 @@
         "hemodinamia"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 131"
     },
     {
@@ -1738,6 +1816,7 @@
         "hemodinamia"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 131"
     },
     {
@@ -1760,6 +1839,7 @@
         "hemodinamia"
       ],
       "dificultad": "dificil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 131-132"
     },
     {
@@ -1782,6 +1862,7 @@
         "hemodinamia"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 132"
     },
     {
@@ -1804,6 +1885,7 @@
         "hemodinamia"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 133"
     },
     {
@@ -1826,6 +1908,7 @@
         "hemodinamia"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 134"
     },
     {
@@ -1848,6 +1931,7 @@
         "hemodinamia"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 134"
     },
     {
@@ -1870,6 +1954,7 @@
         "hemodinamia"
       ],
       "dificultad": "facil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 134-138"
     },
     {
@@ -1892,6 +1977,7 @@
         "hemodinamia"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 135-136"
     },
     {
@@ -1914,6 +2000,7 @@
         "hemodinamia"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 138"
     },
     {
@@ -1936,6 +2023,7 @@
         "hemodinamia"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 135"
     },
     {
@@ -1958,14 +2046,15 @@
         "hemodinamia"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 138"
     },
     {
       "id": "ap-c1-100",
       "enunciado": "Lactante con hipotonía generalizada, cardiomegalia masiva y fracaso cardiorrespiratorio. ¿Qué glucogenosis es y qué enzima falta?",
       "alternativas": [
-        "Pompe (tipo II) por déficit de alfa-glucosidasa ácida lisosómica",
-        "Enfermedad de von Gierke (tipo I) por déficit de glucosa-6-fosfatasa hepática",
+        "Pompe: glucogenosis con cardiomegalia masiva y falla cardiorrespiratoria en 2 años",
+        "Enfermedad de von Gierke (tipo I) por déficit de glucosa-6-fosfatasa, con hepatomegalia e hipoglucemia",
         "Enfermedad de McArdle (tipo V) por déficit de glucógeno fosforilasa muscular",
         "Enfermedad de Cori (tipo III) por déficit de enzima desramificadora",
         "Enfermedad de Hers (tipo VI) por déficit de fosforilasa hepática"
@@ -1980,6 +2069,7 @@
         "glucogenosis"
       ],
       "dificultad": "media",
+      "prioridad": "P1",
       "fuente": "Robbins 10e, p. 161-162"
     },
     {
@@ -2002,17 +2092,18 @@
         "cromosomopatias"
       ],
       "dificultad": "facil",
+      "prioridad": "P1",
       "fuente": "Robbins 10e, p. 167-169"
     },
     {
       "id": "ap-c1-102",
       "enunciado": "En el síndrome de Prader-Willi, ¿qué alelo del cromosoma 15 falta o está inactivo?",
       "alternativas": [
-        "El alelo paterno de 15q11-q13",
-        "El alelo materno de 15q11-q13",
-        "El gen UBE3A de origen paterno",
-        "Ambos alelos del cromosoma 15",
-        "El fragmento 22q11.2 de origen materno"
+        "Deleción o pérdida de expresión del cromosoma 15 paterno (15q11-q13)",
+        "Deleción o pérdida de expresión del cromosoma 15 materno (15q11-q13)",
+        "Disomía uniparental paterna del cromosoma 15 con impronta alterada",
+        "Deleción del cromosoma 22q11.2 de origen materno",
+        "Duplicación del brazo largo del cromosoma 15 de origen paterno"
       ],
       "respuesta": 0,
       "pista": "El origen parental del alelo perdido define el diagnóstico: es un espejo con Angelman.",
@@ -2024,6 +2115,7 @@
         "impronta"
       ],
       "dificultad": "media",
+      "prioridad": "P1",
       "fuente": "Robbins 10e, p. 178-179"
     },
     {
@@ -2046,6 +2138,7 @@
         "diagnostico_molecular"
       ],
       "dificultad": "facil",
+      "prioridad": "P2",
       "fuente": "Robbins 10e, p. 181"
     },
     {
@@ -2068,6 +2161,7 @@
         "mutaciones"
       ],
       "dificultad": "facil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 142"
     },
     {
@@ -2090,6 +2184,7 @@
         "mutaciones"
       ],
       "dificultad": "facil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 143"
     },
     {
@@ -2112,6 +2207,7 @@
         "mutaciones"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 142"
     },
     {
@@ -2134,6 +2230,7 @@
         "mutaciones"
       ],
       "dificultad": "dificil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 143"
     },
     {
@@ -2156,6 +2253,7 @@
         "herencia_mendeliana"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 145-146"
     },
     {
@@ -2178,6 +2276,7 @@
         "herencia_mendeliana"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 145-146"
     },
     {
@@ -2200,6 +2299,7 @@
         "herencia_mendeliana"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 144-145"
     },
     {
@@ -2222,6 +2322,7 @@
         "herencia_mendeliana"
       ],
       "dificultad": "facil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 144"
     },
     {
@@ -2244,6 +2345,7 @@
         "tejido_conjuntivo"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 148-149"
     },
     {
@@ -2266,6 +2368,7 @@
         "tejido_conjuntivo"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 150"
     },
     {
@@ -2288,6 +2391,7 @@
         "receptores_ldl"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 151-152"
     },
     {
@@ -2310,6 +2414,7 @@
         "receptores_ldl"
       ],
       "dificultad": "dificil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 153"
     },
     {
@@ -2332,6 +2437,7 @@
         "receptores_ldl"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 151"
     },
     {
@@ -2354,6 +2460,7 @@
         "deposito_lisosomal"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 154-156"
     },
     {
@@ -2376,6 +2483,7 @@
         "deposito_lisosomal"
       ],
       "dificultad": "facil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 156-157"
     },
     {
@@ -2398,6 +2506,7 @@
         "deposito_lisosomal"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 157-158"
     },
     {
@@ -2420,6 +2529,7 @@
         "deposito_lisosomal"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 158-159"
     },
     {
@@ -2442,6 +2552,7 @@
         "deposito_lisosomal"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 160"
     },
     {
@@ -2464,6 +2575,7 @@
         "cromosomopatias"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 165"
     },
     {
@@ -2486,6 +2598,7 @@
         "cromosomopatias"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 166-167"
     },
     {
@@ -2508,6 +2621,7 @@
         "cromosomopatias"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 170-173"
     },
     {
@@ -2530,6 +2644,7 @@
         "herencia_no_clasica"
       ],
       "dificultad": "dificil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 144, 174"
     },
     {
@@ -2552,13 +2667,14 @@
         "herencia_mitocondrial"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 177-178, 185"
     },
     {
       "id": "ap-c1-127",
       "enunciado": "Un paciente con esclerosis sistémica presenta un corazón con fibrosis miocárdica. En otra autopsia, un corazón con vegetaciones endocárdicas verrugosas en válvulas corresponde a qué entidad?",
       "alternativas": [
-        "Endocarditis de Libman-Sacks del LES",
+        "Fibrosis miocárdica y pericarditis; las vegetaciones verrugosas son Libman-Sacks del LES",
         "Endocarditis trombótica no bacteriana de la caquexia",
         "Endocarditis infecciosa por Streptococcus viridans",
         "Valvulopatía reumática crónica con comisuras fusionadas",
@@ -2574,6 +2690,7 @@
         "autoinmunidad"
       ],
       "dificultad": "media",
+      "prioridad": "P1",
       "fuente": "Robbins 10e, p. 228"
     },
     {
@@ -2596,6 +2713,7 @@
         "trasplante"
       ],
       "dificultad": "media",
+      "prioridad": "P1",
       "fuente": "Robbins 10e, p. 236-237"
     },
     {
@@ -2606,7 +2724,7 @@
         "Activar la vía clásica del complemento",
         "Actuar como citolisis directa de células infectadas",
         "Presentar antígenos a linfocitos T vírgenes",
-        "Frenar la respuesta y evitar la autoinmunidad"
+        "Limitan la respuesta inmunitaria e impiden reacciones contra antígenos propios"
       ],
       "respuesta": 4,
       "pista": "Son CD4+ CD25+ FOXP3+, con IL-10 y TGF-beta: ponen el freno.",
@@ -2618,6 +2736,7 @@
         "regulacion"
       ],
       "dificultad": "facil",
+      "prioridad": "P1",
       "fuente": "Robbins 10e, p. 216-217"
     },
     {
@@ -2640,6 +2759,7 @@
         "activacion_t"
       ],
       "dificultad": "media",
+      "prioridad": "P2",
       "fuente": "Robbins 10e, p. 200"
     },
     {
@@ -2662,6 +2782,7 @@
         "hipersensibilidad"
       ],
       "dificultad": "facil",
+      "prioridad": "P1",
       "fuente": "Robbins 10e, p. 204-205"
     },
     {
@@ -2684,6 +2805,7 @@
         "inmunidad_basica"
       ],
       "dificultad": "facil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 190"
     },
     {
@@ -2706,6 +2828,7 @@
         "inmunidad_innata"
       ],
       "dificultad": "dificil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 191-192"
     },
     {
@@ -2728,6 +2851,7 @@
         "inmunidad_innata"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 192-193"
     },
     {
@@ -2750,6 +2874,7 @@
         "diagnostico"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 194"
     },
     {
@@ -2772,6 +2897,7 @@
         "cph"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 198-199"
     },
     {
@@ -2794,6 +2920,7 @@
         "subtipos_cd4"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 201-202"
     },
     {
@@ -2816,6 +2943,7 @@
         "citolisis"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 213"
     },
     {
@@ -2838,6 +2966,7 @@
         "activacion_t"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 200"
     },
     {
@@ -2860,6 +2989,7 @@
         "linfocito_b"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 196"
     },
     {
@@ -2882,6 +3012,7 @@
         "linfocito_b"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 203"
     },
     {
@@ -2904,6 +3035,7 @@
         "anticuerpos"
       ],
       "dificultad": "facil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 202-203"
     },
     {
@@ -2926,6 +3058,7 @@
         "complemento"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 209"
     },
     {
@@ -2948,6 +3081,7 @@
         "hipersensibilidad"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 211-212"
     },
     {
@@ -2970,6 +3104,7 @@
         "hipersensibilidad"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 209-210"
     },
     {
@@ -2992,6 +3127,7 @@
         "hipersensibilidad"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 205"
     },
     {
@@ -3014,6 +3150,7 @@
         "hipersensibilidad"
       ],
       "dificultad": "facil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 205-207"
     },
     {
@@ -3036,6 +3173,7 @@
         "hipersensibilidad"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 213-214"
     },
     {
@@ -3058,6 +3196,7 @@
         "tolerancia"
       ],
       "dificultad": "dificil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 216"
     },
     {
@@ -3080,6 +3219,7 @@
         "tolerancia"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 216-217"
     },
     {
@@ -3102,6 +3242,7 @@
         "les"
       ],
       "dificultad": "facil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 223-224"
     },
     {
@@ -3124,6 +3265,7 @@
         "les"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 225-228"
     },
     {
@@ -3146,6 +3288,7 @@
         "sjogren"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 229-231"
     },
     {
@@ -3168,6 +3311,7 @@
         "esclerosis_sistemica"
       ],
       "dificultad": "facil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 231-234"
     },
     {
@@ -3190,6 +3334,7 @@
         "trasplante"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 236-237"
     },
     {
@@ -3212,6 +3357,7 @@
         "trasplante"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 238"
     },
     {
@@ -3234,6 +3380,7 @@
         "inmunodeficiencia"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 244-246"
     },
     {
@@ -3256,6 +3403,7 @@
         "vih"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 247"
     },
     {
@@ -3278,6 +3426,7 @@
         "amiloidosis"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 261"
     },
     {
@@ -3300,6 +3449,7 @@
         "amiloidosis"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 263-264"
     },
     {
@@ -3308,7 +3458,7 @@
       "alternativas": [
         "Bien diferenciados, encapsulados y de crecimiento lento",
         "Su velocidad de crecimiento es el eje que discrimina entre benigno y maligno",
-        "Mal diferenciados o anaplásicos, invasivos y con frecuencia metastásicos",
+        "Anaplasia, polimorfismo, mitosis atípicas, pérdida de polaridad, invasión y metástasis",
         "Siempre de crecimiento rápido, con cápsula verdadera bien delimitada",
         "Benignos al inicio y malignizados solo si metastatizan"
       ],
@@ -3322,6 +3472,7 @@
         "neoplasias"
       ],
       "dificultad": "media",
+      "prioridad": "P1",
       "fuente": "Robbins 10e, p. 270, 276"
     },
     {
@@ -3344,6 +3495,7 @@
         "neoplasias"
       ],
       "dificultad": "media",
+      "prioridad": "P1",
       "fuente": "Robbins 10e, p. 273-274"
     },
     {
@@ -3366,6 +3518,7 @@
         "neoplasias"
       ],
       "dificultad": "media",
+      "prioridad": "P1",
       "fuente": "Robbins 10e, p. 274"
     },
     {
@@ -3388,6 +3541,7 @@
         "nomenclatura"
       ],
       "dificultad": "facil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 268-269"
     },
     {
@@ -3410,6 +3564,7 @@
         "nomenclatura"
       ],
       "dificultad": "facil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 269, 275"
     },
     {
@@ -3432,6 +3587,7 @@
         "nomenclatura"
       ],
       "dificultad": "facil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 269"
     },
     {
@@ -3454,6 +3610,7 @@
         "morfologia"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 273"
     },
     {
@@ -3476,6 +3633,7 @@
         "morfologia"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 270-271"
     },
     {
@@ -3498,6 +3656,7 @@
         "morfologia"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 272"
     },
     {
@@ -3520,6 +3679,7 @@
         "displasia"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 272"
     },
     {
@@ -3542,6 +3702,7 @@
         "displasia"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 272"
     },
     {
@@ -3564,6 +3725,7 @@
         "metastasis"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 274-275"
     },
     {
@@ -3586,6 +3748,7 @@
         "metastasis"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 275-276"
     },
     {
@@ -3608,6 +3771,7 @@
         "metastasis"
       ],
       "dificultad": "dificil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 307-308"
     },
     {
@@ -3630,6 +3794,7 @@
         "metastasis"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 309"
     },
     {
@@ -3652,6 +3817,7 @@
         "oncogenes"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 287"
     },
     {
@@ -3674,6 +3840,7 @@
         "supresores"
       ],
       "dificultad": "dificil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 291, 294"
     },
     {
@@ -3696,6 +3863,7 @@
         "supresores"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 295-296"
     },
     {
@@ -3718,6 +3886,7 @@
         "supresores"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 297"
     },
     {
@@ -3740,6 +3909,7 @@
         "oncogenes"
       ],
       "dificultad": "dificil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 303, 317"
     },
     {
@@ -3762,6 +3932,7 @@
         "carcinogenos"
       ],
       "dificultad": "dificil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 321-322"
     },
     {
@@ -3784,6 +3955,7 @@
         "carcinogenos"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 323"
     },
     {
@@ -3806,6 +3978,7 @@
         "virus"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 324"
     },
     {
@@ -3828,6 +4001,7 @@
         "paraneoplasicos"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 328-329"
     },
     {
@@ -3850,6 +4024,7 @@
         "diagnostico"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 330-331, 335"
     },
     {
@@ -3872,6 +4047,7 @@
         "tecnica"
       ],
       "dificultad": "facil",
+      "prioridad": "P2",
       "fuente": "Robbins 10e, p. 348, 403"
     },
     {
@@ -3894,6 +4070,7 @@
         "virus"
       ],
       "dificultad": "media",
+      "prioridad": "P2",
       "fuente": "Robbins 10e, p. 348, 354-356"
     },
     {
@@ -3916,6 +4093,7 @@
         "sifilis"
       ],
       "dificultad": "media",
+      "prioridad": "P2",
       "fuente": "Robbins 10e, p. 376-379"
     },
     {
@@ -3938,6 +4116,7 @@
         "chlamydia"
       ],
       "dificultad": "dificil",
+      "prioridad": "P2",
       "fuente": "Robbins 10e, p. 381-382, 403"
     },
     {
@@ -3960,6 +4139,7 @@
         "hongos"
       ],
       "dificultad": "media",
+      "prioridad": "P2",
       "fuente": "Robbins 10e, p. 386, 403"
     },
     {
@@ -3982,6 +4162,7 @@
         "sifilis"
       ],
       "dificultad": "media",
+      "prioridad": "P2",
       "fuente": "Robbins 10e, p. 376-379"
     },
     {
@@ -4004,6 +4185,7 @@
         "bacteriologia"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 346, 403"
     },
     {
@@ -4026,6 +4208,7 @@
         "tecnica"
       ],
       "dificultad": "dificil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 364, 371, 403"
     },
     {
@@ -4048,6 +4231,7 @@
         "inflamacion"
       ],
       "dificultad": "facil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 348"
     },
     {
@@ -4070,6 +4254,7 @@
         "inflamacion"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 344, 348"
     },
     {
@@ -4092,6 +4277,7 @@
         "bacterias"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 359-360"
     },
     {
@@ -4114,6 +4300,7 @@
         "bacterias"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 362"
     },
     {
@@ -4136,6 +4323,7 @@
         "bacterias"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 380-381"
     },
     {
@@ -4158,6 +4346,7 @@
         "tuberculosis"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 369, 344"
     },
     {
@@ -4180,6 +4369,7 @@
         "tuberculosis"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 370, 372"
     },
     {
@@ -4202,6 +4392,7 @@
         "tuberculosis"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 371, 373"
     },
     {
@@ -4224,6 +4415,7 @@
         "micobacterias"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 374"
     },
     {
@@ -4246,6 +4438,7 @@
         "lepra"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 375"
     },
     {
@@ -4268,6 +4461,7 @@
         "sifilis"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 376-379"
     },
     {
@@ -4290,6 +4484,7 @@
         "sifilis"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 376-379"
     },
     {
@@ -4312,6 +4507,7 @@
         "chlamydia"
       ],
       "dificultad": "dificil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 381-382"
     },
     {
@@ -4334,6 +4530,7 @@
         "rickettsias"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 382-383"
     },
     {
@@ -4356,6 +4553,7 @@
         "hongos"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 341, 384-385"
     },
     {
@@ -4378,6 +4576,7 @@
         "hongos"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 387-388"
     },
     {
@@ -4400,6 +4599,7 @@
         "hongos"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 388-389"
     },
     {
@@ -4422,6 +4622,7 @@
         "hongos"
       ],
       "dificultad": "facil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 387, 403"
     },
     {
@@ -4444,6 +4645,7 @@
         "virus"
       ],
       "dificultad": "facil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 350"
     },
     {
@@ -4466,6 +4668,7 @@
         "virus"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 354-356"
     },
     {
@@ -4488,6 +4691,7 @@
         "vih"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 344-345, 374, 387, 400, 402-403"
     },
     {
@@ -4510,6 +4714,7 @@
         "anorexia"
       ],
       "dificultad": "media",
+      "prioridad": "P2",
       "fuente": "Robbins 10e, p. 435"
     },
     {
@@ -4532,6 +4737,7 @@
         "medula"
       ],
       "dificultad": "media",
+      "prioridad": "P2",
       "fuente": "Robbins 10e, p. 435"
     },
     {
@@ -4554,6 +4760,7 @@
         "vitaminas"
       ],
       "dificultad": "facil",
+      "prioridad": "P2",
       "fuente": "Robbins 10e, p. 438"
     },
     {
@@ -4564,7 +4771,7 @@
         "El marasmo es por exceso de calorías derivadas del catabolismo tumoral",
         "El marasmo cursa con hipoalbuminemia grave y edema generalizado",
         "El kwashiorkor es carencia dietética pura de calorías sin compromiso proteico",
-        "El kwashiorkor es por privación de proteínas con calorías relativamente preservadas, con hipoalbuminemia, edema e hígado graso"
+        "Marasmo: déficit grave de calorías; kwashiorkor: déficit proteico relativo con edema"
       ],
       "respuesta": 4,
       "pista": "El eje que separa ambos es calorías versus proteínas, y el marcador es la albúmina.",
@@ -4576,6 +4783,7 @@
         "desnutricion"
       ],
       "dificultad": "media",
+      "prioridad": "P1",
       "fuente": "Robbins 10e, p. 434-435"
     },
     {
@@ -4598,6 +4806,7 @@
         "contaminacion"
       ],
       "dificultad": "dificil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 409"
     },
     {
@@ -4620,6 +4829,7 @@
         "monoxido"
       ],
       "dificultad": "facil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 410"
     },
     {
@@ -4642,6 +4852,7 @@
         "contaminacion"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 410"
     },
     {
@@ -4664,6 +4875,7 @@
         "tabaco"
       ],
       "dificultad": "facil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 416-417"
     },
     {
@@ -4686,6 +4898,7 @@
         "metales"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 411-414"
     },
     {
@@ -4708,6 +4921,7 @@
         "metales"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 411-414"
     },
     {
@@ -4730,6 +4944,7 @@
         "metales"
       ],
       "dificultad": "dificil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 413-414"
     },
     {
@@ -4752,6 +4967,7 @@
         "xenobioticos"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 408"
     },
     {
@@ -4774,6 +4990,7 @@
         "alcohol"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 419"
     },
     {
@@ -4796,6 +5013,7 @@
         "alcohol"
       ],
       "dificultad": "dificil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 419-420"
     },
     {
@@ -4818,6 +5036,7 @@
         "alcohol"
       ],
       "dificultad": "facil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 420"
     },
     {
@@ -4840,6 +5059,7 @@
         "farmacos"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 421-423"
     },
     {
@@ -4862,6 +5082,7 @@
         "radiacion"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 429"
     },
     {
@@ -4884,6 +5105,7 @@
         "radiacion"
       ],
       "dificultad": "dificil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 431-432"
     },
     {
@@ -4906,6 +5128,7 @@
         "termicos"
       ],
       "dificultad": "dificil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 428"
     },
     {
@@ -4928,6 +5151,7 @@
         "bulimia"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 435-436"
     },
     {
@@ -4950,6 +5174,7 @@
         "vitaminas"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 438"
     },
     {
@@ -4972,6 +5197,7 @@
         "vitaminas"
       ],
       "dificultad": "dificil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 439-440"
     },
     {
@@ -4994,6 +5220,7 @@
         "vitaminas"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 442-443"
     },
     {
@@ -5016,6 +5243,7 @@
         "obesidad"
       ],
       "dificultad": "dificil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 444-447"
     },
     {
@@ -5038,6 +5266,7 @@
         "obesidad"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 448-449"
     },
     {
@@ -5060,6 +5289,7 @@
         "smsl"
       ],
       "dificultad": "media",
+      "prioridad": "P1",
       "fuente": "Robbins 10e, p. 473-474"
     },
     {
@@ -5067,7 +5297,7 @@
       "enunciado": "Lactante prematuro con cianosis progresiva antes de 30 minutos y radiografía en vidrio esmerilado. ¿Qué alteración etiopatogénica y qué morfología pulmonar caben esperar?",
       "alternativas": [
         "Infiltrado inflamatorio abundante con reacción neutrófila intensa y condensación lobular, por aspiración de líquido amniótico infectado",
-        "Déficit de surfactante por inmadurez, con alveolos colapsados y membranas hialinas eosinófilas en conductos alveolares",
+        "Pulmones sólidos, sin aire, que se hunden; membranas hialinas eosinófilas y alvéolos colapsados",
         "Obstrucción mecánica de la vía aérea por líquido claro, con hiperinsuflación pulmonar y enfisema intersticial difuso",
         "Hipoplasia pulmonar por oligohidramnios, con pulmón hipoplásico y neumotórax bilateral, sin membranas hialinas",
         "Hemorragia alveolar masiva por hipoxia, con pulmón rojo-purpúreo que flota en el agua y edema masivo"
@@ -5082,6 +5312,7 @@
         "sdr"
       ],
       "dificultad": "media",
+      "prioridad": "P1",
       "fuente": "Robbins 10e, p. 459-460"
     },
     {
@@ -5090,7 +5321,7 @@
       "alternativas": [
         "Blastema, cartílago y músculo liso; imita la metanefrogia y la diferenciación mesenquimática",
         "Epitelio, estroma y células ganglionares; imita la migración de la cresta neural al riñón en desarrollo",
-        "Blastema, epitelio y estroma; imita los estadios de la nefrogenia embrionaria",
+        "Blastema, epitelio y estroma: combinación trifásica",
         "Blastema, epitelio y anaplasia; los tres componentes obligatorios imitan el glomérulo fetal",
         "Estroma schwanniano, neurópilo y seudorrosetas; imita la diferenciación de la cresta neural"
       ],
@@ -5104,6 +5335,7 @@
         "wilms"
       ],
       "dificultad": "facil",
+      "prioridad": "P1",
       "fuente": "Robbins 10e, p. 482"
     },
     {
@@ -5113,7 +5345,7 @@
         "Tumor maligno más diagnosticado en lactancia (mediana 18 meses), típico del mediastino posterior o la glándula suprarrenal, con hemorragia y calcificaciones",
         "Tumor renal quístico bilateral de presentación neonatal, asociado a hipertensión grave y a la secuencia de Potter",
         "Tumor renal viloso papilar de adultos que aparece antes de los 10 años en el 5% de los casos, con invasión de la vena renal",
-        "Tumor renal primario más frecuente de la infancia (pico 2-5 años): masa bien delimitada, solitaria, blanda y homogénea, con necrosis o quistes",
+        "Tumor renal primario más frecuente de la infancia; masa bien delimitada y trifásica al corte",
         "Masa renal indurada con carcinoma in situ multifocal bilateral, propia del síndrome de Denys-Drash, con necrosis extensa"
       ],
       "respuesta": 3,
@@ -5126,6 +5358,7 @@
         "wilms"
       ],
       "dificultad": "media",
+      "prioridad": "P1",
       "fuente": "Robbins 10e, p. 480, 482"
     },
     {
@@ -5148,6 +5381,7 @@
         "tumores"
       ],
       "dificultad": "facil",
+      "prioridad": "P2",
       "fuente": "Robbins 10e, p. 477"
     },
     {
@@ -5170,6 +5404,7 @@
         "malformaciones"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 454-455"
     },
     {
@@ -5192,6 +5427,7 @@
         "malformaciones"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 455"
     },
     {
@@ -5214,6 +5450,7 @@
         "teratogenos"
       ],
       "dificultad": "facil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 456"
     },
     {
@@ -5236,6 +5473,7 @@
         "teratogenos"
       ],
       "dificultad": "dificil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 457"
     },
     {
@@ -5258,6 +5496,7 @@
         "prematuridad"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 457-458"
     },
     {
@@ -5280,6 +5519,7 @@
         "fgr"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 458"
     },
     {
@@ -5302,6 +5542,7 @@
         "sdr"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 459"
     },
     {
@@ -5324,6 +5565,7 @@
         "prematuridad"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 460"
     },
     {
@@ -5346,6 +5588,7 @@
         "ecn"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 461"
     },
     {
@@ -5368,6 +5611,7 @@
         "torch"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 461"
     },
     {
@@ -5390,6 +5634,7 @@
         "torch"
       ],
       "dificultad": "dificil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 462"
     },
     {
@@ -5412,6 +5657,7 @@
         "infeccion"
       ],
       "dificultad": "facil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 462"
     },
     {
@@ -5434,6 +5680,7 @@
         "hidropesia"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 462-463"
     },
     {
@@ -5456,6 +5703,7 @@
         "hidropesia"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 463-464"
     },
     {
@@ -5478,6 +5726,7 @@
         "hidropesia"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 462-463"
     },
     {
@@ -5500,6 +5749,7 @@
         "metabolismo"
       ],
       "dificultad": "dificil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 465-466"
     },
     {
@@ -5522,6 +5772,7 @@
         "metabolismo"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 466"
     },
     {
@@ -5544,6 +5795,7 @@
         "smsl"
       ],
       "dificultad": "dificil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 474-475"
     },
     {
@@ -5566,6 +5818,7 @@
         "smsl"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 474"
     },
     {
@@ -5588,6 +5841,7 @@
         "neuroblastoma"
       ],
       "dificultad": "dificil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 477-480"
     },
     {
@@ -5610,6 +5864,7 @@
         "wilms"
       ],
       "dificultad": "dificil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 480-481"
     },
     {
@@ -5632,6 +5887,7 @@
         "teratomas"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 476-477"
     },
     {
@@ -5654,6 +5910,7 @@
         "rinon"
       ],
       "dificultad": "facil",
+      "prioridad": "P2",
       "fuente": "Robbins 10e, p. 900, 906, 909"
     },
     {
@@ -5676,6 +5933,7 @@
         "rinon"
       ],
       "dificultad": "media",
+      "prioridad": "P1",
       "fuente": "Robbins 10e, p. 226, Cap. 6"
     },
     {
@@ -5684,13 +5942,13 @@
       "alternativas": [
         "Nada, el óptico es completamente normal",
         "Solo los depósitos de IgA mesangiales",
-        "Hipercelularidad y aumento de matriz mesangiales",
+        "Sin cambios en microscopía óptica: se diagnostica por inmunofluorescencia y microscopía electrónica",
         "Espículas de la membrana basal glomerular",
         "Borramiento difuso de los pedicelos de los podocitos"
       ],
       "respuesta": 2,
-      "pista": "Distinga lo que ve el óptico de lo que exige inmunofluorescencia.",
-      "argumento": "En H&E se ve hipercelularidad mesangial y aumento de matriz. Los depósitos de IgA solo los demuestra la inmunofluorescencia; el óptico normal es la cambios mínimos, las espículas son de la membranosa con plata y el borramiento de pedicelos es de microscopía electrónica.",
+      "pista": "El nombre del patrón dice si el glomérulo se ve normal al microscopio óptico.",
+      "argumento": "La nefritis mesangial mínima lúpica no tiene cambios estructurales con microscopía óptica: el diagnóstico se hace con inmunofluorescencia y microscopía electrónica. La proliferativa mesangial sí muestra hipercelularidad en H&E, pero sin afectar los capilares glomerulares. Las demás opciones describen lesiones proliferativas, membranosas o esclerosantes, que sí se ven en H&E.",
       "tipo": "directa",
       "tags": [
         "c1",
@@ -5698,6 +5956,7 @@
         "rinon"
       ],
       "dificultad": "media",
+      "prioridad": "P1",
       "fuente": "Robbins 10e, p. 920-921"
     },
     {
@@ -5720,6 +5979,7 @@
         "rinon"
       ],
       "dificultad": "media",
+      "prioridad": "P1",
       "fuente": "Robbins 10e, p. 226, Cap. 6"
     },
     {
@@ -5742,6 +6002,7 @@
         "rinon"
       ],
       "dificultad": "media",
+      "prioridad": "P2",
       "fuente": "Robbins 10e, p. 914"
     },
     {
@@ -5764,6 +6025,7 @@
         "rinon"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 898, 900"
     },
     {
@@ -5786,6 +6048,7 @@
         "rinon"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 900, 905"
     },
     {
@@ -5808,6 +6071,7 @@
         "rinon"
       ],
       "dificultad": "facil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 897, 911-912"
     },
     {
@@ -5830,6 +6094,7 @@
         "rinon"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 908-909"
     },
     {
@@ -5852,6 +6117,7 @@
         "rinon"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 907-909"
     },
     {
@@ -5874,6 +6140,7 @@
         "rinon"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 909-910"
     },
     {
@@ -5896,6 +6163,7 @@
         "rinon"
       ],
       "dificultad": "dificil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 909-910"
     },
     {
@@ -5918,6 +6186,7 @@
         "rinon"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 912-913"
     },
     {
@@ -5940,6 +6209,7 @@
         "rinon"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 912, 915-917"
     },
     {
@@ -5962,6 +6232,7 @@
         "rinon"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 920-921"
     },
     {
@@ -5984,6 +6255,7 @@
         "rinon"
       ],
       "dificultad": "dificil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 226, Cap. 6"
     },
     {
@@ -6006,6 +6278,7 @@
         "rinon"
       ],
       "dificultad": "facil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 926"
     },
     {
@@ -6028,6 +6301,7 @@
         "rinon"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 927-929"
     },
     {
@@ -6050,6 +6324,7 @@
         "rinon"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 930-931"
     },
     {
@@ -6072,6 +6347,7 @@
         "rinon"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 941-943"
     },
     {
@@ -6094,6 +6370,7 @@
         "rinon"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 943-944"
     },
     {
@@ -6116,6 +6393,7 @@
         "rinon"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 948"
     },
     {
@@ -6138,6 +6416,7 @@
         "rinon"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 949-951"
     },
     {
@@ -6160,6 +6439,7 @@
         "rinon"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 951-952"
     },
     {
@@ -6181,6 +6461,7 @@
         "legal"
       ],
       "dificultad": "facil",
+      "prioridad": "P2",
       "fuente": "Base del certamen"
     },
     {
@@ -6202,6 +6483,7 @@
         "legal"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Medicina legal, concepto general"
     },
     {
@@ -6223,6 +6505,7 @@
         "legal"
       ],
       "dificultad": "facil",
+      "prioridad": "P3",
       "fuente": "Medicina legal, concepto general"
     },
     {
@@ -6244,6 +6527,7 @@
         "legal"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Medicina legal, concepto general"
     },
     {
@@ -6265,6 +6549,7 @@
         "legal"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Medicina legal, concepto general"
     },
     {
@@ -6286,6 +6571,7 @@
         "legal"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Medicina legal, concepto general"
     },
     {
@@ -6307,6 +6593,7 @@
         "legal"
       ],
       "dificultad": "facil",
+      "prioridad": "P3",
       "fuente": "Medicina legal, concepto general"
     },
     {
@@ -6328,6 +6615,7 @@
         "legal"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Medicina legal, concepto general"
     },
     {
@@ -6349,6 +6637,7 @@
         "legal"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Medicina legal, concepto general"
     },
     {
@@ -6370,6 +6659,7 @@
         "legal"
       ],
       "dificultad": "dificil",
+      "prioridad": "P3",
       "fuente": "Medicina legal, concepto general"
     }
   ]

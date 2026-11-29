@@ -8,7 +8,7 @@
       "alternativas": [
         "Bien diferenciados, encapsulados y de crecimiento lento",
         "Su velocidad de crecimiento es el eje que discrimina entre benigno y maligno",
-        "Mal diferenciados o anaplásicos, invasivos y con frecuencia metastásicos",
+        "Anaplasia, polimorfismo, mitosis atípicas, pérdida de polaridad, invasión y metástasis",
         "Siempre de crecimiento rápido, con cápsula verdadera bien delimitada",
         "Benignos al inicio y malignizados solo si metastatizan"
       ],
@@ -22,6 +22,7 @@
         "neoplasias"
       ],
       "dificultad": "media",
+      "prioridad": "P1",
       "fuente": "Robbins 10e, p. 270, 276"
     },
     {
@@ -44,6 +45,7 @@
         "neoplasias"
       ],
       "dificultad": "media",
+      "prioridad": "P1",
       "fuente": "Robbins 10e, p. 273-274"
     },
     {
@@ -66,6 +68,7 @@
         "neoplasias"
       ],
       "dificultad": "media",
+      "prioridad": "P1",
       "fuente": "Robbins 10e, p. 274"
     },
     {
@@ -88,6 +91,7 @@
         "nomenclatura"
       ],
       "dificultad": "facil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 268-269"
     },
     {
@@ -110,6 +114,7 @@
         "nomenclatura"
       ],
       "dificultad": "facil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 269, 275"
     },
     {
@@ -132,6 +137,7 @@
         "nomenclatura"
       ],
       "dificultad": "facil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 269"
     },
     {
@@ -154,6 +160,7 @@
         "morfologia"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 273"
     },
     {
@@ -176,6 +183,7 @@
         "morfologia"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 270-271"
     },
     {
@@ -198,6 +206,7 @@
         "morfologia"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 272"
     },
     {
@@ -220,6 +229,7 @@
         "displasia"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 272"
     },
     {
@@ -242,6 +252,7 @@
         "displasia"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 272"
     },
     {
@@ -264,6 +275,7 @@
         "metastasis"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 274-275"
     },
     {
@@ -286,6 +298,7 @@
         "metastasis"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 275-276"
     },
     {
@@ -308,6 +321,7 @@
         "metastasis"
       ],
       "dificultad": "dificil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 307-308"
     },
     {
@@ -330,6 +344,7 @@
         "metastasis"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 309"
     },
     {
@@ -352,6 +367,7 @@
         "oncogenes"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 287"
     },
     {
@@ -374,6 +390,7 @@
         "supresores"
       ],
       "dificultad": "dificil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 291, 294"
     },
     {
@@ -396,6 +413,7 @@
         "supresores"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 295-296"
     },
     {
@@ -418,6 +436,7 @@
         "supresores"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 297"
     },
     {
@@ -440,6 +459,7 @@
         "oncogenes"
       ],
       "dificultad": "dificil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 303, 317"
     },
     {
@@ -462,6 +482,7 @@
         "carcinogenos"
       ],
       "dificultad": "dificil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 321-322"
     },
     {
@@ -484,6 +505,7 @@
         "carcinogenos"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 323"
     },
     {
@@ -506,6 +528,7 @@
         "virus"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 324"
     },
     {
@@ -528,6 +551,7 @@
         "paraneoplasicos"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 328-329"
     },
     {
@@ -550,6 +574,7 @@
         "diagnostico"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 330-331, 335"
     }
   ]

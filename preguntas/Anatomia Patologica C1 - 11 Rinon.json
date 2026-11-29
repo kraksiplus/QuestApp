@@ -22,6 +22,7 @@
         "rinon"
       ],
       "dificultad": "facil",
+      "prioridad": "P2",
       "fuente": "Robbins 10e, p. 900, 906, 909"
     },
     {
@@ -44,6 +45,7 @@
         "rinon"
       ],
       "dificultad": "media",
+      "prioridad": "P1",
       "fuente": "Robbins 10e, p. 226, Cap. 6"
     },
     {
@@ -52,13 +54,13 @@
       "alternativas": [
         "Nada, el óptico es completamente normal",
         "Solo los depósitos de IgA mesangiales",
-        "Hipercelularidad y aumento de matriz mesangiales",
+        "Sin cambios en microscopía óptica: se diagnostica por inmunofluorescencia y microscopía electrónica",
         "Espículas de la membrana basal glomerular",
         "Borramiento difuso de los pedicelos de los podocitos"
       ],
       "respuesta": 2,
-      "pista": "Distinga lo que ve el óptico de lo que exige inmunofluorescencia.",
-      "argumento": "En H&E se ve hipercelularidad mesangial y aumento de matriz. Los depósitos de IgA solo los demuestra la inmunofluorescencia; el óptico normal es la cambios mínimos, las espículas son de la membranosa con plata y el borramiento de pedicelos es de microscopía electrónica.",
+      "pista": "El nombre del patrón dice si el glomérulo se ve normal al microscopio óptico.",
+      "argumento": "La nefritis mesangial mínima lúpica no tiene cambios estructurales con microscopía óptica: el diagnóstico se hace con inmunofluorescencia y microscopía electrónica. La proliferativa mesangial sí muestra hipercelularidad en H&E, pero sin afectar los capilares glomerulares. Las demás opciones describen lesiones proliferativas, membranosas o esclerosantes, que sí se ven en H&E.",
       "tipo": "directa",
       "tags": [
         "c1",
@@ -66,6 +68,7 @@
         "rinon"
       ],
       "dificultad": "media",
+      "prioridad": "P1",
       "fuente": "Robbins 10e, p. 920-921"
     },
     {
@@ -88,6 +91,7 @@
         "rinon"
       ],
       "dificultad": "media",
+      "prioridad": "P1",
       "fuente": "Robbins 10e, p. 226, Cap. 6"
     },
     {
@@ -110,6 +114,7 @@
         "rinon"
       ],
       "dificultad": "media",
+      "prioridad": "P2",
       "fuente": "Robbins 10e, p. 914"
     },
     {
@@ -132,6 +137,7 @@
         "rinon"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 898, 900"
     },
     {
@@ -154,6 +160,7 @@
         "rinon"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 900, 905"
     },
     {
@@ -176,6 +183,7 @@
         "rinon"
       ],
       "dificultad": "facil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 897, 911-912"
     },
     {
@@ -198,6 +206,7 @@
         "rinon"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 908-909"
     },
     {
@@ -220,6 +229,7 @@
         "rinon"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 907-909"
     },
     {
@@ -242,6 +252,7 @@
         "rinon"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 909-910"
     },
     {
@@ -264,6 +275,7 @@
         "rinon"
       ],
       "dificultad": "dificil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 909-910"
     },
     {
@@ -286,6 +298,7 @@
         "rinon"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 912-913"
     },
     {
@@ -308,6 +321,7 @@
         "rinon"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 912, 915-917"
     },
     {
@@ -330,6 +344,7 @@
         "rinon"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 920-921"
     },
     {
@@ -352,6 +367,7 @@
         "rinon"
       ],
       "dificultad": "dificil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 226, Cap. 6"
     },
     {
@@ -374,6 +390,7 @@
         "rinon"
       ],
       "dificultad": "facil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 926"
     },
     {
@@ -396,6 +413,7 @@
         "rinon"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 927-929"
     },
     {
@@ -418,6 +436,7 @@
         "rinon"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 930-931"
     },
     {
@@ -440,6 +459,7 @@
         "rinon"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 941-943"
     },
     {
@@ -462,6 +482,7 @@
         "rinon"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 943-944"
     },
     {
@@ -484,6 +505,7 @@
         "rinon"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 948"
     },
     {
@@ -506,6 +528,7 @@
         "rinon"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 949-951"
     },
     {
@@ -528,6 +551,7 @@
         "rinon"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 951-952"
     }
   ]

@@ -22,6 +22,7 @@
         "muerte_celular"
       ],
       "dificultad": "facil",
+      "prioridad": "P1",
       "fuente": "Robbins 10e, p. 43"
     },
     {
@@ -44,6 +45,7 @@
         "necrosis"
       ],
       "dificultad": "media",
+      "prioridad": "P1",
       "fuente": "Robbins 10e, p. 40-41"
     },
     {
@@ -66,6 +68,7 @@
         "necrosis"
       ],
       "dificultad": "media",
+      "prioridad": "P1",
       "fuente": "Robbins 10e, p. 40"
     },
     {
@@ -88,6 +91,7 @@
         "causas"
       ],
       "dificultad": "facil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 36"
     },
     {
@@ -110,6 +114,7 @@
         "conceptos"
       ],
       "dificultad": "facil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 33-34"
     },
     {
@@ -132,6 +137,7 @@
         "tiempos"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 36"
     },
     {
@@ -154,6 +160,7 @@
         "lesion_reversible"
       ],
       "dificultad": "facil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 37"
     },
     {
@@ -176,6 +183,7 @@
         "tecnica"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 37, 40"
     },
     {
@@ -198,6 +206,7 @@
         "atp"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 50-51"
     },
     {
@@ -220,6 +229,7 @@
         "mitocondria"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 50"
     },
     {
@@ -242,6 +252,7 @@
         "calcio"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 54"
     },
     {
@@ -264,6 +275,7 @@
         "radicales"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 52-53"
     },
     {
@@ -286,6 +298,7 @@
         "antioxidantes"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 53"
     },
     {
@@ -308,6 +321,7 @@
         "estres_re"
       ],
       "dificultad": "dificil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 54-55"
     },
     {
@@ -330,6 +344,7 @@
         "isquemia"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 55"
     },
     {
@@ -352,6 +367,7 @@
         "reperfusion"
       ],
       "dificultad": "dificil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 56"
     },
     {
@@ -374,6 +390,7 @@
         "muerte_celular"
       ],
       "dificultad": "facil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 39, 42-43"
     },
     {
@@ -396,6 +413,7 @@
         "caspasas"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 44, 46"
     },
     {
@@ -418,6 +436,7 @@
         "apoptosis_intrinseca"
       ],
       "dificultad": "dificil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 44-45"
     },
     {
@@ -440,6 +459,7 @@
         "apoptosis_extrinseca"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 45-46"
     },
     {
@@ -462,6 +482,7 @@
         "eferocitosis"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 46"
     },
     {
@@ -484,6 +505,7 @@
         "muerte_regulada"
       ],
       "dificultad": "dificil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 47"
     },
     {
@@ -506,6 +528,7 @@
         "adaptaciones"
       ],
       "dificultad": "facil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 35, 57-61"
     },
     {
@@ -528,6 +551,7 @@
         "hipertrofia"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 58-59"
     },
     {
@@ -550,6 +574,7 @@
         "atrofia"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 59-60"
     },
     {
@@ -572,6 +597,7 @@
         "metaplasia"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 61"
     },
     {
@@ -594,6 +620,7 @@
         "calcificacion"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 65-66"
     },
     {
@@ -616,6 +643,7 @@
         "envejecimiento"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 67"
     }
   ]

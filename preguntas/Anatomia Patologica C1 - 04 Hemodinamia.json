@@ -10,7 +10,7 @@
         "Ambas son pasivas; la hiperemia es capilar y la congestión es linfática.",
         "Ambas son activas; la hiperemia es neural y la congestión es miogénica.",
         "La hiperemia es cianótica por hemoglobina desoxigenada; la congestión es roja y cálida.",
-        "Hiperemia: activa, arteriolar, por aumento del aporte; congestión: pasiva, venosa, por dificultad del retorno."
+        "Hiperemia: proceso activo por dilatación arteriolar; congestión: proceso pasivo por menor flujo de salida venoso"
       ],
       "respuesta": 4,
       "pista": "Activo frente a pasivo; el pulmón rojo-azulado con macrófagos cargados orienta a una de ellas.",
@@ -22,6 +22,7 @@
         "hemodinamia"
       ],
       "dificultad": "facil",
+      "prioridad": "P1",
       "fuente": "Robbins 10e, p. 117"
     },
     {
@@ -29,7 +30,7 @@
       "enunciado": "¿Cuál es la diferencia entre embolia y trombosis, y cuál es el tipo de embolismo más frecuente?",
       "alternativas": [
         "La trombosis viaja por la sangre hasta impactar a distancia; la embolia se forma en el sitio mismo de la lesión endotelial.",
-        "Trombosis: coágulo formado en el sitio; embolia: masa desprendida que viaja; el tipo más frecuente es el tromboembolismo.",
+        "Trombosis: se forma en el sitio; embolia: masa desprendida que migra. La más frecuente es el tromboembolismo",
         "El embolismo más frecuente es el de líquido amniótico por su alta incidencia obstétrica.",
         "El embolismo más frecuente es el graso, tras fracturas de huesos largos.",
         "La embolia siempre es un coágulo post mortem desprendido de la pared."
@@ -44,6 +45,7 @@
         "hemodinamia"
       ],
       "dificultad": "facil",
+      "prioridad": "P1",
       "fuente": "Robbins 10e, p. 130"
     },
     {
@@ -53,7 +55,7 @@
         "Obstructivo (anemia grave), hipovolémico (deshidratación leve) y séptico (quemadura extensa sin infección).",
         "Cardiogénico (hemorragia digestiva), hipovolémico (taponamiento cardiaco) y séptico (neumotórax a tensión).",
         "Neurógeno (infarto de miocardio), obstructivo (pérdida de volumen) y anafiláctico (arritmia).",
-        "Cardiogénico (infarto de miocardio, arritmia grave), hipovolémico (hemorragia masiva) y séptico o distributivo (infección bacteriana grave).",
+        "Cardiogénico por falla de bomba, hipovolémico por volumen reducido y séptico por vasodilatación periférica",
         "Cardiogénico (fibrilación auricular aislada sin falla), distributivo (estenosis valvular grave) y hipovolémico (embolia pulmonar masiva aguda)."
       ],
       "respuesta": 3,
@@ -66,6 +68,7 @@
         "hemodinamia"
       ],
       "dificultad": "facil",
+      "prioridad": "P1",
       "fuente": "Robbins 10e, p. 134-135"
     },
     {
@@ -88,6 +91,7 @@
         "hemodinamia"
       ],
       "dificultad": "media",
+      "prioridad": "P2",
       "fuente": "Robbins 10e, p. 127"
     },
     {
@@ -96,7 +100,7 @@
       "alternativas": [
         "Estasis venosa prolongada, hipoxia tisular y acidosis metabólica; el factor más importante es la hipoxia mantenida.",
         "Vasodilatación, fuga capilar y activación de la coagulación; el más importante es el factor tisular.",
-        "Lesión endotelial, estasis o turbulencia del flujo e hipercoagulabilidad; el endotelio es el factor más importante.",
+        "Lesión endotelial, flujo anómalo (estasis o turbulencia) e hipercoagulabilidad",
         "Hipertensión, hiperlipidemia e hiperglicemia; el más importante es el daño vascular crónico.",
         "Turbulencia arterial, bradicardia y leucopenia; el más importante es el flujo lento."
       ],
@@ -110,6 +114,7 @@
         "hemodinamia"
       ],
       "dificultad": "facil",
+      "prioridad": "P1",
       "fuente": "Robbins 10e, p. 125"
     },
     {
@@ -132,6 +137,7 @@
         "hemodinamia"
       ],
       "dificultad": "media",
+      "prioridad": "P1",
       "fuente": "Robbins 10e, p. 133-134"
     },
     {
@@ -154,6 +160,7 @@
         "hemodinamia"
       ],
       "dificultad": "facil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 115"
     },
     {
@@ -176,6 +183,7 @@
         "hemodinamia"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 116-117"
     },
     {
@@ -198,6 +206,7 @@
         "hemodinamia"
       ],
       "dificultad": "facil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 116"
     },
     {
@@ -220,6 +229,7 @@
         "hemodinamia"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 118-119"
     },
     {
@@ -242,6 +252,7 @@
         "hemodinamia"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 123-126"
     },
     {
@@ -264,6 +275,7 @@
         "hemodinamia"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 120"
     },
     {
@@ -286,6 +298,7 @@
         "hemodinamia"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 126"
     },
     {
@@ -308,6 +321,7 @@
         "hemodinamia"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 126"
     },
     {
@@ -330,6 +344,7 @@
         "hemodinamia"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 126-127"
     },
     {
@@ -352,6 +367,7 @@
         "hemodinamia"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 127"
     },
     {
@@ -374,6 +390,7 @@
         "hemodinamia"
       ],
       "dificultad": "dificil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 128"
     },
     {
@@ -396,6 +413,7 @@
         "hemodinamia"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 128-129"
     },
     {
@@ -418,6 +436,7 @@
         "hemodinamia"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 128-129"
     },
     {
@@ -440,6 +459,7 @@
         "hemodinamia"
       ],
       "dificultad": "facil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 129"
     },
     {
@@ -462,6 +482,7 @@
         "hemodinamia"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 130"
     },
     {
@@ -484,6 +505,7 @@
         "hemodinamia"
       ],
       "dificultad": "facil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 130"
     },
     {
@@ -506,6 +528,7 @@
         "hemodinamia"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 131"
     },
     {
@@ -528,6 +551,7 @@
         "hemodinamia"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 131"
     },
     {
@@ -550,6 +574,7 @@
         "hemodinamia"
       ],
       "dificultad": "dificil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 131-132"
     },
     {
@@ -572,6 +597,7 @@
         "hemodinamia"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 132"
     },
     {
@@ -594,6 +620,7 @@
         "hemodinamia"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 133"
     },
     {
@@ -616,6 +643,7 @@
         "hemodinamia"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 134"
     },
     {
@@ -638,6 +666,7 @@
         "hemodinamia"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 134"
     },
     {
@@ -660,6 +689,7 @@
         "hemodinamia"
       ],
       "dificultad": "facil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 134-138"
     },
     {
@@ -682,6 +712,7 @@
         "hemodinamia"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 135-136"
     },
     {
@@ -704,6 +735,7 @@
         "hemodinamia"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 138"
     },
     {
@@ -726,6 +758,7 @@
         "hemodinamia"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 135"
     },
     {
@@ -748,6 +781,7 @@
         "hemodinamia"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 138"
     }
   ]

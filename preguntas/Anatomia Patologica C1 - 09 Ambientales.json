@@ -22,6 +22,7 @@
         "anorexia"
       ],
       "dificultad": "media",
+      "prioridad": "P2",
       "fuente": "Robbins 10e, p. 435"
     },
     {
@@ -44,6 +45,7 @@
         "medula"
       ],
       "dificultad": "media",
+      "prioridad": "P2",
       "fuente": "Robbins 10e, p. 435"
     },
     {
@@ -66,6 +68,7 @@
         "vitaminas"
       ],
       "dificultad": "facil",
+      "prioridad": "P2",
       "fuente": "Robbins 10e, p. 438"
     },
     {
@@ -76,7 +79,7 @@
         "El marasmo es por exceso de calorías derivadas del catabolismo tumoral",
         "El marasmo cursa con hipoalbuminemia grave y edema generalizado",
         "El kwashiorkor es carencia dietética pura de calorías sin compromiso proteico",
-        "El kwashiorkor es por privación de proteínas con calorías relativamente preservadas, con hipoalbuminemia, edema e hígado graso"
+        "Marasmo: déficit grave de calorías; kwashiorkor: déficit proteico relativo con edema"
       ],
       "respuesta": 4,
       "pista": "El eje que separa ambos es calorías versus proteínas, y el marcador es la albúmina.",
@@ -88,6 +91,7 @@
         "desnutricion"
       ],
       "dificultad": "media",
+      "prioridad": "P1",
       "fuente": "Robbins 10e, p. 434-435"
     },
     {
@@ -110,6 +114,7 @@
         "contaminacion"
       ],
       "dificultad": "dificil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 409"
     },
     {
@@ -132,6 +137,7 @@
         "monoxido"
       ],
       "dificultad": "facil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 410"
     },
     {
@@ -154,6 +160,7 @@
         "contaminacion"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 410"
     },
     {
@@ -176,6 +183,7 @@
         "tabaco"
       ],
       "dificultad": "facil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 416-417"
     },
     {
@@ -198,6 +206,7 @@
         "metales"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 411-414"
     },
     {
@@ -220,6 +229,7 @@
         "metales"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 411-414"
     },
     {
@@ -242,6 +252,7 @@
         "metales"
       ],
       "dificultad": "dificil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 413-414"
     },
     {
@@ -264,6 +275,7 @@
         "xenobioticos"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 408"
     },
     {
@@ -286,6 +298,7 @@
         "alcohol"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 419"
     },
     {
@@ -308,6 +321,7 @@
         "alcohol"
       ],
       "dificultad": "dificil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 419-420"
     },
     {
@@ -330,6 +344,7 @@
         "alcohol"
       ],
       "dificultad": "facil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 420"
     },
     {
@@ -352,6 +367,7 @@
         "farmacos"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 421-423"
     },
     {
@@ -374,6 +390,7 @@
         "radiacion"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 429"
     },
     {
@@ -396,6 +413,7 @@
         "radiacion"
       ],
       "dificultad": "dificil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 431-432"
     },
     {
@@ -418,6 +436,7 @@
         "termicos"
       ],
       "dificultad": "dificil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 428"
     },
     {
@@ -440,6 +459,7 @@
         "bulimia"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 435-436"
     },
     {
@@ -462,6 +482,7 @@
         "vitaminas"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 438"
     },
     {
@@ -484,6 +505,7 @@
         "vitaminas"
       ],
       "dificultad": "dificil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 439-440"
     },
     {
@@ -506,6 +528,7 @@
         "vitaminas"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 442-443"
     },
     {
@@ -528,6 +551,7 @@
         "obesidad"
       ],
       "dificultad": "dificil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 444-447"
     },
     {
@@ -550,6 +574,7 @@
         "obesidad"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 448-449"
     }
   ]

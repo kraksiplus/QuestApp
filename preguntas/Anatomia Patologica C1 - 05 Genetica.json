@@ -6,8 +6,8 @@
       "id": "ap-c1-100",
       "enunciado": "Lactante con hipotonía generalizada, cardiomegalia masiva y fracaso cardiorrespiratorio. ¿Qué glucogenosis es y qué enzima falta?",
       "alternativas": [
-        "Pompe (tipo II) por déficit de alfa-glucosidasa ácida lisosómica",
-        "Enfermedad de von Gierke (tipo I) por déficit de glucosa-6-fosfatasa hepática",
+        "Pompe: glucogenosis con cardiomegalia masiva y falla cardiorrespiratoria en 2 años",
+        "Enfermedad de von Gierke (tipo I) por déficit de glucosa-6-fosfatasa, con hepatomegalia e hipoglucemia",
         "Enfermedad de McArdle (tipo V) por déficit de glucógeno fosforilasa muscular",
         "Enfermedad de Cori (tipo III) por déficit de enzima desramificadora",
         "Enfermedad de Hers (tipo VI) por déficit de fosforilasa hepática"
@@ -22,6 +22,7 @@
         "glucogenosis"
       ],
       "dificultad": "media",
+      "prioridad": "P1",
       "fuente": "Robbins 10e, p. 161-162"
     },
     {
@@ -44,17 +45,18 @@
         "cromosomopatias"
       ],
       "dificultad": "facil",
+      "prioridad": "P1",
       "fuente": "Robbins 10e, p. 167-169"
     },
     {
       "id": "ap-c1-102",
       "enunciado": "En el síndrome de Prader-Willi, ¿qué alelo del cromosoma 15 falta o está inactivo?",
       "alternativas": [
-        "El alelo paterno de 15q11-q13",
-        "El alelo materno de 15q11-q13",
-        "El gen UBE3A de origen paterno",
-        "Ambos alelos del cromosoma 15",
-        "El fragmento 22q11.2 de origen materno"
+        "Deleción o pérdida de expresión del cromosoma 15 paterno (15q11-q13)",
+        "Deleción o pérdida de expresión del cromosoma 15 materno (15q11-q13)",
+        "Disomía uniparental paterna del cromosoma 15 con impronta alterada",
+        "Deleción del cromosoma 22q11.2 de origen materno",
+        "Duplicación del brazo largo del cromosoma 15 de origen paterno"
       ],
       "respuesta": 0,
       "pista": "El origen parental del alelo perdido define el diagnóstico: es un espejo con Angelman.",
@@ -66,6 +68,7 @@
         "impronta"
       ],
       "dificultad": "media",
+      "prioridad": "P1",
       "fuente": "Robbins 10e, p. 178-179"
     },
     {
@@ -88,6 +91,7 @@
         "diagnostico_molecular"
       ],
       "dificultad": "facil",
+      "prioridad": "P2",
       "fuente": "Robbins 10e, p. 181"
     },
     {
@@ -110,6 +114,7 @@
         "mutaciones"
       ],
       "dificultad": "facil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 142"
     },
     {
@@ -132,6 +137,7 @@
         "mutaciones"
       ],
       "dificultad": "facil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 143"
     },
     {
@@ -154,6 +160,7 @@
         "mutaciones"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 142"
     },
     {
@@ -176,6 +183,7 @@
         "mutaciones"
       ],
       "dificultad": "dificil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 143"
     },
     {
@@ -198,6 +206,7 @@
         "herencia_mendeliana"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 145-146"
     },
     {
@@ -220,6 +229,7 @@
         "herencia_mendeliana"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 145-146"
     },
     {
@@ -242,6 +252,7 @@
         "herencia_mendeliana"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 144-145"
     },
     {
@@ -264,6 +275,7 @@
         "herencia_mendeliana"
       ],
       "dificultad": "facil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 144"
     },
     {
@@ -286,6 +298,7 @@
         "tejido_conjuntivo"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 148-149"
     },
     {
@@ -308,6 +321,7 @@
         "tejido_conjuntivo"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 150"
     },
     {
@@ -330,6 +344,7 @@
         "receptores_ldl"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 151-152"
     },
     {
@@ -352,6 +367,7 @@
         "receptores_ldl"
       ],
       "dificultad": "dificil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 153"
     },
     {
@@ -374,6 +390,7 @@
         "receptores_ldl"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 151"
     },
     {
@@ -396,6 +413,7 @@
         "deposito_lisosomal"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 154-156"
     },
     {
@@ -418,6 +436,7 @@
         "deposito_lisosomal"
       ],
       "dificultad": "facil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 156-157"
     },
     {
@@ -440,6 +459,7 @@
         "deposito_lisosomal"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 157-158"
     },
     {
@@ -462,6 +482,7 @@
         "deposito_lisosomal"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 158-159"
     },
     {
@@ -484,6 +505,7 @@
         "deposito_lisosomal"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 160"
     },
     {
@@ -506,6 +528,7 @@
         "cromosomopatias"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 165"
     },
     {
@@ -528,6 +551,7 @@
         "cromosomopatias"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 166-167"
     },
     {
@@ -550,6 +574,7 @@
         "cromosomopatias"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 170-173"
     },
     {
@@ -572,6 +597,7 @@
         "herencia_no_clasica"
       ],
       "dificultad": "dificil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 144, 174"
     },
     {
@@ -594,6 +620,7 @@
         "herencia_mitocondrial"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 177-178, 185"
     }
   ]

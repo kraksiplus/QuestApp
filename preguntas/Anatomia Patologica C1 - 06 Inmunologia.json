@@ -6,7 +6,7 @@
       "id": "ap-c1-127",
       "enunciado": "Un paciente con esclerosis sistémica presenta un corazón con fibrosis miocárdica. En otra autopsia, un corazón con vegetaciones endocárdicas verrugosas en válvulas corresponde a qué entidad?",
       "alternativas": [
-        "Endocarditis de Libman-Sacks del LES",
+        "Fibrosis miocárdica y pericarditis; las vegetaciones verrugosas son Libman-Sacks del LES",
         "Endocarditis trombótica no bacteriana de la caquexia",
         "Endocarditis infecciosa por Streptococcus viridans",
         "Valvulopatía reumática crónica con comisuras fusionadas",
@@ -22,6 +22,7 @@
         "autoinmunidad"
       ],
       "dificultad": "media",
+      "prioridad": "P1",
       "fuente": "Robbins 10e, p. 228"
     },
     {
@@ -44,6 +45,7 @@
         "trasplante"
       ],
       "dificultad": "media",
+      "prioridad": "P1",
       "fuente": "Robbins 10e, p. 236-237"
     },
     {
@@ -54,7 +56,7 @@
         "Activar la vía clásica del complemento",
         "Actuar como citolisis directa de células infectadas",
         "Presentar antígenos a linfocitos T vírgenes",
-        "Frenar la respuesta y evitar la autoinmunidad"
+        "Limitan la respuesta inmunitaria e impiden reacciones contra antígenos propios"
       ],
       "respuesta": 4,
       "pista": "Son CD4+ CD25+ FOXP3+, con IL-10 y TGF-beta: ponen el freno.",
@@ -66,6 +68,7 @@
         "regulacion"
       ],
       "dificultad": "facil",
+      "prioridad": "P1",
       "fuente": "Robbins 10e, p. 216-217"
     },
     {
@@ -88,6 +91,7 @@
         "activacion_t"
       ],
       "dificultad": "media",
+      "prioridad": "P2",
       "fuente": "Robbins 10e, p. 200"
     },
     {
@@ -110,6 +114,7 @@
         "hipersensibilidad"
       ],
       "dificultad": "facil",
+      "prioridad": "P1",
       "fuente": "Robbins 10e, p. 204-205"
     },
     {
@@ -132,6 +137,7 @@
         "inmunidad_basica"
       ],
       "dificultad": "facil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 190"
     },
     {
@@ -154,6 +160,7 @@
         "inmunidad_innata"
       ],
       "dificultad": "dificil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 191-192"
     },
     {
@@ -176,6 +183,7 @@
         "inmunidad_innata"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 192-193"
     },
     {
@@ -198,6 +206,7 @@
         "diagnostico"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 194"
     },
     {
@@ -220,6 +229,7 @@
         "cph"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 198-199"
     },
     {
@@ -242,6 +252,7 @@
         "subtipos_cd4"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 201-202"
     },
     {
@@ -264,6 +275,7 @@
         "citolisis"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 213"
     },
     {
@@ -286,6 +298,7 @@
         "activacion_t"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 200"
     },
     {
@@ -308,6 +321,7 @@
         "linfocito_b"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 196"
     },
     {
@@ -330,6 +344,7 @@
         "linfocito_b"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 203"
     },
     {
@@ -352,6 +367,7 @@
         "anticuerpos"
       ],
       "dificultad": "facil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 202-203"
     },
     {
@@ -374,6 +390,7 @@
         "complemento"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 209"
     },
     {
@@ -396,6 +413,7 @@
         "hipersensibilidad"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 211-212"
     },
     {
@@ -418,6 +436,7 @@
         "hipersensibilidad"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 209-210"
     },
     {
@@ -440,6 +459,7 @@
         "hipersensibilidad"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 205"
     },
     {
@@ -462,6 +482,7 @@
         "hipersensibilidad"
       ],
       "dificultad": "facil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 205-207"
     },
     {
@@ -484,6 +505,7 @@
         "hipersensibilidad"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 213-214"
     },
     {
@@ -506,6 +528,7 @@
         "tolerancia"
       ],
       "dificultad": "dificil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 216"
     },
     {
@@ -528,6 +551,7 @@
         "tolerancia"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 216-217"
     },
     {
@@ -550,6 +574,7 @@
         "les"
       ],
       "dificultad": "facil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 223-224"
     },
     {
@@ -572,6 +597,7 @@
         "les"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 225-228"
     },
     {
@@ -594,6 +620,7 @@
         "sjogren"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 229-231"
     },
     {
@@ -616,6 +643,7 @@
         "esclerosis_sistemica"
       ],
       "dificultad": "facil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 231-234"
     },
     {
@@ -638,6 +666,7 @@
         "trasplante"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 236-237"
     },
     {
@@ -660,6 +689,7 @@
         "trasplante"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 238"
     },
     {
@@ -682,6 +712,7 @@
         "inmunodeficiencia"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 244-246"
     },
     {
@@ -704,6 +735,7 @@
         "vih"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 247"
     },
     {
@@ -726,6 +758,7 @@
         "amiloidosis"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 261"
     },
     {
@@ -748,6 +781,7 @@
         "amiloidosis"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 263-264"
     }
   ]

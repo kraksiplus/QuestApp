@@ -22,6 +22,7 @@
         "tecnica"
       ],
       "dificultad": "facil",
+      "prioridad": "P2",
       "fuente": "Robbins 10e, p. 348, 403"
     },
     {
@@ -44,6 +45,7 @@
         "virus"
       ],
       "dificultad": "media",
+      "prioridad": "P2",
       "fuente": "Robbins 10e, p. 348, 354-356"
     },
     {
@@ -66,6 +68,7 @@
         "sifilis"
       ],
       "dificultad": "media",
+      "prioridad": "P2",
       "fuente": "Robbins 10e, p. 376-379"
     },
     {
@@ -88,6 +91,7 @@
         "chlamydia"
       ],
       "dificultad": "dificil",
+      "prioridad": "P2",
       "fuente": "Robbins 10e, p. 381-382, 403"
     },
     {
@@ -110,6 +114,7 @@
         "hongos"
       ],
       "dificultad": "media",
+      "prioridad": "P2",
       "fuente": "Robbins 10e, p. 386, 403"
     },
     {
@@ -132,6 +137,7 @@
         "sifilis"
       ],
       "dificultad": "media",
+      "prioridad": "P2",
       "fuente": "Robbins 10e, p. 376-379"
     },
     {
@@ -154,6 +160,7 @@
         "bacteriologia"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 346, 403"
     },
     {
@@ -176,6 +183,7 @@
         "tecnica"
       ],
       "dificultad": "dificil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 364, 371, 403"
     },
     {
@@ -198,6 +206,7 @@
         "inflamacion"
       ],
       "dificultad": "facil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 348"
     },
     {
@@ -220,6 +229,7 @@
         "inflamacion"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 344, 348"
     },
     {
@@ -242,6 +252,7 @@
         "bacterias"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 359-360"
     },
     {
@@ -264,6 +275,7 @@
         "bacterias"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 362"
     },
     {
@@ -286,6 +298,7 @@
         "bacterias"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 380-381"
     },
     {
@@ -308,6 +321,7 @@
         "tuberculosis"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 369, 344"
     },
     {
@@ -330,6 +344,7 @@
         "tuberculosis"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 370, 372"
     },
     {
@@ -352,6 +367,7 @@
         "tuberculosis"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 371, 373"
     },
     {
@@ -374,6 +390,7 @@
         "micobacterias"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 374"
     },
     {
@@ -396,6 +413,7 @@
         "lepra"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 375"
     },
     {
@@ -418,6 +436,7 @@
         "sifilis"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 376-379"
     },
     {
@@ -440,6 +459,7 @@
         "sifilis"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 376-379"
     },
     {
@@ -462,6 +482,7 @@
         "chlamydia"
       ],
       "dificultad": "dificil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 381-382"
     },
     {
@@ -484,6 +505,7 @@
         "rickettsias"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 382-383"
     },
     {
@@ -506,6 +528,7 @@
         "hongos"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 341, 384-385"
     },
     {
@@ -528,6 +551,7 @@
         "hongos"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 387-388"
     },
     {
@@ -550,6 +574,7 @@
         "hongos"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 388-389"
     },
     {
@@ -572,6 +597,7 @@
         "hongos"
       ],
       "dificultad": "facil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 387, 403"
     },
     {
@@ -594,6 +620,7 @@
         "virus"
       ],
       "dificultad": "facil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 350"
     },
     {
@@ -616,6 +643,7 @@
         "virus"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 354-356"
     },
     {
@@ -638,6 +666,7 @@
         "vih"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 344-345, 374, 387, 400, 402-403"
     }
   ]

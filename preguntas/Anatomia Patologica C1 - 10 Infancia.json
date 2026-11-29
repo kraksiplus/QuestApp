@@ -22,6 +22,7 @@
         "smsl"
       ],
       "dificultad": "media",
+      "prioridad": "P1",
       "fuente": "Robbins 10e, p. 473-474"
     },
     {
@@ -29,7 +30,7 @@
       "enunciado": "Lactante prematuro con cianosis progresiva antes de 30 minutos y radiografía en vidrio esmerilado. ¿Qué alteración etiopatogénica y qué morfología pulmonar caben esperar?",
       "alternativas": [
         "Infiltrado inflamatorio abundante con reacción neutrófila intensa y condensación lobular, por aspiración de líquido amniótico infectado",
-        "Déficit de surfactante por inmadurez, con alveolos colapsados y membranas hialinas eosinófilas en conductos alveolares",
+        "Pulmones sólidos, sin aire, que se hunden; membranas hialinas eosinófilas y alvéolos colapsados",
         "Obstrucción mecánica de la vía aérea por líquido claro, con hiperinsuflación pulmonar y enfisema intersticial difuso",
         "Hipoplasia pulmonar por oligohidramnios, con pulmón hipoplásico y neumotórax bilateral, sin membranas hialinas",
         "Hemorragia alveolar masiva por hipoxia, con pulmón rojo-purpúreo que flota en el agua y edema masivo"
@@ -44,6 +45,7 @@
         "sdr"
       ],
       "dificultad": "media",
+      "prioridad": "P1",
       "fuente": "Robbins 10e, p. 459-460"
     },
     {
@@ -52,7 +54,7 @@
       "alternativas": [
         "Blastema, cartílago y músculo liso; imita la metanefrogia y la diferenciación mesenquimática",
         "Epitelio, estroma y células ganglionares; imita la migración de la cresta neural al riñón en desarrollo",
-        "Blastema, epitelio y estroma; imita los estadios de la nefrogenia embrionaria",
+        "Blastema, epitelio y estroma: combinación trifásica",
         "Blastema, epitelio y anaplasia; los tres componentes obligatorios imitan el glomérulo fetal",
         "Estroma schwanniano, neurópilo y seudorrosetas; imita la diferenciación de la cresta neural"
       ],
@@ -66,6 +68,7 @@
         "wilms"
       ],
       "dificultad": "facil",
+      "prioridad": "P1",
       "fuente": "Robbins 10e, p. 482"
     },
     {
@@ -75,7 +78,7 @@
         "Tumor maligno más diagnosticado en lactancia (mediana 18 meses), típico del mediastino posterior o la glándula suprarrenal, con hemorragia y calcificaciones",
         "Tumor renal quístico bilateral de presentación neonatal, asociado a hipertensión grave y a la secuencia de Potter",
         "Tumor renal viloso papilar de adultos que aparece antes de los 10 años en el 5% de los casos, con invasión de la vena renal",
-        "Tumor renal primario más frecuente de la infancia (pico 2-5 años): masa bien delimitada, solitaria, blanda y homogénea, con necrosis o quistes",
+        "Tumor renal primario más frecuente de la infancia; masa bien delimitada y trifásica al corte",
         "Masa renal indurada con carcinoma in situ multifocal bilateral, propia del síndrome de Denys-Drash, con necrosis extensa"
       ],
       "respuesta": 3,
@@ -88,6 +91,7 @@
         "wilms"
       ],
       "dificultad": "media",
+      "prioridad": "P1",
       "fuente": "Robbins 10e, p. 480, 482"
     },
     {
@@ -110,6 +114,7 @@
         "tumores"
       ],
       "dificultad": "facil",
+      "prioridad": "P2",
       "fuente": "Robbins 10e, p. 477"
     },
     {
@@ -132,6 +137,7 @@
         "malformaciones"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 454-455"
     },
     {
@@ -154,6 +160,7 @@
         "malformaciones"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 455"
     },
     {
@@ -176,6 +183,7 @@
         "teratogenos"
       ],
       "dificultad": "facil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 456"
     },
     {
@@ -198,6 +206,7 @@
         "teratogenos"
       ],
       "dificultad": "dificil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 457"
     },
     {
@@ -220,6 +229,7 @@
         "prematuridad"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 457-458"
     },
     {
@@ -242,6 +252,7 @@
         "fgr"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 458"
     },
     {
@@ -264,6 +275,7 @@
         "sdr"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 459"
     },
     {
@@ -286,6 +298,7 @@
         "prematuridad"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 460"
     },
     {
@@ -308,6 +321,7 @@
         "ecn"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 461"
     },
     {
@@ -330,6 +344,7 @@
         "torch"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 461"
     },
     {
@@ -352,6 +367,7 @@
         "torch"
       ],
       "dificultad": "dificil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 462"
     },
     {
@@ -374,6 +390,7 @@
         "infeccion"
       ],
       "dificultad": "facil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 462"
     },
     {
@@ -396,6 +413,7 @@
         "hidropesia"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 462-463"
     },
     {
@@ -418,6 +436,7 @@
         "hidropesia"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 463-464"
     },
     {
@@ -440,6 +459,7 @@
         "hidropesia"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 462-463"
     },
     {
@@ -462,6 +482,7 @@
         "metabolismo"
       ],
       "dificultad": "dificil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 465-466"
     },
     {
@@ -484,6 +505,7 @@
         "metabolismo"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 466"
     },
     {
@@ -506,6 +528,7 @@
         "smsl"
       ],
       "dificultad": "dificil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 474-475"
     },
     {
@@ -528,6 +551,7 @@
         "smsl"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 474"
     },
     {
@@ -550,6 +574,7 @@
         "neuroblastoma"
       ],
       "dificultad": "dificil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 477-480"
     },
     {
@@ -572,6 +597,7 @@
         "wilms"
       ],
       "dificultad": "dificil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 480-481"
     },
     {
@@ -594,6 +620,7 @@
         "teratomas"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 476-477"
     }
   ]

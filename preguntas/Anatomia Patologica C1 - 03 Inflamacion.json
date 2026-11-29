@@ -6,7 +6,7 @@
       "id": "ap-c1-039",
       "enunciado": "¿Cuál es la evolución habitual esperada en un proceso inflamatorio agudo?",
       "alternativas": [
-        "Resolución, cicatrización o cronicidad, según el agente.",
+        "Resolución completa, curación por reposición de tejido conjuntivo o progresión a inflamación crónica",
         "Progresión constante a inflamación crónica en todo proceso agudo, con fibrosis y destrucción tisular sostenida.",
         "Necrosis tisular extensa y muerte como destino habitual.",
         "Resolución espontánea sin posibilidad de cicatriz.",
@@ -22,6 +22,7 @@
         "inflamacion"
       ],
       "dificultad": "media",
+      "prioridad": "P1",
       "fuente": "Robbins 10e, p. 95, 102"
     },
     {
@@ -44,6 +45,7 @@
         "inflamacion"
       ],
       "dificultad": "facil",
+      "prioridad": "P2",
       "fuente": "Robbins 10e, p. 73, 79"
     },
     {
@@ -66,6 +68,7 @@
         "inflamacion"
       ],
       "dificultad": "media",
+      "prioridad": "P2",
       "fuente": "Robbins 10e, p. 87"
     },
     {
@@ -88,6 +91,7 @@
         "inflamacion"
       ],
       "dificultad": "facil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 75"
     },
     {
@@ -110,6 +114,7 @@
         "inflamacion"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 75, 76"
     },
     {
@@ -132,6 +137,7 @@
         "inflamacion"
       ],
       "dificultad": "dificil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 76"
     },
     {
@@ -154,6 +160,7 @@
         "inflamacion"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 75"
     },
     {
@@ -176,6 +183,7 @@
         "inflamacion"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 77-79"
     },
     {
@@ -198,6 +206,7 @@
         "inflamacion"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 78"
     },
     {
@@ -220,6 +229,7 @@
         "inflamacion"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 79, 91"
     },
     {
@@ -242,6 +252,7 @@
         "inflamacion"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 79"
     },
     {
@@ -264,6 +275,7 @@
         "inflamacion"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 81, 97"
     },
     {
@@ -286,6 +298,7 @@
         "inflamacion"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 80"
     },
     {
@@ -308,6 +321,7 @@
         "inflamacion"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 82"
     },
     {
@@ -330,6 +344,7 @@
         "inflamacion"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 83"
     },
     {
@@ -352,6 +367,7 @@
         "inflamacion"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 85, 88"
     },
     {
@@ -374,6 +390,7 @@
         "inflamacion"
       ],
       "dificultad": "facil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 86"
     },
     {
@@ -396,6 +413,7 @@
         "inflamacion"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 88"
     },
     {
@@ -418,6 +436,7 @@
         "inflamacion"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 89, 90"
     },
     {
@@ -440,6 +459,7 @@
         "inflamacion"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 91"
     },
     {
@@ -462,6 +482,7 @@
         "inflamacion"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 83"
     },
     {
@@ -484,6 +505,7 @@
         "inflamacion"
       ],
       "dificultad": "facil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 96, 97"
     },
     {
@@ -506,6 +528,7 @@
         "inflamacion"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 98"
     },
     {
@@ -528,6 +551,7 @@
         "inflamacion"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 100, 101"
     },
     {
@@ -550,6 +574,7 @@
         "inflamacion"
       ],
       "dificultad": "facil",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 101, 102"
     },
     {
@@ -572,6 +597,7 @@
         "inflamacion"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 102"
     },
     {
@@ -594,6 +620,7 @@
         "inflamacion"
       ],
       "dificultad": "media",
+      "prioridad": "P3",
       "fuente": "Robbins 10e, p. 102"
     }
   ]
