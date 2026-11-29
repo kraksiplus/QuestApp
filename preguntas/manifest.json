@@ -1,12 +1,6 @@
 {
   "quizzes": [
     {
-      "archivo": "Anatomia Patologica C1 - 01 Celula.json",
-      "titulo": "Anatomía Patológica C1: 01 Célula",
-      "total": 10,
-      "descartadas": 0
-    },
-    {
       "archivo": "Anatomia Patologica C1 - 02 Lesion y muerte.json",
       "titulo": "Anatomía Patológica C1: 02 Lesión, muerte y adaptaciones",
       "total": 28,
@@ -73,9 +67,9 @@
       "descartadas": 0
     },
     {
-      "archivo": "Anatomia Patologica C1 - Banco 300.json",
-      "titulo": "Anatomía Patológica C1: banco completo (300 preguntas)",
-      "total": 300,
+      "archivo": "Anatomia Patologica C1 - Banco 290.json",
+      "titulo": "Anatomía Patológica C1: banco completo (290 preguntas)",
+      "total": 290,
       "descartadas": 0
     },
     {
