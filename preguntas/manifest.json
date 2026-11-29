@@ -1,6 +1,12 @@
 {
   "quizzes": [
     {
+      "archivo": "Anatomia Patologica C1 - 00 Repaso P1 P2.json",
+      "titulo": "Anatomía Patológica C1: 00 Repaso P1+P2 (45 anclas)",
+      "total": 45,
+      "descartadas": 0
+    },
+    {
       "archivo": "Anatomia Patologica C1 - 02 Lesion y muerte.json",
       "titulo": "Anatomía Patológica C1: 02 Lesión, muerte y adaptaciones",
       "total": 28,
@@ -70,12 +76,6 @@
       "archivo": "Anatomia Patologica C1 - Banco 290.json",
       "titulo": "Anatomía Patológica C1: banco completo (290 preguntas)",
       "total": 290,
-      "descartadas": 0
-    },
-    {
-      "archivo": "Anatomia Patologica C1 - 00 Repaso P1 P2.json",
-      "titulo": "Anatomía Patológica C1: repaso P1+P2 (45 anclas)",
-      "total": 45,
       "descartadas": 0
     },
     {
