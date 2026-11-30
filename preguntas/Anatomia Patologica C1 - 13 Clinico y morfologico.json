@@ -1,0 +1,606 @@
+{
+  "version": 1,
+  "titulo": "Anatomía Patológica C1: 13 Clínico y morfológico (40 preguntas)",
+  "preguntas": [
+    {
+      "id": "ap-c1-cmf-01",
+      "enunciado": "¿Cómo se ve una célula en apoptosis al microscopio?",
+      "alternativas": [
+        "Célula aumentada de tamaño, con membrana rota y contenido que escapa al intersticio",
+        "Célula con núcleo picnótico, cariorrexis y cariólisis, rodeada de neutrófilos",
+        "Célula pequeña, citoplasma eosinófilo, cromatina periférica y cuerpos apoptósicos",
+        "Célula con citoplasma vacuolado y arquitectura del tejido conservada, sin fragmentación",
+        "Célula multinucleada con inclusiones intranucleares y sincitios"
+      ],
+      "respuesta": 2,
+      "pista": "Piensa en el tamaño celular y en si hay o no inflamación.",
+      "argumento": "La apoptosis reduce el tamaño celular, condensa la cromatina en la periferia y forma cuerpos apoptósicos fagocitados sin inflamación [p. 43]. La tumefacción y la rotura de membrana son de necrosis; las inclusiones virales no son apoptosis.",
+      "fuente": "Robbins 10e, p. 43"
+    },
+    {
+      "id": "ap-c1-cmf-02",
+      "enunciado": "¿Cuál es la morfología microscópica de la necrosis?",
+      "alternativas": [
+        "Eosinofilia por pérdida de ARN, con picnosis, cariorrexis y cariólisis",
+        "Célula pequeña con cromatina periférica y cuerpos apoptósicos sin inflamación",
+        "Citoplasma basófilo por acumulación de ARN y núcleo hipercromático persistente",
+        "Membrana intacta y orgánulos agregados, sin cambios nucleares",
+        "Célula multinucleada con inclusiones de Cowdry A"
+      ],
+      "respuesta": 0,
+      "pista": "El citoplasma se vuelve más rosado y el núcleo se degrada.",
+      "argumento": "La necrosis muestra eosinofilia por pérdida de ARN y cambios nucleares de picnosis, cariorrexis y cariólisis [p. 40]. La célula pequeña con cromatina periférica es apoptosis; la basofilia por ARN es lo contrario.",
+      "fuente": "Robbins 10e, p. 40"
+    },
+    {
+      "id": "ap-c1-cmf-03",
+      "enunciado": "¿Cuál de las siguientes asociaciones entre tipo de necrosis y ejemplo es correcta?",
+      "alternativas": [
+        "Coagulativa en el SNC, licuefactiva en el infarto, caseosa en la pancreatitis, grasa en la tuberculosis y fibrinoide en el absceso",
+        "Coagulativa en infarto, licuefactiva en absceso y SNC, caseosa en TB, grasa en pancreatitis y fibrinoide en vasculitis",
+        "Coagulativa en la tuberculosis, licuefactiva en el infarto, caseosa en el SNC, grasa en la vasculitis y fibrinoide en la pancreatitis",
+        "Coagulativa en el infarto, licuefactiva en la tuberculosis, caseosa en el SNC, grasa en la vasculitis y fibrinoide en la pancreatitis",
+        "Solo existen coagulativa, licuefactiva y caseosa; la grasa y la fibrinoide son variantes de la coagulativa"
+      ],
+      "respuesta": 1,
+      "pista": "El infarto es coagulativo y el absceso es licuefactivo.",
+      "argumento": "El infarto coagulativo conserva la arquitectura; la licuefactiva digiere el tejido, la caseosa es de tuberculosis, la grasa de pancreatitis y la fibrinoide de vasculitis [p. 40-41].",
+      "fuente": "Robbins 10e, p. 40-41"
+    },
+    {
+      "id": "ap-c1-cmf-04",
+      "enunciado": "¿Qué se ve en una lesión celular reversible?",
+      "alternativas": [
+        "Picnosis, cariorrexis y cariólisis con rotura de la membrana",
+        "Célula pequeña con cromatina periférica y cuerpos apoptósicos",
+        "Calcificación distrófica con depósitos basófilos en el tejido necrótico",
+        "Infiltrado neutrofílico con necrosis licuefactiva",
+        "Tumefacción celular y cambio graso con vacuolas"
+      ],
+      "respuesta": 4,
+      "pista": "La célula se hincha y puede acumular grasa, pero el núcleo sigue vivo.",
+      "argumento": "La lesión reversible da tumefacción por falla de la bomba Na/K y cambio graso [p. 37]. Picnosis y cariorrexis son necrosis; la calcificación distrófica es un depósito.",
+      "fuente": "Robbins 10e, p. 37"
+    },
+    {
+      "id": "ap-c1-cmf-05",
+      "enunciado": "¿Cómo se diferencian la calcificación distrófica y la metastásica?",
+      "alternativas": [
+        "La distrófica aparece en tejido normal por hipercalcemia; la metastásica, en tejido necrótico con calcio normal",
+        "Ambas aparecen solo en tejido necrótico, sin relación con el calcio sérico",
+        "Distrófica en tejido necrótico con calcio normal; metastásica por hipercalcemia",
+        "La distrófica se debe a hipercalcemia y la metastásica a hipocalcemia",
+        "Ambas se deben a hipercalcemia y se diferencian por el órgano afectado"
+      ],
+      "respuesta": 2,
+      "pista": "Una depende del tejido muerto; la otra, del calcio en sangre.",
+      "argumento": "La distrófica ocurre en tejido necrótico con calcio normal; la metastásica en tejido normal por hipercalcemia [p. 65].",
+      "fuente": "Robbins 10e, p. 65"
+    },
+    {
+      "id": "ap-c1-cmf-06",
+      "enunciado": "¿Cuáles son los patrones morfológicos de la inflamación aguda?",
+      "alternativas": [
+        "Serosa, fibrinosa, purulenta o supurativa y ulcerosa",
+        "Solo purulenta y granulomatosa, sin formas serosas, fibrinosas ni ulcerosas",
+        "Serosa, caseosa, fibrinoide y gangrenosa",
+        "Aguda, subaguda y crónica",
+        "Exudativa, proliferativa y fibrótica"
+      ],
+      "respuesta": 0,
+      "pista": "Piensa en el tipo de líquido y en si hay úlcera o absceso.",
+      "argumento": "Los patrones son seroso, fibrinosa, purulento y ulceroso [p. 93-94]. Caseosa, fibrinoide y gangrenosa son patrones de necrosis.",
+      "fuente": "Robbins 10e, p. 93-94"
+    },
+    {
+      "id": "ap-c1-cmf-07",
+      "enunciado": "¿Cuál es la evolución habitual de una inflamación aguda?",
+      "alternativas": [
+        "Siempre progresa a inflamación crónica",
+        "Resolución, fibrosis o inflamación crónica",
+        "Siempre deja una cicatriz fibrótica",
+        "Evoluciona siempre a necrosis y muerte del tejido",
+        "Se resuelve solo con antibióticos, sin participación del huésped"
+      ],
+      "respuesta": 1,
+      "pista": "Son tres destinos posibles, no uno solo.",
+      "argumento": "La inflamación aguda se resuelve, cicatriza por fibrosis o cronifica [p. 95]. No siempre cronifica ni siempre deja cicatriz.",
+      "fuente": "Robbins 10e, p. 95"
+    },
+    {
+      "id": "ap-c1-cmf-08",
+      "enunciado": "¿Cómo se diferencian un granuloma caseoso y uno no caseoso?",
+      "alternativas": [
+        "El caseoso carece de necrosis y el no caseoso tiene necrosis central",
+        "El caseoso se debe a cuerpo extraño y el no caseoso a micobacterias",
+        "El caseoso tiene células de Langhans y el no caseoso no las tiene nunca",
+        "Caseoso con necrosis central; no caseoso sin necrosis",
+        "El caseoso es siempre maligno y el no caseoso siempre benigno"
+      ],
+      "respuesta": 3,
+      "pista": "La tuberculosis deja un centro blanquecino y friable.",
+      "argumento": "El caseoso tiene necrosis central, como la tuberculosis; el no caseoso carece de ella, como la sarcoidosis [p. 100-101]. Las células de Langhans pueden aparecer en ambos.",
+      "fuente": "Robbins 10e, p. 100-101"
+    },
+    {
+      "id": "ap-c1-cmf-09",
+      "enunciado": "¿Qué se ve en la inflamación crónica?",
+      "alternativas": [
+        "Neutrófilos abundantes con pus y necrosis licuefactiva",
+        "Solo eosinófilos y mastocitos, sin fibrosis",
+        "Células gigantes de Langhans con necrosis caseosa en todos los casos",
+        "Proliferación de vasos sin infiltrado inflamatorio",
+        "Infiltrado mononuclear, destrucción, angiogenia y fibrosis"
+      ],
+      "respuesta": 4,
+      "pista": "La célula que domina no es el neutrófilo.",
+      "argumento": "La inflamación crónica tiene infiltrado mononuclear, destrucción, angiogenia y fibrosis [p. 97]. Los neutrófilos con pus son agudos.",
+      "fuente": "Robbins 10e, p. 97"
+    },
+    {
+      "id": "ap-c1-cmf-10",
+      "enunciado": "¿Cuál es la diferencia clínica y morfológica entre hiperemia y congestión?",
+      "alternativas": [
+        "Hiperemia activa y roja; congestión pasiva y azulada",
+        "La hiperemia es pasiva y venosa; la congestión es activa y arteriolar",
+        "Ambas son pasivas y se diferencian por el órgano afectado",
+        "La hiperemia produce cianosis y la congestión produce eritema",
+        "La hiperemia se debe a obstrucción venosa y la congestión a inflamación"
+      ],
+      "respuesta": 0,
+      "pista": "Activo y arteriolar frente a pasivo y venoso.",
+      "argumento": "La hiperemia es activa y arteriolar; la congestión es pasiva y venosa [p. 117-118]. La congestión crónica deja macrófagos con hemosiderina.",
+      "fuente": "Robbins 10e, p. 117-118"
+    },
+    {
+      "id": "ap-c1-cmf-11",
+      "enunciado": "¿Cuál es la diferencia entre infarto rojo y blanco?",
+      "alternativas": [
+        "El rojo aparece en corazón y riñón; el blanco, en pulmón e intestino",
+        "El rojo se debe a oclusión arterial y el blanco a oclusión venosa",
+        "Rojo en pulmón e intestino; blanco en corazón, bazo y riñón",
+        "El rojo es siempre séptico y el blanco siempre estéril",
+        "El rojo ocurre solo en el sistema nervioso central y el blanco en la piel"
+      ],
+      "respuesta": 2,
+      "pista": "El pulmón casi siempre infarta en rojo.",
+      "argumento": "El infarto rojo se da en pulmón, intestino y testículo; el blanco en corazón, bazo y riñón [p. 133-134]. El rojo no es solo séptico.",
+      "fuente": "Robbins 10e, p. 133-134"
+    },
+    {
+      "id": "ap-c1-cmf-12",
+      "enunciado": "¿Cómo se distingue un trombo de un coágulo post mortem?",
+      "alternativas": [
+        "El trombo no está adherido y el coágulo post mortem sí",
+        "Trombo adherido con líneas de Zahn; coágulo suelto",
+        "El trombo es siempre blanco y el coágulo siempre rojo",
+        "El trombo tiene grasa de pollo y el coágulo líneas de Zahn",
+        "No se pueden distinguir macroscópicamente"
+      ],
+      "respuesta": 1,
+      "pista": "Uno se forma en sangre que fluye; el otro se forma después de la muerte.",
+      "argumento": "El trombo está adherido y tiene líneas de Zahn; el coágulo post mortem no se adhiere y muestra grasa de pollo [p. 128-129].",
+      "fuente": "Robbins 10e, p. 128-129"
+    },
+    {
+      "id": "ap-c1-cmf-13",
+      "enunciado": "¿Cuál es la complicación más importante de la trombocitopenia inducida por heparina?",
+      "alternativas": [
+        "Hemorragia masiva por plaquetopenia",
+        "Anemia hemolítica microangiopática",
+        "Neutropenia febril",
+        "Trombosis en cerca del 50%",
+        "Aplasia medular irreversible"
+      ],
+      "respuesta": 3,
+      "pista": "El nombre dice plaquetas, pero el peligro es otro.",
+      "argumento": "La TIH produce trombosis en cerca del 50%, venosa o arterial [p. 127]. La trombocitopenia es la manifestación, no el desenlace grave.",
+      "fuente": "Robbins 10e, p. 127"
+    },
+    {
+      "id": "ap-c1-cmf-14",
+      "enunciado": "Un paciente con infarto agudo al miocardio presenta hipotensión, pulso débil, piel fría y cianosis. ¿Qué tipo de shock es?",
+      "alternativas": [
+        "Hipovolémico por hemorragia",
+        "Séptico por vasodilatación",
+        "Shock cardiogénico",
+        "Anafiláctico por IgE",
+        "Obstructivo por taponamiento"
+      ],
+      "respuesta": 2,
+      "pista": "El corazón es el órgano que falló.",
+      "argumento": "El infarto con hipotensión, piel fría y pulso débil es shock cardiogénico [p. 134-138]. El séptico suele empezar con piel caliente.",
+      "fuente": "Robbins 10e, p. 134-138"
+    },
+    {
+      "id": "ap-c1-cmf-15",
+      "enunciado": "¿Cuál de las siguientes asociaciones entre tipo de hipersensibilidad y ejemplo es correcta?",
+      "alternativas": [
+        "I: anafilaxia; II: miastenia; III: lupus; IV: dermatitis",
+        "Tipo I: lupus; tipo II: anafilaxia; tipo III: dermatitis de contacto; tipo IV: miastenia",
+        "Tipo I: dermatitis de contacto; tipo II: lupus; tipo III: anafilaxia; tipo IV: miastenia",
+        "Tipo I: miastenia; tipo II: dermatitis de contacto; tipo III: anafilaxia; tipo IV: lupus",
+        "Todos los tipos se deben a IgE y mastocitos"
+      ],
+      "respuesta": 0,
+      "pista": "La anafilaxia es inmediata; la dermatitis de contacto es tardía.",
+      "argumento": "Tipo I: anafilaxia; II: miastenia; III: lupus; IV: dermatitis de contacto [p. 204-205].",
+      "fuente": "Robbins 10e, p. 204-205"
+    },
+    {
+      "id": "ap-c1-cmf-16",
+      "enunciado": "¿Dónde se depositan los inmunocomplejos de la hipersensibilidad tipo III y qué lesión producen?",
+      "alternativas": [
+        "En la piel y mucosas, con habones por histamina",
+        "En la membrana basal alveolar, con hemorragia pulmonar por anticuerpos anti-MBG",
+        "En las células beta del páncreas, con destrucción por linfocitos T",
+        "Glomérulos, articulaciones y vasos, con necrosis fibrinoide",
+        "En los mastocitos, con degranulación por IgE"
+      ],
+      "respuesta": 3,
+      "pista": "El depósito ocurre donde el suero se filtra a presión.",
+      "argumento": "Los inmunocomplejos se depositan en glomérulos, articulaciones y vasos, con vasculitis y necrosis fibrinoide [p. 211-212]. Los habones son tipo I y la anti-MBG es tipo II.",
+      "fuente": "Robbins 10e, p. 211-212"
+    },
+    {
+      "id": "ap-c1-cmf-17",
+      "enunciado": "¿Qué caracteriza a la nefritis lúpica proliferativa difusa (clase IV)?",
+      "alternativas": [
+        "Compromete menos del 50% de los glomérulos y se llama focal",
+        "Más de la mitad de los glomérulos, con asas de alambre",
+        "Es la clase VI, con más del 90% de glomérulos esclerosados",
+        "Es la clase V, membranosa, con síndrome nefrótico puro",
+        "Es la clase II, con glomérulos normales en microscopía óptica"
+      ],
+      "respuesta": 1,
+      "pista": "Difusa significa que compromete la mitad o más de los glomérulos.",
+      "argumento": "La clase IV compromete la mitad o más de los glomérulos y muestra asas de alambre [p. 226]. La III es focal, la V membranosa y la VI esclerosante.",
+      "fuente": "Robbins 10e, p. 226"
+    },
+    {
+      "id": "ap-c1-cmf-18",
+      "enunciado": "¿Cuál es la forma de rechazo que ocurre en pocas horas por anticuerpos preformados?",
+      "alternativas": [
+        "Agudo celular, con tubulitis",
+        "Agudo humoral, con depósitos de C4d",
+        "Crónico, con arterioesclerosis del injerto",
+        "Enfermedad injerto contra huésped, con ataque de linfocitos del donante",
+        "Hiperagudo, con necrosis fibrinoide y trombosis"
+      ],
+      "respuesta": 4,
+      "pista": "Los anticuerpos ya estaban en el receptor antes del trasplante.",
+      "argumento": "El rechazo hiperagudo ocurre en horas por anticuerpos preformados, con necrosis fibrinoide y trombosis [p. 236-237]. El celular y el humoral tardan días a semanas.",
+      "fuente": "Robbins 10e, p. 236-237"
+    },
+    {
+      "id": "ap-c1-cmf-19",
+      "enunciado": "¿Cómo se reconoce el amiloide en una biopsia?",
+      "alternativas": [
+        "Depósitos basófilos granulares que se tiñen con Ziehl-Neelsen",
+        "Células gigantes multinucleadas con inclusiones de Cowdry A",
+        "Material amorfo eosinófilo, verde manzana con rojo Congo",
+        "Fibras colágenas densas que se tiñen de azul con tricrómico",
+        "Exudado espumoso alveolar con quistes argénticos"
+      ],
+      "respuesta": 2,
+      "pista": "Rojo Congo y luz polarizada.",
+      "argumento": "El amiloide es amorfo y eosinófilo; con rojo Congo da birrefringencia verde manzana [p. 263].",
+      "fuente": "Robbins 10e, p. 263"
+    },
+    {
+      "id": "ap-c1-cmf-20",
+      "enunciado": "¿Qué diferencia a un tumor benigno de uno maligno?",
+      "alternativas": [
+        "Benigno bien diferenciado y sin metástasis; maligno infiltrativo",
+        "El benigno siempre crece rápido y el maligno siempre lento",
+        "El benigno metastatiza a distancia y el maligno nunca",
+        "El benigno es siempre anaplásico y el maligno siempre bien diferenciado",
+        "La única diferencia es el tamaño del tumor"
+      ],
+      "respuesta": 0,
+      "pista": "La invasión y la metástasis son las claves.",
+      "argumento": "El benigno está bien diferenciado, no invade ni metastatiza; el maligno infiltra y metastatiza [p. 276].",
+      "fuente": "Robbins 10e, p. 276"
+    },
+    {
+      "id": "ap-c1-cmf-21",
+      "enunciado": "¿Cómo se diseminan el carcinoma y el sarcoma?",
+      "alternativas": [
+        "El carcinoma por vía hematógena y el sarcoma por vía linfática",
+        "Ambos solo por siembra en cavidades",
+        "Ambos solo por vía linfática",
+        "El carcinoma por vía linfática y el sarcoma por vía hematógena",
+        "El carcinoma por vía neural y el sarcoma por vía linfática"
+      ],
+      "respuesta": 3,
+      "pista": "El epitelio usa linfáticos; el mesénquima usa sangre.",
+      "argumento": "El carcinoma va por linfáticos y el sarcoma por sangre [p. 274-276]; las metástasis hematógenas llegan a pulmón o hígado.",
+      "fuente": "Robbins 10e, p. 274-276"
+    },
+    {
+      "id": "ap-c1-cmf-22",
+      "enunciado": "¿Cómo se diferencian la displasia y el carcinoma in situ?",
+      "alternativas": [
+        "La displasia invade la membrana basal y el carcinoma in situ no",
+        "Displasia parcial; carcinoma in situ ocupa todo el espesor",
+        "El carcinoma in situ ya produce metástasis y la displasia no",
+        "La displasia es siempre maligna y el carcinoma in situ siempre benigno",
+        "Ambas son lo mismo y solo cambian de nombre según el órgano"
+      ],
+      "respuesta": 1,
+      "pista": "La membrana basal sigue intacta en las dos.",
+      "argumento": "La displasia no ocupa todo el espesor; el carcinoma in situ sí, sin atravesar la membrana basal [p. 272].",
+      "fuente": "Robbins 10e, p. 272"
+    },
+    {
+      "id": "ap-c1-cmf-23",
+      "enunciado": "¿Cuál de las siguientes asociaciones entre síndrome paraneoplásico y tumor es correcta?",
+      "alternativas": [
+        "Hipercalcemia con carcinoma de colon",
+        "Tromboflebitis migratoria con carcinoma de tiroides",
+        "Policitemia con carcinoma gástrico",
+        "Acantosis nigricans con melanoma",
+        "Cushing con carcinoma de células pequeñas"
+      ],
+      "respuesta": 4,
+      "pista": "El carcinoma pulmonar de células pequeñas produce ACTH ectópica.",
+      "argumento": "El Cushing paraneoplásico se asocia a carcinoma pulmonar de células pequeñas [p. 328-329]. La hipercalcemia es de escamoso, Trousseau de páncreas o pulmón y la policitemia de renal o hepatocelular.",
+      "fuente": "Robbins 10e, p. 328-329"
+    },
+    {
+      "id": "ap-c1-cmf-24",
+      "enunciado": "¿Qué patrón inflamatorio orienta hacia bacterias piógenas?",
+      "alternativas": [
+        "Inflamación granulomatosa con necrosis caseosa",
+        "Infiltrado mononuclear con inclusiones y sincitios",
+        "Inflamación supurativa con neutrófilos y abscesos",
+        "Necrosis caseosa con células de Langhans",
+        "Inflamación fibrinoide de la pared vascular"
+      ],
+      "respuesta": 2,
+      "pista": "Pus y neutrófilos.",
+      "argumento": "Las bacterias piógenas dan inflamación supurativa con neutrófilos y abscesos [p. 348]. Los virus dan infiltrado mononuclear con inclusiones y las micobacterias granulomas.",
+      "fuente": "Robbins 10e, p. 348"
+    },
+    {
+      "id": "ap-c1-cmf-25",
+      "enunciado": "¿Qué inclusiones virales se reconocen al microscopio?",
+      "alternativas": [
+        "Cowdry A en herpes, ojo de búho en CMV y Warthin-Finkeldey",
+        "Cuerpos de Donovan en el herpes y ojo de búho en la sífilis",
+        "Cuerpos de psamoma en el CMV y Cowdry A en la tuberculosis",
+        "Inclusiones de Lewy en el VHS y negri en el CMV",
+        "Cristales de Charcot-Leyden en el sarampión y Cowdry A en la gripe"
+      ],
+      "respuesta": 0,
+      "pista": "El CMV tiene un ojo de búho; el herpes, Cowdry A.",
+      "argumento": "El VHS da Cowdry A, el CMV ojo de búho y el sarampión Warthin-Finkeldey [p. 354-356].",
+      "fuente": "Robbins 10e, p. 354-356"
+    },
+    {
+      "id": "ap-c1-cmf-26",
+      "enunciado": "¿Cuál es el hallazgo microscópico característico de la sífilis?",
+      "alternativas": [
+        "Granulomas caseosos con bacilos ácido-resistentes",
+        "Endoarteritis proliferativa con plasmocitos",
+        "Hifas septadas con ramificación en ángulo agudo",
+        "Células gigantes con inclusiones de Cowdry A",
+        "Exudado espumoso alveolar con quistes argénticos"
+      ],
+      "respuesta": 1,
+      "pista": "Plasmocitos y arteritis obliterante.",
+      "argumento": "La sífilis muestra endoarteritis proliferativa con plasmocitos [p. 376-379]; en la terciaria afecta los vasa vasorum de la aorta.",
+      "fuente": "Robbins 10e, p. 376-379"
+    },
+    {
+      "id": "ap-c1-cmf-27",
+      "enunciado": "¿Cómo se ve la tuberculosis en una biopsia?",
+      "alternativas": [
+        "Abscesos con neutrófilos, pus y necrosis licuefactiva, sin granulomas ni células gigantes",
+        "Vasculitis con necrosis fibrinoide",
+        "Infiltrado mononuclear sin granulomas",
+        "Granulomas con necrosis caseosa, células de Langhans y bacilos ácido-resistentes",
+        "Hifas sin septos con ramificación en ángulo recto"
+      ],
+      "respuesta": 3,
+      "pista": "Centro caseoso y células gigantes.",
+      "argumento": "La tuberculosis forma granulomas caseosos con Langhans y bacilos ácido-resistentes [p. 369-373]; el complejo de Ghon es la lesión primaria.",
+      "fuente": "Robbins 10e, p. 369-373"
+    },
+    {
+      "id": "ap-c1-cmf-28",
+      "enunciado": "¿Cómo se distingue Aspergillus de Mucor?",
+      "alternativas": [
+        "Aspergillus no tiene septos y Mucor sí, con hifas finas de pared doble que se ramifican en ángulo agudo",
+        "Aspergillus se ramifica en ángulo recto y Mucor en ángulo agudo",
+        "Ambos son levaduras encapsuladas",
+        "Aspergillus forma quistes argénticos y Mucor cuerpos de Donovan",
+        "Aspergillus tiene hifas septadas en ángulo agudo; Mucor, hifas anchas sin septos en ángulo recto"
+      ],
+      "respuesta": 4,
+      "pista": "Uno tiene septos y el otro no.",
+      "argumento": "Aspergillus tiene hifas septadas en ángulo agudo; Mucor, hifas anchas sin septos en ángulo recto [p. 387-389].",
+      "fuente": "Robbins 10e, p. 387-389"
+    },
+    {
+      "id": "ap-c1-cmf-29",
+      "enunciado": "¿Cuál es la diferencia clínica entre marasmo y kwashiorkor?",
+      "alternativas": [
+        "Marasmo calórico con albúmina normal; kwashiorkor proteico con edema",
+        "El marasmo cursa con edema e hipoalbuminemia y el kwashiorkor con emaciación",
+        "Ambos cursan con edema y albúmina normal",
+        "El marasmo se debe a déficit de vitamina C y el kwashiorkor a déficit de hierro",
+        "El kwashiorkor es solo pérdida de grasa y el marasmo solo pérdida de músculo"
+      ],
+      "respuesta": 0,
+      "pista": "El edema es la marca del kwashiorkor.",
+      "argumento": "El marasmo es déficit calórico con emaciación y albúmina normal; el kwashiorkor es déficit proteico con edema e hipoalbuminemia [p. 434-435].",
+      "fuente": "Robbins 10e, p. 434-435"
+    },
+    {
+      "id": "ap-c1-cmf-30",
+      "enunciado": "¿Qué hallazgo de la médula ósea es característico de la anorexia nerviosa?",
+      "alternativas": [
+        "Hipercelularidad con proliferación de la serie roja",
+        "Fibrosis medular con colágeno denso",
+        "Transformación gelatinosa con grasa y mucina",
+        "Necrosis coagulativa de la médula",
+        "Infiltración por células de la lepra"
+      ],
+      "respuesta": 2,
+      "pista": "La grasa medular se reemplaza por una sustancia mucinosa.",
+      "argumento": "La anorexia produce transformación gelatinosa de la médula, con grasa y sustancia mucinosa [p. 435].",
+      "fuente": "Robbins 10e, p. 435"
+    },
+    {
+      "id": "ap-c1-cmf-31",
+      "enunciado": "¿Qué lesiones produce la deficiencia de vitamina A?",
+      "alternativas": [
+        "Raquitismo y osteomalacia con fracturas, deformidades y rosario raquítico",
+        "Escorbuto con hemorragias gingivales",
+        "Beriberi y pelagra",
+        "Anemia perniciosa y defectos del tubo neural",
+        "Ceguera nocturna, xeroftalmía con manchas de Bitot y queratomalacia"
+      ],
+      "respuesta": 4,
+      "pista": "Piensa en la retina y en la córnea.",
+      "argumento": "La deficiencia de vitamina A da ceguera nocturna, xeroftalmía, Bitot y queratomalacia [p. 438].",
+      "fuente": "Robbins 10e, p. 438"
+    },
+    {
+      "id": "ap-c1-cmf-32",
+      "enunciado": "Lactante prematuro con cianosis progresiva antes de los 30 minutos y radiografía en vidrio esmerilado. ¿Qué diagnóstico y qué morfología pulmonar corresponden?",
+      "alternativas": [
+        "Neumonía congénita, con abscesos y neutrófilos",
+        "SDR con pulmones sólidos y membranas hialinas",
+        "Enterocolitis necrosante, con neumatosis intestinal",
+        "Síndrome de aspiración de meconio, con tapones de meconio",
+        "Displasia broncopulmonar, con alvéolos grandes y simplificados"
+      ],
+      "respuesta": 1,
+      "pista": "Falta surfactante y el pulmón no se llena de aire.",
+      "argumento": "El SDR produce pulmones sólidos que se hunden y membranas hialinas [p. 459-460]; nunca se ve en mortinatos.",
+      "fuente": "Robbins 10e, p. 459-460"
+    },
+    {
+      "id": "ap-c1-cmf-33",
+      "enunciado": "¿Qué cuadro clínico y qué morfología tiene la enterocolitis necrosante?",
+      "alternativas": [
+        "Lactante a término con vómitos biliosos, necrosis gástrica y perforación intestinal sin neumatosis",
+        "Recién nacido con ictericia y necrosis hepática",
+        "Prematuro con hidropesía y necrosis de la médula ósea",
+        "Prematuro con heces sanguinolentas y neumatosis; necrosis de íleon terminal, ciego y colon derecho",
+        "Lactante con diarrea y necrosis del intestino delgado sin neumatosis"
+      ],
+      "respuesta": 3,
+      "pista": "Neumatosis intestinal en la radiografía.",
+      "argumento": "La enterocolitis necrosante afecta íleon terminal, ciego y colon derecho, con neumatosis y necrosis [p. 461].",
+      "fuente": "Robbins 10e, p. 461"
+    },
+    {
+      "id": "ap-c1-cmf-34",
+      "enunciado": "¿Qué define el SMSL y qué encuentra la autopsia?",
+      "alternativas": [
+        "Muerte súbita de lactante menor de 1 año sin causa tras autopsia completa y estudio del lugar; petequias en el 80%",
+        "Muerte por asfixia demostrada en la autopsia, con signos de violencia, causa identificada y antecedentes familiares",
+        "Muerte de un lactante mayor de 1 año con causa identificada",
+        "Muerte por infección respiratoria confirmada",
+        "Muerte por malformación congénita conocida"
+      ],
+      "respuesta": 0,
+      "pista": "Es un diagnóstico de exclusión.",
+      "argumento": "El SMSL es diagnóstico de exclusión; la autopsia muestra petequias y sirve para descartar causas [p. 473-474].",
+      "fuente": "Robbins 10e, p. 473-474"
+    },
+    {
+      "id": "ap-c1-cmf-35",
+      "enunciado": "¿Cómo se ve el tumor de Wilms macro y microscópicamente?",
+      "alternativas": [
+        "Masa mal delimitada e infiltrativa, con solo células epiteliales",
+        "Masa suprarrenal con células pequeñas redondas y catecolaminas",
+        "Masa bien delimitada; blastema, epitelio y estroma",
+        "Masa quística multilocular con quistes simples",
+        "Masa renal única con células claras y hematuria"
+      ],
+      "respuesta": 2,
+      "pista": "Es trifásico y renal.",
+      "argumento": "El Wilms es una masa bien delimitada y trifásica: blastema, epitelio y estroma [p. 480-482].",
+      "fuente": "Robbins 10e, p. 480-482"
+    },
+    {
+      "id": "ap-c1-cmf-36",
+      "enunciado": "¿Cuál es la diferencia clínica entre síndrome nefrítico y nefrótico?",
+      "alternativas": [
+        "El nefrítico cursa con proteinuria masiva y el nefrótico con hematuria",
+        "Nefrítico con hematuria; nefrótico con proteinuria y edema",
+        "Ambos cursan con hematuria y presión normal",
+        "El nefrítico se debe a diabetes y el nefrótico a infección",
+        "El nefrótico cursa con hematuria y el nefrítico con lipiduria"
+      ],
+      "respuesta": 1,
+      "pista": "La hematuria y la hipertensión son del nefrítico.",
+      "argumento": "El nefrítico da hematuria, hipertensión y oliguria; el nefrótico, proteinuria masiva, hipoalbuminemia y edema [p. 897].",
+      "fuente": "Robbins 10e, p. 897"
+    },
+    {
+      "id": "ap-c1-cmf-37",
+      "enunciado": "¿Cómo se presenta y cómo se ve la glomerulonefritis postinfecciosa?",
+      "alternativas": [
+        "Inmediatamente tras la infección, con proteinuria masiva y biopsia normal",
+        "Meses después, con semilunas y anticuerpos anti-MBG",
+        "Días después, con necrosis papilar y cilindros leucocitarios",
+        "Semanas después, con depósitos lineales de IgG y C3 en la membrana basal, sin jorobas ni cambios en la luz capilar",
+        "Uno a cuatro semanas tras infección, con hematuria, oliguria e hipertensión; biopsia con jorobas subepiteliales"
+      ],
+      "respuesta": 4,
+      "pista": "Hay latencia de una a cuatro semanas y el complemento baja.",
+      "argumento": "La postinfecciosa aparece 1-4 semanas después, con hematuria y C3 bajo; la biopsia muestra jorobas subepiteliales [p. 907-909].",
+      "fuente": "Robbins 10e, p. 907-909"
+    },
+    {
+      "id": "ap-c1-cmf-38",
+      "enunciado": "¿Qué se ve en la enfermedad con cambios mínimos?",
+      "alternativas": [
+        "Glomérulos normales al microscopio óptico y borramiento difuso de podocitos en la microscopía electrónica",
+        "Engrosamiento de la pared capilar con espículas",
+        "Hipercelularidad endocapilar con neutrófilos, jorobas subepiteliales, cilindros hemáticos y complemento bajo",
+        "Semilunas en la mayoría de los glomérulos",
+        "Esclerosis focal y segmentaria con hialinosis"
+      ],
+      "respuesta": 0,
+      "pista": "Al óptico se ve normal; el defecto está en el podocito.",
+      "argumento": "Los cambios mínimos tienen glomérulos normales al óptico y borramiento de podocitos al electrónico [p. 914].",
+      "fuente": "Robbins 10e, p. 914"
+    },
+    {
+      "id": "ap-c1-cmf-39",
+      "enunciado": "¿Qué morfología tiene la nefropatía membranosa?",
+      "alternativas": [
+        "Glomérulos normales al microscopio óptico",
+        "Hipercelularidad endocapilar con jorobas subepiteliales, cilindros hemáticos y complemento bajo en un niño con hematuria",
+        "Semilunas y necrosis fibrinoide",
+        "Engrosamiento difuso de la pared capilar con espículas en la tinción de plata y depósitos subepiteliales",
+        "Esclerosis segmentaria con colapso del ovillo"
+      ],
+      "respuesta": 3,
+      "pista": "La plata muestra espículas en la pared capilar.",
+      "argumento": "La membranosa engruesa la pared capilar con espículas y depósitos subepiteliales [p. 912-913].",
+      "fuente": "Robbins 10e, p. 912-913"
+    },
+    {
+      "id": "ap-c1-cmf-40",
+      "enunciado": "En una lámina, ¿cómo reconoces una inflamación aguda supurativa?",
+      "alternativas": [
+        "Linfocitos monomorfos y fibrosis densa",
+        "Granulomas con células de Langhans y necrosis caseosa",
+        "Tejido deshilachado con neutrófilos y absceso",
+        "Células grandes y monótonas con atipia y mitosis",
+        "Hifas sin septos invadiendo vasos"
+      ],
+      "respuesta": 2,
+      "pista": "El neutrófilo manda y el tejido se ve deshilachado.",
+      "argumento": "La supurativa muestra tejido deshilachado con neutrófilos y abscesos; no confundir con necrosis ni tumor (Inflamacion.html).",
+      "fuente": "Certamen Práctico/Inflamacion.html"
+    }
+  ]
+}
