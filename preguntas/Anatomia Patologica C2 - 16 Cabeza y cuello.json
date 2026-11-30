@@ -1,0 +1,282 @@
+{
+  "version": 1,
+  "titulo": "Anatomía Patológica C2: 16 Cabeza y cuello",
+  "preguntas": [
+    {
+      "id": "ap-c2-124",
+      "enunciado": "¿Qué proceso define la caries dental y qué mineral del esmalte la vuelve más resistente a los ácidos?",
+      "alternativas": [
+        "Proteólisis enzimática de la dentina expuesta por bacterias anaerobias; el fosfato de calcio amorfo",
+        "Inflamación crónica del ligamento periodontal con pérdida de hueso alveolar; el cemento acelular",
+        "Desmineralización focal por ácidos de la fermentación bacteriana; la fluorapatita",
+        "Colonización por Candida albicans y destrucción de la queratina del esmalte; la hidroxiapatita",
+        "Reabsorción odontoclástica del esmalte maduro; el carbonato de calcio del esmalte"
+      ],
+      "respuesta": 2,
+      "pista": "Piensa en el ácido que la placa produce al fermentar azúcares y en el mineral que aporta el flúor.",
+      "argumento": "La caries es desmineralización focal de esmalte y dentina por ácidos de la fermentación bacteriana de azúcares, y la fluorapatita resiste mejor la acidez que la hidroxiapatita. La proteólisis enzimática y la reabsorción odontoclástica no son el mecanismo; la Candida no destruye el esmalte por acidez y el cemento acelular no protege la corona. La periodontitis inflama el soporte, no el diente.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap16",
+        "cabeza_cuello"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 731"
+    },
+    {
+      "id": "ap-c2-125",
+      "enunciado": "¿Cuál es la diferencia clave entre gingivitis y periodontitis?",
+      "alternativas": [
+        "La gingivitis inflama la mucosa y es reversible; la periodontitis destruye ligamento, hueso y cemento",
+        "La gingivitis destruye el hueso alveolar y el ligamento; la periodontitis solo compromete la encía marginal y el sarro",
+        "La gingivitis es siempre bacteriana; la periodontitis es autoinmune y no infecciosa",
+        "La gingivitis requiere cirugía; la periodontitis se resuelve solo con cepillado",
+        "La gingivitis afecta a niños; la periodontitis aparece solo después de los 60 años"
+      ],
+      "respuesta": 0,
+      "pista": "Distingue qué estructuras compromete cada una y si el daño es reversible.",
+      "argumento": "La gingivitis inflama la mucosa que rodea los dientes por placa y cálculo y es reversible; la periodontitis añade destrucción de ligamento periodontal, hueso alveolar y cemento, con aflojamiento y pérdida dentaria. Invertir las estructuras es el error del primer distractor; la periodontitis sí es infecciosa y polimicrobiana, no autoinmune; la gingivitis no exige cirugía y la edad no es el corte.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap16",
+        "cabeza_cuello"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 731-732"
+    },
+    {
+      "id": "ap-c2-126",
+      "enunciado": "En la periodontitis activa, ¿qué flora predomina y qué complicación a distancia se le atribuye?",
+      "alternativas": [
+        "Predominan grampositivos facultativos y cocos aerobios; se asocia solo a caries del esmalte y nunca a sepsis",
+        "Gramnegativos anaerobios; foco de endocarditis y abscesos pulmonares o cerebrales",
+        "Predominan hongos y espiroquetas; causa meningitis por contigüidad",
+        "Predominan gramnegativos aerobios; produce glomerulonefritis postestreptocócica",
+        "Predominan virus y Mycoplasma; se limita a la encía sin bacteriemia"
+      ],
+      "respuesta": 1,
+      "pista": "Separa la flora de un sitio sano de la de una bolsa periodontal activa.",
+      "argumento": "En la periodontitis activa predominan gramnegativos anaerobios y microaerófilos, y puede ser foco de endocarditis y de abscesos pulmonares y cerebrales. Los grampositivos facultativos son la flora de sitios sanos; los hongos y espiroquetas no definen la periodontitis; la glomerulonefritis postestreptocócica sigue a faringitis, no a periodontitis; y los virus no son el eje.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap16",
+        "cabeza_cuello"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 732"
+    },
+    {
+      "id": "ap-c2-127",
+      "enunciado": "Ante una mancha blanca en el borde lateral de la lengua de un paciente con VIH, ¿qué hallazgo favorece leucoplasia vellosa y no candidiasis?",
+      "alternativas": [
+        "La membrana se raspa con facilidad y deja una base eritematosa",
+        "Se aísla Candida albicans en cultivo y la lesión responde a fluconazol",
+        "Hay úlceras con halo eritematoso que curan solas en 7 a 10 días",
+        "No se desprende al raspado y muestra células balonizadas con VEB",
+        "Aparecen vesículas con células gigantes multinucleadas y Tzanck positivo"
+      ],
+      "respuesta": 3,
+      "pista": "El raspado y el virus asociado separan estas dos lesiones blancas.",
+      "argumento": "La leucoplasia vellosa es una lesión del borde lateral de la lengua por VEB, con hiperparaqueratosis y células balonizadas, y no se desprende al raspado. La candidiasis seudomembranosa sí se raspa y deja base eritematosa, y responde a antifúngicos; las úlceras aftosas y las vesículas del VHS-1 con Tzanck positivo son otras entidades, no una mancha blanca fija.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap16",
+        "cabeza_cuello"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 733-734"
+    },
+    {
+      "id": "ap-c2-128",
+      "enunciado": "¿Qué lesión oral es más ominosa y qué proporción ya presenta displasia grave o carcinoma?",
+      "alternativas": [
+        "La leucoplasia, con 5 a 25% de premalignidad",
+        "El liquen plano, con lesiones reticuladas en encaje y más de 50% de transformación maligna",
+        "La eritroplasia, con cerca de 90% de displasia grave o carcinoma",
+        "La candidiasis crónica, con 90% de carcinoma in situ",
+        "El fibroma irritativo, con 15 a 20% de recidiva y displasia"
+      ],
+      "respuesta": 2,
+      "pista": "La lesión roja aterciopelada tiene peor pronóstico que la blanca.",
+      "argumento": "La eritroplasia es menos frecuente que la leucoplasia, pero cerca del 90% ya muestra displasia grave, carcinoma in situ o carcinoma mínimamente invasivo. La leucoplasia solo es premaligna en 5 a 25%; el liquen plano no alcanza esa cifra; la candidiasis no es lesión premaligna; el fibroma irritativo es reactivo y no transforma.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap16",
+        "cabeza_cuello"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 734-735"
+    },
+    {
+      "id": "ap-c2-129",
+      "enunciado": "¿Qué perfil corresponde al carcinoma epidermoide de orofaringe asociado a VPH?",
+      "alternativas": [
+        "Queratinizante, tabaco y alcohol, peor pronóstico y alto riesgo de segundo tumor",
+        "Queratinizante, p16 negativo, primario grande y metástasis frecuentes",
+        "Basaloide, VPH negativo, asociado a paan y peor supervivencia",
+        "No queratinizante, VEB positivo, propio de adultos del sur de China",
+        "No queratinizante, basaloide, p16 positivo y mejor pronóstico"
+      ],
+      "respuesta": 4,
+      "pista": "El subtipo viral cambia la histología, el marcador y el pronóstico.",
+      "argumento": "El CE de orofaringe VPH+ es no queratinizante, basaloide, p16 positivo, de paciente más joven, con primario pequeño y ganglio voluminoso, mejor pronóstico y bajo riesgo de segundo tumor. El perfil queratinizante con tabaco y alcohol y peor pronóstico es el VPH negativo; el VEB y el sur de China corresponden al carcinoma nasofaríngeo, no a este.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap16",
+        "cabeza_cuello"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 737"
+    },
+    {
+      "id": "ap-c2-130",
+      "enunciado": "En el carcinoma epidermoide de cabeza y cuello, ¿qué gen es el más mutado y qué oncoproteínas del VPH desactivan p53 y RB?",
+      "alternativas": [
+        "TP53; E6 y E7",
+        "NOTCH1; L1 y L2",
+        "FAT1; E1 y E2",
+        "CDKN2A; E5 y E6",
+        "PIK3CA; E7 y L1"
+      ],
+      "respuesta": 0,
+      "pista": "El gen guardián del genoma y las dos oncoproteínas clásicas del VPH.",
+      "argumento": "TP53 es el gen más mutado en el CE de cabeza y cuello, y las oncoproteínas E6 y E7 del VPH desactivan p53 y RB. NOTCH1 y FAT1 son dianas novedosas, no el gen más mutado; CDKN2A y PIK3CA son conductores con menor frecuencia; L1 y L2 son proteínas de la cápside, no oncoproteínas.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap16",
+        "cabeza_cuello"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 736"
+    },
+    {
+      "id": "ap-c2-131",
+      "enunciado": "Hombre de 55 años, asiático, con obstrucción nasal y lesión necrosante; ¿cuál es el diagnóstico más probable?",
+      "alternativas": [
+        "Mucormicosis rinocerebral, propia de diabéticos descompensados",
+        "Linfoma NK/T nasal, asociado a VEB",
+        "Granulomatosis con poliangitis, con anticuerpos anti-MPO",
+        "Papiloma invertido nasosinusal, con mutación de EGFR",
+        "Neuroblastoma olfativo, con células redondas pequeñas azules"
+      ],
+      "respuesta": 1,
+      "pista": "El origen geográfico y el VEB orientan una lesión necrosante de la nariz.",
+      "argumento": "El linfoma NK/T nasal es una lesión necrosante VEB positiva, típica de hombres asiáticos o latinoamericanos en la quinta a sexta década, rápidamente mortal sin tratamiento. La mucormicosis exige diabetes o inmunodepresión; la granulomatosis con poliangitis da lesiones granulomatosas y vasculitis; el papiloma invertido es una masa no necrosante y el neuroblastoma olfativo se ubica en el techo nasal con células redondas pequeñas.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap16",
+        "cabeza_cuello"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 740"
+    },
+    {
+      "id": "ap-c2-132",
+      "enunciado": "¿Qué marcador confirma la asociación del carcinoma nasofaríngeo con VEB y cómo es su radiosensibilidad?",
+      "alternativas": [
+        "p16 por inmunohistoquímica; la variante queratinizante es la que mejor responde a la radioterapia",
+        "Tzanck positivo en citología; todas las variantes responden igual a radioterapia",
+        "S-100 en células sustentaculares; el tumor es resistente a la radiación",
+        "EBER-1 por hibridación in situ; la variante no queratinizante es radiosensible",
+        "Cromogranina A sérica; solo responde a cirugía amplia"
+      ],
+      "respuesta": 3,
+      "pista": "El VEB se detecta con hibridación in situ y el patrón histológico cambia la respuesta.",
+      "argumento": "El carcinoma nasofaríngeo se asocia a VEB y se confirma con EBER-1 por hibridación in situ; la variante no queratinizante es radiosensible, con supervivencia a 5 años de 70 a 98%, mientras la queratinizante solo alcanza 20%. p16 es marcador de VPH, Tzanck de herpes, S-100 de células sustentaculares y cromogranina de tumores neuroendocrinos.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap16",
+        "cabeza_cuello"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 742"
+    },
+    {
+      "id": "ap-c2-133",
+      "enunciado": "¿Qué par de rasgos separa al quiste branquial del quiste del conducto tirogloso?",
+      "alternativas": [
+        "Branquial: línea media y restos tiroideos en la pared; tirogloso: lateral, segundo arco y tejido linfoide con centros germinales",
+        "Branquial: bilateral y siempre maligniza; tirogloso: unilateral y nunca recidiva",
+        "Branquial: niños y VEB positivo; tirogloso: ancianos y VPH positivo",
+        "Branquial: quístico y con cartílago; tirogloso: sólido y con células gigantes",
+        "Branquial: lateral, segundo arco y tejido linfoide; tirogloso: línea media y orificio ciego"
+      ],
+      "respuesta": 4,
+      "pista": "Uno sigue el segundo arco y es lateral; el otro sigue el descenso tiroideo y es medial.",
+      "argumento": "El quiste branquial deriva del segundo arco, es lateral a lo largo del esternocleidomastoideo, aparece en adultos jóvenes y su pared tiene tejido linfoide con centros germinales; no maligniza. El quiste tirogloso sigue el descenso del primordio tiroideo desde el orificio ciego y es de línea media. La mayoría de los CE quísticos del cuello son metástasis, no quistes branquiales.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap16",
+        "cabeza_cuello"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 745"
+    },
+    {
+      "id": "ap-c2-134",
+      "enunciado": "¿Qué hallazgo histológico define al paraganglioma del cuerpo carotídeo?",
+      "alternativas": [
+        "Patrón cribiforme con espacios en queso suizo y material hialino",
+        "Doble capa de células oncocíticas con citoplasma eosinófilo sobre estroma linfoide con centros germinales",
+        "Nidos zellballen de células principales con células sustentaculares S-100 positivas",
+        "Células redondas pequeñas azules con rosetas de Homer Wright",
+        "Células escamosas, mucosas e intermedias con translocación t(11;19)"
+      ],
+      "respuesta": 2,
+      "pista": "Piensa en nidos celulares rodeados por células sustentaculares.",
+      "argumento": "El paraganglioma muestra nidos zellballen de células principales neuroendocrinas, rodeados de células sustentaculares S-100 positivas. El patrón cribiforme con material hialino es del carcinoma adenoideo quístico; la doble capa oncocítica sobre estroma linfoide es el tumor de Warthin; las células redondas pequeñas con rosetas sugieren neuroblastoma; y la mezcla de células escamosas, mucosas e intermedias con t(11;19) es el carcinoma mucoepidermoide.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap16",
+        "cabeza_cuello"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 746"
+    },
+    {
+      "id": "ap-c2-135",
+      "enunciado": "¿Cómo varía el riesgo de malignidad de los tumores de glándulas salivales según el tamaño de la glándula?",
+      "alternativas": [
+        "Es inverso al tamaño: la sublingual tiene 70 a 90% de malignos",
+        "Es directo al tamaño: a mayor glándula, mayor malignidad",
+        "Es igual en todas las glándulas, cerca de 50%",
+        "Solo las glándulas menores desarrollan carcinomas",
+        "La parótida concentra la mayoría de los malignos, con 70 a 90% de carcinomas"
+      ],
+      "respuesta": 0,
+      "pista": "Mientras más pequeña la glándula, peor el potencial de malignidad.",
+      "argumento": "El potencial de malignidad es inversamente proporcional al tamaño de la glándula: la parótida es mayoritariamente benigna, la submandibular tiene 40% maligno, las menores 50% y la sublingual 70 a 90%. Decir que es directo al tamaño o cercano a 50% en todas invierte el eje; las glándulas menores sí desarrollan carcinomas y la parótida, aunque alberga la mayoría de los tumores, tiene predominio benigno.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap16",
+        "cabeza_cuello"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 748"
+    }
+  ]
+}

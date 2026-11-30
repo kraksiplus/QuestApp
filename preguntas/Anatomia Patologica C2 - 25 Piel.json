@@ -1,0 +1,443 @@
+{
+  "version": 1,
+  "titulo": "Anatomía Patológica C2: 25 Piel",
+  "preguntas": [
+    {
+      "id": "ap-c2-340",
+      "enunciado": "Según la nomenclatura dermatológica, ¿qué tamaño separa la mácula de la placa y la pápula del nódulo?",
+      "alternativas": [
+        "Mácula de 5 mm o menos y placa mayor de 5 mm; pápula de 5 mm o menos y nódulo mayor de 5 mm",
+        "Mácula de 10 mm o menos y placa mayor de 10 mm; pápula de 10 mm o menos y nódulo mayor de 10 mm",
+        "Mácula de 3 mm o menos y placa mayor de 3 mm; pápula de 3 mm o menos y nódulo mayor de 3 mm",
+        "Mácula de 5 mm o menos y placa mayor de 5 mm; vesícula de 5 mm o menos y ampolla mayor de 5 mm",
+        "Mácula de 5 mm o menos y placa mayor de 5 mm; pápula de 10 mm o menos y nódulo mayor de 10 mm"
+      ],
+      "respuesta": 0,
+      "pista": "Los cortes son los mismos para lesión plana, elevada y con líquido.",
+      "argumento": "La regla usa 5 mm en los tres pares: mácula y placa para lesiones planas, pápula y nódulo para elevadas, vesícula y ampolla para líquidas. Las opciones con 10 mm o 3 mm inventan otros cortes; la que cambia pápula y nódulo por vesícula y ampolla responde otro par; la que deja pápula en 10 mm rompe el corte único de 5 mm.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap25",
+        "piel"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 1135"
+    },
+    {
+      "id": "ap-c2-341",
+      "enunciado": "¿Cuál es el eje histológico que separa una peca de un lentigo?",
+      "alternativas": [
+        "En la peca hay nidos névicos en las crestas; en el lentigo hay atipia con fibrosis laminar.",
+        "En la peca aumentan los melanocitos; en el lentigo solo se acumula melanina en la basal.",
+        "En la peca los melanocitos son normales; en el lentigo hay hiperplasia lineal sin nidos.",
+        "En la peca hay macrosmelanosomas; en el lentigo la melanina se deposita en la dermis.",
+        "En la peca hay células névicas en la dermis; en el lentigo hay nidos en la unión."
+      ],
+      "respuesta": 2,
+      "pista": "Una aumenta la melanina; la otra, el número de melanocitos.",
+      "argumento": "La peca debe su color a más melanina dentro de los queratinocitos basales, con melanocitos de densidad normal; el lentigo es una hiperplasia melanocítica lineal, limitada a la capa sobre la membrana basal y sin nidos. Los nidos en crestas y la fibrosis laminar describen nevos; los macrosmelanosomas corresponden a las manchas café con leche; invertir el aumento de melanocitos es el error opuesto.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap25",
+        "piel"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 1135-1136"
+    },
+    {
+      "id": "ap-c2-342",
+      "enunciado": "¿Cómo se interpreta un nevo displásico aislado frente al síndrome de nevos displásicos múltiples?",
+      "alternativas": [
+        "Ambos son premalignos obligados y obligan a extirpar todas las lesiones.",
+        "El aislado ya es un melanoma in situ; el síndrome solo aumenta el número de lunares.",
+        "El síndrome depende de PTCH y el nevo aislado de TP53, con riesgo cercano al 5%.",
+        "El aislado se hereda de forma autosómica dominante; el síndrome es esporádico y benigno.",
+        "El aislado tiene riesgo muy bajo; el síndrome supera el 50% de melanoma a los 60 años."
+      ],
+      "respuesta": 4,
+      "pista": "La mayoría de los nevos displásicos nunca progresa.",
+      "argumento": "El nevo displásico aislado es sobre todo un marcador de riesgo y su transformación es muy baja; en el síndrome familiar autosómico dominante, con pérdida de CDKN2A, el riesgo de melanoma supera el 50% a los 60 años. Llamarlo premaligno obligado o melanoma in situ exagera el riesgo; PTCH y TP53 pertenecen a otros tumores; invertir la herencia confunde el síndrome con la forma esporádica.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap25",
+        "piel"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 1137-1138"
+    },
+    {
+      "id": "ap-c2-343",
+      "enunciado": "¿Cuál es el cáncer cutáneo más mortal y cuál es su factor de riesgo más importante?",
+      "alternativas": [
+        "El carcinoma basocelular; la exposición solar acumulada durante toda la vida.",
+        "El melanoma; las quemaduras intensas periódicas al inicio de la vida.",
+        "El carcinoma epidermoide; la inmunodepresión crónica por trasplante.",
+        "El melanoma; la exposición solar continua sin quemaduras previas.",
+        "El carcinoma basocelular; la radiación ionizante de origen ocupacional."
+      ],
+      "respuesta": 1,
+      "pista": "El tumor que más muertes causa no es el más frecuente.",
+      "argumento": "El melanoma es el más mortal de los cánceres cutáneos y su factor de riesgo más importante son las quemaduras intensas periódicas en etapas tempranas, más que la exposición acumulada. El basocelular es el más frecuente pero casi nunca metastatiza; el epidermoide es el segundo solar y se asocia a inmunodepresión, no al melanoma; la exposición continua sin quemaduras describe mejor el riesgo del epidermoide.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap25",
+        "piel"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 1139"
+    },
+    {
+      "id": "ap-c2-344",
+      "enunciado": "¿Cuál es el gen mutado más frecuente en el melanoma esporádico y en qué proporción aparece?",
+      "alternativas": [
+        "BRAF, en cerca del 70% de los casos.",
+        "CDKN2A, en cerca del 70% de los casos.",
+        "RAS, en cerca del 70% de los casos.",
+        "TERT, en cerca del 70% de los casos.",
+        "PTEN, en cerca del 70% de los casos."
+      ],
+      "respuesta": 3,
+      "pista": "El gen más mutado no es una cinasa de la vía MAPK.",
+      "argumento": "El promotor de TERT aparece mutado en cerca del 70% de los melanomas esporádicos y es el gen más frecuente; BRAF va en 40-50%, RAS en 15-20%, CDKN2A en cerca del 40% de las familias y PTEN se pierde sobre todo en tumores con BRAF mutado. Las otras opciones asignan el 70% a genes con frecuencias menores.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap25",
+        "piel"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 1140"
+    },
+    {
+      "id": "ap-c2-345",
+      "enunciado": "¿Qué distingue el crecimiento radial del vertical en el melanoma?",
+      "alternativas": [
+        "El radial queda en epidermis y dermis superficial; el vertical invade la dermis profunda.",
+        "El radial invade la dermis profunda y metastatiza; el vertical permanece décadas en la epidermis.",
+        "El radial corresponde al lentigo maligno de la cara; el vertical a la extensión superficial, el tipo más frecuente.",
+        "El radial carece de atipia; el vertical muestra maduración y neurotización en su base.",
+        "El radial se asocia a KIT; el vertical a BRAF en piel expuesta al sol."
+      ],
+      "respuesta": 0,
+      "pista": "Una fase no metastatiza; la otra coincide con un nódulo.",
+      "argumento": "En la fase radial el clon se propaga en forma horizontal por epidermis y dermis superficial y no metastatiza; la fase vertical aparece tras un período impredecible, forma un nódulo y adquiere capacidad metastásica. Invertir las fases es el error clásico; el lentigo maligno y la extensión superficial son subtipos radiales, no fases; el melanoma carece de maduración y neurotización; KIT y BRAF no definen la fase de crecimiento.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap25",
+        "piel"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 1141"
+    },
+    {
+      "id": "ap-c2-346",
+      "enunciado": "En un melanoma extirpado, ¿cuál es el factor pronóstico principal?",
+      "alternativas": [
+        "La cantidad de linfocitos que infiltran el tumor y la presencia de regresión.",
+        "La pigmentación de la lesión y su diámetro clínico medido en centímetros.",
+        "El espesor de Breslow, que mide la profundidad de la invasión tumoral",
+        "El subtipo de crecimiento radial y el sitio anatómico de la lesión.",
+        "La edad del paciente y el tiempo transcurrido desde la primera consulta."
+      ],
+      "respuesta": 2,
+      "pista": "Se mide en milímetros desde la capa granular.",
+      "argumento": "El espesor de Breslow es el principal factor pronóstico: a mayor profundidad, peor pronóstico. Los linfocitos infiltrantes y la regresión también aportan, pero no son el factor principal; la pigmentación y el diámetro tienen valor para la sospecha clínica, no para el pronóstico histológico; el subtipo radial y el sitio no desplazan al espesor; la edad y la demora importan menos que la profundidad.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap25",
+        "piel"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 1141-1142"
+    },
+    {
+      "id": "ap-c2-347",
+      "enunciado": "¿Con qué proceso se asocia la acantosis nigricans cuando aparece sin obesidad ni endocrinopatía?",
+      "alternativas": [
+        "Con carcinomas basocelulares múltiples y meduloblastoma.",
+        "Con triquilemomas múltiples y cáncer de mama.",
+        "Con adenomas sebáceos y cáncer colorrectal.",
+        "Con queratosis seborreicas brotantes y un carcinoma gástrico avanzado.",
+        "Con adenocarcinomas digestivos, como fenómeno paraneoplásico."
+      ],
+      "respuesta": 4,
+      "pista": "El 80% restante se explica por obesidad, diabetes o rasgo hereditario.",
+      "argumento": "La acantosis nigricans sin causa benigna se asocia a adenocarcinomas digestivos como fenómeno paraneoplásico, mediado por EGFR y TGF-β. Los basocelulares múltiples con meduloblastoma son el síndrome de Gorlin; los triquilemomas con cáncer de mama, el de Cowden; el adenoma sebáceo con cáncer colorrectal, Muir-Torre; las queratosis seborreicas brotantes con carcinoma digestivo son el signo de Leser-Trélat.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap25",
+        "piel"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 1143"
+    },
+    {
+      "id": "ap-c2-348",
+      "enunciado": "En la biopsia de una queratosis actínica, ¿qué hallazgo la separa del carcinoma basocelular?",
+      "alternativas": [
+        "Nidos basaloides con empalizada periférica y hendiduras de retracción del estroma mucinoso.",
+        "Atipia en las capas profundas de la epidermis, con puentes intercelulares conservados.",
+        "Acantólisis suprabasal con células redondeadas y una base en fila de lápidas.",
+        "Microabscesos de neutrófilos en el estrato córneo con paraqueratosis extensa.",
+        "Fibrosis laminar de la dermis con atipia de melanocitos en la unión."
+      ],
+      "respuesta": 1,
+      "pista": "Mira la displasia basal y el contacto entre queratinocitos.",
+      "argumento": "La queratosis actínica muestra atipia citológica en las capas profundas de la epidermis, disqueratosis y paraqueratosis, y conserva los puentes intercelulares; el basocelular forma nidos basaloides con empalizada y hendiduras de retracción. La acantólisis suprabasal es del pénfigo vulgar; los microabscesos de Munro son de la psoriasis; la fibrosis laminar con atipia melanocítica es del nevo displásico.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap25",
+        "piel"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 1145-1146"
+    },
+    {
+      "id": "ap-c2-349",
+      "enunciado": "¿Cuál es el precursor habitual del carcinoma epidermoide cutáneo y cuál es su mutación temprana?",
+      "alternativas": [
+        "El nevo displásico, con mutaciones de CDKN2A.",
+        "La queratosis seborreica, con mutaciones activadoras de FGFR3.",
+        "El carcinoma basocelular superficial, con pérdida de PTCH.",
+        "La queratosis actínica, con mutaciones tempranas de TP53.",
+        "El liquen plano mucoso, con mutaciones del promotor de TERT."
+      ],
+      "respuesta": 3,
+      "pista": "La lesión precursora es una placa rugosa de piel dañada por el sol.",
+      "argumento": "El carcinoma epidermoide surge de la queratosis actínica, con mutaciones tempranas de TP53 y firma UV; después se suman RAS y Notch. El nevo displásico pertenece a la línea melanocítica; la queratosis seborreica es un tumor benigno con FGFR3; el basocelular sigue la vía Hedgehog y no es precursor del epidermoide; el liquen plano mucoso puede malignizar, pero no es el precursor habitual.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap25",
+        "piel"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 1146-1147"
+    },
+    {
+      "id": "ap-c2-350",
+      "enunciado": "¿Qué vía molecular está activada en el carcinoma basocelular y qué síndrome hereditario causa lesiones múltiples?",
+      "alternativas": [
+        "La vía Hedgehog (PTCH, SMO, GLI1), y el síndrome de Gorlin névico",
+        "La vía PI3K/AKT con pérdida de PTEN, y el síndrome de Cowden.",
+        "La vía de reparación de errores de emparejamiento, y el síndrome de Muir-Torre.",
+        "La vía de la β-catenina con CTNNB1, y el síndrome de Gorlin.",
+        "La vía de la telomerasa con TERT, y el síndrome de los nevos displásicos."
+      ],
+      "respuesta": 0,
+      "pista": "SHH libera a SMO y activa a GLI1.",
+      "argumento": "En el basocelular, PTCH reprime a SMO en reposo; la unión de SHH libera SMO y activa GLI1, y la pérdida de PTCH causa el síndrome de Gorlin con basocelulares múltiples, meduloblastoma y fibromas ováricos. PTEN y Cowden corresponden a triquilemomas; la reparación de errores de emparejamiento y Muir-Torre, a adenomas sebáceos; CTNNB1 es del pilomatrixoma; TERT y los nevos displásicos pertenecen al melanoma.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap25",
+        "piel"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 1147-1148"
+    },
+    {
+      "id": "ap-c2-351",
+      "enunciado": "La dermatitis de contacto alérgica, ¿qué tipo de hipersensibilidad es y qué hallazgo epidérmico la caracteriza?",
+      "alternativas": [
+        "Tipo I, mediada por IgE y mastocitos, con edema dérmico y habones.",
+        "Tipo II, mediada por IgG y complemento, con necrosis de la unión.",
+        "Tipo IV, con linfocitos T y espongiosis epidérmica.",
+        "Tipo III, mediada por inmunocomplejos, con vasculitis leucocitoclástica.",
+        "Tipo IV, con eosinófilos y ampolla subepidérmica."
+      ],
+      "respuesta": 2,
+      "pista": "El hapteno se presenta en el ganglio y la reexposición tarda unas 24 horas.",
+      "argumento": "Es una hipersensibilidad tipo IV: el hapteno se une a proteínas propias, lo captan las células de Langerhans y lo presentan a linfocitos T CD4+; la reexposición activa memoria en unas 24 h y produce espongiosis. El tipo I es la urticaria por IgE; el tipo II y el III no son el mecanismo del eccema; la variante con eosinófilos y ampolla subepidérmica corresponde al penfigoide.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap25",
+        "piel"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 1154-1155"
+    },
+    {
+      "id": "ap-c2-352",
+      "enunciado": "¿Qué hallazgos histológicos definen la psoriasis y qué signo aparece al levantar la escama?",
+      "alternativas": [
+        "Espongiosis con vesículas intraepidérmicas y signo de Koebner.",
+        "Dermatitis de interfase en dientes de sierra, con estrías de Wickham y cuerpos de Civatte.",
+        "Acantólisis suprabasal con células redondeadas y ampolla tensa.",
+        "Hiperqueratosis con quistes córneos y orificios porosos.",
+        "Acantosis, paraqueratosis y microabscesos de Munro; signo de Auspitz."
+      ],
+      "respuesta": 4,
+      "pista": "Las crestas se alargan como tubos de ensayo en una rejilla.",
+      "argumento": "La psoriasis muestra acantosis con crestas alargadas, paraqueratosis y microabscesos de Munro, y el signo de Auspitz por las placas suprapapilares delgadas sobre vasos dilatados. La espongiosis con vesículas es del eccema; la interfase en dientes de sierra con estrías de Wickham es del liquen plano; la acantólisis suprabasal es del pénfigo vulgar; los quistes córneos con orificios porosos son de la queratosis seborreica.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap25",
+        "piel"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 1157-1158"
+    },
+    {
+      "id": "ap-c2-353",
+      "enunciado": "Pápulas purpúreas pruriginosas con líneas blancas reticulares. ¿Cuál es el diagnóstico y su hallazgo histológico clave?",
+      "alternativas": [
+        "Psoriasis, con acantosis regular y microabscesos de Munro en el estrato córneo.",
+        "Liquen plano, con interfase en dientes de sierra y cuerpos de Civatte dérmicos",
+        "Dermatitis seborreica, con labios foliculares y paraqueratosis en los orificios.",
+        "Eritema multiforme, con lesiones en diana y necrosis epidérmica confluente.",
+        "Urticaria, con edema dérmico y habones transitorios de menos de 24 horas."
+      ],
+      "respuesta": 1,
+      "pista": "Las seis p y las estrías de Wickham apuntan al diagnóstico.",
+      "argumento": "El liquen plano da pápulas planas, poligonales, purpúreas y pruriginosas, con estrías de Wickham y una dermatitis de interfase en dientes de sierra con cuerpos coloides de Civatte. La psoriasis tiene escamas plateadas y Munro; la seborreica muestra labios foliculares; el eritema multiforme forma dianas con necrosis confluente; la urticaria produce habones transitorios.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap25",
+        "piel"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 1158-1159"
+    },
+    {
+      "id": "ap-c2-354",
+      "enunciado": "¿Cuál es el nivel de la ampolla en el pénfigo vulgar y qué anticuerpos la producen?",
+      "alternativas": [
+        "Subcórnea, por IgG contra desmogleína 1, con patrón reticular superficial.",
+        "Subepidérmica, por IgG contra BPAG2, con depósito lineal en la unión.",
+        "Subepidérmica, por IgA contra la reticulina, con depósito granular papilar.",
+        "Suprabasal, por IgG contra desmogleínas 1 y 3, con patrón reticular.",
+        "Intraepidérmica alta, por IgM contra desmoplaquina, sin acantólisis."
+      ],
+      "respuesta": 3,
+      "pista": "La base de la ampolla deja una hilera de células basales intactas.",
+      "argumento": "El pénfigo vulgar separa inmediatamente sobre la capa basal (ampolla suprabasal, en fila de lápidas) por IgG contra desmogleínas 1 y 3, con inmunofluorescencia reticular a todos los niveles. La subcórnea con anti-Dsg1 es el foliáceo; la subepidérmica con anti-BPAG2 es el penfigoide; la subepidérmica con IgA anti-reticulina es la dermatitis herpetiforme; IgM anti-desmoplaquina no corresponde a esta enfermedad.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap25",
+        "piel"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 1159-1161"
+    },
+    {
+      "id": "ap-c2-355",
+      "enunciado": "Un adulto mayor presenta ampollas tensas en la cara interna de los muslos que no se rompen. ¿Qué enfermedad y anticuerpo corresponden?",
+      "alternativas": [
+        "Penfigoide ampolloso, por IgG contra BPAG2 y BPAG1",
+        "Pénfigo vulgar, con IgG contra las desmogleínas 1 y 3.",
+        "Dermatitis herpetiforme, con IgA contra la reticulina.",
+        "Pénfigo foliáceo, con IgG contra la desmogleína 1.",
+        "Epidermólisis ampollosa simple, con mutación de queratina 14."
+      ],
+      "respuesta": 0,
+      "pista": "La ampolla es subepidérmica y no acantolítica.",
+      "argumento": "Las ampollas tensas que no se rompen, en un adulto mayor y en superficies flexoras, corresponden al penfigoide ampolloso: IgG contra BPAG2, ampolla subepidérmica sin acantólisis y depósito lineal de complemento. El pénfigo vulgar da ampollas frágiles suprabasales; la dermatitis herpetiforme, vesículas agrupadas con IgA; el foliáceo, ampollas subcórneas; la epidermólisis ampollosa simple aparece desde el nacimiento por queratina 14.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap25",
+        "piel"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 1162"
+    },
+    {
+      "id": "ap-c2-356",
+      "enunciado": "Vesículas agrupadas muy pruriginosas en codos y rodillas, con depósitos granulares de IgA en las papilas. ¿Cuál es el diagnóstico y su asociación?",
+      "alternativas": [
+        "Penfigoide ampolloso, asociado a linfoma no hodgkiniano.",
+        "Pénfigo paraneoplásico, asociado a enfermedad celiaca.",
+        "Dermatitis herpetiforme, asociada a enfermedad celiaca.",
+        "Dermatitis herpetiforme, asociada a linfoma no hodgkiniano.",
+        "Pénfigo foliáceo, asociado a adenocarcinoma digestivo."
+      ],
+      "respuesta": 2,
+      "pista": "La IgA reacciona contra la reticulina de las fibrillas de anclaje.",
+      "argumento": "La dermatitis herpetiforme da vesículas agrupadas y pruriginosas en superficies extensoras, con microabscesos de neutrófilos y fibrina en las puntas de las papilas y depósitos granulares de IgA; se asocia a enfermedad celiaca y responde a la dieta sin gluten. El penfigoide es lineal y con BPAG2; el pénfigo paraneoplásico se asocia a linfoma no hodgkiniano; la variante con linfoma invierte la asociación; el foliáceo es subcórneo y no tiene IgA granular.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap25",
+        "piel"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 1163"
+    },
+    {
+      "id": "ap-c2-357",
+      "enunciado": "¿Cuál es el mecanismo del impétigo ampolloso y por qué cura sin cicatriz?",
+      "alternativas": [
+        "Autoanticuerpos IgG contra la desmogleína 1, con dermis intacta.",
+        "Una toxina bacteriana que escinde la desmogleína 3 y deja ampolla suprabasal.",
+        "Autoanticuerpos IgA contra la reticulina, con ampolla subepidérmica.",
+        "Una toxina estafilocócica que destruye el colágeno VII de la dermis.",
+        "Una toxina bacteriana que escinde la desmogleína 1, sin daño dérmico."
+      ],
+      "respuesta": 4,
+      "pista": "El plano es el mismo del pénfigo foliáceo, pero el agente no es un anticuerpo.",
+      "argumento": "El impétigo ampolloso se debe a una toxina de S. aureus que escinde la desmogleína 1, igual plano que el pénfigo foliáceo; como no hay afectación dérmica, cura sin cicatriz. Los autoanticuerpos contra Dsg1 son del pénfigo foliáceo, no del impétigo; la Dsg3 y la ampolla suprabasal corresponden al pénfigo vulgar; la IgA anti-reticulina es la dermatitis herpetiforme; el colágeno VII se altera en la epidermólisis ampollosa distrófica.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap25",
+        "piel"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 1168"
+    },
+    {
+      "id": "ap-c2-358",
+      "enunciado": "¿Qué eje separa el eritema nudoso del eritema indurado?",
+      "alternativas": [
+        "El nudoso es lobulillar con vasculitis necrosante; el indurado es septal sin vasculitis.",
+        "El nudoso es septal y sin vasculitis; el indurado es lobulillar con vasculitis.",
+        "El nudoso es subcórneo y deja cicatriz; el indurado es dérmico y no ulcera.",
+        "El nudoso se debe a autoanticuerpos; el indurado a toxinas bacterianas.",
+        "El nudoso exige biopsia superficial; el indurado se diagnostica por cultivo."
+      ],
+      "respuesta": 1,
+      "pista": "Uno respeta los tabiques; el otro inflama los lobulillos y los vasos.",
+      "argumento": "El eritema nudoso es una paniculitis septal con edema, fibrina y neutrófilos, sin vasculitis, que se aplana sin cicatriz; el eritema indurado es lobulillar, con necrosis caseosa y vasculitis necrosante de vasos pequeños y medianos, y suele ulcerarse. Invertir los compartimentos es el error típico; las otras opciones inventan planos, mecanismos o métodos diagnósticos.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap25",
+        "piel"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 1166"
+    }
+  ]
+}

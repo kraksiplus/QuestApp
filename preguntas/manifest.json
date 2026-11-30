@@ -85,6 +85,108 @@
       "descartadas": 0
     },
     {
+      "archivo": "Anatomia Patologica C2 - 11 Vasos sanguineos.json",
+      "titulo": "Anatomía Patológica C2: 11 Vasos sanguíneos",
+      "total": 21,
+      "descartadas": 0
+    },
+    {
+      "archivo": "Anatomia Patologica C2 - 12 Corazon.json",
+      "titulo": "Anatomía Patológica C2: 12 Corazón",
+      "total": 28,
+      "descartadas": 0
+    },
+    {
+      "archivo": "Anatomia Patologica C2 - 13 Leucocitos y ganglios.json",
+      "titulo": "Anatomía Patológica C2: 13 Leucocitos, ganglios, bazo y timo",
+      "total": 26,
+      "descartadas": 0
+    },
+    {
+      "archivo": "Anatomia Patologica C2 - 14 Eritrocitos.json",
+      "titulo": "Anatomía Patológica C2: 14 Eritrocitos y trastornos hemorrágicos",
+      "total": 19,
+      "descartadas": 0
+    },
+    {
+      "archivo": "Anatomia Patologica C2 - 15 Pulmon.json",
+      "titulo": "Anatomía Patológica C2: 15 Pulmón",
+      "total": 29,
+      "descartadas": 0
+    },
+    {
+      "archivo": "Anatomia Patologica C2 - 16 Cabeza y cuello.json",
+      "titulo": "Anatomía Patológica C2: 16 Cabeza y cuello",
+      "total": 12,
+      "descartadas": 0
+    },
+    {
+      "archivo": "Anatomia Patologica C2 - 17 Tubo digestivo.json",
+      "titulo": "Anatomía Patológica C2: 17 Tubo digestivo",
+      "total": 34,
+      "descartadas": 0
+    },
+    {
+      "archivo": "Anatomia Patologica C2 - 18 Higado y via biliar.json",
+      "titulo": "Anatomía Patológica C2: 18 Hígado y vía biliar",
+      "total": 29,
+      "descartadas": 0
+    },
+    {
+      "archivo": "Anatomia Patologica C2 - 19 Pancreas.json",
+      "titulo": "Anatomía Patológica C2: 19 Páncreas",
+      "total": 12,
+      "descartadas": 0
+    },
+    {
+      "archivo": "Anatomia Patologica C2 - 20 Rinon.json",
+      "titulo": "Anatomía Patológica C2: 20 Riñón",
+      "total": 39,
+      "descartadas": 0
+    },
+    {
+      "archivo": "Anatomia Patologica C2 - 21 Vias urinarias.json",
+      "titulo": "Anatomía Patológica C2: 21 Vías urinarias y genital masculino",
+      "total": 16,
+      "descartadas": 0
+    },
+    {
+      "archivo": "Anatomia Patologica C2 - 22 Genital femenino.json",
+      "titulo": "Anatomía Patológica C2: 22 Aparato genital femenino",
+      "total": 26,
+      "descartadas": 0
+    },
+    {
+      "archivo": "Anatomia Patologica C2 - 23 Mama.json",
+      "titulo": "Anatomía Patológica C2: 23 Mama",
+      "total": 14,
+      "descartadas": 0
+    },
+    {
+      "archivo": "Anatomia Patologica C2 - 24 Endocrino.json",
+      "titulo": "Anatomía Patológica C2: 24 Sistema endocrino",
+      "total": 34,
+      "descartadas": 0
+    },
+    {
+      "archivo": "Anatomia Patologica C2 - 25 Piel.json",
+      "titulo": "Anatomía Patológica C2: 25 Piel",
+      "total": 19,
+      "descartadas": 0
+    },
+    {
+      "archivo": "Anatomia Patologica C2 - 26 Huesos y partes blandas.json",
+      "titulo": "Anatomía Patológica C2: 26 Huesos, articulaciones y tejidos blandos",
+      "total": 23,
+      "descartadas": 0
+    },
+    {
+      "archivo": "Anatomia Patologica C2 - Banco 381.json",
+      "titulo": "Anatomía Patológica C2: banco completo (381 preguntas)",
+      "total": 381,
+      "descartadas": 0
+    },
+    {
       "archivo": "Cronobiología C2 - Cuestionario.json",
       "titulo": "Cronobiología C2 — Aspectos moleculares y clínicos",
       "total": 30,

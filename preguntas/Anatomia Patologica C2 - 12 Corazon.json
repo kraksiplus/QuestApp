@@ -1,0 +1,650 @@
+{
+  "version": 1,
+  "titulo": "Anatomía Patológica C2: 12 Corazón",
+  "preguntas": [
+    {
+      "id": "ap-c2-022",
+      "enunciado": "¿Qué pesos cardiacos se consideran normales en el adulto y qué significa cardiomegalia?",
+      "alternativas": [
+        "Mujer 200-250 g y hombre 250-300 g; cardiomegalia es solo hipertrofia ventricular izquierda",
+        "Mujer 300-360 g y hombre 250-320 g; cardiomegalia es solo dilatación de las cuatro cavidades",
+        "Mujer 250-320 g y hombre 300-360 g; cardiomegalia es hipertrofia, dilatación o ambas",
+        "Mujer 250-320 g y hombre 300-360 g; cardiomegalia es aumento del pericardio y de la grasa epicárdica",
+        "Mujer 350-400 g y hombre 400-450 g; cardiomegalia es hipertrofia auricular aislada"
+      ],
+      "respuesta": 2,
+      "pista": "Compare el peso entre sexos y recuerde que el aumento de tamaño tiene dos componentes.",
+      "argumento": "Mujer 250-320 g y hombre 300-360 g; la cardiomegalia suma hipertrofia y dilatación. Las cifras de 200-250 y 250-300 g subestiman el peso normal y además reducen la cardiomegalia a hipertrofia. Invertir los rangos entre sexos desconoce que el hombre pesa más. Atribuirla al pericardio o a la grasa epicárdica confunde el aumento miocárdico con el derrame. Los 350-450 g exceden el rango normal y dejan fuera la dilatación.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap12",
+        "corazon"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 528"
+    },
+    {
+      "id": "ap-c2-023",
+      "enunciado": "¿Cómo se disponen los sarcómeros en la hipertrofia por sobrecarga de presión y en la de volumen?",
+      "alternativas": [
+        "En paralelo con la presión (concéntrica) y en serie con el volumen (dilatación)",
+        "En serie con la presión (dilatación) y en paralelo con el volumen (concéntrica)",
+        "En paralelo en ambas, con fibrosis intersticial y dilatación auricular izquierda en la de volumen",
+        "En serie en ambas, con hipertrofia concéntrica si predomina la presión y excéntrica si el volumen",
+        "En paralelo con la presión y en serie con el volumen, pero sin cambios en el tamaño de la cavidad"
+      ],
+      "respuesta": 0,
+      "pista": "Piense en cómo crece la pared cuando la carga es de presión y cómo crece la cavidad cuando es de volumen.",
+      "argumento": "Con la presión los sarcómeros se agregan en paralelo y la pared se engruesa (concéntrica); con el volumen lo hacen en serie y la cavidad se dilata. Invertir ambas disposiciones describe justo lo contrario. Decir que en la sobrecarga de volumen también van en paralelo niega la dilatación excéntrica. Poner serie en ambas elimina la hipertrofia concéntrica. Agregar que la cavidad no cambia de tamaño contradice el efecto de la sobrecarga de volumen.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap12",
+        "corazon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 530"
+    },
+    {
+      "id": "ap-c2-024",
+      "enunciado": "En un corazón dilatado, ¿cuál es la mejor medida de hipertrofia y por qué?",
+      "alternativas": [
+        "El espesor de la pared libre del ventrículo izquierdo, porque refleja la masa contráctil real",
+        "El diámetro de la cavidad ventricular, porque crece en proporción directa a la masa",
+        "El grosor del tabique interventricular medido en ecocardiografía, porque no cambia con la dilatación",
+        "El volumen del pericardio, porque la cardiomegalia siempre incluye derrame pericárdico",
+        "El peso cardiaco, porque el espesor parietal disminuye al dilatarse la cavidad"
+      ],
+      "respuesta": 4,
+      "pista": "Si la cavidad crece, el espesor de pared deja de reflejar la masa.",
+      "argumento": "En el corazón dilatado el peso es la mejor medida, porque la pared se adelgaza al crecer la cavidad. El espesor de la pared libre y el grosor del tabique pueden parecer normales pese a una masa aumentada. El diámetro de la cavidad mide dilatación, no hipertrofia. El volumen pericárdico mide derrame y no tiene relación con la masa miocárdica.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap12",
+        "corazon"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 530"
+    },
+    {
+      "id": "ap-c2-025",
+      "enunciado": "¿Cuáles son las tres capas de una válvula cardiaca y hacia dónde mira cada una?",
+      "alternativas": [
+        "Fibrosa hacia el flujo de entrada, esponjosa central y ventricular o auricular con elastina hacia el flujo de salida",
+        "Fibrosa al flujo de salida, esponjosa central y ventricular o auricular con elastina al flujo de entrada",
+        "Esponjosa hacia el flujo de salida, fibrosa central y ventricular o auricular con elastina hacia el flujo de entrada",
+        "Fibrosa hacia el flujo de salida, ventricular o auricular central y esponjosa con elastina hacia el flujo de entrada",
+        "Endotelio hacia el flujo de salida, media elástica central y adventicia hacia el flujo de entrada"
+      ],
+      "respuesta": 1,
+      "pista": "Ordene las capas desde la cara de salida hacia la cara de entrada.",
+      "argumento": "La fibrosa mira al flujo de salida, la esponjosa ocupa el centro y la ventricular o auricular, con elastina, mira al flujo de entrada. Invertir la fibrosa hacia la entrada descoloca la capa de colágeno denso. Poner la esponjosa en la salida confunde el tejido laxo con la cubierta resistente. Intercambiar esponjosa y ventricular rompe el orden histológico. Endotelio, media y adventicia describen un vaso, no una valva.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap12",
+        "corazon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 528"
+    },
+    {
+      "id": "ap-c2-026",
+      "enunciado": "¿Qué estructuras sostienen el cierre de una válvula auriculoventricular y no participan en una semilunar?",
+      "alternativas": [
+        "Solo de las cúspides y del anillo fibroso, sin cuerdas ni músculos papilares",
+        "Del anillo fibroso y de la pared auricular, sin participación de los músculos papilares",
+        "De las tres capas de la valva y de la dilatación de la raíz aórtica",
+        "De las cuerdas tendinosas y los músculos papilares, además de las valvas",
+        "Del tabique membranoso y del tracto de salida, que anclan la valva anterior"
+      ],
+      "respuesta": 3,
+      "pista": "Una válvula auriculoventricular tiene un aparato de anclaje que la semilunar no posee.",
+      "argumento": "Las auriculoventriculares dependen de valvas, cuerdas tendinosas y músculos papilares; por eso la dilatación del VI o la rotura de una cuerda causan insuficiencia mitral. Las semilunares, en cambio, dependen solo de sus cúspides. Negar las cuerdas y los papilares describe una semilunar. Atribuir el cierre al anillo y a la pared auricular ignora el aparato de soporte. La dilatación de la raíz aórtica afecta la válvula aórtica, no la mitral. El tabique membranoso no ancla la valva anterior.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap12",
+        "corazon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 528"
+    },
+    {
+      "id": "ap-c2-027",
+      "enunciado": "En un pulmón con insuficiencia cardiaca izquierda crónica, ¿qué son las células de la insuficiencia cardiaca?",
+      "alternativas": [
+        "Macrófagos alveolares con hemosiderina por congestión venosa crónica",
+        "Neumocitos tipo II hiperplásicos que revisten los alvéolos congestivos",
+        "Linfocitos T perivasculares que infiltran el intersticio pulmonar edematoso",
+        "Células endoteliales descamadas con pigmento biliar en el citoplasma",
+        "Histiocitos con pigmento antracótico que migran desde los ganglios hiliares"
+      ],
+      "respuesta": 0,
+      "pista": "El pigmento proviene de la hemoglobina y se acumula en células fagocíticas.",
+      "argumento": "Son macrófagos alveolares cargados de hemosiderina por congestión y microhemorragias crónicas. Los neumocitos tipo II hiperplásicos son otra respuesta a la lesión alveolar y no acumulan hemosiderina. Los linfocitos perivasculares corresponden a inflamación intersticial, no a congestión. Las células endoteliales descamadas no contienen pigmento biliar en el pulmón. Los histiocitos con antracosis provienen de la inhalación de carbón y no de la falla cardiaca.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap12",
+        "corazon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 532"
+    },
+    {
+      "id": "ap-c2-028",
+      "enunciado": "¿Qué lesión hepática caracteriza a la insuficiencia cardiaca derecha crónica?",
+      "alternativas": [
+        "Hepatomegalia congestiva con necrosis periportal y esteatosis macrovesicular",
+        "Atrofia hepática con fibrosis portal y proliferación de conductillos biliares",
+        "Hepatomegalia en nuez moscada con necrosis centrolobulillar y cirrosis cardiaca",
+        "Nódulos de regeneración separados por bandas fibrosas con tinción de hierro positiva",
+        "Colestasis intracanalicular con tapones biliares e infiltrado neutrofílico portal"
+      ],
+      "respuesta": 2,
+      "pista": "La congestión pasiva crónica del hígado deja un patrón centrolobulillar.",
+      "argumento": "La IC derecha crónica produce hepatomegalia en nuez moscada, con necrosis centrolobulillar y cirrosis cardiaca. La necrosis periportal con esteatosis macrovesicular apunta a otras hepatopatías. La atrofia con fibrosis portal y proliferación de conductillos describe cirrosis biliar. Los nódulos de regeneración con hierro corresponden a cirrosis de otro origen. La colestasis con neutrófilos portales sugiere obstrucción o sepsis biliar.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap12",
+        "corazon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 533"
+    },
+    {
+      "id": "ap-c2-029",
+      "enunciado": "¿Cuál es la causa más frecuente de insuficiencia cardiaca derecha?",
+      "alternativas": [
+        "La hipertensión pulmonar primaria",
+        "La tromboembolia pulmonar de repetición",
+        "La apnea obstructiva del sueño",
+        "La estenosis pulmonar congénita",
+        "La insuficiencia cardiaca izquierda"
+      ],
+      "respuesta": 4,
+      "pista": "Piense en la causa que eleva la presión pulmonar con más frecuencia.",
+      "argumento": "La causa más frecuente de insuficiencia cardiaca derecha es la insuficiencia izquierda, que eleva la presión pulmonar. La hipertensión pulmonar primaria, la tromboembolia de repetición y la apnea obstructiva del sueño son causas aisladas menos frecuentes. La estenosis pulmonar congénita también produce corazón pulmonar, pero no encabeza la lista.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap12",
+        "corazon"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 533"
+    },
+    {
+      "id": "ap-c2-030",
+      "enunciado": "¿Qué valor tiene el BNP sérico en la insuficiencia cardiaca?",
+      "alternativas": [
+        "Una cifra alta confirma el diagnóstico con especificidad cercana al 100%, sin necesidad de ecocardiograma",
+        "Una cifra baja tiene alto valor predictivo negativo, aunque debe interpretarse junto al cuadro clínico",
+        "Solo se eleva en la insuficiencia cardiaca derecha aislada y en la hipertensión pulmonar primaria",
+        "Reemplaza al ecocardiograma para medir la fracción de eyección y el movimiento de pared",
+        "Desciende en la insuficiencia cardiaca y asciende en la hipertrofia fisiológica del deportista"
+      ],
+      "respuesta": 1,
+      "pista": "Es un biomarcador cuantitativo y su gran virtud es descartar.",
+      "argumento": "El BNP es un biomarcador cuantitativo: una cifra baja tiene alto valor predictivo negativo y siempre se lee junto al cuadro clínico. Una cifra alta no confirma con especificidad cercana al 100%, porque también sube en otras condiciones. No se eleva solo en la IC derecha. No mide fracción de eyección ni reemplaza al ecocardiograma. En la IC asciende, no desciende, y la hipertrofia fisiológica no lo eleva como la falla cardiaca.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap12",
+        "corazon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 534"
+    },
+    {
+      "id": "ap-c2-031",
+      "enunciado": "¿En qué periodo de la gestación se originan las cardiopatías congénitas y cuál es su causa genética conocida más frecuente?",
+      "alternativas": [
+        "Semanas 8 a 12, con la trisomía 18 como causa genética conocida más frecuente",
+        "Semanas 15 a 20, con la deleción 22q11.2 como causa genética conocida más frecuente",
+        "Semanas 1 a 3, con la trisomía 21 como causa genética conocida más frecuente",
+        "Semanas 3 a 8, con la trisomía 21 como causa genética conocida más frecuente",
+        "Semanas 3 a 8, con la trisomía 13 como causa genética conocida más frecuente"
+      ],
+      "respuesta": 3,
+      "pista": "La ventana crítica es la tabicación temprana y la trisomía más frecuente en la consulta.",
+      "argumento": "Las CPC se producen por errores de embriogenia entre las semanas 3 y 8, y la trisomía 21 es la causa genética conocida más frecuente. Las semanas 8 a 12 y 15 a 20 quedan fuera de la ventana crítica. Las semanas 1 a 3 son demasiado precoces para la tabicación. La trisomía 18 y la trisomía 13 no son la causa genética más frecuente; la deleción 22q11.2 se asocia a DiGeorge, pero no encabeza la frecuencia.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap12",
+        "corazon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 535"
+    },
+    {
+      "id": "ap-c2-032",
+      "enunciado": "El síndrome de DiGeorge se asocia a una deleción cromosómica y a un gen. ¿Cuál es la pareja correcta?",
+      "alternativas": [
+        "Deleción 22q11.2 con haploinsuficiencia del TBX1",
+        "Deleción 22q11.2 con haploinsuficiencia de JAG1 y NOTCH2",
+        "Deleción 7q11.23 con haploinsuficiencia de elastina",
+        "Mutación de PTPN11 con pérdida de función en la vía RAS",
+        "Deleción 9q34.3 con haploinsuficiencia de NOTCH1"
+      ],
+      "respuesta": 0,
+      "pista": "Asocie el cromosoma 22 con el factor de transcripción del arco faríngeo.",
+      "argumento": "DiGeorge corresponde a la deleción 22q11.2 con haploinsuficiencia de TBX1. JAG1 y NOTCH2 definen el síndrome de Alagille. La elastina se relaciona con la estenosis aórtica supravalvular y el síndrome de Williams. PTPN11 y KRAS corresponden a Noonan. NOTCH1 en 9q34.3 se asocia a válvula aórtica bicúspide.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap12",
+        "corazon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 535"
+    },
+    {
+      "id": "ap-c2-033",
+      "enunciado": "¿Cuál es la diferencia entre comunicación interauricular y persistencia del agujero oval?",
+      "alternativas": [
+        "La CIA es falta de cierre de una estructura normal; el agujero oval persistente es un defecto de formación del tabique",
+        "Ambas son defectos de formación, pero la CIA se ubica en el centro del tabique y el agujero oval en el seno venoso",
+        "La CIA es un defecto de formación; el agujero oval persistente es falta de cierre de una estructura normal",
+        "La CIA siempre es cianótica; el agujero oval persistente nunca produce embolia paradójica",
+        "La CIA se cierra sola antes de los 2 años; el agujero oval persistente requiere cierre quirúrgico siempre"
+      ],
+      "respuesta": 2,
+      "pista": "Una es malformación y la otra es un cierre que no ocurrió.",
+      "argumento": "La CIA es un defecto de formación del tabique; el agujero oval persistente es la falta de cierre de una estructura normal, presente en 20% de los adultos. Invertir ambos conceptos es el error clásico. Ubicar el agujero oval en el seno venoso confunde la variedad de CIA con el foramen. Decir que la CIA siempre es cianótica ignora que el cortocircuito es izquierda-derecha. El agujero oval no requiere cierre quirúrgico sistemático.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap12",
+        "corazon"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 537"
+    },
+    {
+      "id": "ap-c2-034",
+      "enunciado": "¿Cuál es la cardiopatía congénita más frecuente y cuál es el tipo predominante de CIV?",
+      "alternativas": [
+        "La CIA, con 42% de los casos, y 90% de ellas son del tipo ostium secundum",
+        "La CIV, con 42% de los casos, y 90% de ellas son musculares",
+        "La CIV, con 30% de los casos, y 90% de ellas son infundibulares",
+        "La CIA, con 30% de los casos, y 90% de ellas son del tipo seno venoso",
+        "La CIV, con 42% de los casos, y 90% de ellas son membranosas"
+      ],
+      "respuesta": 4,
+      "pista": "Distinga la más frecuente al nacer de la más diagnosticada en el adulto.",
+      "argumento": "La CIV es la CPC más frecuente, con 42%, y 90% son membranosas. La CIA es la más frecuente diagnosticada en el adulto, no al nacer, y su subtipo más común es el ostium secundum. Decir que 90% de las CIV son musculares o infundibulares invierte la distribución. Dar 30% a la CIV y atribuir el otro 30% a la CIA altera las cifras de la tabla.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap12",
+        "corazon"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 537"
+    },
+    {
+      "id": "ap-c2-035",
+      "enunciado": "¿Qué fármaco mantiene abierto el conducto arterioso y en qué cardiopatía salva la vida?",
+      "alternativas": [
+        "Inhibidores de prostaglandinas, en la atresia de válvula pulmonar o aórtica",
+        "Prostaglandina E, para mantener el conducto en la atresia pulmonar",
+        "Prostaglandina E, en la comunicación interventricular grande sintomática",
+        "Inhibidores de prostaglandinas, en la coartación de aorta posductal del adulto",
+        "Oxígeno al 100%, en la tetralogía de Fallot con estenosis subpulmonar grave"
+      ],
+      "respuesta": 1,
+      "pista": "Recuerde qué hace la prostaglandina sobre el músculo liso del conducto.",
+      "argumento": "La prostaglandina E mantiene abierto el conducto arterioso y salva la vida en la atresia de válvula pulmonar o aórtica. Los inhibidores de prostaglandinas hacen lo contrario: cierran el conducto. Usar prostaglandina E en una CIV grande no tiene ese objetivo. Los inhibidores no se emplean para mantener el flujo en la coartación posductal. El oxígeno no reemplaza la prostaglandina en la tetralogía con estenosis grave.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap12",
+        "corazon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 538"
+    },
+    {
+      "id": "ap-c2-036",
+      "enunciado": "¿Cuáles son los cuatro componentes de la tetralogía de Fallot?",
+      "alternativas": [
+        "CIV, estenosis pulmonar valvular, aorta acabalgada e hipertrofia del ventrículo izquierdo",
+        "CIA, estenosis subpulmonar, aorta acabalgada e hipertrofia del ventrículo derecho",
+        "CIV, atresia tricuspídea, aorta acabalgada e hipertrofia del ventrículo derecho",
+        "CIV, estenosis subpulmonar, aorta acabalgada e hipertrofia del ventrículo derecho",
+        "CIV, estenosis subpulmonar, transposición de grandes arterias e hipertrofia del ventrículo derecho"
+      ],
+      "respuesta": 3,
+      "pista": "Son dos defectos septales, una obstrucción y una consecuencia ventricular.",
+      "argumento": "La tetralogía de Fallot combina CIV, estenosis subpulmonar, aorta acabalgada e hipertrofia del ventrículo derecho. Cambiar la estenosis subpulmonar por valvular y el ventrículo derecho por izquierdo altera dos componentes. Reemplazar la CIV por CIA deja fuera el defecto septal característico. La atresia tricuspídea es otra cardiopatía cianótica. La transposición de grandes arterias no forma parte de la tetralogía.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap12",
+        "corazon"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 538"
+    },
+    {
+      "id": "ap-c2-037",
+      "enunciado": "En la transposición completa de grandes arterias no corregida, ¿qué le ocurre a cada ventrículo?",
+      "alternativas": [
+        "El ventrículo derecho se hipertrofia como bomba sistémica y el izquierdo se atrofia",
+        "El ventrículo izquierdo se hipertrofia como bomba sistémica y el derecho se atrofia",
+        "Ambos ventrículos se dilatan sin hipertrofia porque las presiones se igualan al nacer",
+        "El ventrículo derecho se atrofia y el izquierdo se dilata por la resistencia pulmonar baja",
+        "El ventrículo derecho se hipertrofia y el izquierdo también, por sobrecarga de presión pulmonar"
+      ],
+      "respuesta": 0,
+      "pista": "El ventrículo que bombea a la aorta sistémica soporta presión alta.",
+      "argumento": "En la D-TGA el ventrículo derecho sostiene la circulación sistémica y se hipertrofia, mientras el izquierdo, con resistencia pulmonar baja, se atrofia. Invertir los ventrículos contradice la fisiología. Decir que ambos se dilatan sin hipertrofia ignora la sobrecarga de presión del VD. Atrofiar el derecho y dilatar el izquierdo es lo opuesto. Hipertrofiar ambos por presión pulmonar confunde la D-TGA con una cardiopatía de cortocircuito.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap12",
+        "corazon"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 539"
+    },
+    {
+      "id": "ap-c2-038",
+      "enunciado": "¿Por qué la coartación preductal del lactante produce cianosis de la mitad inferior del cuerpo?",
+      "alternativas": [
+        "Porque la hipoplasia del cayado impide que la sangre oxigenada llegue a la aorta descendente",
+        "Porque la hipertrofia del ventrículo izquierdo reduce el gasto sistémico y la perfusión distal",
+        "Porque el conducto arterioso permeable aporta sangre no oxigenada a la aorta descendente",
+        "Porque las colaterales intercostales roban flujo a la aorta descendente y a los miembros inferiores",
+        "Porque la válvula aórtica bicúspide genera insuficiencia y robo diastólico en la aorta distal"
+      ],
+      "respuesta": 2,
+      "pista": "El conducto conecta la pulmonar con la aorta distal.",
+      "argumento": "En la forma preductal, el conducto arterioso permeable aporta sangre no oxigenada desde la pulmonar a la aorta distal, y por eso la mitad inferior del cuerpo se ve cianótica. La hipoplasia del cayado reduce el flujo, pero no explica por sí sola la cianosis diferencial. La hipertrofia del VI no genera desaturación distal. Las colaterales intercostales caracterizan la forma posductal del adulto. La válvula aórtica bicúspide no produce este patrón.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap12",
+        "corazon"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 541"
+    },
+    {
+      "id": "ap-c2-039",
+      "enunciado": "¿Qué grado de estenosis coronaria define la estenosis crítica y qué produce?",
+      "alternativas": [
+        "Más de 90% del área transversal, umbral de la angina de esfuerzo",
+        "Más de 50% del área transversal, umbral del infarto sin angina previa",
+        "Más de 70% del área transversal, isquemia solo en reposo y sin relación con el esfuerzo",
+        "Más de 90% del área transversal, isquemia solo con el esfuerzo máximo",
+        "Más de 70% del área transversal, umbral de la angina de esfuerzo"
+      ],
+      "respuesta": 4,
+      "pista": "El umbral de esfuerzo y el de reposo no son la misma cifra.",
+      "argumento": "La estenosis crítica se define como más de 70% del área transversal y marca el umbral de la angina de esfuerzo. El corte de 90% corresponde a isquemia en reposo, no al umbral de esfuerzo. El de 50% no define estenosis crítica. Decir que con 70% hay isquemia solo en reposo invierte la relación con el esfuerzo. Con 90% no se limita la isquemia al esfuerzo máximo.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap12",
+        "corazon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 542"
+    },
+    {
+      "id": "ap-c2-040",
+      "enunciado": "¿A partir de cuánto tiempo de isquemia grave aparece necrosis irreversible y cuándo alcanza su extensión máxima?",
+      "alternativas": [
+        "A los 2 a 4 minutos, con extensión máxima a la hora",
+        "A los 20 a 30 minutos, con máximo a las 3 a 6 horas",
+        "A los 20 a 30 minutos, con extensión máxima a las 12 a 24 horas",
+        "A las 2 a 4 horas, con extensión máxima a las 3 a 6 horas",
+        "A los 20 a 40 minutos, con extensión máxima a las 6 a 12 horas"
+      ],
+      "respuesta": 1,
+      "pista": "Separe la pérdida de contractilidad de la muerte celular.",
+      "argumento": "La necrosis irreversible comienza a los 20 a 30 minutos de isquemia grave y la extensión máxima se alcanza a las 3 a 6 horas. Los 2 a 4 minutos corresponden a la pérdida de contractilidad, que precede a la muerte celular. Extender el máximo a 12 o 24 horas confunde el frente de necrosis con la cicatrización. Las 2 a 4 horas son tardías para el inicio de la necrosis. Los 20 a 40 minutos con máximo a las 6 a 12 horas mezclan ambas cronologías.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap12",
+        "corazon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 545"
+    },
+    {
+      "id": "ap-c2-041",
+      "enunciado": "¿Qué muestra la tinción con cloruro de trifeniltetrazolio en un infarto de miocardio?",
+      "alternativas": [
+        "El miocardio viable queda pálido y el infarto se tiñe rojo ladrillo, porque perdió la deshidrogenasa",
+        "El colágeno se tiñe de azul y el miocardio necrótico de amarillo",
+        "El infarto reciente se tiñe de verde y la cicatriz de rojo",
+        "El miocardio viable se tiñe rojo ladrillo y el infarto queda pálido",
+        "Los neutrófilos se marcan en negro y el tejido viable en pardo"
+      ],
+      "respuesta": 3,
+      "pista": "La enzima que falta en el tejido muerto es una deshidrogenasa.",
+      "argumento": "El TTC tiñe de rojo ladrillo el miocardio viable, que conserva lactato deshidrogenasa, y deja pálido el infarto. Invertir los colores es el error más común. Azul para colágeno y amarillo para necrosis describe un tricrómico, no el TTC. Verde y rojo no corresponden a esta tinción. Negro para neutrófilos y pardo para tejido viable no es un patrón del TTC.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap12",
+        "corazon"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 548"
+    },
+    {
+      "id": "ap-c2-042",
+      "enunciado": "¿Cuándo ocurre la rotura del miocardio tras un infarto y qué la favorece?",
+      "alternativas": [
+        "En los días 3 a 7, en un primer infarto y sin hipertrofia del ventrículo izquierdo",
+        "En las primeras 24 horas, en un infarto previo y con hipertrofia marcada del ventrículo izquierdo",
+        "En los días 3 a 7, en un infarto previo y con hipertrofia marcada del ventrículo izquierdo",
+        "Entre las semanas 2 y 8, cuando la cicatriz ya está formada y retrae la pared",
+        "En los días 10 a 14, en pacientes menores de 60 años con infarto inferior"
+      ],
+      "respuesta": 0,
+      "pista": "El momento de máxima fragilidad coincide con la lisis del tejido necrótico.",
+      "argumento": "La rotura ocurre en los días 3 a 7, cuando el tejido necrótico se licúa, y la favorecen el primer infarto y la ausencia de hipertrofia del VI. Las primeras 24 horas son demasiado precoces. Un infarto previo y la hipertrofia protegen, no predisponen. Las semanas 2 a 8 corresponden a la cicatriz firme. Los días 10 a 14 ya tienen colágeno y no son el pico de rotura.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap12",
+        "corazon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 551"
+    },
+    {
+      "id": "ap-c2-043",
+      "enunciado": "¿Qué complicación del infarto anteroseptal grande nunca se rompe?",
+      "alternativas": [
+        "La pared libre del ventrículo",
+        "El músculo papilar",
+        "El aneurisma ventricular",
+        "El tabique interventricular",
+        "La punta del ventrículo izquierdo"
+      ],
+      "respuesta": 2,
+      "pista": "Una de las complicaciones tardías se fibrosa y resiste la presión.",
+      "argumento": "El aneurisma ventricular es la complicación del infarto anteroseptal grande que no se rompe, aunque se asocie a trombo mural, arritmias e insuficiencia cardiaca. La pared libre se rompe y causa hemopericardio y taponamiento. El músculo papilar roto produce insuficiencia mitral grave. El tabique roto genera una CIV. La punta del VI forma parte de la pared libre y también puede romperse.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap12",
+        "corazon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 552"
+    },
+    {
+      "id": "ap-c2-044",
+      "enunciado": "¿Qué son las células de Anichkov y en qué lesión aparecen?",
+      "alternativas": [
+        "Linfocitos T citotóxicos con núcleo bilobulado, en las vegetaciones de la endocarditis infecciosa",
+        "Células gigantes multinucleadas, en la miocarditis de células gigantes",
+        "Histiocitos con hemosiderina, en el pulmón de la insuficiencia cardiaca izquierda",
+        "Células mioides con glucógeno, en el rabdomioma del lactante",
+        "Macrófagos activados con cromatina en lazo, en los cuerpos de Aschoff de la fiebre reumática"
+      ],
+      "respuesta": 4,
+      "pista": "Piense en la célula que da nombre al cuerpo de Aschoff.",
+      "argumento": "Las células de Anichkov son macrófagos activados con cromatina en lazo dentro de los cuerpos de Aschoff de la fiebre reumática. Los linfocitos con núcleo bilobulado no definen el cuerpo de Aschoff. Las células gigantes multinucleadas caracterizan la miocarditis de células gigantes. Los histiocitos con hemosiderina corresponden a la IC izquierda. Las células mioides con glucógeno son del rabdomioma.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap12",
+        "corazon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 561"
+    },
+    {
+      "id": "ap-c2-045",
+      "enunciado": "¿Cuál es el hallazgo que diferencia la estenosis aórtica calcificada degenerativa de la reumática?",
+      "alternativas": [
+        "La degenerativa fusiona las comisuras y la reumática no",
+        "La degenerativa calcifica las cúspides sin fusionar las comisuras",
+        "La degenerativa afecta la capa esponjosa y la reumática la fibrosa y las comisuras",
+        "La degenerativa siempre es congénita y la reumática es adquirida",
+        "La degenerativa produce insuficiencia y la reumática solo estenosis"
+      ],
+      "respuesta": 1,
+      "pista": "Mire las comisuras: se fusionan o no se fusionan.",
+      "argumento": "La estenosis aórtica degenerativa calcifica las cúspides sin fusionar las comisuras, a diferencia de la reumática. Invertir la fusión es el error clásico. La degenerativa calcifica sobre todo la capa fibrosa en los puntos de flexión, no la esponjosa. No es congénita: la bicúspide es el sustrato congénito sobre el que se calcifica. La degenerativa produce estenosis, no insuficiencia como rasgo principal.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap12",
+        "corazon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 558"
+    },
+    {
+      "id": "ap-c2-046",
+      "enunciado": "Un consumidor de drogas intravenosas desarrolla endocarditis aguda. ¿Qué germen y qué válvulas son los más probables?",
+      "alternativas": [
+        "Streptococcus viridans en válvulas izquierdas, sobre una válvula deformada",
+        "Staphylococcus aureus en válvulas izquierdas, sobre una válvula deformada",
+        "Streptococcus viridans en válvulas derechas, a menudo sobre una válvula normal",
+        "Staphylococcus aureus en válvulas derechas y en las previamente normales",
+        "Enterococo en válvulas derechas, sobre una válvula protésica reciente"
+      ],
+      "respuesta": 3,
+      "pista": "El contexto de agujas compartidas y válvulas derechas orienta el germen.",
+      "argumento": "En el consumidor de drogas intravenosas predomina S. aureus, que suele atacar válvulas derechas incluso normales. S. viridans se asocia a válvula izquierda previamente deformada. Poner S. aureus en el lado izquierdo deformado describe la endocarditis subaguda clásica. S. viridans en válvulas derechas normales no es el patrón del drogadicto. El enterococo y la prótesis reciente corresponden a otro contexto.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap12",
+        "corazon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 563"
+    },
+    {
+      "id": "ap-c2-047",
+      "enunciado": "¿Cuál es el tumor cardiaco primario más frecuente en el adulto y cuál en el niño?",
+      "alternativas": [
+        "Mixoma en el adulto y rabdomioma en el niño",
+        "Rabdomioma en el adulto y mixoma en el niño",
+        "Fibroelastoma papilar en el adulto y fibroma en el niño",
+        "Lipoma en el adulto y mixoma en el niño",
+        "Mixoma en el adulto y fibroelastoma papilar en el niño"
+      ],
+      "respuesta": 0,
+      "pista": "Uno crece en la aurícula del adulto y el otro en el ventrículo del niño.",
+      "argumento": "El mixoma es el tumor primario más frecuente del adulto y el rabdomioma el más frecuente en pediatría. Invertirlos es el error típico. El fibroelastoma papilar y el fibroma son menos frecuentes en ambos grupos. El lipoma no encabeza la lista del adulto. Un fibroelastoma papilar en el niño tampoco es la respuesta correcta.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap12",
+        "corazon"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 579"
+    },
+    {
+      "id": "ap-c2-048",
+      "enunciado": "¿Cuál es la prevalencia de la miocardiopatía hipertrófica y cuál es su base genética?",
+      "alternativas": [
+        "1 en 5.000 y 50% genética, autosómica recesiva, por proteínas del citoesqueleto",
+        "1 en 500 y 100% genética, ligada al X, por distrofina",
+        "1 en 500 y 100% genética, autosómica dominante, por proteínas sarcoméricas",
+        "1 en 2.500 y 20% genética, autosómica dominante, por titina truncante",
+        "1 en 500 y 100% genética, autosómica dominante, por proteínas desmosómicas"
+      ],
+      "respuesta": 2,
+      "pista": "Es la miocardiopatía con más carga genética y menor prevalencia.",
+      "argumento": "La miocardiopatía hipertrófica tiene prevalencia de 1 en 500 y es 100% genética, autosómica dominante, por proteínas sarcoméricas. La cifra 1 en 5.000 con herencia recesiva y citoesqueleto describe mal la MCD. La herencia ligada al X por distrofina corresponde a una forma de MCD. La titina truncante explica 10 a 20% de las MCD, no la MCH. Las proteínas desmosómicas definen la miocardiopatía arritmógena.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap12",
+        "corazon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 572"
+    },
+    {
+      "id": "ap-c2-049",
+      "enunciado": "¿Por qué una biopsia endomiocárdica puede ser negativa en la miocarditis?",
+      "alternativas": [
+        "Porque la tinción de hematoxilina eosina no detecta linfocitos en el miocardio",
+        "Porque la miocarditis solo afecta el pericardio y nunca el miocardio",
+        "Porque el infiltrado desaparece con la fijación en formol antes de procesar la muestra",
+        "Porque la biopsia solo se interpreta después de 8 semanas de evolución",
+        "Porque la inflamación es parcheada y la muestra puede no incluir una zona afectada"
+      ],
+      "respuesta": 4,
+      "pista": "La inflamación no ocupa todo el miocardio de manera uniforme.",
+      "argumento": "La biopsia puede ser negativa porque la inflamación es parcheada y la muestra puede caer en una zona indemne. La hematoxilina eosina sí detecta linfocitos. La miocarditis afecta el miocardio, no solo el pericardio. La fijación en formol no hace desaparecer el infiltrado. La biopsia se interpreta de inmediato y no requiere esperar 8 semanas.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap12",
+        "corazon"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 576"
+    }
+  ]
+}

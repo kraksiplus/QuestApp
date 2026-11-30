@@ -1,0 +1,903 @@
+{
+  "version": 1,
+  "titulo": "Anatomía Patológica C2: 20 Riñón",
+  "preguntas": [
+    {
+      "id": "ap-c2-211",
+      "enunciado": "Defina nefritis y describa su morfología macroscópica y microscópica.",
+      "alternativas": [
+        "Inflamación del glomérulo con hipercelularidad endocapilar y depósitos inmunes",
+        "Inflamación tubulointersticial supurativa con abscesos corticales y neutrófilos intratubulares",
+        "Necrosis papilar con exudado fibrinoso y glomérulos esclerosados",
+        "Infiltración linfocitaria intersticial con fibrosis y túbulos atróficos",
+        "Trombosis de arteriolas con necrosis cortical y hemorragia"
+      ],
+      "respuesta": 0,
+      "pista": "Nefritis se usa en el sentido glomerular, no tubulointersticial.",
+      "argumento": "La nefritis es inflamación del glomérulo (glomerulonefritis): macro con riñones pálidos y petequias corticales, micro con hipercelularidad endocapilar, neutrófilos, depósitos y semilunas en las formas graves. La segunda opción es pielonefritis, una nefritis tubulointersticial supurativa; las demás describen necrosis papilar, fibrosis intersticial o infarto cortical.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap20",
+        "rinon"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 900, 906, 909"
+    },
+    {
+      "id": "ap-c2-212",
+      "enunciado": "Necrosis y semilunas glomerulares en nefritis lúpica, ¿a qué clase corresponden?",
+      "alternativas": [
+        "Clase VI, esclerosante avanzada",
+        "Clase IV, proliferativa difusa",
+        "Clase III, focal",
+        "Clase V, membranosa",
+        "Clase II, proliferativa mesangial"
+      ],
+      "respuesta": 1,
+      "pista": "Separe lo activo de lo quemado: necrosis y semilunas son lesiones agudas.",
+      "argumento": "La clase IV proliferativa difusa (mitad o más de los glomérulos, asas de alambre) es la que muestra necrosis y semilunas. La VI es esclerosante avanzada: más del 90% esclerosados, silente e irreversible, sin necrosis. La III es focal, la V membranosa con nefrótico y la II solo mesangial.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap20",
+        "rinon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 226, Cap. 6"
+    },
+    {
+      "id": "ap-c2-213",
+      "enunciado": "¿Qué morfología de la nefritis mesangial es observable en tinción de H&E?",
+      "alternativas": [
+        "Nada, el óptico es completamente normal",
+        "Solo los depósitos de IgA mesangiales",
+        "Sin cambios en microscopía óptica: se diagnostica por inmunofluorescencia y microscopía electrónica",
+        "Espículas de la membrana basal glomerular",
+        "Borramiento difuso de los pedicelos de los podocitos en la microscopía electrónica, sin depósitos y con glomérulos normales al microscopio óptico"
+      ],
+      "respuesta": 2,
+      "pista": "El nombre del patrón dice si el glomérulo se ve normal al microscopio óptico.",
+      "argumento": "La nefritis mesangial mínima lúpica no tiene cambios estructurales con microscopía óptica: el diagnóstico se hace con inmunofluorescencia y microscopía electrónica. La proliferativa mesangial sí muestra hipercelularidad en H&E, pero sin afectar los capilares glomerulares. Las demás opciones describen lesiones proliferativas, membranosas o esclerosantes, que sí se ven en H&E.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap20",
+        "rinon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 920-921"
+    },
+    {
+      "id": "ap-c2-214",
+      "enunciado": "¿Qué separa la nefropatía lúpica focal (clase III) de la difusa (clase IV)?",
+      "alternativas": [
+        "La presencia de asas de alambre solo en la clase IV",
+        "El tipo de depósito: subendotelial en la III y subepitelial en la IV, sin diferencias de gravedad por glomérulo",
+        "La clase III cursa con síndrome nefrótico y la IV con síndrome nefrítico",
+        "El porcentaje de glomérulos comprometidos: menos del 50% frente a mitad o más",
+        "La clase IV es siempre silente y irreversible, la III activa"
+      ],
+      "respuesta": 3,
+      "pista": "El corte es cuantitativo, sobre cuántos glomérulos.",
+      "argumento": "La clase III compromete menos del 50% de los glomérulos y la IV la mitad o más, siendo la más frecuente y grave, con asas de alambre por depósitos subendoteliales. El eje es el porcentaje, no la intensidad por glomérulo. Asas de alambre acompañan a la IV pero no la definen; la V es la membranosa nefrótica.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap20",
+        "rinon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 226, Cap. 6"
+    },
+    {
+      "id": "ap-c2-215",
+      "enunciado": "¿Cuáles son los hallazgos de la enfermedad con cambios mínimos en microscopía óptica?",
+      "alternativas": [
+        "Hipercelularidad endotelial y mesangial con neutrófilos",
+        "Espículas de MBG con tinción de plata",
+        "Depósitos granulares de IgG y C3",
+        "Sólo lipidosis tubular, los glomérulos son normales",
+        "Semilunas fibrocelulares en algunos glomérulos"
+      ],
+      "respuesta": 3,
+      "pista": "El nombre lo dice: el óptico no aporta; busque el único hallazgo indirecto permitido.",
+      "argumento": "Los glomérulos son normales al óptico; lo único visible puede ser lipidosis tubular por la proteinuria. El borramiento difuso de podocitos es de microscopía electrónica y la IF es negativa. Hipercelularidad con neutrófilos corresponde a la postinfecciosa y las espículas a la membranosa.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap20",
+        "rinon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 914"
+    },
+    {
+      "id": "ap-c2-216",
+      "enunciado": "¿Qué tres capas forman la barrera de filtración glomerular?",
+      "alternativas": [
+        "Endotelio, mesangio y epitelio parietal de Bowman, con matriz mesangial y mácula densa del túbulo distal",
+        "Endotelio fenestrado, podocitos y membrana basal glomerular",
+        "Podocitos, células parietales y tubular proximal",
+        "Endotelio continuo, MBG y mesangio contráctil",
+        "Lámina densa, láminas raras y cápsula de Bowman"
+      ],
+      "respuesta": 1,
+      "pista": "Tres estructuras entre la sangre y el espacio urinario; el mesangio no está.",
+      "argumento": "Endotelio fenestrado (70-100 nm), MBG con lámina densa central y podocitos con pedicelos que dejan hendiduras de 20-30 nm con diafragma. El mesangio sostiene, es contráctil y fagocítico, pero no forma parte de la barrera.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap20",
+        "rinon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P3",
+      "fuente": "Robbins 10e, p. 898, 900"
+    },
+    {
+      "id": "ap-c2-217",
+      "enunciado": "¿Qué proteínas forman el diafragma de la hendidura de filtración y qué patología causan sus mutaciones?",
+      "alternativas": [
+        "Nefrina, podocina y CD2AP; síndrome nefrótico hereditario",
+        "Colágeno IV alfa 3-4-5 de la membrana basal; síndrome de Alport con hematuria hereditaria y sordera neurosensorial",
+        "Apolipoproteína L1; nefropatía terminal hipertensiva",
+        "Fibronectina y laminina; proteinuria ortostática",
+        "C3b y factor H; síndrome urémico hemolítico atípico"
+      ],
+      "respuesta": 0,
+      "pista": "Recuerde la tríada del podocito: nefrina, podocina, CD2AP.",
+      "argumento": "La nefrina forma dímeros entre podocitos vecinos, anclada a podocina y CD2AP unidas a actina; sus mutaciones (NPHS1, NPHS2) alteran la permeabilidad y causan síndrome nefrótico hereditario. El colágeno IV mutado es Alport y el factor H es la SHUa, otras vías.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap20",
+        "rinon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P3",
+      "fuente": "Robbins 10e, p. 900, 905"
+    },
+    {
+      "id": "ap-c2-218",
+      "enunciado": "Diferencie síndrome nefrítico de síndrome nefrótico.",
+      "alternativas": [
+        "Ambos cursan con proteinuria masiva y difieren solo en la edad",
+        "Nefrítico: hematuria, HTA y oliguria; nefrótico: proteinuria >3,5 g/día e hipoalbuminemia",
+        "Nefrítico: proteinuria selectiva y edema; nefrótico: hematuria y cilindros hemáticos con hipertensión y oliguria",
+        "Nefrítico es solo infantil y el nefrótico solo del adulto",
+        "Nefrótico: hipoalbuminemia sin riesgo trombótico; nefrítico: trombosis venosa"
+      ],
+      "respuesta": 1,
+      "pista": "Un eje es hematuria; el otro, proteinuria masiva con hipoalbuminemia.",
+      "argumento": "El nefrítico da hematuria, azoemia, proteinuria variable, oliguria, edema e hipertensión; el nefrótico proteinuria de 3,5 g/día o más, hipoalbuminemia, hiperlipidemia y lipiduria con edema generalizado. El nefrótico además suma riesgo trombótico por pérdida de antitrombina III e infecciones por S. pneumoniae por pérdida de IgG.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap20",
+        "rinon"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P3",
+      "fuente": "Robbins 10e, p. 897, 911-912"
+    },
+    {
+      "id": "ap-c2-219",
+      "enunciado": "Describa la morfología de la glomerulonefritis postinfecciosa.",
+      "alternativas": [
+        "Espículas de la membrana basal glomerular y depósitos subepiteliales sin hipercelularidad, con proteinuria nefrótica",
+        "Glomérulos normales al óptico con borramiento de podocitos",
+        "Depósitos mesangiales de IgA con necrosis segmentaria",
+        "Hipercelularidad difusa con neutrófilos e IF granular de IgG y C3",
+        "Necrosis fibrinoide con IgG lineal en la MBG"
+      ],
+      "respuesta": 3,
+      "pista": "Pensar en glomérulos agrandados y llenos de células, y en el patrón de IF.",
+      "argumento": "Glomérulos agrandados e hipercelulares por neutrófilos y monocitos más proliferación endotelial y mesangial, con luz obliterada; semilunas si es grave. IF granular de IgG y C3 y cilindros hemáticos. El patrón lineal es solo anti-MBG; espículas son membranosa y óptico normal es cambios mínimos.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap20",
+        "rinon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P3",
+      "fuente": "Robbins 10e, p. 908-909"
+    },
+    {
+      "id": "ap-c2-220",
+      "enunciado": "¿Cuándo aparece la glomerulonefritis postestreptocócica y qué muestra la analítica?",
+      "alternativas": [
+        "Inmediatamente tras la infección, con C3 normal y anti-ADNasa negativo",
+        "A las 6-12 semanas, con C3 persistentemente bajo y Complemento C4 bajo",
+        "A los 3-6 meses, con títulos antibacterianos bajos",
+        "En adolescentes, con IF lineal y proteinuria en rango nefrótico",
+        "1 a 4 semanas tras faringitis o impétigo, con títulos altos y C3 bajo"
+      ],
+      "respuesta": 4,
+      "pista": "Hay un intervalo típico y un complemento consumido.",
+      "argumento": "Aparece entre 1 y 4 semanas después de faringitis o impétigo por cepas nefritógenas 12, 4 y 1, en niños de 6-10 años, con títulos antiestreptocócicos altos y C3 bajo por consumo. Más del 95% de los niños se recupera; en adultos esporádicos solo el 60%.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap20",
+        "rinon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P3",
+      "fuente": "Robbins 10e, p. 907-909"
+    },
+    {
+      "id": "ap-c2-221",
+      "enunciado": "¿Cómo se forma la semiluna y qué lesión la precede?",
+      "alternativas": [
+        "Proliferación mesangial sobre depósitos subendoteliales",
+        "Metaplasia de células endoteliales sobre un ovillo esclerosado, con fibrosis, pérdida de la luz capilar y retención de sodio",
+        "Proliferación de células parietales y macrófagos con fibrina tras rotura de la MBG",
+        "Agregado de neutrófilos en la luz tras necrosis del ovillo",
+        "Proliferación de podocitos viscerales con colapso del ovillo"
+      ],
+      "respuesta": 2,
+      "pista": "Nace fuera del ovillo, en la cápsula; la lesión previa abre la MBG.",
+      "argumento": "La semiluna se forma por proliferación de células epiteliales parietales de la cápsula de Bowman más monocitos y macrófagos, con fibrina entre las capas, precedida de una rotura de la MBG que deja pasar leucocitos, coagulación y complemento al espacio urinario. No es una lesión del ovillo.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap20",
+        "rinon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P3",
+      "fuente": "Robbins 10e, p. 909-910"
+    },
+    {
+      "id": "ap-c2-222",
+      "enunciado": "Clasifique la glomerulonefritis rápidamente progresiva según su mecanismo inmunológico.",
+      "alternativas": [
+        "Las tres comparten depósitos granulares de C3 y diferir solo en Ig",
+        "Tipo I anti-MBG con IgG lineal; tipo II inmunocomplejos granulares; tipo III pauciinmunitaria con ANCA",
+        "Tipo I con ANCA anti-MPO; tipo II anti-MBG lineal; tipo III inmunocomplejos",
+        "Todas pauciinmunitarias, con IF y electrónica negativas",
+        "Tipo I IgA mesangial; tipo II IgG subepitelial; tipo III C3 en lámina densa por vía alterna, con hematuria y proteinuria"
+      ],
+      "respuesta": 1,
+      "pista": "Recuerde los tres patrones: lineal, granular, sin nada.",
+      "argumento": "Tipo I: anti-MBG con IgG lineal (Goodpasture); tipo II: inmunocomplejos con depósitos granulares (postinfecciosa, lúpica, IgA, Schönlein-Henoch); tipo III: pauciinmunitaria con ANCA anti-PR3 o anti-MPO en más del 90% de los idiopáticos, con IF y ME negativas.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap20",
+        "rinon"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P3",
+      "fuente": "Robbins 10e, p. 909-910"
+    },
+    {
+      "id": "ap-c2-223",
+      "enunciado": "¿Cuál es el antígeno diana de la nefropatía membranosa primaria y su morfología?",
+      "alternativas": [
+        "Anticuerpos contra la GBM con IgG lineal y necrosis",
+        "Anticuerpos contra PLA2R con depósitos subepiteliales y espículas",
+        "Depósitos de C3 en la lámina densa sin IgG",
+        "Depósitos mesangiales de IgA1 con complemento por vía alternativa",
+        "Anticuerpos anti-THSD7A con IF granular subendotelial y asas de alambre"
+      ],
+      "respuesta": 1,
+      "pista": "Busque el antígeno del podocito y dónde quedan los depósitos.",
+      "argumento": "Anticuerpos contra PLA2R del podocito en el 60-70% de las primarias (menos THSD7A), con IgG4 y lesión por C5b-C9; engrosamiento difuso de la pared sin hipercelularidad, espículas con plata y depósitos subepiteliales. En la secundaria lúpica el depósito puede ser subendotelial.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap20",
+        "rinon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P3",
+      "fuente": "Robbins 10e, p. 912-913"
+    },
+    {
+      "id": "ap-c2-224",
+      "enunciado": "¿Qué diferencia a la GEFS de la enfermedad con cambios mínimos y cuál es su variante de peor pronóstico?",
+      "alternativas": [
+        "Más hematuria, HTA y proteinuria no selectiva; la variante colapsante es la peor",
+        "Proteinuria selectiva y excelente respuesta a esteroides; peor variante, la de puntas",
+        "Se distinguen solo por microscopía electrónica; peor variante, la mesangial proliferativa",
+        "La GEFS respeta los glomérulos y da cilindros grasos; peor variante, la membranosa",
+        "Menor hematuria y proteinuria selectiva con buena respuesta a esteroides; peor variante, la colapsante"
+      ],
+      "respuesta": 0,
+      "pista": "Compare respuesta a esteroides, selectividad y pronóstico.",
+      "argumento": "La GEFS da más hematuria, deterioro del FG, HTA, proteinuria no selectiva y mala respuesta a esteroides; al menos el 50% llega a nefropatía terminal antes de 10 años. La variante colapsante, típica del VIH, es la de peor pronóstico. Es la primera causa de nefrótico en adultos en EE. UU. (35%); en niños domina la cambios mínimos (75%).",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap20",
+        "rinon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P3",
+      "fuente": "Robbins 10e, p. 912, 915-917"
+    },
+    {
+      "id": "ap-c2-225",
+      "enunciado": "¿Cuál es la glomerulonefritis más frecuente del mundo y cómo se presenta?",
+      "alternativas": [
+        "La membranosa primaria, con proteinuria nefrótica no selectiva, espículas en la pared capilar y riesgo trombótico",
+        "La postestreptocócica, con hematuria y C3 bajo 1-4 semanas después",
+        "La nefropatía del lúpico, clase IV, con asas de alambre",
+        "La GEFS, primera causa de nefrótico en adultos",
+        "La nefropatía IgA (Berger), con hematuria que reaparece con infecciones respiratorias"
+      ],
+      "respuesta": 4,
+      "pista": "Busque hematuria que reaparece con infecciones de vías aéreas.",
+      "argumento": "Es la nefropatía IgA (Berger): depósitos mesangiales de IgA1 con O-glucosilación aberrante y complemento por vía alternativa; hematuria macroscópica sincronizada con infecciones respiratorias, progresando a insuficiencia crónica en 15-40% a 20 años. El diagnóstico exige IF; el mismo depósito es patognomónico de Schönlein-Henoch.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap20",
+        "rinon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P3",
+      "fuente": "Robbins 10e, p. 920-921"
+    },
+    {
+      "id": "ap-c2-226",
+      "enunciado": "Enumere las seis clases de nefritis lúpica.",
+      "alternativas": [
+        "I mínima; II mesangial; III focal; IV difusa; V membranosa; VI esclerosante",
+        "I focal; II difusa; III membranosa; IV mesangial; V esclerosante; VI necrosante",
+        "I membranosa; II mesangial mínima; III proliferativa mesangial; IV focal; V difusa; VI colapsante",
+        "I mínima; II membranosa; III difusa; IV focal; V esclerosante; VI proliferativa",
+        "I mesangial; II focal; III membranosa; IV difusa; V necrosante; VI esclerosante"
+      ],
+      "respuesta": 0,
+      "pista": "El orden va de menos a más: mínima, mesangial, focal, difusa, membranosa, esclerosante.",
+      "argumento": "Clase I mesangial mínima, II proliferativa mesangial, III focal (menos del 50%), IV proliferativa difusa (mitad o más, asas de alambre, la más frecuente y grave), V membranosa con nefrótico, VI esclerosante avanzada (más del 90%), término final sin tratamiento inmunosupresor útil.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap20",
+        "rinon"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P3",
+      "fuente": "Robbins 10e, p. 226, Cap. 6"
+    },
+    {
+      "id": "ap-c2-227",
+      "enunciado": "¿Cuáles son las tres fases clínicas de la necrosis tubular aguda?",
+      "alternativas": [
+        "Glomerular, tubular e intersticial",
+        "Inicio, mantenimiento y recuperación",
+        "Oligúrica, anúrica y poliúrica",
+        "Isquémica por hipoperfusión, tóxica por fármacos y mixta",
+        "Prerenal, renal y posrenal"
+      ],
+      "respuesta": 1,
+      "pista": "Piense en la línea temporal clínica desde el daño.",
+      "argumento": "Inicio (unas 36 horas, BUN en ascenso), mantenimiento (oliguria de 40-400 ml/día, hiperpotasemia, acidosis metabólica) y recuperación (diuresis hasta 3 L/día con hipopotasemia por diuresis osmótica y riesgo de infección). La potasemia se invierte entre mantenimiento y recuperación.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap20",
+        "rinon"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P3",
+      "fuente": "Robbins 10e, p. 926"
+    },
+    {
+      "id": "ap-c2-228",
+      "enunciado": "¿Por qué vía llega la mayoría de las pielonefritis agudas y qué dato de orina indica afectación renal?",
+      "alternativas": [
+        "Vía hematógena con estafilococos; la piuria indica afectación renal",
+        "Vía linfática con enterococos; la bacteriuria indica afectación renal",
+        "Vía ascendente con coliformes, sobre todo E. coli; cilindros leucocitarios",
+        "Vía hematógena con E. coli; los cilindros hemáticos indican afectación renal",
+        "Vía ascendente por reflujo vesicoureteral aislado; la proteinuria masiva indica afectación renal"
+      ],
+      "respuesta": 2,
+      "pista": "Los cilindros solo se forman en un lugar del aparato urinario.",
+      "argumento": "Por vía ascendente con coliformes, sobre todo E. coli con fimbrias P; se requiere obstrucción o estasis y reflujo vesicoureteral. Los cilindros leucocitarios (de pus) localizan la infección en el riñón porque los cilindros solo se forman en túbulos; la piuria no distingue alta de baja.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap20",
+        "rinon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P3",
+      "fuente": "Robbins 10e, p. 927-929"
+    },
+    {
+      "id": "ap-c2-229",
+      "enunciado": "Describa la morfología macroscópica y microscópica de la pielonefritis crónica.",
+      "alternativas": [
+        "Riñones grandes con múltiples quistes grandes de 3-4 cm bilaterales y simétricos",
+        "Masa amarillenta bien delimitada con necrosis central",
+        "Cicatrices corticales simétricas con glomérulos esclerosados y cálices normales",
+        "Cicatrices corticomedulares en los polos sobre cálices amputados, asimétricas",
+        "Abscesos corticales amarillentos con capa ulcero-supurativa pelviana"
+      ],
+      "respuesta": 3,
+      "pista": "Macro: qué estructura de la vía urinaria queda deformada.",
+      "argumento": "Cicatrices corticomedulares gruesas en los polos sobre cálices dilatados, amputados o deformados, bilateral pero asimétrica; micro: atrofia e hipertrofia tubulares, túbulos dilatados con cilindros coloides (tiroidización), fibrosis y glomérulos isquémicos. La glomerulonefritis crónica da cicatrices simétricas sin deformación calicial.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap20",
+        "rinon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P3",
+      "fuente": "Robbins 10e, p. 930-931"
+    },
+    {
+      "id": "ap-c2-230",
+      "enunciado": "¿Cuál es la base genética y el mecanismo de la poliquistosis renal del adulto?",
+      "alternativas": [
+        "Recesiva por PKHD1 con fibrocistina y fibrosis hepática congénita",
+        "Dominante por COL4A1 con defecto de la membrana basal",
+        "PKD1 (85%) y PKD2; ciliopatía con second hit",
+        "Recesiva por PKD2 con policistina 2 aislada y quistes hepatomegálicos",
+        "Dominante por TSC2 con second hit y hamartomas renales múltiples"
+      ],
+      "respuesta": 2,
+      "pista": "Piense herencia dominante, dos genes y un organelo del podocito del túbulo.",
+      "argumento": "Autosómica dominante: PKD1 en el 85% y PKD2 en el resto, con second hit del alelo restante; es una ciliopatía por falla del complejo policistina 1-2 del cilio primario en regular el calcio, con proliferación y secreción quística. Se asocian quistes hepáticos (40%) y aneurismas del polígono de Willis.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap20",
+        "rinon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P3",
+      "fuente": "Robbins 10e, p. 941-943"
+    },
+    {
+      "id": "ap-c2-231",
+      "enunciado": "¿Cómo se distingue macroscópicamente la poliquistosis renal del niño de la del adulto?",
+      "alternativas": [
+        "Recesiva (PKHD1): superficie normal por fuera, quistes esponjosos al corte y fibrosis hepática",
+        "Recesiva: superficie toda de quistes grandes de 3-4 cm con hígado de quistes asintomáticos, sin fibrosis congénita",
+        "Dominante: superficie externa normal y canales dilatados en ángulo recto con fibrosis hepática",
+        "Recesiva: masa unilateral amarillenta con necrosis y cálices amputados",
+        "Dominante: quistes pequeños esponjosos con canales en ángulo recto y hepatitis crónica"
+      ],
+      "respuesta": 0,
+      "pista": "El niño: superficie lisa por fuera, esponja por dentro y una complicación hepática.",
+      "argumento": "La infantil es recesiva (PKHD1, fibrocistina): riñones agrandados con superficie externa normal y, al corte, quistes pequeños esponjosos con canales dilatados en ángulo recto con la corteza, más fibrosis hepática congénita con hipertensión portal. En el adulto dominante la superficie es toda de quistes de 3-4 cm y el hígado solo tiene quistes asintomáticos.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap20",
+        "rinon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P3",
+      "fuente": "Robbins 10e, p. 943-944"
+    },
+    {
+      "id": "ap-c2-232",
+      "enunciado": "¿Qué es el angiomiolipoma y con qué enfermedad se asocia?",
+      "alternativas": [
+        "Tumor maligno de músculo liso que metastiza a pulmón y hueso",
+        "Tumor benigno de vasos, músculo liso y grasa, asociado a esclerosis tuberosa",
+        "Tumor marrón con cicatriz central, benigno, sin asociación genética y con células eosinófilas ricas en mitocondrias",
+        "Tumor de células epitelioides perivasculares maligno, asociado a VHL",
+        "Quiste multicelular benigno asociado al síndrome de Lynch"
+      ],
+      "respuesta": 1,
+      "pista": "Tres tejidos en el nombre y una genodermatosis.",
+      "argumento": "Es un tumor benigno de vasos, músculo liso y grasa, derivado de células epitelioides perivasculares; aparece en el 25-50% de los pacientes con esclerosis tuberosa (TSC1/TSC2) y importa por su tendencia a la hemorragia espontánea. Su grasa y vascularización lo distinguen en imagen del carcinoma; el oncocitoma es marrón con cicatriz central.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap20",
+        "rinon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P3",
+      "fuente": "Robbins 10e, p. 948"
+    },
+    {
+      "id": "ap-c2-233",
+      "enunciado": "Características del carcinoma de células renales de células claras.",
+      "alternativas": [
+        "Nace del urotelio pelviano, es múltiple y aumenta en síndrome de Lynch",
+        "Tumor marrón con cicatriz central, benigno, con hipodiploidía",
+        "85% de los cánceres renales; surge del túbulo proximal con pérdida de 3p y VHL",
+        "30% de los cánceres renales; nace del túbulo colector, da halo perinuclear y se asocia a pérdida de cromosomas múltiples",
+        "Tumor benigno con metamorfosis grasa asociado a esclerosis tuberosa"
+      ],
+      "respuesta": 2,
+      "pista": "Gen, origen tubular y un signo macroscópico de color.",
+      "argumento": "Es el 85% de los cánceres renales del adulto; nace del túbulo proximal con pérdida de 3p y gen VHL (98%), que estabiliza HIF-1 y sube VEGF; masa amarillenta por lípidos y glucógeno que invade la vena renal; la tríada (dolor, masa, hematuria) solo aparece en el 10%. Produce síndromes paraneoplásicos (policitemia, hipercalcemia, Cushing) y metastiza antes de dar síntomas, a pulmón y hueso.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap20",
+        "rinon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P3",
+      "fuente": "Robbins 10e, p. 949-951"
+    },
+    {
+      "id": "ap-c2-234",
+      "enunciado": "¿Qué características tiene el carcinoma urotelial de la pelvis renal?",
+      "alternativas": [
+        "Es el 85% de los tumores renales y produce síndromes paraneoplásicos",
+        "Tumor benigno de urotelio que siempre responde a esteroides",
+        "Nace del túbulo proximal y metastiza a pulmón y hueso antes de dar síntomas",
+        "5-10% de los tumores renales, del urotelio pelviano, con hematuria temprana y múltiple",
+        "Es un tumor de bajo grado siempre no invasivo, con supervivencia 50-100% a 5 años por definición"
+      ],
+      "respuesta": 3,
+      "pista": "Pensar en el revestimiento de la pelvis y en una síndrome hereditaria de cáncer colorrectal.",
+      "argumento": "El 5-10% de los tumores renales primarios nace del urotelio pelviano; da hematuria temprana y puede ser múltiple en pelvis, uréteres y vejiga (50% con tumor vesical asociado); su incidencia aumenta en el síndrome de Lynch. La supervivencia depende de la invasión: 50-100% a 5 años si es no invasivo, menos del 10% si es infiltrante de alto grado.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap20",
+        "rinon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P3",
+      "fuente": "Robbins 10e, p. 951-952"
+    },
+    {
+      "id": "ap-c2-235",
+      "enunciado": "¿Qué lesiones vasculares definen la nefroesclerosis benigna?",
+      "alternativas": [
+        "Necrosis fibrinoide arteriolar con trombos de fibrina y necrosis cortical parcheada",
+        "Hialinización arteriolar e hiperplasia fibroelástica de arterias interlobulillares",
+        "Arteritis necrosante de vasos medianos con aneurismas y trombosis",
+        "Depósito de amiloide en arteriolas con hemorragia digestiva",
+        "Trombos de células falciformes en los vasos rectos de la médula"
+      ],
+      "respuesta": 1,
+      "pista": "Piense en dos niveles: la arteriola pequeña y la arteria de mayor calibre.",
+      "argumento": "La nefroesclerosis benigna combina hialinización de arteriolas por extravasación de proteínas y aumento de matriz, con hiperplasia fibroelástica de las arterias interlobulillares y arciformes por replicación de la elástica interna. La necrosis fibrinoide con trombos y necrosis cortical es de la nefroesclerosis maligna o de una microangiopatía; la arteritis necrosante es de la panarteritis nudosa; el amiloide y los trombos falciformes son otras vasculopatías.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap20",
+        "rinon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 935-936"
+    },
+    {
+      "id": "ap-c2-236",
+      "enunciado": "Hipertenso de 45 años con PA 210/130 mmHg, insuficiencia renal, hemorragias y exudados retinianos y anemia hemolítica microangiopática. ¿Cuál es el diagnóstico más probable?",
+      "alternativas": [
+        "Nefroesclerosis benigna por hipertensión esencial",
+        "Estenosis ateromatosa de la arteria renal",
+        "Púrpura trombocitopénica trombótica",
+        "Síndrome hemolítico urémico típico por toxina Shiga",
+        "Nefroesclerosis maligna"
+      ],
+      "respuesta": 4,
+      "pista": "Fije el corte de presión y busque el daño retiniano.",
+      "argumento": "La nefroesclerosis maligna aparece en cerca del 5% de los hipertensos, con presión sistólica sobre 200 y diastólica sobre 120 mmHg, insuficiencia renal, hemorragias y exudados retinianos; el 30% tiene anemia hemolítica microangiopática por lesión endotelial. La benigna no alcanza esas cifras ni da retinopatía; la estenosis renal da soplo y renina alta; la PTT tiene ADAMTS13 bajo 10% y dominio neurológico; el SHU típico sigue a una diarrea por toxina Shiga.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap20",
+        "rinon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 936"
+    },
+    {
+      "id": "ap-c2-237",
+      "enunciado": "¿Qué par de rasgos separa la estenosis ateromatosa de la displasia fibromuscular de la arteria renal?",
+      "alternativas": [
+        "Ateroma en el origen de la arteria en hombres mayores; displasia en mujeres jóvenes con collar de cuentas",
+        "Ateroma en el tercio distal en mujeres jóvenes sin diabetes; displasia en el ostium en hombres diabéticos de edad avanzada",
+        "Ambas son displasias de la media y se distinguen solo por la edad del paciente",
+        "Ateroma con collar de cuentas en la angiografía; displasia con placa concéntrica y trombo superpuesto",
+        "Ateroma por mutación de PKD1; displasia por mutación de PKHD1"
+      ],
+      "respuesta": 0,
+      "pista": "El origen de la lesión y el sexo del paciente apuntan a causas distintas.",
+      "argumento": "La placa ateromatosa causa el 70% de las estenosis, se ubica en el origen de la arteria, es concéntrica y predomina en hombres mayores y diabéticos. La displasia fibromuscular engruesa íntima, media o adventicia, da el collar de cuentas angiográfico y aparece en mujeres de 20-30 años. Las otras opciones invierten localización, sexo o signo angiográfico, o atribuyen la lesión a genes de poliquistosis.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap20",
+        "rinon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 936"
+    },
+    {
+      "id": "ap-c2-238",
+      "enunciado": "¿Cuál es la morfología típica del infarto renal y su causa más frecuente?",
+      "alternativas": [
+        "Infarto hemorrágico rojo por doble circulación renal y trombosis venosa",
+        "Necrosis cortical difusa bilateral por hipoperfusión sistémica",
+        "Cicatrices polares sobre cálices amputados por reflujo",
+        "Abscesos corticales múltiples por vía hematógena",
+        "Infarto anémico blanco en cuña con base cortical por émbolo"
+      ],
+      "respuesta": 4,
+      "pista": "La falta de circulación colateral define el color y la forma.",
+      "argumento": "El infarto renal es anémico y blanco por la circulación colateral mínima; en 24 horas se delimita y adopta forma de cuña con la base en la corteza y el vértice hacia la médula, y deja una cicatriz deprimida en V. La mayoría es embólica, desde trombos murales cardíacos, endocarditis o ateromas. El infarto rojo, la necrosis cortical difusa, los abscesos y las cicatrices polares corresponden a otras entidades.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap20",
+        "rinon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 940"
+    },
+    {
+      "id": "ap-c2-239",
+      "enunciado": "¿Qué relación tiene la trombosis de la vena renal con el síndrome nefrótico?",
+      "alternativas": [
+        "Es la causa inicial del síndrome nefrótico en la mayoría de los adultos y precede a la proteinuria",
+        "Solo aparece en el carcinoma de células renales por invasión tumoral",
+        "Es consecuencia del estado hipercoagulable, sobre todo en la nefropatía membranosa",
+        "Se debe a hiperalbuminemia y se resuelve al corregir la proteinuria",
+        "Es propia del síndrome nefrítico y no del nefrótico"
+      ],
+      "respuesta": 2,
+      "pista": "Piense en la pérdida urinaria de un anticoagulante endógeno.",
+      "argumento": "La trombosis de la vena renal es consecuencia del estado hipercoagulable del síndrome nefrótico, en particular de la nefropatía membranosa, por pérdida urinaria de antitrombina III. Antes se la consideraba causa, pero esa relación se invirtió. El carcinoma puede invadir la vena renal, pero no es el mecanismo del nefrótico; la albúmina está baja, no alta; y el síndrome nefrítico no es el contexto típico.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap20",
+        "rinon"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 911"
+    },
+    {
+      "id": "ap-c2-240",
+      "enunciado": "Anciano con insuficiencia renal aguda tras una aortografía. La biopsia muestra hendiduras romboidales en arterias interlobulillares. ¿Diagnóstico?",
+      "alternativas": [
+        "Nefroesclerosis maligna",
+        "Nefropatía ateroembólica",
+        "Infarto renal por émbolo cardíaco",
+        "Glomerulonefritis postinfecciosa",
+        "Poliarteritis nudosa"
+      ],
+      "respuesta": 1,
+      "pista": "El antecedente es un procedimiento endovascular y la lesión es intraarterial.",
+      "argumento": "La nefropatía ateroembólica se produce por fragmentos de placa ateromatosa que embolizan a las arterias arciformes e interlobulillares tras aortografía, cirugía aórtica o canulación; las hendiduras de colesterol son el hallazgo típico. La nefroesclerosis maligna da retinopatía y trombos arteriolares; el infarto renal es un área en cuña; la postinfecciosa es glomerular; la poliarteritis nudosa produce arteritis necrosante con aneurismas.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap20",
+        "rinon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 939-940"
+    },
+    {
+      "id": "ap-c2-241",
+      "enunciado": "En la hidronefrosis por obstrucción, ¿cuál es el primer defecto funcional y por qué?",
+      "alternativas": [
+        "Caída del filtrado glomerular, porque la presión hidrostática colapsa el glomérulo y reduce la superficie de filtración",
+        "Proteinuria masiva, porque se pierde la barrera de filtración",
+        "Pérdida de la capacidad de concentración, porque el daño tubular precede al glomerular",
+        "Hematuria glomerular, porque se rompen los capilares del ovillo",
+        "Acidosis tubular proximal, porque se inhibe la anhidrasa carbónica"
+      ],
+      "respuesta": 2,
+      "pista": "La presión retrógrada daña primero el segmento que concentra la orina.",
+      "argumento": "La presión retrógrada atrofia los túbulos y comprime la vasculatura medular; por eso el primer déficit es tubular, con pérdida de la capacidad de concentración, y el filtrado glomerular cae más tarde. La proteinuria masiva es de las glomerulopatías; la hematuria glomerular es de la nefropatía IgA o Alport; la acidosis tubular proximal no es el defecto inicial de la uropatía.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap20",
+        "rinon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 946"
+    },
+    {
+      "id": "ap-c2-242",
+      "enunciado": "¿Cuál es la técnica diagnóstica no invasiva de elección ante una hidronefrosis?",
+      "alternativas": [
+        "Ecografía",
+        "Arteriografía renal",
+        "Biopsia renal percutánea",
+        "Pielografía intravenosa",
+        "Cistoscopia con toma de biopsia"
+      ],
+      "respuesta": 0,
+      "pista": "El primer examen debe ser barato, sin contraste y repetible.",
+      "argumento": "La ecografía es la técnica no invasiva de elección: muestra la dilatación de pelvis y cálices y descarta otras causas. La arteriografía es invasiva y se usa para la estenosis arterial; la biopsia no diagnostica obstrucción; la pielografía intravenosa requiere contraste y no es el primer examen; la cistoscopia explora la vía baja.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap20",
+        "rinon"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 946"
+    },
+    {
+      "id": "ap-c2-243",
+      "enunciado": "¿Qué tipo de cálculo renal predomina y cuál es su causa más frecuente?",
+      "alternativas": [
+        "Cálcico, 70%, con hipercalciuria idiopática en la mitad de los casos",
+        "Ácido úrico, 50%, por pH urinario alcalino",
+        "Cistina, 20%, por hiperoxaluria primaria",
+        "Estruvita, 70%, por infección urinaria por bacterias ureasa-positivas y orina alcalina",
+        "Cálcico, 30%, por hiperparatiroidismo en la mayoría"
+      ],
+      "respuesta": 0,
+      "pista": "Dos cifras: la frecuencia global y la causa dentro de ese tipo.",
+      "argumento": "Los cálculos cálcicos, de oxalato con o sin fosfato, son el 70% del total; dentro de ellos, la hipercalciuria idiopática explica la mitad. La estruvita es 5-10% y depende de ureasa; el úrico 5-10% y se favorece por pH ácido, no alcalino; la cistina es 1-2% por cistinuria hereditaria, no por hiperoxaluria; el hiperparatiroidismo es una causa minoritaria de cálcico.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap20",
+        "rinon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 947"
+    },
+    {
+      "id": "ap-c2-244",
+      "enunciado": "¿Qué cálculo se forma por infección urinaria por bacterias ureasa-positivas y cuál es su composición?",
+      "alternativas": [
+        "Cálculo úrico de urato monosódico, por pH ácido",
+        "Cálculo de cistina, por defecto del transporte tubular",
+        "Cálculo de oxalato cálcico, por hiperoxaluria entérica",
+        "Cálculo de fosfato amónico-magnésico, la estruvita",
+        "Cálculo de carbonato cálcico, por hipercalcemia"
+      ],
+      "respuesta": 3,
+      "pista": "El pH urinario que genera la bacteria orienta el tipo de cristal.",
+      "argumento": "La estruvita o fosfato amónico-magnésico (cálculo triple) se forma por bacterias productoras de ureasa que alcalinizan la orina y precipitan el fosfato; representa 5-10%. El úrico depende de hiperuricemia y pH ácido; el de cistina de cistinuria hereditaria; el oxalato cálcico de hipercalciuria o hiperoxaluria; el carbonato cálcico no es la categoría descrita.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap20",
+        "rinon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 947"
+    },
+    {
+      "id": "ap-c2-245",
+      "enunciado": "¿Qué es un cálculo coraliforme?",
+      "alternativas": [
+        "Un cálculo ureteral pequeño que impacta y produce cólico renal con hematuria",
+        "Un cálculo pelviano que crece y moldea el sistema pelvicalicial",
+        "Un cálculo de cistina con forma de hexágono",
+        "Un cálculo vesical que se forma sobre un cuerpo extraño",
+        "Un cálculo de ácido úrico que se disuelve con alcalinización"
+      ],
+      "respuesta": 1,
+      "pista": "Su forma copia el molde de la pelvis y los cálices.",
+      "argumento": "Los cálculos pelvianos de 2-3 mm pueden coalescer y crecer hasta adoptar la forma del sistema pelvicalicial, lo que se llama coraliforme. No es un cálculo ureteral impactado, ni una forma cristalina de cistina, ni un cálculo vesical sobre cuerpo extraño; el de ácido úrico no se define por su forma.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap20",
+        "rinon"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 948"
+    },
+    {
+      "id": "ap-c2-246",
+      "enunciado": "¿Qué caracteriza al carcinoma papilar de células renales?",
+      "alternativas": [
+        "Pérdida de 3p con VHL, masa amarilla y tendencia a invadir la vena renal y la cava",
+        "Células eosinófilas pálidas con halo perinuclear e hipodiploidía extrema",
+        "Trisomías 7 y 17, mutaciones de MET, tumor multifocal con papilas y psamoma",
+        "Translocación de TFE3 en Xp11.2 en pacientes jóvenes",
+        "Células claras con glucógeno y lípidos, sin deleciones cromosómicas"
+      ],
+      "respuesta": 2,
+      "pista": "Dos cromosomas ganados y un gen de tirosina cinasa.",
+      "argumento": "El carcinoma papilar es 10-15% de los cánceres renales, no tiene deleciones de 3p y muestra trisomías 7 y 17, pérdida del cromosoma Y y mutaciones de MET; suele ser multifocal, con papilas, macrófagos espumosos y cuerpos de psamoma. La opción 0 es el carcinoma de células claras; la 1 el cromófobo; la 3 el de translocación Xp11; la 4 describe células claras sin la genética correcta.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap20",
+        "rinon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 949-950"
+    },
+    {
+      "id": "ap-c2-247",
+      "enunciado": "Células eosinófilas pálidas con halo perinuclear, hipodiploidía extrema y buen pronóstico. ¿Diagnóstico?",
+      "alternativas": [
+        "Oncocitoma renal",
+        "Carcinoma de células claras",
+        "Carcinoma papilar",
+        "Carcinoma cromófobo",
+        "Carcinoma medular"
+      ],
+      "respuesta": 3,
+      "pista": "El halo perinuclear y la pérdida cromosómica masiva apuntan a un subtipo poco frecuente.",
+      "argumento": "El carcinoma cromófobo es 5% de los cánceres renales, deriva de células intercaladas, muestra células eosinófilas pálidas con halo perinuclear, múltiples pérdidas cromosómicas con hipodiploidía extrema y pronóstico excelente. El oncocitoma comparte el origen y el aspecto eosinófilo, pero es benigno y suele tener cicatriz central; el de células claras tiene VHL; el papilar tiene trisomías 7 y 17; el medular se asocia a rasgo falciforme.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap20",
+        "rinon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 949-950"
+    },
+    {
+      "id": "ap-c2-248",
+      "enunciado": "¿Qué caracteriza al oncocitoma renal?",
+      "alternativas": [
+        "Tumor maligno que metastiza a pulmón y hueso en la mayoría",
+        "Células claras con glucógeno y lípidos, asociado a VHL",
+        "Células con halo perinuclear, hipodiploidía extrema y pronóstico excelente comparado con otros subtipos",
+        "Células eosinófilas con abundantes mitocondrias, cicatriz central y curso benigno",
+        "Tumor de vasos, músculo liso y grasa asociado a esclerosis tuberosa"
+      ],
+      "respuesta": 3,
+      "pista": "El color marrón, la cicatriz central y las mitocondrias resumen la entidad.",
+      "argumento": "El oncocitoma es 5-15% de las neoplasias renales, benigno, de grandes células eosinófilas con abundantes mitocondrias, derivadas de células intercaladas; es marrón claro, con cicatriz central en un tercio y puede ser multicéntrico en formas familiares. La opción 0 describe un carcinoma; la 1 el de células claras; la 2 el cromófobo; la 4 el angiomiolipoma.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap20",
+        "rinon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 948"
+    },
+    {
+      "id": "ap-c2-249",
+      "enunciado": "Neoplasia medular con glándulas malignas en estroma fibroso en un portador de rasgo falciforme. ¿Diagnóstico?",
+      "alternativas": [
+        "Carcinoma de conducto colector",
+        "Carcinoma cromófobo",
+        "Carcinoma papilar",
+        "Oncocitoma",
+        "Carcinoma medular"
+      ],
+      "respuesta": 4,
+      "pista": "El antecedente hematológico define esta variante rara.",
+      "argumento": "El carcinoma medular es una neoplasia rara, morfológicamente similar al carcinoma de conducto colector, que aparece en portadores de rasgo falciforme. El de conducto colector también forma glándulas en estroma fibroso medular, pero no se define por el rasgo falciforme; el cromófobo tiene halo perinuclear; el papilar forma papilas; el oncocitoma es benigno.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap20",
+        "rinon"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P3",
+      "fuente": "Robbins 10e, p. 950"
+    }
+  ]
+}

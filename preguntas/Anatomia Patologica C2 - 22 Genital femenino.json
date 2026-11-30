@@ -1,0 +1,604 @@
+{
+  "version": 1,
+  "titulo": "Anatomía Patológica C2: 22 Aparato genital femenino",
+  "preguntas": [
+    {
+      "id": "ap-c2-266",
+      "enunciado": "¿Qué consecuencia produce la cicatrización de los pliegues tubáricos después de una salpingitis crónica?",
+      "alternativas": [
+        "Infertilidad o embarazo ectópico por pérdida de la captación del ovocito",
+        "Piosalpinx agudo con pus en la luz tubárica y fiebre alta",
+        "Endometritis crónica con células plasmáticas en el estroma",
+        "Hidrosálpinx por fusión de fimbrias, sin alterar la fertilidad",
+        "Absceso tuboovárico encapsulado que responde mal a antibióticos y puede requerir cirugía"
+      ],
+      "respuesta": 0,
+      "pista": "Piense en el trayecto que debe recorrer el ovocito hasta la trompa.",
+      "argumento": "La cicatrización deja espacios seudoglandulares que impiden la captación del ovocito, de modo que la paciente queda con infertilidad o embarazo ectópico. El piosalpinx es la fase aguda, no la secuela cicatricial; la endometritis crónica pertenece al útero; el hidrosálpinx se produce por fusión de fimbrias y sí compromete la fertilidad; el absceso encapsulado puede requerir cirugía, pero no es la consecuencia directa de la cicatrización de los pliegues.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap22",
+        "genital_femenino"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 988-989"
+    },
+    {
+      "id": "ap-c2-267",
+      "enunciado": "¿Qué agente causa úlceras genitales dolorosas con células multinucleadas e inclusiones intranucleares en vidrio esmerilado, y dónde queda latente?",
+      "alternativas": [
+        "VPH-6, que permanece episómico en el epitelio escamoso y produce coilocitos",
+        "Chlamydia trachomatis, que persiste en el epitelio endocervical y asciende a la trompa",
+        "VHS-2, que migra a los ganglios lumbosacros y reactiva con estrés o inmunodepresión",
+        "Treponema pallidum, que se acantona en los ganglios inguinales y reactiva en la fase secundaria",
+        "Candida albicans, que coloniza la mucosa vaginal y produce seudoesporas e hifas"
+      ],
+      "respuesta": 2,
+      "pista": "Piense en un virus ADN que deja inclusiones intranucleares y queda latente en ganglios sensitivos.",
+      "argumento": "El VHS-2 produce vesículas que se ulceran y deja inclusiones intranucleares en vidrio esmerilado; tras la primoinfección migra a ganglios lumbosacros y queda latente. El VPH-6 causa condilomas con coilocitos, no úlceras; Chlamydia da cervicitis y EIP; el treponema produce una úlcera indolora; Candida causa prurito y secreción, sin inclusiones virales.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap22",
+        "genital_femenino"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 987"
+    },
+    {
+      "id": "ap-c2-268",
+      "enunciado": "¿Qué hallazgo histológico distingue el liquen escleroso vulvar de la hiperplasia de células escamosas?",
+      "alternativas": [
+        "Acantosis e hiperqueratosis sin atipia, con infiltrado linfocítico ocasional",
+        "Adelgazamiento epidérmico con degeneración de células basales y esclerosis dérmica",
+        "Atipia nuclear en todo el espesor con mitosis y ausencia de maduración",
+        "Células de Paget grandes, de citoplasma claro PAS positivo, dentro de la epidermis",
+        "Nidos de células pequeñas inmaduras sin maduración y perlas de queratina"
+      ],
+      "respuesta": 1,
+      "pista": "Compare el grosor de la epidermis y el estado de la dermis superficial.",
+      "argumento": "El liquen escleroso muestra epidermis muy adelgazada, degeneración de la capa basal, hiperqueratosis y esclerosis de la dermis superficial. La acantosis sin atipia es la hiperplasia escamosa; la atipia de todo el espesor corresponde a VIN clásica; las células de Paget definen la enfermedad de Paget; los nidos con perlas de queratina pertenecen al carcinoma epidermoide queratinizante.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap22",
+        "genital_femenino"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 990"
+    },
+    {
+      "id": "ap-c2-269",
+      "enunciado": "¿Qué tipos de VPH causan el condiloma acuminado y cuál es su hallazgo histológico característico?",
+      "alternativas": [
+        "VPH-16 y 18; atipia nuclear en todo el espesor del epitelio",
+        "VPH-6 y 11; perlas de queratina en nidos que invaden el estroma",
+        "VPH-16 y 18; células de Paget intraepidérmicas con citoplasma claro",
+        "VPH-6 y 11; atipia coilocítica con halo perinuclear",
+        "VPH-6 y 11; hiperqueratosis y acantosis sin coilocitos"
+      ],
+      "respuesta": 3,
+      "pista": "Distinga los tipos de bajo riesgo de los oncogénicos y el rasgo citológico propio de la verruga.",
+      "argumento": "El condiloma acuminado es una verruga benigna por VPH de bajo riesgo, tipos 6 y 11, con coilocitos de núcleo agrandado e hipercromático y halo perinuclear. Los tipos 16 y 18 son de alto riesgo y producen SIL; las perlas de queratina corresponden al carcinoma epidermoide; las células de Paget a la enfermedad de Paget; y la acantosis sin coilocitos no alcanza para el diagnóstico.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap22",
+        "genital_femenino"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 991"
+    },
+    {
+      "id": "ap-c2-270",
+      "enunciado": "¿Cómo se diferencian las dos vías de carcinogénesis del carcinoma de vulva?",
+      "alternativas": [
+        "La VPH-dependiente aparece en mayores de 75 años sobre VIN diferenciada con TP53 mutado, y la independiente en jóvenes sobre condilomas múltiples",
+        "La VPH-dependiente se asocia a TP53 mutado y la independiente a VPH-16 en el 30% de los casos",
+        "La VPH-dependiente requiere líquen escleroso previo y la independiente surge de condilomas múltiples",
+        "La VPH-dependiente es siempre in situ y la independiente invade ganglios inguinales desde el inicio",
+        "La VPH-dependiente da carcinomas basaloides en jóvenes sobre VIN clásica; la independiente, queratinizantes en mayores sobre líquen escleroso"
+      ],
+      "respuesta": 4,
+      "pista": "Cruce edad, tipo histológico y lesión precursora de cada vía.",
+      "argumento": "La vía VPH-dependiente (30%) produce carcinomas basaloides y verrugosos en mujeres más jóvenes sobre VIN clásica; la VPH-independiente (70%) da carcinomas epidermoides queratinizantes en mayores sobre líquen escleroso o hiperplasia escamosa. La primera opción invierte edad, precursor y genética; la segunda intercambia TP53 con VPH-16; la tercera atribuye el requisito de líquen escleroso a la vía equivocada; y la cuarta niega la multicentricidad y el potencial invasor de la vía VPH.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap22",
+        "genital_femenino"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 991"
+    },
+    {
+      "id": "ap-c2-271",
+      "enunciado": "¿Por qué la enfermedad de Paget vulvar no equivale a la del pezón?",
+      "alternativas": [
+        "Porque en la vulva suele limitarse a la epidermis, sin carcinoma subyacente",
+        "Porque en la vulva siempre existe un carcinoma ductal subyacente que debe descartarse con biopsia del pezón",
+        "Porque las células de Paget vulvares son negativas para citoqueratina 7 y para PAS",
+        "Porque el Paget vulvar se origina en las glándulas de Bartholin y no en la epidermis",
+        "Porque el Paget del pezón se trata con resección local amplia y el vulvar con mastectomía"
+      ],
+      "respuesta": 0,
+      "pista": "Compare la frecuencia de cáncer subyacente en ambas localizaciones.",
+      "argumento": "En la vulva el Paget se limita habitualmente a la epidermis y no se asocia a cáncer subyacente, a diferencia del pezón, donde siempre hay carcinoma ductal. La segunda opción traslada el hallazgo mamario a la vulva; las células vulvares sí expresan citoqueratina 7 y son PAS positivas; el origen es epidérmico, no en Bartholin; y los tratamientos están invertidos.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap22",
+        "genital_femenino"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 993-994"
+    },
+    {
+      "id": "ap-c2-272",
+      "enunciado": "Lactante de 2 años con masa vaginal polipoidea en racimo de uvas. ¿Cuál es el diagnóstico y su célula característica?",
+      "alternativas": [
+        "Carcinoma de células claras; células grandes de citoplasma transparente sobre adenosis",
+        "Teratoma inmaduro; neuroepitelio primitivo y cartílago inmaduro",
+        "Rabdomiosarcoma embrionario; células pequeñas con citoplasma en raqueta de tenis",
+        "Sarcoma del estroma endometrial; translocación JAZF1-SUZ12",
+        "Coriocarcinoma vaginal; sincitiotrofoblasto y citotrofoblasto sin vellosidades"
+      ],
+      "respuesta": 2,
+      "pista": "El aspecto botrioideo y la edad orientan a un sarcoma de partes blandas.",
+      "argumento": "La masa vaginal en racimo de uvas en una menor de 5 años es un rabdomiosarcoma embrionario (sarcoma botrioideo), con células pequeñas de citoplasma en raqueta de tenis y capa cambial subepitelial. El carcinoma de células claros se relaciona con adenosis y DES, no con esta edad ni morfología; el teratoma inmaduro es ovárico; el sarcoma del estroma es uterino y de adultas; el coriocarcinoma vaginal es un tumor trofoblástico propio del embarazo.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap22",
+        "genital_femenino"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 995"
+    },
+    {
+      "id": "ap-c2-273",
+      "enunciado": "¿Dónde se ubica la zona de transformación cervical y por qué concentra las lesiones por VPH?",
+      "alternativas": [
+        "En el fondo del conducto endocervical, donde el epitelio cilíndrico secreta moco alcalino y abundante",
+        "Entre el epitelio escamoso y el cilíndrico, donde la metaplasia deja células inmaduras susceptibles",
+        "En el ectocérvix, donde el epitelio escamoso maduro acumula glucógeno abundante",
+        "En la unión del cérvix con la vagina, donde el pH ácido favorece la replicación vírica",
+        "En las glándulas endocervicales, donde el VPH infecta células mucosecretoras maduras"
+      ],
+      "respuesta": 1,
+      "pista": "Relacione la unión escamocolumnar con el tipo de célula que infecta el VPH.",
+      "argumento": "La zona de transformación es donde coexisten epitelio escamoso y cilíndrico tras la metaplasia escamosa; sus células escamosas inmaduras son las más susceptibles al VPH. El fondo endocervical y las glándulas mucosas no son el blanco principal; el ectocérvix maduro es resistente; y la unión con la vagina no define la zona de transformación.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap22",
+        "genital_femenino"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 995"
+    },
+    {
+      "id": "ap-c2-274",
+      "enunciado": "Las oncoproteínas E6 y E7 del VPH de alto riesgo transforman la célula porque...",
+      "alternativas": [
+        "E6 activa RB y E7 estabiliza p53, con lo que se bloquea la apoptosis",
+        "E6 degrada RB y E7 degrada p53, con lo que se detiene el ciclo celular en G1 y se impide la apoptosis",
+        "E6 induce p21 y p27 y E7 mantiene la telomerasa en niveles bajos",
+        "E6 degrada p53 y E7 degrada RB, con lo que se pierde el control del ciclo celular",
+        "E6 integra el ADN vírico y E7 produce la cápside del virión maduro"
+      ],
+      "respuesta": 3,
+      "pista": "Cada oncoproteína tiene su blanco: no las intercambie.",
+      "argumento": "E6 se une a p53 y promueve su degradación, y E7 hace lo mismo con RB; el resultado es pérdida de los frenos del ciclo celular, proliferación e inmortalidad por telomerasa. Las opciones que activan RB o estabilizan p53 invierten el efecto; E6 y E7 no son proteínas de cápside ni integrasa; y la inducción de p21 y p27 es lo contrario de lo que ocurre.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap22",
+        "genital_femenino"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 996-997"
+    },
+    {
+      "id": "ap-c2-275",
+      "enunciado": "¿Qué criterio histológico separa una LSIL de una HSIL en el cérvix?",
+      "alternativas": [
+        "LSIL: células inmaduras en los dos tercios superiores; HSIL: confinadas al tercio inferior",
+        "LSIL: invasión del estroma superficial; HSIL: invasión de más de 3 mm",
+        "LSIL: atipia nuclear ausente; HSIL: coilocitos con halos perinucleares",
+        "LSIL: solo VPH de bajo riesgo; HSIL: exclusivamente VPH-18",
+        "LSIL: células inmaduras en el tercio inferior; HSIL: ocupan los dos tercios superiores"
+      ],
+      "respuesta": 4,
+      "pista": "El corte es topográfico: qué altura del epitelio ocupan las células inmaduras.",
+      "argumento": "La LSIL confina las células inmaduras al tercio inferior del epitelio; la HSIL las encuentra en los dos tercios superiores, con menor maduración y mayor riesgo de progresión. La opción con los tercios invertidos describe lo contrario; la invasión del estroma define carcinoma, no SIL; la atipia y los coilocitos pueden verse en ambas; y la distinción no depende del tipo de VPH aislado.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap22",
+        "genital_femenino"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 997"
+    },
+    {
+      "id": "ap-c2-276",
+      "enunciado": "Ante una SIL cervical dudosa, ¿qué aportan las inmunotinciones de p16 y Ki-67?",
+      "alternativas": [
+        "p16 se sobreexpresa con VPH de alto riesgo y Ki-67 muestra proliferación fuera de la capa basal",
+        "p16 confirma VPH de bajo riesgo y Ki-67 descarta coilocitos por su negatividad superficial",
+        "p16 marca células escamosas maduras y Ki-67 cuantifica el glucógeno citoplasmático",
+        "p16 detecta ADN vírico integrado y Ki-67 identifica células de la granulosa ovárica",
+        "p16 distingue adenocarcinoma de epidermoide y Ki-67 tiñe las células de la teca luteinizada ovárica"
+      ],
+      "respuesta": 0,
+      "pista": "Una tinción refleja la infección de alto riesgo y la otra, la expansión proliferativa.",
+      "argumento": "p16 se sobreexpresa en la infección por VPH de alto riesgo y Ki-67 revela expansión de la proliferación desde la basal hacia capas superficiales, lo que ayuda a graduar la SIL. p16 no marca VPH de bajo riesgo ni glucógeno; Ki-67 no identifica células ováricas; y ninguna de las dos distingue por sí sola adenocarcinoma de epidermoide.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap22",
+        "genital_femenino"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 997"
+    },
+    {
+      "id": "ap-c2-277",
+      "enunciado": "En el seguimiento a 2 años de las lesiones cervicales por VPH, ¿qué combinación de regresión y progresión es correcta?",
+      "alternativas": [
+        "LSIL: 30% regresa; HSIL: 60% progresa a carcinoma",
+        "LSIL: 10% regresa; HSIL: 30% progresa a carcinoma",
+        "LSIL: 60% regresa; HSIL: 10% progresa a carcinoma",
+        "LSIL: 60% regresa; HSIL: 60% progresa a carcinoma",
+        "LSIL: 90% regresa; HSIL: 20% progresa a carcinoma"
+      ],
+      "respuesta": 2,
+      "pista": "Separe la regresión de la LSIL de la persistencia de la HSIL.",
+      "argumento": "A 2 años la LSIL regresa en 60% de los casos y la HSIL progresa a carcinoma en 10%, con progresión que suele tardar entre 2 y 10 años. Las demás opciones alteran las cifras: 30% de regresión es la de HSIL, no la de LSIL, y 60% de progresión corresponde a persistencia de HSIL, no a carcinoma.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap22",
+        "genital_femenino"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 999"
+    },
+    {
+      "id": "ap-c2-278",
+      "enunciado": "¿Desde qué edad se recomienda agregar la prueba de ADN-VPH a la citología cervical y por qué?",
+      "alternativas": [
+        "Desde los 21 años, porque la prueba de VPH reemplaza a la citología en todas las edades y en todo el cribado",
+        "Desde los 30 años, porque antes predominan infecciones transitorias que reducen la especificidad",
+        "Desde los 26 años, porque es el límite de la vacuna y coincide con el primer cribado",
+        "Desde los 40 años, porque la prevalencia de VPH de alto riesgo alcanza su máximo entonces",
+        "Desde la menarquia, porque la prueba detecta la infección antes de que aparezcan lesiones"
+      ],
+      "respuesta": 1,
+      "pista": "La prueba viral es más sensible que específica y la prevalencia de infección cambia con la edad.",
+      "argumento": "La prueba de VPH se suma a la citología desde los 30 años; antes de esa edad hay muchas infecciones transitorias y la especificidad cae. La primera citología es a los 21 años o dentro de 3 años del inicio sexual, no la prueba viral; los 26 años corresponden al límite de la vacuna; la prevalencia máxima no está a los 40; y no se criba desde la menarquia.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap22",
+        "genital_femenino"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 1001"
+    },
+    {
+      "id": "ap-c2-279",
+      "enunciado": "¿Cuál es la causa más frecuente de muerte en el carcinoma cervical avanzado?",
+      "alternativas": [
+        "Metástasis pulmonares múltiples con insuficiencia respiratoria",
+        "Metástasis hepáticas con falla hepática aguda",
+        "Metástasis óseas con hipercalcemia y fracturas patológicas",
+        "Invasión local con obstrucción ureteral, pielonefritis y uremia",
+        "Tromboembolia pulmonar por estado de hipercoagulabilidad tumoral"
+      ],
+      "respuesta": 3,
+      "pista": "El tumor mata por vecindad antes que por diseminación a distancia.",
+      "argumento": "La mayoría de las muertes por carcinoma cervical se debe a invasión local: obstrucción ureteral, hidronefrosis, pielonefritis y uremia. Las metástasis pulmonares, hepáticas y óseas existen, pero no son la causa predominante; la tromboembolia es una complicación posible y no la vía principal.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap22",
+        "genital_femenino"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 1000"
+    },
+    {
+      "id": "ap-c2-280",
+      "enunciado": "¿Qué hallazgo define la fase secretora del endometrio frente a la proliferativa?",
+      "alternativas": [
+        "Glándulas rectas y tubulares con numerosas mitosis y estroma fusocelular",
+        "Glándulas dilatadas quísticamente con mitosis dispersas y descomposición estromal difusa",
+        "Células plasmáticas en el estroma y glándulas con atipia reactiva",
+        "Ausencia de glándulas y estroma fibroso denso con hemosiderina",
+        "Vacuolas subnucleares, glándulas en hoja de sierra y predecidualización del estroma"
+      ],
+      "respuesta": 4,
+      "pista": "Busque los cambios que induce la progesterona del cuerpo lúteo.",
+      "argumento": "La fase secretora muestra vacuolas subnucleares que migran a la superficie, glándulas tortuosas en hoja de sierra y predecidualización del estroma por progesterona. Las glándulas rectas con mitosis son proliferativas; la dilatación quística con mitosis dispersas es el patrón anovulatorio; las células plasmáticas indican endometritis crónica; y la ausencia de glándulas con fibrosis no corresponde al ciclo.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap22",
+        "genital_femenino"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 1001-1002"
+    },
+    {
+      "id": "ap-c2-281",
+      "enunciado": "¿Qué hallazgo histológico es imprescindible para diagnosticar endometritis crónica?",
+      "alternativas": [
+        "Células plasmáticas en el estroma, ausentes en el endometrio normal",
+        "Neutrófilos en la luz glandular y en el estroma endometrial",
+        "Granulomas con necrosis caseosa diseminados por el endometrio",
+        "Hiperplasia glandular con atipia nuclear, pérdida de polaridad y mitosis atípicas",
+        "Atrofia endometrial con glándulas pequeñas y estroma denso"
+      ],
+      "respuesta": 0,
+      "pista": "Diferencie el infiltrado de la inflamación aguda del de la crónica.",
+      "argumento": "El diagnóstico de endometritis crónica exige células plasmáticas en el estroma, que no existen en el endometrio normal. Los neutrófilos definen endometritis aguda; los granulomas caseosos sugieren tuberculosis, una causa específica; la hiperplasia atípica es otra entidad; y la atrofia es un patrón posmenopáusico, no inflamatorio.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap22",
+        "genital_femenino"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 1004"
+    },
+    {
+      "id": "ap-c2-282",
+      "enunciado": "¿Qué enzima permite a los implantes de endometriosis producir estrógenos localmente y qué implicancia terapéutica tiene?",
+      "alternativas": [
+        "5-alfa reductasa; sus inhibidores bloquean la conversión periférica de andrógenos",
+        "Ciclooxigenasa 2; sus inhibidores reducen la producción de PGE2 y la angiogenia",
+        "Aromatasa; sus inhibidores son útiles en el tratamiento de la endometriosis",
+        "Metaloproteinasa de matriz; sus inhibidores impiden la remodelación del estroma",
+        "Telomerasa; sus inhibidores revierten la inmortalidad de las células endometriales"
+      ],
+      "respuesta": 2,
+      "pista": "La enzima convierte andrógenos en estrógenos y no está en el estroma normal.",
+      "argumento": "Los implantes expresan aromatasa, ausente en el estroma endometrial normal, y producen estrógenos y ácido retinoico; por eso los inhibidores de la aromatasa son útiles. La 5-alfa reductasa y la ciclooxigenasa 2 participan en otras vías; las metaloproteinasas remodelan la matriz y la telomerasa se relaciona con inmortalidad, no con la síntesis de estrógenos.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap22",
+        "genital_femenino"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 1005"
+    },
+    {
+      "id": "ap-c2-283",
+      "enunciado": "¿Qué característica separa la adenomiosis de la endometriosis?",
+      "alternativas": [
+        "En la adenomiosis el tejido endometrial aparece en ovario, peritoneo pélvico y tabique rectovaginal, pero nunca en el miometrio",
+        "En la adenomiosis el tejido endometrial está dentro del miometrio y en continuidad con el endometrio",
+        "La adenomiosis siempre se acompaña de quistes de chocolate bilaterales",
+        "La adenomiosis carece de glándulas y solo muestra estroma endometrial",
+        "La adenomiosis afecta menos del 1% de los úteros y nunca causa síntomas"
+      ],
+      "respuesta": 1,
+      "pista": "La clave es la ubicación del tejido endometrial respecto del miometrio.",
+      "argumento": "La adenomiosis es tejido endometrial dentro del miometrio, en continuidad con la mucosa, con nidos de estroma y glándulas entre las fibras musculares. La distribución en ovario, peritoneo y tabique rectovaginal corresponde a endometriosis; los quistes de chocolate son endometriomas ováricos; la adenomiosis sí tiene glándulas; y afecta cerca del 20% de los úteros con menometrorragia y dismenorrea.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap22",
+        "genital_femenino"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 1006"
+    },
+    {
+      "id": "ap-c2-284",
+      "enunciado": "¿Qué riesgo de carcinoma tiene una paciente con hiperplasia endometrial atípica?",
+      "alternativas": [
+        "Alrededor de 1 a 3% en la histerectomía",
+        "Cerca de 10 a 15% en la histerectomía",
+        "Aproximadamente 20 a 25% en la histerectomía",
+        "Hasta 50% muestra carcinoma en la histerectomía",
+        "Más de 90% muestra carcinoma en la histerectomía"
+      ],
+      "respuesta": 3,
+      "pista": "La atipia cambia el manejo a histerectomía por el alto riesgo de carcinoma oculto.",
+      "argumento": "La hiperplasia atípica, equivalente a neoplasia intraepitelial endometrial, se acompaña de carcinoma en hasta 50% de las histerectomías. El 1 a 3% corresponde a la hiperplasia típica; las cifras intermedias no están descritas; y más de 90% es excesivo incluso para el carcinoma seroso.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap22",
+        "genital_femenino"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 1007-1008"
+    },
+    {
+      "id": "ap-c2-285",
+      "enunciado": "¿Qué conjunto de rasgos corresponde al carcinoma de endometrio tipo II?",
+      "alternativas": [
+        "Endometrioide, en obesas, con PTEN mutado y crecimiento lento",
+        "Endometrioide, en pacientes delgadas, con POLE mutado y peor pronóstico",
+        "Seroso, en obesas jóvenes, con hiperplasia previa y diseminación linfática lenta",
+        "Células claras, en endometrio proliferativo, con KRAS y pronóstico excelente",
+        "Seroso, en endometrio atrófico, con TP53 mutado en más del 90%"
+      ],
+      "respuesta": 4,
+      "pista": "Asocie el tipo II con atrofia, edad avanzada y TP53.",
+      "argumento": "El tipo II es seroso, aparece en endometrio atrófico de mujeres mayores y tiene TP53 mutado en más de 90%, con diseminación intraperitoneal precoz. El tipo I es endometrioide, estrogenodependiente, con PTEN y buen pronóstico; las opciones que lo mezclan con POLE o con atrofia no calzan; el seroso no predomina en obesas jóvenes ni tiene hiperplasia previa.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap22",
+        "genital_femenino"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 1008"
+    },
+    {
+      "id": "ap-c2-286",
+      "enunciado": "¿Qué criterio histológico define un leiomiosarcoma uterino?",
+      "alternativas": [
+        "Diez o más mitosis en 10 campos de gran aumento, o cinco con atipia o células epitelioides",
+        "Más de cinco mitosis en 10 campos, sin atipia ni necrosis tumoral",
+        "Presencia de MED12 mutado junto con cariotipo simple y necrosis",
+        "Atipia leve con menos de cinco mitosis, bordes bien delimitados y cariotipo complejo con deleciones",
+        "Cualquier leiomioma mayor de 3 cm con crecimiento rápido"
+      ],
+      "respuesta": 0,
+      "pista": "El criterio combina número de mitosis, atipia y necrosis.",
+      "argumento": "El leiomiosarcoma se define por 10 o más mitosis en 10 campos de 400 aumentos, o 5 o más si hay atipia o células epitelioides, y por necrosis tumoral. Menos mitosis sin atipia no basta; MED12 se muta también en leiomiomas; la atipia leve con bordes bien delimitados es benigna; y el tamaño o el crecimiento no son criterios de malignidad.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap22",
+        "genital_femenino"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 1015"
+    },
+    {
+      "id": "ap-c2-287",
+      "enunciado": "¿De dónde se considera que surge el carcinoma seroso ovárico de alto grado?",
+      "alternativas": [
+        "Del epitelio ovárico superficial, por metaplasia escamosa repetida",
+        "De tumores borderline serosos con mutaciones de KRAS o BRAF",
+        "De carcinoma intraepitelial tubárico seroso en las fimbrias o de quistes de inclusión",
+        "De endometriosis ovárica con pérdida de ARID1A y PTEN",
+        "De restos mesonéfricos del ligamento ancho y del conducto de Gartner, sin relación con el epitelio celómico"
+      ],
+      "respuesta": 2,
+      "pista": "El precursor se buscó fuera del ovario en piezas profilácticas de portadoras de BRCA.",
+      "argumento": "El seroso de alto grado se origina en el carcinoma intraepitelial tubárico seroso de las fimbrias o en quistes de inclusión serosos, no en el epitelio ovárico superficial; por eso la profilaxis en BRCA pasó a ovariosalpingectomía. Los borderline con KRAS o BRAF dan carcinomas de bajo grado; la endometriosis se asocia a endometrioide y células claras; y los restos mesonéfricos originan quistes de Gartner.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap22",
+        "genital_femenino"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 1018"
+    },
+    {
+      "id": "ap-c2-288",
+      "enunciado": "¿Por qué un tumor mucinoso ovárico bilateral obliga a descartar una metástasis?",
+      "alternativas": [
+        "Porque el 40% de los carcinomas mucinosos primarios son bilaterales",
+        "Porque solo el 5% de los tumores mucinosos primarios son bilaterales",
+        "Porque la bilateralidad descarta el origen apendicular del seudomixoma",
+        "Porque el carcinoma mucinoso primario es el 25% de los cánceres de ovario",
+        "Porque los tumores mucinosos bilaterales carecen de mutaciones de KRAS"
+      ],
+      "respuesta": 1,
+      "pista": "La bilateralidad es excepcional en el mucinoso primario y frecuente en la metástasis.",
+      "argumento": "Solo 5% de los tumores mucinosos primarios son bilaterales, de modo que la bilateralidad hace sospechar metástasis, por ejemplo digestiva. El 40% corresponde a carcinomas endometrioides e indiferenciados; la bilateralidad no descarta el origen apendicular del seudomixoma; el mucinoso primario es cerca del 3% de los cánceres de ovario; y KRAS está mutado en la mayoría de estos tumores.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap22",
+        "genital_femenino"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 1020"
+    },
+    {
+      "id": "ap-c2-289",
+      "enunciado": "¿Qué marcador y qué estructura caracterizan al tumor ovárico del saco vitelino?",
+      "alternativas": [
+        "hCG elevada y cuerpo de Call-Exner con material acidófilo",
+        "Inhibina elevada y cristaloides de Reinke en células luteinizadas",
+        "CA-125 elevado y cuerpos de psamoma en papilas",
+        "Alfa-fetoproteína y cuerpo de Schiller-Duval con gotículas hialinas",
+        "Alfa-fetoproteína y células en anillo de sello productoras de mucina"
+      ],
+      "respuesta": 3,
+      "pista": "Es un tumor germinal extraembrionario con un marcador sérico propio.",
+      "argumento": "El tumor del saco vitelino produce alfa-fetoproteína y su sello es el cuerpo de Schiller-Duval, un vaso central envuelto por células tumorales dentro de un espacio tapizado por ellas. hCG y Call-Exner corresponden a coriocarcinoma y granulosa; inhibina y Reinke a tumor de células hiliares; CA-125 y psamoma a serosos; y las células en anillo de sello definen el Krukenberg.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap22",
+        "genital_femenino"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 1025"
+    },
+    {
+      "id": "ap-c2-290",
+      "enunciado": "¿Qué diferencia la mola hidatidiforme completa de la parcial?",
+      "alternativas": [
+        "La completa es triploide, con tejido fetal y solo algunas vellosidades hidrópicas",
+        "La completa es diploide, con tejido fetal y proliferación trofoblástica focal",
+        "La parcial es androgenética 46,XX, con hCG muy elevada, todas las vellosidades hidrópicas y riesgo de coriocarcinoma",
+        "La parcial es diploide, sin tejido fetal y con todas las vellosidades festoneadas",
+        "La completa es diploide, sin tejido fetal, con todas las vellosidades hidrópicas y riesgo de coriocarcinoma"
+      ],
+      "respuesta": 4,
+      "pista": "Cruce ploidía, presencia de tejido fetal y extensión de la proliferación vellosa.",
+      "argumento": "La mola completa es diploide (46,XX androgenética en 90%), sin tejido fetal, con todas las vellosidades hidrópicas y proliferación circunferencial; tiene 15% de mola persistente y 2,5% de coriocarcinoma. La parcial es triploide, con feto y proliferación focal, sin riesgo de coriocarcinoma. Las opciones restantes intercambian cariotipo, tejido fetal y riesgo.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap22",
+        "genital_femenino"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 1033-1034"
+    },
+    {
+      "id": "ap-c2-291",
+      "enunciado": "¿Qué mecanismo explica la hipertensión arterial de la preeclampsia?",
+      "alternativas": [
+        "Falla de remodelación de las arterias espirales con exceso de sFlt1 y endoglina soluble",
+        "Aumento de VEGF y TGF-β con vasodilatación placentaria excesiva",
+        "Déficit de sFlt1 con mayor disponibilidad de VEGF y óxido nítrico",
+        "Invasión trofoblástica excesiva que destruye el miometrio, las arterias espirales y el endotelio materno",
+        "Hipocoagulabilidad por aumento de PGI2 endotelial y trombocitopenia"
+      ],
+      "respuesta": 0,
+      "pista": "Hay isquemia placentaria y exceso de antagonistas de VEGF.",
+      "argumento": "La preeclampsia se debe a falla de la remodelación de las arterias espirales, isquemia placentaria y liberación de sFlt1 y endoglina soluble, que antagonizan VEGF y TGF-β y causan disfunción endotelial. La segunda opción invierte el desequilibrio; la tercera describe el defecto al revés; y la cuarta contradice la hipercoagulabilidad propia del síndrome.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap22",
+        "genital_femenino"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 1031-1032"
+    }
+  ]
+}

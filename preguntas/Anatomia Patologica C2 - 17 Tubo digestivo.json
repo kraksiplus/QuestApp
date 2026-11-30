@@ -1,0 +1,788 @@
+{
+  "version": 1,
+  "titulo": "Anatomía Patológica C2: 17 Tubo digestivo",
+  "preguntas": [
+    {
+      "id": "ap-c2-136",
+      "enunciado": "¿Cuál es la forma más frecuente de atresia esofágica y con qué malformación se asocia?",
+      "alternativas": [
+        "Fístula traqueoesofágica aislada, sin atresia ni cordón fibroso",
+        "Segmento inferior ciego con fístula del segmento superior al árbol respiratorio",
+        "Segmento superior ciego con fístula del segmento inferior a la tráquea",
+        "Estenosis fibrosa del esófago distal por reflujo crónico",
+        "Duplicación esofágica completa con canal paralelo y fístula única"
+      ],
+      "respuesta": 2,
+      "pista": "Piense en el muñón proximal que termina en fondo de saco y el distal que se comunica con la vía aérea.",
+      "argumento": "La forma más frecuente es el segmento superior ciego con fístula entre el segmento inferior y la tráquea, asociada a VACTERL. La fístula aislada sin atresia existe, pero no es la variedad más frecuente. Invertir los segmentos, con el inferior ciego, no corresponde a la descripción clásica. La estenosis fibrosa es una forma incompleta de atresia, no la variedad principal. La duplicación es otra anomalía congénita del tubo digestivo, no la atresia con fístula.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 754"
+    },
+    {
+      "id": "ap-c2-137",
+      "enunciado": "¿Qué caracteriza al divertículo de Meckel frente a los demás divertículos del tubo digestivo?",
+      "alternativas": [
+        "Es verdadero, ileal, antimesentérico y por fallo de involución del conducto vitelino",
+        "Es verdadero, yeyunal y mesentérico, por fallo de involución del conducto vitelino",
+        "Es falso, duodenal y secundario a una úlcera péptica crónica",
+        "Es múltiple, colónico y aparece solo en la edad adulta",
+        "Es un seudivertículo adquirido del sigmoide que protruye donde penetran los vasos rectos"
+      ],
+      "respuesta": 0,
+      "pista": "Regla de los 2 y una ubicación que se opone al mesenterio.",
+      "argumento": "Meckel es verdadero, tiene las tres capas, es ileal, antimesentérico y nace del conducto vitelino. Ser yeyunal y mesentérico cambia la ubicación clásica. Llamarlo falso, duodenal y péptico confunde su origen congénito con una úlcera adquirida. La multiplicidad y la aparición solo en el adulto contradicen la regla de los 2. El seudivertículo del sigmoide es el divertículo colónico adquirido, no Meckel.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 755"
+    },
+    {
+      "id": "ap-c2-138",
+      "enunciado": "Lactante de 5 semanas con vómitos no biliosos en escopetazo y masa ovoide en epigastrio. ¿Cuál es el diagnóstico y el tratamiento curativo?",
+      "alternativas": [
+        "Atresia duodenal; duodenostomía",
+        "Enfermedad de Hirschsprung; resección del segmento aganglionar",
+        "Acalasia; miotomía",
+        "Estenosis hipertrófica del píloro; resección intestinal con anastomosis término-terminal",
+        "Estenosis hipertrófica del píloro; miotomía"
+      ],
+      "respuesta": 4,
+      "pista": "Vómito no bilioso, masa epigástrica y edad de 3 a 6 semanas.",
+      "argumento": "El cuadro es una estenosis hipertrófica del píloro y la miotomía cura sin resecar intestino. La atresia duodenal da vómitos biliosos y no una masa pilórica. Hirschsprung es una aganglionosis colónica con fallo de meconio, no vómitos en escopetazo. La acalasia produce disfagia y regurgitación, no masa epigástrica en un lactante. La resección intestinal con anastomosis es un tratamiento excesivo para una estrechez que se resuelve con miotomía.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 755"
+    },
+    {
+      "id": "ap-c2-139",
+      "enunciado": "¿Qué dato histológico confirma el diagnóstico de enfermedad de Hirschsprung?",
+      "alternativas": [
+        "Ausencia de células de la cresta neural en la mucosa proximal dilatada",
+        "Ausencia de células ganglionares en el segmento distal",
+        "Presencia de células ganglionares hipertróficas en el plexo mientérico del recto",
+        "Fibrosis transmural con infiltrado de eosinófilos",
+        "Hiperplasia de células de Paneth en el colon aganglionar"
+      ],
+      "respuesta": 1,
+      "pista": "El segmento enfermo es el estrecho, no el dilatado.",
+      "argumento": "Hirschsprung es una aganglionosis del segmento distal, con recto siempre comprometido y colon proximal dilatado. Células ganglionares hipertróficas en el recto es lo contrario. Buscar células de la cresta neural en la mucosa proximal dilatada confunde el segmento enfermo con el sano. La fibrosis transmural con eosinófilos no es el criterio. La hiperplasia de células de Paneth no reemplaza la ausencia de ganglios.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 756"
+    },
+    {
+      "id": "ap-c2-140",
+      "enunciado": "¿Cuál es el mecanismo de la acalasia primaria y cuál lo distingue de la secundaria por enfermedad de Chagas?",
+      "alternativas": [
+        "Hipertrofia del esfínter esofágico inferior; en Chagas hay denervación vagal aferente",
+        "Déficit de acetilcolina en el plexo de Auerbach; en Chagas se afectan las células de Cajal",
+        "Espasmo del cricofaríngeo; en Chagas hay megacolon asociado",
+        "Degeneración de neuronas productoras de óxido nítrico; en Chagas se destruye el plexo mientérico",
+        "Pérdida de células ganglionares del plexo submucoso; en Chagas la fibrosis reemplaza la muscular propia"
+      ],
+      "respuesta": 3,
+      "pista": "El neurotransmisor inhibidor que falta es el óxido nítrico y Chagas ataca el plexo mientérico.",
+      "argumento": "La primaria pierde neuronas nitrérgicas y la de Chagas destruye el plexo mientérico por Trypanosoma cruzi. Hipertrofia del esfínter con denervación vagal aferente no es el mecanismo descrito. El déficit de acetilcolina y las células de Cajal no corresponden al resumen. El espasmo del cricofaríngeo define el divertículo de Zenker, no la acalasia. La fibrosis muscular reemplaza la idea de denervación.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 757"
+    },
+    {
+      "id": "ap-c2-141",
+      "enunciado": "Tras vómitos intensos por una ingesta alcohólica, el paciente presenta dolor torácico intenso, taquipnea y shock. ¿Qué lesión sospecha y qué la define?",
+      "alternativas": [
+        "Mallory-Weiss: desgarro mucoso",
+        "Boerhaave: desgarro mucoso superficial que no requiere cirugía",
+        "Boerhaave: rotura transparietal del esófago distal",
+        "Mallory-Weiss: perforación transmural con shock",
+        "Síndrome de Boerhaave: fístula traqueoesofágica congénita"
+      ],
+      "respuesta": 2,
+      "pista": "El dolor torácico con shock tras vómitos obliga a pensar en una pared rota, no solo en la mucosa.",
+      "argumento": "Boerhaave es la rotura transparietal del esófago distal y imita un infarto de miocardio. Mallory-Weiss es un desgarro longitudinal de la mucosa y no requiere cirugía. Decir que Boerhaave es un desgarro superficial invierte las definiciones. Atribuir perforación transmural a Mallory-Weiss es el error opuesto. La fístula traqueoesofágica congénita es una anomalía del desarrollo, no este desgarro.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 758"
+    },
+    {
+      "id": "ap-c2-142",
+      "enunciado": "En la biopsia de un paciente inmunodeprimido con esofagitis, ¿qué hallazgo orienta a CMV y no a virus herpes simple?",
+      "alternativas": [
+        "Inclusiones nucleares y citoplásmicas en células endoteliales y estromales",
+        "Úlceras en sacabocados con inclusiones nucleares en células epiteliales multinucleadas",
+        "Seudomembranas blanco-grisáceas con hifas apelmazadas",
+        "Apoptosis de células epiteliales basales sin infiltrado agudo",
+        "Eosinófilos intraepiteliales en sábanas"
+      ],
+      "respuesta": 0,
+      "pista": "El citomegalovirus prefiere la célula endotelial, no el epitelio escamoso.",
+      "argumento": "CMV se reconoce por inclusiones nucleares y citoplásmicas en endotelio y estroma. Las úlceras en sacabocados con células epiteliales multinucleadas son del VHS. Las seudomembranas blanco-grisáceas con hifas corresponden a candidiasis. La apoptosis basal sin infiltrado agudo es el patrón de la EICH. Los eosinófilos intraepiteliales en sábanas son de la esofagitis eosinófila.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 759"
+    },
+    {
+      "id": "ap-c2-143",
+      "enunciado": "¿Qué hallazgo histológico en una biopsia esofágica obliga a descartar infección o daño químico antes que reflujo?",
+      "alternativas": [
+        "Erosión mucosa",
+        "Eosinófilos intraepiteliales",
+        "Hiperplasia de la zona basal",
+        "Metaplasia intestinal con células caliciformes",
+        "Neutrófilos intraepiteliales"
+      ],
+      "respuesta": 4,
+      "pista": "El reflujo crónico trae eosinófilos; un infiltrado diferente cambia la interpretación.",
+      "argumento": "Los neutrófilos intraepiteliales en una biopsia con reflujo sugieren infección o daño químico. La erosión mucosa puede verse en ERGE, pero no es el hallazgo que obliga a descartar otra causa. Los eosinófilos, la hiperplasia basal y las papilas alargadas son parte del espectro del reflujo. La metaplasia intestinal con células caliciformes define Barrett, no la ERGE no complicada.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 759"
+    },
+    {
+      "id": "ap-c2-144",
+      "enunciado": "Niño con atopia, disfagia e impactación alimentaria; la endoscopia muestra anillos circulares apilados. ¿Cuál es el diagnóstico y qué espera en la histología?",
+      "alternativas": [
+        "ERGE; neutrófilos intraepiteliales y abscesos crípticos",
+        "Esofagitis eosinófila; eosinófilos intraepiteliales en sábanas",
+        "Esofagitis por VHS; inclusiones nucleares en células multinucleadas",
+        "Esofagitis de Barrett; células caliciformes con vacuolas de mucina",
+        "Esofagitis eosinófila; granulomas no necrosantes en la lámina propia y ausencia de eosinófilos"
+      ],
+      "respuesta": 1,
+      "pista": "Esófago felino y atopia van juntos.",
+      "argumento": "El diagnóstico es esofagitis eosinófila, con eosinófilos intraepiteliales superficiales en cúmulos y sábanas. Granulomas y ausencia de eosinófilos no corresponden. La ERGE muestra neutrófilos y abscesos crípticos solo si hay otra causa. El VHS da inclusiones en células multinucleadas. Barrett exige células caliciformes y no es el diagnóstico de este cuadro.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 760"
+    },
+    {
+      "id": "ap-c2-145",
+      "enunciado": "¿Cuál es la segunda causa más frecuente de varices esofágicas en el mundo y qué mortalidad tiene cada episodio hemorrágico?",
+      "alternativas": [
+        "Cirrosis compensada; 5-10% por episodio",
+        "Esquistosomiasis hepática; 30-40% por episodio",
+        "Trombosis portal; 15-20% por episodio",
+        "Esquistosomiasis hepática; 15-20% por episodio",
+        "Cirrosis alcohólica; 30-40% por episodio, con recidiva en la mitad de los sobrevivientes"
+      ],
+      "respuesta": 3,
+      "pista": "La primera causa es la cirrosis; la segunda tiene distribución geográfica.",
+      "argumento": "La esquistosomiasis hepática es la segunda causa y la mortalidad por episodio es 15-20%. La cirrosis alcohólica es la primera causa, no la segunda, y la cifra 30-40% no corresponde. La cirrosis compensada tampoco es la segunda causa. Cambiar la mortalidad a 30-40% en la esquistosomiasis altera la cifra. La trombosis portal no es la segunda causa del resumen.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P3",
+      "fuente": "Robbins 10e, p. 761"
+    },
+    {
+      "id": "ap-c2-146",
+      "enunciado": "¿Qué criterio microscópico define el esófago de Barrett y qué segmento confiere mayor riesgo?",
+      "alternativas": [
+        "Células caliciformes; segmento corto de menos de 3 cm",
+        "Hiperplasia de la zona basal; cualquier longitud del segmento",
+        "Células caliciformes; segmento largo de 3 cm o más",
+        "Displasia grave; solo el segmento corto",
+        "Células foveolares gástricas sin caliciformes; segmento corto de menos de 3 cm"
+      ],
+      "respuesta": 2,
+      "pista": "La metaplasia intestinal se reconoce por una célula con forma de copa de vino.",
+      "argumento": "El criterio es la célula caliciforme y el segmento largo de 3 cm o más confiere mayor riesgo. Células foveolares gástricas sin caliciformes no se aceptan como Barrett. Un segmento corto con caliciformes es Barrett, pero de menor riesgo. La hiperplasia basal y la displasia grave no definen la metaplasia. Limitar la displasia al segmento corto invierte el riesgo.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 762"
+    },
+    {
+      "id": "ap-c2-147",
+      "enunciado": "¿Cuál es el origen habitual, la localización y las alteraciones tempranas del adenocarcinoma esofágico?",
+      "alternativas": [
+        "Barrett, tercio distal, TP53 y CDKN2A",
+        "Acalasia, tercio medio, TP53 y CDH1",
+        "Barrett, tercio distal, amplificación de EGFR y ERBB2 desde el inicio",
+        "Plummer-Vinson, tercio superior, CDKN2A y ciclina D1",
+        "Esófago de Barrett, tercio medio, amplificación de SOX2 y pérdida de NOTCH1"
+      ],
+      "respuesta": 0,
+      "pista": "El adenocarcinoma nace donde el reflujo daña: el extremo distal.",
+      "argumento": "El adenocarcinoma se origina en Barrett, en el tercio distal, con TP53 y CDKN2A tempranos. Acalasia y tercio medio corresponden al epidermoide. La amplificación de EGFR y ERBB2 es tardía, no temprana. Plummer-Vinson y tercio superior son factores del epidermoide. Poner SOX2 y NOTCH1 mezcla el perfil del carcinoma epidermoide.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 762"
+    },
+    {
+      "id": "ap-c2-148",
+      "enunciado": "¿Qué factor de riesgo y qué localización caracterizan al carcinoma epidermoide esofágico?",
+      "alternativas": [
+        "VPH; tercio distal",
+        "Barrett; tercio distal",
+        "Obesidad y ERGE; tercio inferior",
+        "Acalasia y Plummer-Vinson; tercio superior",
+        "Alcohol y tabaco; tercio medio"
+      ],
+      "respuesta": 4,
+      "pista": "Distinga el tumor que nace del epitelio escamoso del que nace en Barrett.",
+      "argumento": "Alcohol y tabaco son los factores clásicos del epidermoide, con localización en el tercio medio. El VPH se implica solo en regiones de alto riesgo y no define la localización distal. Barrett y el tercio distal pertenecen al adenocarcinoma. Obesidad y ERGE también apuntan al adenocarcinoma. Acalasia y Plummer-Vinson son factores del epidermoide, pero no lo ubican en el tercio superior.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 764"
+    },
+    {
+      "id": "ap-c2-149",
+      "enunciado": "¿Qué elemento separa la gastritis de la gastropatía en la biopsia gástrica?",
+      "alternativas": [
+        "La cronicidad del cuadro",
+        "La presencia de neutrófilos",
+        "La atrofia de las glándulas oxínticas",
+        "La metaplasia intestinal con células caliciformes",
+        "La hiperplasia de células endocrinas"
+      ],
+      "respuesta": 1,
+      "pista": "Sin inflamación aguda no hay gastritis, aunque el daño epitelial sea evidente.",
+      "argumento": "La presencia de neutrófilos separa gastritis de gastropatía. La cronicidad no define el corte, porque agudo se refiere a la duración. La atrofia, la metaplasia intestinal y la hiperplasia endocrina son consecuencias de la gastritis crónica, no el criterio que la distingue de la gastropatía.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 765"
+    },
+    {
+      "id": "ap-c2-150",
+      "enunciado": "¿Qué úlceras de estrés se asocian a enfermedad intracraneal y cuál es su riesgo característico?",
+      "alternativas": [
+        "Úlceras de Curling; bajo riesgo de perforación y curación espontánea",
+        "Úlceras de Cushing; bajo riesgo de perforación y curación espontánea",
+        "Dieulafoy; arteriola submucosa anómala",
+        "Úlceras de Cushing; alto riesgo de perforación",
+        "Úlceras de Curling; alto riesgo de perforación, sobre todo en el duodeno proximal tras quemaduras"
+      ],
+      "respuesta": 3,
+      "pista": "Cushing piensa en el cerebro; Curling, en la quemadura.",
+      "argumento": "Cushing es la úlcera de la enfermedad intracraneal y se perfora con facilidad. Curling corresponde a quemaduras y traumatismos, con úlceras duodenales proximales. Decir que Cushing tiene bajo riesgo de perforación invierte el dato. Poner Curling en la enfermedad intracraneal intercambia los epónimos. Dieulafoy es una arteriola submucosa anómala, no una úlcera de estrés.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 766"
+    },
+    {
+      "id": "ap-c2-151",
+      "enunciado": "¿Qué patrón de gastritis produce H. pylori y qué ocurre cuando progresa a pangastritis atrófica?",
+      "alternativas": [
+        "Gastritis antral con ácido aumentado; la atrofia eleva el ácido y protege de la úlcera",
+        "Gastritis difusa con neutrófilos; la atrofia no modifica el riesgo de cáncer",
+        "Gastritis antral con ácido normal o aumentado; la atrofia baja el ácido y eleva el riesgo de adenocarcinoma",
+        "Gastritis del cardias; la atrofia produce anemia perniciosa",
+        "Gastritis del cuerpo con aclorhidria; la atrofia aumenta el ácido y protege del adenocarcinoma gástrico de tipo intestinal"
+      ],
+      "respuesta": 2,
+      "pista": "El antro enferma primero; la atrofia invierte el efecto sobre el ácido.",
+      "argumento": "La gastritis por H. pylori es antral, con ácido normal o aumentado y riesgo de úlcera; la atrofia baja el ácido y predispone al adenocarcinoma. Decir que la atrofia eleva el ácido y protege de la úlcera invierte el efecto. La gastritis difusa con neutrófilos no es el patrón típico. El cardias y la anemia perniciosa pertenecen a la gastritis autoinmunitaria. La gastritis del cuerpo con aclorhidria describe la autoinmunitaria, no la de H. pylori.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 767"
+    },
+    {
+      "id": "ap-c2-152",
+      "enunciado": "Mujer de 60 años con anemia megaloblástica, glositis y aclorhidria; la biopsia muestra atrofia del cuerpo y fondo gástrico con antro respetado. ¿Qué anticuerpos espera y qué célula atacan?",
+      "alternativas": [
+        "Anticélulas parietales y antifactor intrínseco; la célula parietal",
+        "Anticélulas principales y antipepsina; la célula mucosa del antro",
+        "Anticélulas G y antigastrina; la célula productora de gastrina",
+        "Anticélulas caliciformes y antitransglutaminasa; el enterocito duodenal",
+        "Anticélulas parietales y antifactor intrínseco; la célula caliciforme del cuerpo"
+      ],
+      "respuesta": 0,
+      "pista": "El antro se respeta y la B12 no se absorbe por falta de factor intrínseco.",
+      "argumento": "Los anticuerpos son anticélulas parietales y antifactor intrínseco, y la célula atacada es la parietal, sede de la H+/K+-ATPasa. Anticélulas principales y antipepsina no son los descritos. Anticélulas G y antigastrina corresponden a otra población. Anticélulas caliciformes y antitransglutaminasa apuntan a enfermedad celiaca. La célula caliciforme del cuerpo no es la diana.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 769"
+    },
+    {
+      "id": "ap-c2-153",
+      "enunciado": "¿Cuál es la complicación más frecuente de la úlcera péptica y cuál concentra la mayor mortalidad?",
+      "alternativas": [
+        "Obstrucción; la hemorragia causa el 25% de las muertes",
+        "Hemorragia; la obstrucción concentra dos tercios de las muertes",
+        "Perforación; la obstrucción es la complicación más frecuente",
+        "Perforación; la hemorragia concentra dos tercios de las muertes y aparece hasta en el 5%",
+        "Hemorragia; la perforación concentra dos tercios de las muertes"
+      ],
+      "respuesta": 4,
+      "pista": "La que más aparece no es la que más mata.",
+      "argumento": "La hemorragia es la complicación más frecuente y la perforación concentra dos tercios de las muertes. La obstrucción ocurre en cerca del 2% y no causa el 25% de las muertes. Decir que la obstrucción concentra dos tercios es falso. Invertir frecuencia y letalidad lleva a la respuesta equivocada.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 771"
+    },
+    {
+      "id": "ap-c2-154",
+      "enunciado": "¿Qué mediador explica la enfermedad de Ménétrier y qué consecuencia clínica domina?",
+      "alternativas": [
+        "Gastrina; hipersecreción ácida con úlceras múltiples",
+        "TGF-α; hipoproteinemia por pérdida de albúmina",
+        "TGF-α; hipergastrinemia con anemia perniciosa",
+        "EGFR; atrofia de las células parietales sin pérdida proteica",
+        "TGF-β; hipoproteinemia por pérdida de albúmina de hasta 10 g/día y edema periférico"
+      ],
+      "respuesta": 1,
+      "pista": "El ligando del EGFR es el motor y la albúmina se pierde por el estómago.",
+      "argumento": "Ménétrier es TGF-α con hipoproteinemia por pérdida de albúmina. La gastrina y la hipersecreción ácida corresponden a Zollinger-Ellison. TGF-α con hipergastrinemia y anemia perniciosa mezcla la gastritis autoinmunitaria. EGFR es el receptor, no el ligando descrito. TGF-β y la cifra de 10 g/día no corresponden al mediador de Ménétrier.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 772"
+    },
+    {
+      "id": "ap-c2-155",
+      "enunciado": "¿Dónde se localizan los gastrinomas y qué proporción se asocia a MEN-1?",
+      "alternativas": [
+        "Páncreas o estómago; 25% con MEN-1",
+        "Intestino delgado o páncreas; 75% con MEN-1",
+        "Duodeno o colon; 25% con MEN-1 y tumores múltiples",
+        "Intestino delgado o páncreas; 25% con MEN-1",
+        "Estómago o esófago; 75% con MEN-1, en pacientes de mayor edad y tumores únicos"
+      ],
+      "respuesta": 3,
+      "pista": "Tres de cada cuatro son esporádicos y solitarios.",
+      "argumento": "Los gastrinomas están en intestino delgado o páncreas y el 25% se asocia a MEN-1. Páncreas o estómago cambia la localización habitual. Setenta y cinco por ciento con MEN-1 invierte la proporción. Duodeno o colon y tumores múltiples no corresponden a la descripción. La mayoría esporádica es solitaria.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 773"
+    },
+    {
+      "id": "ap-c2-156",
+      "enunciado": "¿Qué tríada de metástasis se asocia al adenocarcinoma gástrico y dónde se localiza cada una?",
+      "alternativas": [
+        "Virchow supraclavicular, hermana María José ovárica, Krukenberg periumbilical",
+        "Krukenberg supraclavicular, Virchow ovárica, hermana María José umbilical",
+        "Virchow supraclavicular, hermana María José periumbilical, Krukenberg ovárica",
+        "Virchow axilar, hermana María José inguinal, Krukenberg hepática",
+        "Virchow periumbilical, hermana María José supraclavicular, Krukenberg en el fondo de saco de Douglas"
+      ],
+      "respuesta": 2,
+      "pista": "Cada epónimo tiene su puerta: cuello, ombligo y ovario.",
+      "argumento": "Virchow es supraclavicular, la hermana María José periumbilical y Krukenberg ovárico. Intercambiar Virchow y hermana María José altera las sedes. Poner Krukenberg periumbilical y hermana María José ovárica repite el intercambio. Virchow axilar, hermana María José inguinal y Krukenberg hepática inventa localizaciones. El fondo de saco de Douglas puede comprometerse, pero no es Krukenberg.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 774"
+    },
+    {
+      "id": "ap-c2-157",
+      "enunciado": "¿Qué eje separa el adenocarcinoma gástrico intestinal del difuso?",
+      "alternativas": [
+        "Intestinal: antro, precursor y APC; difuso: CDH1 y anillo de sello",
+        "Intestinal: antro y APC; difuso: cardias y CDH1",
+        "Intestinal: cardias, CDH1 y linitis; difuso: antro y lesión precursora",
+        "Intestinal: antro, precursor y APC; difuso: cardias y células caliciformes",
+        "Intestinal: difuso en el mundo; difuso: áreas de alto riesgo como Chile"
+      ],
+      "respuesta": 0,
+      "pista": "El intestinal tiene lesión precursora; el difuso pierde cadherina E.",
+      "argumento": "El intestinal es antral, con precursor y APC; el difuso es CDH1 con anillo de sello. Invertir antro y cardias confunde las topografías. Poner CDH1 y linitis en el intestinal intercambia los tipos. Decir que el difuso es antral y con células caliciformes mezcla la metaplasia intestinal. El intestinal predomina en áreas de alto riesgo como Chile; el difuso es uniforme en el mundo.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 776"
+    },
+    {
+      "id": "ap-c2-158",
+      "enunciado": "¿Qué hallazgo histológico es diagnóstico de MALToma gástrico y qué translocación fusiona API2 con MALT1?",
+      "alternativas": [
+        "Lesiones linfoepiteliales; t(14;18)",
+        "Granulomas no necrosantes; t(1;14)",
+        "Células en anillo de sello; t(11;18)",
+        "Hiperplasia de células endocrinas; ninguna translocación",
+        "Lesiones linfoepiteliales; t(11;18)"
+      ],
+      "respuesta": 4,
+      "pista": "Los linfocitos neoplásicos invaden las glándulas y la translocación activa NF-κB.",
+      "argumento": "El MALToma se diagnostica por lesiones linfoepiteliales y la t(11;18) es la fusión API2-MALT1. La t(14;18) y la t(1;14) también activan NF-κB, pero no fusionan API2 con MALT1. Los granulomas no necrosantes son de Crohn, no de MALToma. Las células en anillo de sello son del adenocarcinoma difuso. La hiperplasia endocrina pertenece a la gastritis autoinmunitaria.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P3",
+      "fuente": "Robbins 10e, p. 777"
+    },
+    {
+      "id": "ap-c2-159",
+      "enunciado": "¿De qué célula deriva el GIST y qué marcador lo confirma?",
+      "alternativas": [
+        "Células de Schwann; proteína S100 positiva",
+        "Células intersticiales de Cajal; KIT (CD117)",
+        "Células de Cajal; CD34 negativo en todos los casos",
+        "Fibroblastos; β-catenina nuclear",
+        "Células musculares lisas; desmina positiva en el 95% de los GIST gástricos y respuesta a imatinib"
+      ],
+      "respuesta": 1,
+      "pista": "El marcapasos del intestino y una tirosina cinasa.",
+      "argumento": "El GIST viene de las células de Cajal y se confirma con KIT (CD117). Células de Schwann y S100 apuntan a schwannoma. Decir que CD34 es negativo en todos los casos contradice el perfil habitual. Los fibroblastos con β-catenina nuclear no definen GIST. Células musculares lisas y desmina corresponden a leiomioma.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 779"
+    },
+    {
+      "id": "ap-c2-160",
+      "enunciado": "¿Qué cuatro causas reúnen el 80% de las obstrucciones mecánicas y cuál predomina en niños menores de 2 años?",
+      "alternativas": [
+        "Hernias, adherencias, invaginación y vólvulo; la hernia en niños",
+        "Adherencias, tumores, estenosis y vólvulo; la invaginación en niños",
+        "Hernias, adherencias, diverticulitis y vólvulo; el vólvulo en niños",
+        "Hernias, adherencias, invaginación y vólvulo; la invaginación en niños",
+        "Hernias, adherencias, tumores e infarto; la invaginación en adultos mayores de 60 años"
+      ],
+      "respuesta": 3,
+      "pista": "Cuatro causas clásicas y una que se pliega dentro de otra.",
+      "argumento": "Las cuatro causas son hernias, adherencias, invaginación y vólvulo, y en menores de 2 años manda la invaginación. Poner la hernia como causa pediátrica es incorrecto. Reemplazar la invaginación por tumores o estenosis rompe la lista del 80%. Sustituirla por diverticulitis también. El vólvulo predomina en el sigmoide del adulto, no en el niño pequeño.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 780"
+    },
+    {
+      "id": "ap-c2-161",
+      "enunciado": "¿Cuál es la firma histológica de la isquemia intestinal y en qué zonas aparece primero?",
+      "alternativas": [
+        "Atrofia del epitelio superficial con criptas preservadas; recto y canal anal",
+        "Necrosis coagulativa de la muscular propia; ángulo esplénico",
+        "Atrofia del epitelio superficial con criptas preservadas; ángulo esplénico",
+        "Seudomembranas en volcán; colon descendente",
+        "Necrosis de las criptas con epitelio superficial intacto; colon ascendente y ciego, por ser las zonas de mayor tensión"
+      ],
+      "respuesta": 2,
+      "pista": "La superficie se desprende antes que la cripta, y el flujo tiene zonas de fin de línea.",
+      "argumento": "La firma es atrofia del epitelio superficial con criptas conservadas, sobre todo en el ángulo esplénico. Invertirla, con criptas necróticas y superficie intacta, no corresponde. Ubicarla en recto y canal anal desconoce las zonas de penumbra. La necrosis de la muscular propia aparece en 1-4 días y es de la pared, no el hallazgo inicial. Las seudomembranas en volcán son de C. difficile.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 782"
+    },
+    {
+      "id": "ap-c2-162",
+      "enunciado": "¿Qué tríada histológica define la enfermedad celiaca y qué anticuerpo es el más sensible?",
+      "alternativas": [
+        "Linfocitosis intraepitelial, hiperplasia de criptas y atrofia vellosa; IgA antitransglutaminasa",
+        "Granulomas, fibrosis y atrofia vellosa; IgA antitransglutaminasa",
+        "Linfocitosis intraepitelial, criptas normales y vellosidades conservadas; IgA antiendomisio",
+        "Atrofia vellosa, neutrófilos en la lámina propia y criptas hiperplásicas; IgG antitransglutaminasa",
+        "Linfocitosis intraepitelial, hiperplasia de criptas y atrofia vellosa; IgG antiendomisio, que es el más sensible en todos los pacientes"
+      ],
+      "respuesta": 0,
+      "pista": "La lesión es proximal y la serología manda antes de la biopsia.",
+      "argumento": "La tríada es linfocitosis intraepitelial, hiperplasia de criptas y atrofia vellosa, con IgA antitransglutaminasa como el anticuerpo más sensible. Granulomas y fibrosis no forman parte. Criptas normales y vellosidades conservadas no son la tríada. La IgG antitransglutaminasa se reserva para el déficit de IgA, no es la primera elección. Los neutrófilos no dominan el infiltrado celiaco.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 785"
+    },
+    {
+      "id": "ap-c2-163",
+      "enunciado": "¿Qué mecanismo explica la diarrea del cólera y qué muestra la biopsia de la mucosa?",
+      "alternativas": [
+        "GMPc elevado; mucosa normal",
+        "AMPc elevado que abre CFTR; úlceras en matraz y abscesos crípticos",
+        "Toxina Shiga que inhibe la síntesis proteica; mucosa normal",
+        "Invasión de células M con apoptosis de macrófagos; colitis hemorrágica",
+        "AMPc elevado que abre CFTR; mucosa casi normal"
+      ],
+      "respuesta": 4,
+      "pista": "La toxina no invade la mucosa: busque el segundo mensajero que abre un canal de cloro.",
+      "argumento": "El cólera eleva el AMPc, abre el CFTR y deja la mucosa casi normal. GMPc elevado corresponde a la toxina termoestable de E. coli, no al cólera. Las úlceras en matraz son de Entamoeba histolytica. La toxina Shiga inhibe la síntesis proteica y pertenece a Shigella y EHEC. La invasión de células M con apoptosis es de Shigella.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 789"
+    },
+    {
+      "id": "ap-c2-164",
+      "enunciado": "¿Qué tinción separa la enfermedad de Whipple de una infección por micobacterias?",
+      "alternativas": [
+        "PAS negativo; ácido-alcohol resistente positivo",
+        "PAS positivo resistente a la diastasa; ácido-alcohol resistente negativo",
+        "PAS positivo resistente a la diastasa; ácido-alcohol resistente positivo",
+        "Ziehl-Neelsen positivo; PAS negativo",
+        "PAS positivo sensible a la diastasa; ácido-alcohol resistente positivo, como en la tuberculosis intestinal"
+      ],
+      "respuesta": 1,
+      "pista": "Los macrófagos espumosos de Whipple no son los de la tuberculosis, aunque ambos se tiñan con PAS.",
+      "argumento": "Whipple es PAS positiva resistente a la diastasa y ácido-alcohol resistente negativa. PAS sensible a la diastasa y AAR positiva describe el patrón micobacteriano. PAS negativa no corresponde. AAR positiva en Whipple es el error que confunde con tuberculosis. Ziehl-Neelsen positivo y PAS negativo invierte ambas tinciones.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 794"
+    },
+    {
+      "id": "ap-c2-165",
+      "enunciado": "¿Qué pares de rasgos separan la enfermedad de Crohn de la colitis ulcerosa?",
+      "alternativas": [
+        "Crohn: continuo, mucosa y granulomas; colitis ulcerosa: salteado, transparietal y fístulas",
+        "Crohn: salteado, mucosa y ausencia de granulomas; colitis ulcerosa: continuo, transparietal y fístulas",
+        "Crohn: recto siempre afectado; colitis ulcerosa: íleon terminal y válvula ileocecal",
+        "Crohn: salteado, transparietal y granulomas; colitis ulcerosa: continuo, mucosa y megacolon tóxico",
+        "Crohn: continuo, mucosa y megacolon tóxico; colitis ulcerosa: salteado, transparietal y granulomas en el 35%"
+      ],
+      "respuesta": 3,
+      "pista": "Mire la profundidad de la pared y la continuidad de las lesiones.",
+      "argumento": "Crohn es salteado y transparietal con granulomas; la colitis ulcerosa es continua, mucosa y con megacolon tóxico. Invertir ambos perfiles es el error clásico. Poner granulomas en la colitis ulcerosa contradice la tabla. Decir que el Crohn respeta la pared y produce fístulas es incoherente. El recto siempre se afecta en la colitis ulcerosa, no en el Crohn.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 799"
+    },
+    {
+      "id": "ap-c2-166",
+      "enunciado": "¿Qué distingue un pólipo hiperplásico de un adenoma serrado sésil?",
+      "alternativas": [
+        "Hiperplásico: serrado hasta la base; serrado sésil: tercio superior y sin riesgo",
+        "Hiperplásico: potencial maligno; serrado sésil: sin potencial maligno",
+        "Hiperplásico: serrado solo en el tercio superior; serrado sésil: hasta la base y en colon ascendente",
+        "Hiperplásico: colon ascendente; serrado sésil: colon descendente",
+        "Hiperplásico: serrado hasta la base y en colon ascendente; serrado sésil: solo en el tercio superior y en el descendente, sin potencial maligno"
+      ],
+      "respuesta": 2,
+      "pista": "Mire hasta dónde llega la arquitectura serrada dentro de la cripta.",
+      "argumento": "El hiperplásico limita el serrado al tercio superior; el serrado sésil lo extiende hasta la base y predomina en el ascendente. Invertir la altura y el sitio es el error. Decir que el hiperplásico es premaligno contradice su comportamiento. Ubicar el hiperplásico en el ascendente y el serrado en el descendente invierte la distribución. El potencial maligno es del serrado sésil.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 811"
+    },
+    {
+      "id": "ap-c2-167",
+      "enunciado": "¿Qué distingue la poliposis adenomatosa familiar de la poliposis asociada a MUTYH?",
+      "alternativas": [
+        "PAF: APC dominante y 100 o más adenomas; MAP: MUTYH recesiva y menos de 100",
+        "PAF: APC recesiva y menos de 100; MAP: MUTYH dominante y más de 100",
+        "PAF: APC dominante y 100 o más; MAP: STK11 dominante y pólipos arborizantes",
+        "PAF: MSH2 dominante y adenomas del lado derecho; MAP: MLH1 recesiva",
+        "PAF: MUTYH recesiva y menos de 100 adenomas; MAP: APC dominante con cientos o miles de adenomas desde los 10 años"
+      ],
+      "respuesta": 0,
+      "pista": "Compare la herencia y el número de pólipos, no el tamaño.",
+      "argumento": "PAF es APC dominante con 100 o más adenomas; MAP es MUTYH recesiva con menos de 100. Invertir la herencia y el número es el error frecuente. Poner STK11 en MAP confunde con Peutz-Jeghers. MSH2 y MLH1 pertenecen a Lynch. La PAF clásica puede tener miles de pólipos, no menos de 100.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 812"
+    },
+    {
+      "id": "ap-c2-168",
+      "enunciado": "¿Qué diferencia clínica y morfológica separa el cáncer de colon derecho del izquierdo?",
+      "alternativas": [
+        "Derecho: masa exofítica y hemorragia oculta; izquierdo: anemia ferropénica",
+        "Derecho: lesión anular y anemia; izquierdo: masa polipoidea y obstrucción temprana",
+        "Derecho: siempre mucinoso; izquierdo: siempre en anillo de sello",
+        "Derecho: lesión anular estenosante y cambios del hábito; izquierdo: masa exofítica con anemia ferropénica y debilidad",
+        "Derecho: masa exofítica y anemia ferropénica; izquierdo: lesión anular estenosante"
+      ],
+      "respuesta": 4,
+      "pista": "El colon derecho tiene luz amplia; el izquierdo, luz estrecha.",
+      "argumento": "El derecho es exofítico y anémico; el izquierdo es anular y estenosante. Invertir ambos perfiles es el error. Poner hemorragia oculta en el derecho y anemia en el izquierdo mezcla las presentaciones. Decir que el derecho es anular y el izquierdo polipoideo invierte la morfología. El mucinoso y el anillo de sello no definen el lado.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 816"
+    },
+    {
+      "id": "ap-c2-169",
+      "enunciado": "¿Qué hallazgo histológico confirma la apendicitis aguda?",
+      "alternativas": [
+        "Neutrófilos solo en la mucosa",
+        "Infiltración de neutrófilos en la muscular propia",
+        "Fibrosis submucosa con eosinófilos y células de Paneth",
+        "Ausencia de células ganglionares en el plexo mientérico",
+        "Infiltración de linfocitos en la mucosa con hiperplasia de folículos linfoides"
+      ],
+      "respuesta": 1,
+      "pista": "No basta con inflamación en la mucosa: mire hasta dónde llega el infiltrado.",
+      "argumento": "La apendicitis se confirma con neutrófilos en la muscular propia. Neutrófilos solo en la mucosa no bastan. La fibrosis submucosa con eosinófilos no es el criterio. La ausencia de células ganglionares describe Hirschsprung. La hiperplasia linfoide mucosa puede acompañar, pero no define la apendicitis aguda.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 819"
+    }
+  ]
+}

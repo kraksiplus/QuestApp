@@ -1,0 +1,374 @@
+{
+  "version": 1,
+  "titulo": "Anatomía Patológica C2: 21 Vías urinarias y genital masculino",
+  "preguntas": [
+    {
+      "id": "ap-c2-250",
+      "enunciado": "¿Qué características morfológicas definen al urotelio de las vías urinarias inferiores?",
+      "alternativas": [
+        "Epitelio cilíndrico seudoestratificado con cilios, células caliciformes mucosas y moco abundante en la superficie",
+        "Epitelio escamoso estratificado queratinizado de 10 a 15 capas con glucógeno abundante",
+        "Epitelio de transición de 5 a 6 capas, núcleos ovalados con hendiduras lineales y células paraguas",
+        "Epitelio cúbico simple de una capa con ribete en cepillo y microvellosidades",
+        "Epitelio cilíndrico simple mucosecretor de 4 a 5 capas sin células superficiales"
+      ],
+      "respuesta": 2,
+      "pista": "Cuente las capas y busque la célula superficial que resiste la osmolaridad de la orina.",
+      "argumento": "El urotelio es un epitelio de transición de 5 a 6 capas, con núcleos ovalados de hendiduras lineales y una capa superficial de células paraguas que lo protege de la osmolaridad urinaria. El seudoestratificado ciliado y el cilíndrico mucosecretor pertenecen a vías respiratorias o digestivas; el escamoso queratinizado es de piel; el cúbico simple con ribete en cepillo es del túbulo proximal renal.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap21",
+        "vias_urinarias"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 953"
+    },
+    {
+      "id": "ap-c2-251",
+      "enunciado": "¿Cuál es la causa más frecuente de hidronefrosis en lactantes y niños?",
+      "alternativas": [
+        "Obstrucción de la unión pieloureteral por músculo liso anómalo o exceso de colágeno",
+        "Reflujo vesicoureteral congénito de alto grado, con pielonefritis ascendente de repetición y cicatrices renales",
+        "Válvulas de la uretra posterior con retención urinaria e hiperpresión vesical",
+        "Cálculos de estruvita infectados alojados en la pelvis renal",
+        "Fibrosis retroperitoneal esclerosante idiopática que comprime el uréter"
+      ],
+      "respuesta": 0,
+      "pista": "Piense en la unión entre la pelvis y el uréter, no en la vejiga.",
+      "argumento": "La obstrucción de la unión pieloureteral (UPU) es la causa más común de hidronefrosis infantil; en lactantes predomina en hombres, es bilateral en 20% y se debe a organización anómala del músculo liso o exceso de colágeno. El reflujo vesicoureteral es la malformación congénita más común y grave, pero no la primera causa de hidronefrosis; las válvulas de uretra posterior, los cálculos y la fibrosis retroperitoneal son causas de obstrucción ureteral o vesical, no de la UPU.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap21",
+        "vias_urinarias"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 954"
+    },
+    {
+      "id": "ap-c2-252",
+      "enunciado": "En una mujer con dolor suprapúbico, urgencia y hematuria, ¿cuál es el objetivo principal de la biopsia vesical?",
+      "alternativas": [
+        "Confirmar el diagnóstico demostrando mastocitos submucosos y fisuras mucosas, para iniciar tratamiento empírico",
+        "Demostrar cuerpos de Michaelis-Gutmann en macrófagos espumosos PAS positivos",
+        "Identificar folículos linfoides y eosinófilos en la pared vesical",
+        "Cuantificar la fibrosis transmural y la contracción vesical terminal",
+        "Descartar un carcinoma in situ, que imita clínicamente la cistitis intersticial"
+      ],
+      "respuesta": 4,
+      "pista": "La biopsia no confirma la cistitis intersticial: sirve para excluir su principal imitador.",
+      "argumento": "Descartar un carcinoma in situ, que imita clínicamente la cistitis intersticial. La cistitis intersticial es un diagnóstico de exclusión: la biopsia no la confirma y el tratamiento es empírico. Los mastocitos submucosos, las fisuras y las glomerulaciones apoyan el diagnóstico pero no lo confirman. Los cuerpos de Michaelis-Gutmann son de la malacoplaquia, los folículos linfoides de la cistitis folicular y la fibrosis transmural es el estadio final, no el objetivo de la biopsia.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap21",
+        "vias_urinarias"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 956"
+    },
+    {
+      "id": "ap-c2-253",
+      "enunciado": "¿Qué metaplasia vesical precede al adenocarcinoma y cuál precede al carcinoma epidermoide?",
+      "alternativas": [
+        "Metaplasia escamosa queratinizante extensa; metaplasia intestinal extensa",
+        "Metaplasia intestinal extensa y multifocal; metaplasia escamosa queratinizante extensa",
+        "Cistitis quística y glandular con células caliciformes; adenoma nefrógeno papilar de 1 cm",
+        "Metaplasia escamosa no queratinizante; cistitis folicular crónica",
+        "Nidos de von Brunn; hiperplasia prostática con obstrucción"
+      ],
+      "respuesta": 1,
+      "pista": "El adenocarcinoma sigue la ruta glandular; el epidermoide, la ruta escamosa.",
+      "argumento": "La metaplasia intestinal extensa y multifocal es la lesión precursora del adenocarcinoma vesical, y la metaplasia escamosa queratinizante extensa precede a la displasia y al carcinoma epidermoide, secuencia típica de la esquistosomiasis. La opción que las invierte confunde las dos rutas. La cistitis quística y glandular solo es precursora cuando adopta células caliciformes de tipo intestinal; el adenoma nefrógeno es benigno, la metaplasia escamosa no queratinizante no es la secuencia clásica y los nidos de von Brunn son un hallazgo común sin ese significado.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap21",
+        "vias_urinarias"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 957"
+    },
+    {
+      "id": "ap-c2-254",
+      "enunciado": "¿Qué magnitud tiene el riesgo de cáncer vesical atribuido al tabaquismo?",
+      "alternativas": [
+        "2 a 3 veces; explica cerca del 30% de los cánceres vesicales diagnosticados en hombres",
+        "10 a 15 veces; explica el 90% de los cánceres vesicales en hombres",
+        "3 a 7 veces; explica el 50 a 80% de los cánceres vesicales masculinos",
+        "5 a 10 veces; explica el 40% de los cánceres vesicales en hombres",
+        "3 a 7 veces; explica solo el 10% de los cánceres vesicales masculinos"
+      ],
+      "respuesta": 2,
+      "pista": "Es el factor de riesgo dominante en hombres, con una fracción atribuible muy alta.",
+      "argumento": "El tabaquismo aumenta el riesgo de cáncer vesical entre 3 y 7 veces y explica del 50 al 80% de los cánceres en hombres. Las cifras 2 a 3 veces y 5 a 10 veces subestiman o sobreestiman el rango; la opción con 3 a 7 veces pero 10% de fracción atribuible confunde el riesgo relativo con la fracción atribuible; la de 10 a 15 veces corresponde a otros carcinógenos o excede lo descrito.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap21",
+        "vias_urinarias"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 958"
+    },
+    {
+      "id": "ap-c2-255",
+      "enunciado": "¿Qué alteraciones moleculares definen la vía papilar y la vía plana (CIS) del cáncer vesical?",
+      "alternativas": [
+        "FGFR3, RAS y PI3K en la papilar; p53 y RB tempranos en la plana",
+        "p53 y RB en la papilar; FGFR3, RAS y PI3K en la plana, con invasión muscular en la mayoría",
+        "PTEN y TP53 en la papilar; FGFR3 y ciclina D1 en la plana",
+        "TMPRSS2-ETS en la papilar; isocromosoma 12p en la plana",
+        "APC y beta-catenina en la papilar; KRAS y EGFR en la plana"
+      ],
+      "respuesta": 0,
+      "pista": "La vía papilar gana función; la plana pierde p53 y RB desde el inicio.",
+      "argumento": "La vía papilar se caracteriza por ganancia de función de FGFR3, RAS y PI3K, recidiva frecuente e invasión muscular en solo 20%; la vía plana o CIS tiene mutaciones tempranas de p53 y RB y explica la mayoría de los infiltrantes. La opción que invierte las vías es el error clásico. PTEN y TP53 corresponden a próstata; TMPRSS2-ETS y el isocromosoma 12p pertenecen a próstata y tumores germinales; APC, beta-catenina, KRAS y EGFR no son las alteraciones descritas en estas dos vías vesicales.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap21",
+        "vias_urinarias"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 958"
+    },
+    {
+      "id": "ap-c2-256",
+      "enunciado": "¿Qué hecho pronóstico marca la gran caída de supervivencia en el carcinoma urotelial?",
+      "alternativas": [
+        "El grado citológico alto, con mortalidad de 10% a 5 años",
+        "La multifocalidad al debut, con mortalidad de 50% a 5 años",
+        "La invasión de la muscular propia (detrusor), con mortalidad de 30% a 5 años",
+        "La invasión de la lámina propia, con mortalidad de 45% a 5 años y recidiva casi inevitable",
+        "El tamaño mayor de 3 cm, con mortalidad de 25% a 5 años"
+      ],
+      "respuesta": 2,
+      "pista": "Hay una capa de la pared vesical cuya invasión cambia el estadio y el pronóstico.",
+      "argumento": "La invasión de la muscular propia (detrusor) es la variable pronóstica clave: una vez producida, la mortalidad es del 30% a 5 años. La invasión de la lámina propia empeora el pronóstico, pero no produce esa caída; el grado alto, la multifocalidad y el tamaño son factores de riesgo de progresión y recidiva, no el corte que define la supervivencia. El CIS aislado progresa a invasión muscular en 28%, frente al 59% del CIS asociado a carcinoma infiltrante.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap21",
+        "vias_urinarias"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 958"
+    },
+    {
+      "id": "ap-c2-257",
+      "enunciado": "¿Qué efecto tiene la orquiopexia entre los 6 y 12 meses sobre el riesgo de cáncer en la criptorquidia?",
+      "alternativas": [
+        "Lo elimina por completo si se realiza antes del año de edad",
+        "No lo modifica en absoluto, porque el testículo ya es displásico al momento de nacer",
+        "Lo aumenta por el traumatismo quirúrgico sobre el testículo",
+        "Lo reduce, pero no lo elimina; el testículo contralateral también está en riesgo",
+        "Lo elimina solo en la forma unilateral; en la bilateral no cambia"
+      ],
+      "respuesta": 3,
+      "pista": "La cirugía corrige la posición, no el defecto gonadal de origen intrauterino.",
+      "argumento": "La orquiopexia entre los 6 y 12 meses reduce el riesgo de cáncer testicular, pero no lo elimina, y el testículo contralateral también tiene mayor riesgo; esto apoya un defecto del desarrollo gonadal intrauterino (síndrome de disgenesia testicular) y no una simple mala posición. La opción que la considera curativa es falsa; decir que no lo modifica exagera el determinismo; el traumatismo quirúrgico no es un carcinógeno relevante y la distinción unilateral/bilateral no cambia el efecto parcial de la cirugía.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap21",
+        "vias_urinarias"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 967"
+    },
+    {
+      "id": "ap-c2-258",
+      "enunciado": "¿Cuál es el tumor de células germinales que no deriva de GCNIS ni presenta isocromosoma 12p?",
+      "alternativas": [
+        "El seminoma clásico, con KIT y OCT3/4 positivos",
+        "El tumor espermatocítico, con ganancia de 9q y sin GCNIS",
+        "El carcinoma embrionario, con citoqueratina positiva",
+        "El tumor del saco vitelino del lactante, con cuerpos de Schiller-Duval y AFP elevada",
+        "El coriocarcinoma, con hCG muy elevada y hemorragia"
+      ],
+      "respuesta": 1,
+      "pista": "Hay una excepción entre los tumores germinales, propia del adulto mayor.",
+      "argumento": "El tumor espermatocítico es la excepción: no tiene GCNIS, no presenta isocromosoma 12p y muestra ganancia de 9q. El seminoma clásico, el carcinoma embrionario, el tumor del saco vitelino y el coriocarcinoma derivan de GCNIS y comparten el isocromosoma 12p cuando son invasores. El espermatocítico se distingue además por su edad de presentación mayor y su mejor pronóstico.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap21",
+        "vias_urinarias"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 970-971"
+    },
+    {
+      "id": "ap-c2-259",
+      "enunciado": "Hombre de 25 años con masa testicular heterogénea y hemorrágica, células anaplásicas, citoqueratina positiva y KIT negativa. ¿Cuál es el diagnóstico?",
+      "alternativas": [
+        "Seminoma clásico, con masa carnosa pálida y tabiques linfocíticos",
+        "Tumor del saco vitelino, con cuerpos de Schiller-Duval",
+        "Coriocarcinoma puro, con hCG muy elevada",
+        "Carcinoma embrionario, más agresivo que el seminoma",
+        "Teratoma pospuberal, siempre maligno"
+      ],
+      "respuesta": 3,
+      "pista": "Sume la hemorragia, la citoqueratina positiva y el KIT negativo.",
+      "argumento": "El carcinoma embrionario da una masa heterogénea y hemorrágica, con células anaplásicas en sábanas y glándulas mal formadas, OCT3/4 positivo, citoqueratina positiva, KIT y podoplanina negativos; es más agresivo que el seminoma. El seminoma es pálido, lobulado, sin hemorragia ni necrosis, KIT positivo y citoqueratina negativa. El tumor del saco vitelino muestra una red reticular con cuerpos de Schiller-Duval y AFP; el coriocarcinoma es pequeño, hemorrágico y con hCG muy elevada; el teratoma tiene componentes de varias capas germinales.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap21",
+        "vias_urinarias"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 971-972"
+    },
+    {
+      "id": "ap-c2-260",
+      "enunciado": "¿Qué marcador sérico se asocia al tumor del saco vitelino y cuál al componente sincitiotrofoblástico?",
+      "alternativas": [
+        "AFP para el saco vitelino; hCG para el sincitiotrofoblasto",
+        "hCG para el saco vitelino; AFP para el sincitiotrofoblasto y para la carga tumoral",
+        "LDH para el saco vitelino; AFP para el sincitiotrofoblasto",
+        "AFP para el saco vitelino; LDH para el sincitiotrofoblasto",
+        "PSA para el saco vitelino; hCG para el sincitiotrofoblasto"
+      ],
+      "respuesta": 0,
+      "pista": "Dos marcadores clásicos: uno fetal y otro trofoblástico.",
+      "argumento": "La AFP se eleva en el tumor del saco vitelino y la hCG en el sincitiotrofoblasto, presente en el coriocarcinoma y en 15% de los seminomas; la LDH refleja la carga tumoral. Invertir AFP y hCG es el error típico. La LDH no es marcador del sincitiotrofoblasto, y el PSA pertenece a la próstata, no a los tumores germinales. AFP y hCG están elevados en más del 80% de los TCG no seminomatosos.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap21",
+        "vias_urinarias"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 973"
+    },
+    {
+      "id": "ap-c2-261",
+      "enunciado": "¿Qué diferencia a la enfermedad de Bowen de la papulosis bowenoide?",
+      "alternativas": [
+        "Bowen es múltiple en jóvenes y remite; la papulosis es solitaria en mayores",
+        "Bowen no se asocia a VPH; la papulosis sí, por VPH-16, y ambas son idénticas histológicamente",
+        "Bowen es benigna y la papulosis tiene 10% de invasión",
+        "Ambas son idénticas y solo difieren por el sexo del paciente",
+        "Bowen es solitaria en mayores y invade en 10%; la papulosis es múltiple en jóvenes y remite"
+      ],
+      "respuesta": 4,
+      "pista": "Una es solitaria y con riesgo; la otra es múltiple y autorresolutiva.",
+      "argumento": "La enfermedad de Bowen es una placa solitaria, opaca, en hombres mayores, asociada a VPH-16, con 10% de progresión a carcinoma infiltrante. La papulosis bowenoide es histológicamente idéntica pero se presenta como pápulas múltiples pardo rojizas en adultos jóvenes sexualmente activos, prácticamente no invade y remite espontáneamente. Invertir solitaria y múltiple es el error clásico; ambas se asocian a VPH-16, y la diferencia no es el sexo.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap21",
+        "vias_urinarias"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 965"
+    },
+    {
+      "id": "ap-c2-262",
+      "enunciado": "¿De qué zona de la próstata surge la hiperplasia benigna y qué enzima produce la DHT que la estimula?",
+      "alternativas": [
+        "Zona periférica; 5-reductasa tipo 1 en el epitelio secretor y en el hígado",
+        "Zona central; aromatasa en el estroma",
+        "Zona periuretral; 5-reductasa tipo 2 en el epitelio",
+        "Zona periférica; 5-reductasa tipo 2 en el epitelio",
+        "Zona de transición; 5-reductasa tipo 2 en el estroma"
+      ],
+      "respuesta": 4,
+      "pista": "La HBP comprime la uretra desde adentro; la enzima vive en el estroma.",
+      "argumento": "La HBP surge de la zona de transición y comprime la uretra; la DHT se sintetiza desde la testosterona por la 5-reductasa tipo 2 en las células del estroma, que actúa de forma parácrina sobre el epitelio. La zona periférica es la del adenocarcinoma, no la de la HBP. La 5-reductasa tipo 1 actúa en hígado y piel, no en la próstata; la aromatasa convierte andrógenos en estrógenos y no es la enzima clave; la zona periuretral no es la zona clásica de la HBP.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap21",
+        "vias_urinarias"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 975-976"
+    },
+    {
+      "id": "ap-c2-263",
+      "enunciado": "¿Cuál es la alteración genética más frecuente del adenocarcinoma de próstata y qué patrón de metástasis ósea produce?",
+      "alternativas": [
+        "Mutación de VHL en ~50%; metástasis osteoblásticas de costillas y cráneo",
+        "Fusión TMPRSS2-ETS (ERG) en ~50%; metástasis osteoblásticas vertebrales",
+        "Fusión EWS-FLI1 en ~50%; metástasis osteolíticas vertebrales",
+        "Amplificación de FGFR3 en ~50%; metástasis osteolíticas pélvicas",
+        "Pérdida de PTEN en ~50%; metástasis osteoblásticas craneales"
+      ],
+      "respuesta": 1,
+      "pista": "Piense en un gen regulado por andrógenos y en un hueso nuevo que se forma.",
+      "argumento": "La fusión TMPRSS2-ETS, sobre todo ERG, aparece en cerca del 50% y pone el oncogén ETS bajo el promotor andrógeno-dependiente de TMPRSS2; las metástasis clásicas son osteoblásticas en los cuerpos vertebrales. VHL corresponde al carcinoma renal de células claras; EWS-FLI1 al sarcoma de Ewing; FGFR3 al carcinoma urotelial papilar; PTEN se pierde en próstata, pero no es la alteración más frecuente ni define el patrón óseo. La pérdida de PTEN se asocia a resistencia al bloqueo androgénico.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap21",
+        "vias_urinarias"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 979-980"
+    },
+    {
+      "id": "ap-c2-264",
+      "enunciado": "¿Qué hallazgo distingue la neoplasia intraepitelial prostática (PIN) del adenocarcinoma en la biopsia?",
+      "alternativas": [
+        "La PIN pierde por completo la capa basal, expresa AMACR y carece de membrana basal",
+        "La PIN invade el nervio perineural y forma glándulas fusionadas con cribas",
+        "La PIN conserva al menos parcialmente la capa basal y la membrana basal",
+        "La PIN carece de nucléolos prominentes y tiene citoplasma claro",
+        "La PIN aparece solo en la zona de transición y el cáncer en la central"
+      ],
+      "respuesta": 2,
+      "pista": "El carcinoma rompe la capa basal; la PIN la respeta al menos en parte.",
+      "argumento": "La PIN muestra ácinos arquitecturalmente benignos revestidos por células atípicas con nucléolos prominentes, idénticas a las del carcinoma, pero conserva al menos parcialmente la capa basal y la membrana basal. El adenocarcinoma pierde la capa basal, expresa AMACR y puede invadir el nervio perineural; la invasión perineural es un hallazgo específico de carcinoma. La PIN comparte con el cáncer la zona periférica y sí tiene nucléolos prominentes, por lo que las opciones que la ubican en la transición o le quitan los nucléolos fallan.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap21",
+        "vias_urinarias"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 979-980"
+    },
+    {
+      "id": "ap-c2-265",
+      "enunciado": "En la gradación de Gleason, ¿cómo se calcula la puntuación y qué grupo corresponde a 3+3?",
+      "alternativas": [
+        "Promedio de todos los patrones observados en la biopsia; 3+3 es el grupo 2",
+        "Solo el patrón predominante; 3+3 es el grupo 1",
+        "Suma del primario y secundario; 3+3 es el grupo 3",
+        "Suma del patrón primario y secundario; 3+3 es el grupo 1",
+        "Producto de los dos patrones; 3+3 es el grupo 5"
+      ],
+      "respuesta": 3,
+      "pista": "Dos patrones, una suma y un grupo que se llama igual que la suma.",
+      "argumento": "La puntuación de Gleason es la suma del patrón primario dominante y el secundario; cuando hay un solo patrón, se duplica; 3+3=6 corresponde al grupo 1. No es un promedio ni un producto, y el patrón predominante aislado no basta. El grupo 3 es 4+3 y el grupo 5 incluye 4+5, 5+4 y 5+5, no 3+3. Las puntuaciones 8 a 10 son las avanzadas y con menos probabilidad de curación.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap21",
+        "vias_urinarias"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 981"
+    }
+  ]
+}

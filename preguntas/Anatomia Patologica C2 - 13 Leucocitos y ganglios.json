@@ -1,0 +1,604 @@
+{
+  "version": 1,
+  "titulo": "Anatomía Patológica C2: 13 Leucocitos, ganglios, bazo y timo",
+  "preguntas": [
+    {
+      "id": "ap-c2-050",
+      "enunciado": "¿Qué sitio hematopoyético predomina en el 3er mes fetal y qué órgano lo sustituye al 4º mes?",
+      "alternativas": [
+        "Saco vitelino, sustituido por el hígado fetal",
+        "Región aórtico-gonadal-mesonéfrica, sustituida por el bazo",
+        "Placenta fetal, sustituida por el timo",
+        "Hígado fetal, sustituido por la médula ósea",
+        "Médula ósea, sustituida por el hígado fetal"
+      ],
+      "respuesta": 3,
+      "pista": "El hígado es el gran laboratorio fetal, pero no el definitivo.",
+      "argumento": "Hígado fetal, sustituido por la médula ósea al 4º mes. El saco vitelino aporta macrófagos tisulares y una contribución transitoria en la 3ª semana, no en el 3er mes. La región aórtico-gonadal-mesonéfrica origina las CMH definitivas antes de migrar al hígado, no es el sitio de ese mes. La placenta aloja CMH, pero no es el sitio principal de la hematopoyesis fetal. La médula ósea no es sustituida por el hígado: la secuencia ocurre al revés.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap13",
+        "leucocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 584"
+    },
+    {
+      "id": "ap-c2-051",
+      "enunciado": "¿Bajo qué recuento de neutrófilos aparecen las infecciones graves y cuál es la lesión oral típica?",
+      "alternativas": [
+        "Menos de 500/mm³, con angina agranulocítica",
+        "Menos de 1.500/mm³, con hiperplasia gingival",
+        "Menos de 100/mm³, con muguet y queilitis",
+        "Menos de 1.000/mm³, con úlceras de Behçet",
+        "Menos de 2.000/mm³, con gingivitis descamativa"
+      ],
+      "respuesta": 0,
+      "pista": "El umbral es el mismo que define la neutropenia febril en clínica.",
+      "argumento": "Menos de 500/mm³, con angina agranulocítica: ulceraciones necrosantes de encías, suelo de boca y faringe. 1.500/mm³ no define el umbral de riesgo y la hiperplasia gingival no es la lesión necrótica. 100/mm³ es un umbral más extremo y el muguet no es la lesión necrótica descrita. 1.000/mm³ no es el corte y las úlceras de Behçet son otra entidad. 2.000/mm³ corresponde a neutropenia leve y la gingivitis descamativa no es la lesión típica.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap13",
+        "leucocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 587"
+    },
+    {
+      "id": "ap-c2-052",
+      "enunciado": "¿Por qué mecanismo baja el recuento de linfocitos en una infección vírica aguda?",
+      "alternativas": [
+        "Destrucción directa de los linfocitos T por el virus circulante",
+        "Redistribución de linfocitos T activados a ganglios y endotelio",
+        "Supresión medular de los precursores linfoides por interferón gamma",
+        "Aumento de la apoptosis de los linfocitos B dentro del bazo",
+        "Secuestro de linfocitos en la médula ósea inducido por glucocorticoides"
+      ],
+      "respuesta": 1,
+      "pista": "El linfocito no se pierde: cambia de compartimento.",
+      "argumento": "Redistribución de linfocitos T activados hacia ganglios y endotelio, mediada por interferones tipo I. No hay destrucción directa por el virus circulante: el mecanismo es de tráfico. La supresión medular por interferón gamma pertenece a otros cuadros y no explica la linfopenia viral aguda. La apoptosis de linfocitos B en el bazo no es el mecanismo descrito. Los glucocorticoides producen linfopenia, pero no son el mecanismo de la infección vírica aguda.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap13",
+        "leucocitos"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 586"
+    },
+    {
+      "id": "ap-c2-053",
+      "enunciado": "Un adulto presenta basofilia aislada en el hemograma. ¿Qué diagnóstico debe sospecharse?",
+      "alternativas": [
+        "Una alergia medicamentosa reciente",
+        "Una infección parasitaria intestinal",
+        "Un linfoma de Hodgkin en etapa inicial",
+        "Una neutropenia autoinmunitaria con desviación a la izquierda",
+        "Una neoplasia mieloproliferativa, como la LMC"
+      ],
+      "respuesta": 4,
+      "pista": "La basofilia no es un hallazgo alérgico.",
+      "argumento": "Basofilia aislada en un adulto: sospechar neoplasia mieloproliferativa, típicamente LMC. La alergia medicamentosa produce eosinofilia, no basofilia. Las parasitosis intestinales también dan eosinofilia. El linfoma de Hodgkin se asocia a eosinofilia. La neutropenia autoinmunitaria reduce neutrófilos y no genera basofilia.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap13",
+        "leucocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 588"
+    },
+    {
+      "id": "ap-c2-054",
+      "enunciado": "¿Qué hallazgo favorece una hiperplasia folicular reactiva frente a un linfoma folicular?",
+      "alternativas": [
+        "Folículos de tamaño uniforme y BCL2 positivo",
+        "Pérdida completa de la arquitectura ganglionar con monotonía celular",
+        "Macrófagos de cuerpos tingible y folículos variables",
+        "Zonas oscuras y claras ausentes en todos los folículos",
+        "Células CD10 positivas dentro de los centros germinales"
+      ],
+      "respuesta": 2,
+      "pista": "Piense en lo que el folículo reactivo conserva y el neoplásico pierde.",
+      "argumento": "Macrófagos de cuerpos tingible y folículos de tamaños variables: la variación y la apoptosis visible son propias de lo reactivo. Folículos uniformes y BCL2 positivo apuntan a linfoma folicular. La pérdida de arquitectura con monotonía también es neoplásica. La ausencia de zonas claras y oscuras en todos los folículos es un rasgo de neoplasia. CD10 positivo aparece en ambos, porque el centro germinal normal también lo expresa.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap13",
+        "leucocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 589"
+    },
+    {
+      "id": "ap-c2-055",
+      "enunciado": "Un niño con EBV presenta fiebre, esplenomegalia, citopenias y ferritina muy alta. ¿Qué cuadro sugieren estos hallazgos?",
+      "alternativas": [
+        "Linfohistiocitosis hemofagocítica",
+        "Linfoma de Hodgkin con síntomas B",
+        "Leucemia linfoblástica aguda",
+        "Mononucleosis infecciosa no complicada",
+        "Histiocitosis de células de Langerhans"
+      ],
+      "respuesta": 0,
+      "pista": "Hay fagocitosis de elementos formes y una tormenta de citocinas.",
+      "argumento": "Linfohistiocitosis hemofagocítica: síndrome de activación macrofágica con ferritina y receptor de IL-2 soluble muy altos. El linfoma de Hodgkin con síntomas B da fiebre y adenopatías, pero no ferritina alta ni fagocitosis de elementos formes. La LLA da blastos y falla medular, sin ferritina alta. La mononucleosis no complicada no produce citopenias graves ni ferritina alta. La histiocitosis de Langerhans da lesiones óseas y cutáneas, no este perfil.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap13",
+        "leucocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 590"
+    },
+    {
+      "id": "ap-c2-056",
+      "enunciado": "¿Qué estudio distingue una proliferación linfoide monoclonal de una policlonal?",
+      "alternativas": [
+        "La morfología del ganglio en la biopsia",
+        "El recuento absoluto de linfocitos en sangre",
+        "La tinción de inmunohistoquímica para CD20 en el infiltrado",
+        "El reordenamiento clonal de genes de receptor de antígeno",
+        "La velocidad de sedimentación globular"
+      ],
+      "respuesta": 3,
+      "pista": "Cada linfocito normal reordena distinto; el clon, no.",
+      "argumento": "El reordenamiento clonal de los genes del receptor de antígeno separa lo monoclonal de lo policlonal y sirve para enfermedad residual mínima. La morfología orienta, pero no prueba clonalidad. El recuento absoluto no distingue un clon de una reacción. La velocidad de sedimentación es un reactante inespecífico. CD20 marca linfocitos B normales y neoplásicos por igual.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap13",
+        "leucocitos"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P3",
+      "fuente": "Robbins 10e, p. 593"
+    },
+    {
+      "id": "ap-c2-057",
+      "enunciado": "¿Qué combinación de tinciones e inmunofenotipo corresponde a los linfoblastos de una LLA?",
+      "alternativas": [
+        "Mieloperoxidasa positiva y TdT negativa",
+        "Mieloperoxidasa negativa, PAS positiva y TdT positiva",
+        "Mieloperoxidasa positiva y cuerpos de Auer",
+        "Esterasa inespecífica positiva y CD64 positivo en células monocitoides",
+        "Mieloperoxidasa negativa y CD15 positivo intenso"
+      ],
+      "respuesta": 1,
+      "pista": "El linaje se define por lo que falta y por un marcador de inmadurez linfoide.",
+      "argumento": "Linfoblastos: mieloperoxidasa negativa, a menudo PAS positiva y TdT positiva en más del 95%. Mieloperoxidasa positiva con TdT negativa es el perfil mieloide. Los cuerpos de Auer son de mieloblastos. La esterasa inespecífica y CD64 son marcadores monocíticos. CD15 intenso corresponde a estirpe mieloide madura.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap13",
+        "leucocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 596"
+    },
+    {
+      "id": "ap-c2-058",
+      "enunciado": "¿Qué alteración citogenética se asocia a mejor pronóstico en la LLA-B infantil?",
+      "alternativas": [
+        "Hipodiploidía con menos de 45 cromosomas",
+        "Translocación t(9;22) con BCR-ABL de 190 kDa",
+        "Translocación de KMT2A en un lactante menor de 2 años",
+        "Blastos en sangre periférica sobre 100.000/mm³",
+        "Hiperdiploidía con más de 50 cromosomas"
+      ],
+      "respuesta": 4,
+      "pista": "Más cromosomas, mejor; menos, peor.",
+      "argumento": "Hiperdiploidía sobre 50 cromosomas es de buen pronóstico en la LLA-B; la hipodiploidía es de mal pronóstico. t(9;22) con BCR-ABL define un subtipo de alto riesgo. La translocación de KMT2A en lactantes es desfavorable. Blastos sobre 100.000/mm³ también es criterio de mal pronóstico.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap13",
+        "leucocitos"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 596"
+    },
+    {
+      "id": "ap-c2-059",
+      "enunciado": "¿Qué par de marcadores separa la LLC del linfoma de células del manto?",
+      "alternativas": [
+        "LLC con CD5 negativo y CD23 positivo; manto con CD5 positivo y CD23 negativo",
+        "LLC con CD10 y CD23 positivos; manto con CD10 positivo y CD5 negativo",
+        "LLC con CD5 y CD23 positivos; manto con CD5 positivo y CD23 negativo",
+        "LLC con CD19 y CD20 negativos; manto con ambos positivos y CD23 positivo en todos los casos",
+        "LLC con CD5 y ciclina D1 positivos; manto con CD5 negativo y CD23 positivo"
+      ],
+      "respuesta": 2,
+      "pista": "Ambos son CD5 positivos; el discriminador es el otro marcador.",
+      "argumento": "LLC: CD5 y CD23 positivos; manto: CD5 positivo y CD23 negativo, con ciclina D1 positiva. Invertir CD23 en la LLC es el error clásico. CD10 no define a la LLC, que es CD10 negativa. La LLC sí expresa CD19 y CD20; las células plasmáticas son las negativas. La ciclina D1 es del manto, no de la LLC.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap13",
+        "leucocitos"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 598"
+    },
+    {
+      "id": "ap-c2-060",
+      "enunciado": "Un paciente con LLC desarrolla una masa ganglionar de crecimiento rápido. ¿Cuál es la transformación más probable?",
+      "alternativas": [
+        "Transformación a linfoma B difuso de células grandes",
+        "Transformación a leucemia prolinfocítica con linfocitos grandes",
+        "Transformación a linfoma de Hodgkin",
+        "Transformación a linfoma de Burkitt",
+        "Transformación a mieloma múltiple"
+      ],
+      "respuesta": 0,
+      "pista": "Tiene epónimo y ocurre en 5-10% de las LLC.",
+      "argumento": "Síndrome de Richter: transformación a LBDCG en 5-10%, con nuevas mutaciones de TP53 o MYC. La transformación a prolinfocítica no es el Richter. El linfoma de Hodgkin puede aparecer, pero no es la transformación que define el síndrome. El Burkitt no es la transformación típica. El mieloma es otra neoplasia de células plasmáticas.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap13",
+        "leucocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 599"
+    },
+    {
+      "id": "ap-c2-061",
+      "enunciado": "¿Qué translocación define al linfoma folicular y qué proteína sobreexpresa?",
+      "alternativas": [
+        "t(11;14), que sobreexpresa ciclina D1",
+        "t(8;14), que sobreexpresa MYC",
+        "t(15;17), que sobreexpresa PML-RARA",
+        "t(14;18), que sobreexpresa BCL2",
+        "t(9;22), que sobreexpresa BCR-ABL"
+      ],
+      "respuesta": 3,
+      "pista": "La proteína bloquea la apoptosis y por eso no hay apoptosis visible en el folículo.",
+      "argumento": "t(14;18) con sobreexpresión de BCL2 en hasta el 90%; por eso los folículos neoplásicos carecen de macrófagos de cuerpos tingible. t(11;14) con ciclina D1 es del manto. t(8;14) con MYC es del Burkitt. t(15;17) con PML-RARA es de la leucemia promielocítica. t(9;22) con BCR-ABL es de la LMC y de una LLA de alto riesgo.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap13",
+        "leucocitos"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 599"
+    },
+    {
+      "id": "ap-c2-062",
+      "enunciado": "Un niño con masa mandibular de crecimiento rápido y células de tamaño intermedio con patrón en cielo estrellado. ¿Cuál es el diagnóstico?",
+      "alternativas": [
+        "Linfoma folicular pediátrico",
+        "Linfoma de Burkitt endémico",
+        "Linfoma de células del manto",
+        "Linfoma linfoplasmocítico",
+        "Leucemia linfoblástica aguda de pre-B"
+      ],
+      "respuesta": 1,
+      "pista": "El patrón de cielo estrellado son macrófagos con apoptosis fagocitada.",
+      "argumento": "Burkitt endémico: masa mandibular, VEB en casi el 100%, t(8;14) con MYC y células BCL2 negativas. El folicular pediátrico es raro y no da este cuadro. El manto afecta adultos y no tiene cielo estrellado. El linfoplasmocítico secreta IgM y no da masa mandibular. La LLA de pre-B da blastos medulares, no una masa mandibular con cielo estrellado.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap13",
+        "leucocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 602"
+    },
+    {
+      "id": "ap-c2-063",
+      "enunciado": "Un adulto con esplenomegalia masiva y pancitopenia tiene un aspirado medular seco. ¿Qué marcadores confirman el diagnóstico?",
+      "alternativas": [
+        "CD34, CD33 y mieloperoxidasa",
+        "CD5, CD23 y CD20 con Ig de superficie tenue",
+        "CD10, BCL6 y BCL2 con CD5 negativo",
+        "CD138, CD56 y CD19 negativo",
+        "CD11c, CD25, CD103 y anexina A1"
+      ],
+      "respuesta": 4,
+      "pista": "El aspirado seco obliga a biopsia; la matriz de reticulina atrapa las células.",
+      "argumento": "Tricoleucemia: el aspirado seco por reticulina, la esplenomegalia masiva y la pancitopenia se confirman con CD11c, CD25, CD103 y anexina A1. CD5, CD23 y CD20 tenue es el perfil de la LLC. CD10, BCL6 y BCL2 con CD5 negativo corresponde al linfoma folicular. CD138, CD56 y CD19 negativo es el perfil de la célula plasmática del mieloma. CD34, CD33 y mieloperoxidasa son marcadores de progenitores mieloides y de LMA.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap13",
+        "leucocitos"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 604"
+    },
+    {
+      "id": "ap-c2-064",
+      "enunciado": "¿Qué conjunto de criterios define el mieloma múltiple sintomático?",
+      "alternativas": [
+        "Fiebre, sudores nocturnos, pérdida de peso y adenopatías",
+        "Esplenomegalia, neutropenia, trombocitopenia y monocitosis",
+        "Hipercalcemia, insuficiencia renal, anemia y lesiones óseas",
+        "Hiperviscosidad, crioglobulinemia, IgM alta y fenómeno de Raynaud",
+        "Linfocitosis, adenopatías generalizadas y hepatoesplenomegalia"
+      ],
+      "respuesta": 2,
+      "pista": "Piense en complicaciones del órgano diana, no en síntomas B.",
+      "argumento": "CRAB: hipercalcemia, disfunción renal, anemia y lesiones óseas. Fiebre y síntomas B son del linfoma de Hodgkin. Esplenomegalia con citopenias sugiere hiperesplenismo o infiltración, no el criterio del mieloma. Hiperviscosidad e IgM alta corresponden al linfoma linfoplasmocítico. Linfocitosis con adenopatías es propia de la LLC.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap13",
+        "leucocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 609"
+    },
+    {
+      "id": "ap-c2-065",
+      "enunciado": "¿Cuál es el factor aislado más importante de insuficiencia renal en el mieloma múltiple?",
+      "alternativas": [
+        "La proteinuria de Bence Jones",
+        "La hipercalcemia sostenida",
+        "La amiloidosis AL glomerular",
+        "La hiperuricemia por recambio celular",
+        "La infección urinaria recurrente"
+      ],
+      "respuesta": 0,
+      "pista": "Son cadenas ligeras libres, tóxicas para el túbulo.",
+      "argumento": "La proteinuria de Bence Jones es el factor aislado más importante: cadenas ligeras tóxicas para el epitelio tubular. La hipercalcemia contribuye, pero no es el factor aislado principal. La amiloidosis AL puede dañar el riñón, aunque no es el factor principal del riñón del mieloma. La hiperuricemia no es el mecanismo descrito. La infección urinaria es una complicación, no el factor principal.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap13",
+        "leucocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 609"
+    },
+    {
+      "id": "ap-c2-066",
+      "enunciado": "¿Qué distingue al linfoma linfoplasmocítico del mieloma múltiple?",
+      "alternativas": [
+        "Produce IgG monoclonal y lesiones líticas en cráneo",
+        "Carece de mutaciones de MYD88 y de componente plasmocítico",
+        "Se presenta con hipercalcemia y proteinuria de Bence Jones",
+        "Produce IgM monoclonal y no destruye hueso",
+        "Expresa CD138 y CD56 con ausencia de CD20"
+      ],
+      "respuesta": 3,
+      "pista": "Piense en Waldenström y en la viscosidad.",
+      "argumento": "Linfoma linfoplasmocítico: IgM monoclonal, MYD88 mutado en casi todos, hiperviscosidad y sin destrucción ósea. IgG con lesiones líticas es el mieloma. El linfoplasmocítico sí tiene MYD88 mutado y componente plasmocítico. Hipercalcemia y Bence Jones son del mieloma. CD138 y CD56 con CD20 negativo describen a la célula plasmática del mieloma.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap13",
+        "leucocitos"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 610"
+    },
+    {
+      "id": "ap-c2-067",
+      "enunciado": "¿Cuál es el inmunofenotipo de las células de Reed-Sternberg del Hodgkin clásico?",
+      "alternativas": [
+        "CD15 negativo, CD30 negativo, CD45 positivo y CD20 positivo",
+        "CD15 positivo, CD30 positivo, CD45 negativo y PAX5 positivo",
+        "CD15 positivo, CD30 negativo, CD45 positivo y CD3 positivo",
+        "CD15 negativo, CD30 positivo, CD45 negativo y CD138 positivo",
+        "CD15 positivo, CD30 positivo, CD45 positivo y CD23 positivo"
+      ],
+      "respuesta": 1,
+      "pista": "Pierde el antígeno leucocitario común y conserva un marcador de célula B inmadura.",
+      "argumento": "Reed-Sternberg clásica: CD15+, CD30+, CD45− y PAX5+. La combinación CD15 y CD30 negativos con CD45 y CD20 positivos es de un linfoma B, no de Hodgkin. CD3 positivo sería un linfoma T. CD138 positivo con CD15 negativo apunta a célula plasmática. CD45 positivo contradice el fenotipo clásico.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap13",
+        "leucocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 612"
+    },
+    {
+      "id": "ap-c2-068",
+      "enunciado": "¿Qué subtipo de linfoma de Hodgkin clásico se asocia a VEB en cerca del 70% y predomina en etapas avanzadas?",
+      "alternativas": [
+        "Esclerosis nodular con células lagunares",
+        "Rico en linfocitos con células mononucleares",
+        "Depleción linfocítica con abundantes Reed-Sternberg",
+        "Predominio linfocítico nodular con células en palomita de maíz",
+        "Celularidad mixta con infiltrado polimorfo"
+      ],
+      "respuesta": 4,
+      "pista": "El subtipo más frecuente rara vez es VEB positivo; este no es el más frecuente.",
+      "argumento": "Celularidad mixta: VEB en 70%, más de la mitad en estadios III-IV y síntomas sistémicos. La esclerosis nodular es la más frecuente (65-70%) y rara vez VEB positiva. Rico en linfocitos tiene VEB en 40%. Depleción linfocítica supera el 90% de VEB, pero es menos del 5% y aparece en ancianos o VIH. Predominio linfocítico nodular es CD20+ y CD15−/CD30−.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap13",
+        "leucocitos"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 612"
+    },
+    {
+      "id": "ap-c2-069",
+      "enunciado": "¿Cuántos blastos medulares se exigen para diagnosticar una LMA y qué estructura citoplásmica la apoya?",
+      "alternativas": [
+        "Al menos 5%, con gránulos azurófilos",
+        "Al menos 50%, con bastones de Auer",
+        "Al menos 20%, con cuerpos de Auer",
+        "Al menos 10%, con sideroblastos en anillo",
+        "Al menos 30%, con células de Mott"
+      ],
+      "respuesta": 2,
+      "pista": "El corte es el mismo que separa SMD de LMA.",
+      "argumento": "LMA: 20% o más de blastos mieloides y cuerpos de Auer, típicos de la promielocítica t(15;17). 5% no alcanza el corte. 50% no es el umbral y los bastones de Auer no existen. 10% con sideroblastos describe displasia del SMD. 30% con células de Mott corresponde a mieloma.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap13",
+        "leucocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 618"
+    },
+    {
+      "id": "ap-c2-070",
+      "enunciado": "¿Qué tríada morfológica es característica del síndrome mielodisplásico?",
+      "alternativas": [
+        "Sideroblastos en anillo, Pelger-Hüet y megacariocitos pawn ball",
+        "Cuerpos de Auer, mieloblastos con nucléolos prominentes y gránulos azurófilos",
+        "Células de Reed-Sternberg, lagunares y momificadas",
+        "Tricoleucocitos con proyecciones y aspirado seco",
+        "Células flameadas, cuerpos de Russell y pilas de monedas en sangre"
+      ],
+      "respuesta": 0,
+      "pista": "Displasia de las cuatro estirpes con hematopoyesis ineficaz.",
+      "argumento": "SMD: sideroblastos en anillo, seudocélulas Pelger-Hüet y megacariocitos pawn ball, con blastos bajo 10% en sangre. Los cuerpos de Auer y los gránulos azurófilos son de LMA. Reed-Sternberg y lagunares son de Hodgkin. Tricoleucocitos y aspirado seco son de tricoleucemia. Células flameadas, Russell y pilas de monedas son del mieloma.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap13",
+        "leucocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 621"
+    },
+    {
+      "id": "ap-c2-071",
+      "enunciado": "¿Qué define a la LMC y qué porcentaje de blastos suele tener en sangre?",
+      "alternativas": [
+        "JAK2 V617F con más de 20% de blastos en sangre periférica",
+        "t(8;21) con más de 30% de blastos y cuerpos de Auer",
+        "PML-RARA con 15% de blastos y coagulación intravascular diseminada",
+        "BCR-ABL con 210 kDa y menos de 10% de blastos",
+        "CALR mutado con blastos entre 10 y 19%"
+      ],
+      "respuesta": 3,
+      "pista": "El cromosoma Philadelphia y una cifra de blastos que aún no es crisis.",
+      "argumento": "LMC: BCR-ABL con tirosina cinasa de 210 kDa y blastos bajo 10%; la crisis blástica llega después. JAK2 V617F es de la policitemia vera. t(8;21) es una LMA. PML-RARA es la promielocítica. CALR corresponde a trombocitosis esencial o mielofibrosis.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap13",
+        "leucocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 622"
+    },
+    {
+      "id": "ap-c2-072",
+      "enunciado": "¿Qué mutación, gránulo y marcador definen la histiocitosis de células de Langerhans?",
+      "alternativas": [
+        "JAK2 V617F, gránulos de Auer y CD34 positivo",
+        "BRAF V600E, gránulos de Birbeck y CD1a positivo",
+        "MYD88 mutado, cuerpos de Russell y CD138 positivo",
+        "BCR-ABL, gránulos azurófilos y CD15 positivo",
+        "MYC translocado, gránulos de Birbeck y CD20 positivo"
+      ],
+      "respuesta": 1,
+      "pista": "La raqueta de tenis al microscopio electrónico.",
+      "argumento": "Histiocitosis de células de Langerhans: BRAF V600E en 55-60%, gránulos de Birbeck con langerina y CD1a, S-100 y HLA-DR positivos. JAK2 es de la policitemia vera y los gránulos de Auer son mieloides. MYD88 con Russell y CD138 es del linfoma linfoplasmocítico o mieloma. BCR-ABL es de la LMC. MYC es del Burkitt, que no tiene gránulos de Birbeck.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap13",
+        "leucocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 627"
+    },
+    {
+      "id": "ap-c2-073",
+      "enunciado": "¿Qué proporción de plaquetas puede secuestrar un bazo con esplenomegalia y qué consecuencia produce?",
+      "alternativas": [
+        "10-20%, sin cambios en el hemograma",
+        "30-40%, con trombocitosis reactiva",
+        "50-60%, con anemia hemolítica microangiopática",
+        "Más de 95%, con coagulación intravascular diseminada",
+        "80-90%, con trombocitopenia y leucopenia"
+      ],
+      "respuesta": 4,
+      "pista": "El bazo normal ya guarda un tercio de la masa plaquetaria.",
+      "argumento": "En la esplenomegalia el bazo puede secuestrar 80-90% de las plaquetas y producir trombocitopenia y leucopenia (hiperesplenismo). 10-20% no explica citopenias. 30-40% es lo normal, no lo patológico, y no produce trombocitosis. 50-60% con anemia microangiopática no es el patrón descrito. Más de 95% con CID no corresponde al hiperesplenismo.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap13",
+        "leucocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 629"
+    },
+    {
+      "id": "ap-c2-074",
+      "enunciado": "¿Qué riesgo infeccioso tiene un paciente esplenectomizado y por qué?",
+      "alternativas": [
+        "Infecciones por anaerobios, por pérdida de la pulpa roja y de los cordones esplénicos",
+        "Tuberculosis reactivada, por pérdida de linfocitos T esplénicos",
+        "Sepsis por bacterias encapsuladas, por pérdida de filtración y anticuerpos",
+        "Candidiasis sistémica, por neutropenia inducida",
+        "Infección por CMV, por ausencia de células NK esplénicas"
+      ],
+      "respuesta": 2,
+      "pista": "La vacunación previa a la esplenectomía apunta al grupo de riesgo.",
+      "argumento": "La asplenia predispone a sepsis por bacterias encapsuladas (neumococo, meningococo, Haemophilus) por pérdida de la filtración esplénica y de la producción de anticuerpos contra polisacáridos. Los anaerobios no son el grupo típico. La tuberculosis no es la consecuencia clásica. La candidiasis se relaciona con neutropenia, no con asplenia. El CMV no define el riesgo postesplenectomía.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap13",
+        "leucocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 629"
+    },
+    {
+      "id": "ap-c2-075",
+      "enunciado": "Un adulto de 45 años con miastenia grave tiene una masa en el mediastino anterosuperior. ¿Cuál es el diagnóstico más probable?",
+      "alternativas": [
+        "Timoma de células epiteliales",
+        "Linfoma de Hodgkin",
+        "Teratoma maduro",
+        "Carcinoma tímico linfoepitelioma",
+        "Hiperplasia tímica folicular"
+      ],
+      "respuesta": 0,
+      "pista": "La miastenia grave aparece en 30-45% de estos casos.",
+      "argumento": "Timoma: tumor de células epiteliales del timo, en adultos sobre 40 años, mediastino anterosuperior, y 30-45% se detecta al estudiar una miastenia grave. El Hodgkin puede afectar el mediastino, pero no es el tumor tímico asociado a miastenia. El teratoma es un tumor germinal. El carcinoma tímico es solo 5% de los timomas y no el más asociado a miastenia. La hiperplasia tímica da centros germinales, no una masa tumoral capsulada.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap13",
+        "leucocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 633"
+    }
+  ]
+}

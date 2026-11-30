@@ -1,0 +1,489 @@
+{
+  "version": 1,
+  "titulo": "Anatomía Patológica C2: 11 Vasos sanguíneos",
+  "preguntas": [
+    {
+      "id": "ap-c2-001",
+      "enunciado": "Si el diámetro de una arteriola se reduce a la mitad, ¿cuánto cambia la resistencia al flujo?",
+      "alternativas": [
+        "Se duplica",
+        "Se cuadruplica",
+        "Aumenta 16 veces",
+        "Aumenta 8 veces",
+        "Se reduce a la mitad"
+      ],
+      "respuesta": 2,
+      "pista": "La resistencia depende del radio elevado a la cuarta potencia.",
+      "argumento": "La resistencia arteriolar es inversamente proporcional a la cuarta potencia del diámetro: al reducir el calibre a la mitad, la resistencia aumenta 16 veces. Duplicar o cuadruplicar subestima el efecto; reducirla a la mitad invierte el sentido; 8 veces corresponde a la tercera potencia, no a la cuarta.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap11",
+        "vasos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 486"
+    },
+    {
+      "id": "ap-c2-002",
+      "enunciado": "¿Cuál de los siguientes productos endoteliales es antitrombótico?",
+      "alternativas": [
+        "Trombomodulina",
+        "Factor de von Willebrand",
+        "Factor tisular",
+        "Inhibidor del activador del plasminógeno",
+        "Endotelina"
+      ],
+      "respuesta": 0,
+      "pista": "Distinga el producto que inhibe la coagulación del que la activa.",
+      "argumento": "La trombomodulina es antitrombótica: se une a la trombina y activa la proteína C. El factor de von Willebrand y el factor tisular son protrombóticos; el inhibidor del activador del plasminógeno bloquea la fibrinólisis; la endotelina es un vasoconstrictor, no un antitrombótico.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap11",
+        "vasos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 488"
+    },
+    {
+      "id": "ap-c2-003",
+      "enunciado": "Mujer joven con hipertensión renovascular; la angiografía muestra estenosis con dilataciones alternadas en collar de cuentas. ¿Cuál es el diagnóstico?",
+      "alternativas": [
+        "Ateroesclerosis de la arteria renal",
+        "Arteritis de Takayasu",
+        "Nefroesclerosis hipertensiva",
+        "Displasia fibromuscular",
+        "Trombosis de la vena renal"
+      ],
+      "respuesta": 3,
+      "pista": "El patrón angiográfico alterna segmentos estrechos y dilatados en una arteria muscular.",
+      "argumento": "La displasia fibromuscular produce engrosamiento focal irregular de la media con el clásico collar de cuentas y puede causar hipertensión renovascular. La ateroesclerosis renal da una estenosis ostial calcificada, no ese patrón; Takayasu afecta el cayado en menores de 50 años; la nefroesclerosis es una lesión arteriolar difusa; la trombosis venosa no produce estenosis arterial.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap11",
+        "vasos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 487"
+    },
+    {
+      "id": "ap-c2-004",
+      "enunciado": "Con los criterios actuales de hipertensión (sistólica >120 o diastólica >80 mmHg), ¿qué proporción de la población queda incluida y qué fracción corresponde a hipertensión esencial?",
+      "alternativas": [
+        "46% de la población; 10% es esencial",
+        "46% de la población; 90-95% es esencial",
+        "23% de la población; 90-95% es esencial",
+        "60% de la población; 70% es esencial",
+        "10% de la población; 50% es esencial"
+      ],
+      "respuesta": 1,
+      "pista": "Separe la prevalencia con el umbral actual de la fracción idiopática.",
+      "argumento": "Con >120/>80 mmHg, 46% de la población resulta hipertensa y 90-95% tiene hipertensión esencial. Las opciones con 23%, 60% o 10% alteran la prevalencia; la que deja 10% de esencial confunde la proporción de secundarias con la de esenciales.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap11",
+        "vasos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 489-490"
+    },
+    {
+      "id": "ap-c2-005",
+      "enunciado": "Hombre de 40 años con presión 210/130 mmHg, insuficiencia renal y retinopatía; la biopsia renal muestra engrosamiento concéntrico en piel de cebolla y necrosis fibrinoide. ¿Qué lesión explica el cuadro?",
+      "alternativas": [
+        "Arterioloesclerosis hialina por extravasación proteica de la hipertensión crónica benigna",
+        "Esclerosis de la media de Mönckeberg por calcificación distrófica de la femoral",
+        "Hiperplasia fibromuscular de la íntima en una arteria muscular tras angioplastia",
+        "Arteritis de células gigantes con fragmentación de la lámina elástica interna",
+        "Arterioloesclerosis hiperplásica con arteriolitis necrosante de la hipertensión maligna"
+      ],
+      "respuesta": 4,
+      "pista": "Piel de cebolla más necrosis fibrinoide en una presión muy alta apuntan a una forma grave.",
+      "argumento": "La arterioloesclerosis hiperplásica con arteriolitis necrosante es la lesión de la hipertensión maligna, definida por >200/>120 mmHg, insuficiencia renal y retinopatía. La hialina es homogénea y propia de la hipertensión crónica leve o la diabetes; Mönckeberg calcifica la media sin ocluir; la hiperplasia fibromuscular es reparativa; la arteritis de células gigantes es granulomatosa y de mayores de 50 años.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap11",
+        "vasos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 490, 492-493"
+    },
+    {
+      "id": "ap-c2-006",
+      "enunciado": "¿Cuál es la diferencia morfológica entre la arterioloesclerosis hialina y la hiperplásica?",
+      "alternativas": [
+        "La hialina muestra necrosis fibrinoide transmural y la hiperplásica solo fibrosis adventicial",
+        "La hialina aparece solo en la hipertensión maligna y la hiperplásica en la diabetes",
+        "La hialina es homogénea y rosada; la hiperplásica es laminada en piel de cebolla",
+        "La hialina ocluye la luz y la hiperplásica respeta el calibre arteriolar",
+        "La hialina se debe a calcificación de la media y la hiperplásica a trombosis organizada"
+      ],
+      "respuesta": 2,
+      "pista": "Una lesión es un depósito uniforme y la otra tiene capas concéntricas.",
+      "argumento": "La hialina es un engrosamiento homogéneo rosado por extravasación de proteínas y matriz; la hiperplásica tiene capas concéntricas de células musculares lisas con membrana basal duplicada, en piel de cebolla. La necrosis fibrinoide es de la hiperplásica maligna, no de la hialina; la diabetes se asocia a hialina; la hialina estrecha la luz; Mönckeberg es la calcificación de la media.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap11",
+        "vasos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 492-493"
+    },
+    {
+      "id": "ap-c2-007",
+      "enunciado": "Hombre de 65 años, asintomático; una radiografía de pelvis muestra calcificación lineal de la media de la femoral, con luz permeable. ¿Cuál es el diagnóstico?",
+      "alternativas": [
+        "Esclerosis de la media de Mönckeberg",
+        "Ateroesclerosis femoral obstructiva con placas calcificadas",
+        "Arterioloesclerosis hiperplásica",
+        "Tromboangitis obliterante de la femoral",
+        "Panarteritis nudosa"
+      ],
+      "respuesta": 0,
+      "pista": "La calcificación es de la media, en un adulto mayor, y no reduce la luz.",
+      "argumento": "La esclerosis de Mönckeberg calcifica la media de arterias musculares desde la lámina elástica interna, en mayores de 50 años, sin ocluir la luz ni dar clínica. La ateroesclerosis es intimal y obstructiva; la hiperplásica es arteriolar; la tromboangitis obliterante afecta a fumadores jóvenes y es trombosante; la panarteritis nudosa es una vasculitis necrosante de arterias musculares.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap11",
+        "vasos"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 493"
+    },
+    {
+      "id": "ap-c2-008",
+      "enunciado": "¿Qué describe mejor una placa ateroesclerótica madura?",
+      "alternativas": [
+        "Engrosamiento circunferencial de la íntima con células espumosas y sin núcleo",
+        "Calcificación de la media que respeta la íntima y no estrecha la luz",
+        "Trombosis mural organizada sin lípidos en la pared",
+        "Lesión elevada y excéntrica con cubierta fibrosa y núcleo necrótico",
+        "Infiltrado linfocitario de la adventicia con fibrosis perivascular"
+      ],
+      "respuesta": 3,
+      "pista": "Piense en una lesión focal, elevada y con dos zonas: cubierta y núcleo.",
+      "argumento": "El ateroma maduro es una lesión intimal elevada y excéntrica, con cubierta fibrosa superficial y núcleo necrótico rico en lípidos y colesterol cristalino. La opción circunferencial sin núcleo describe una lesión inicial; la calcificación medial es Mönckeberg; la trombosis mural no define la placa; el infiltrado adventicial no es ateroesclerosis.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap11",
+        "vasos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 494, 501"
+    },
+    {
+      "id": "ap-c2-009",
+      "enunciado": "¿Cuál es la diferencia entre una estría grasa y una placa ateromatosa?",
+      "alternativas": [
+        "La estría está elevada y calcificada; la placa es plana y solo contiene lípidos",
+        "La estría es plana y con macrófagos espumosos; la placa es elevada y fibrosa",
+        "La estría es circunferencial y la placa siempre es excéntrica y calcificada",
+        "La estría contiene colesterol cristalino y la placa solo células espumosas",
+        "La estría es una lesión de la media y la placa es una lesión de la adventicia con fibrosis"
+      ],
+      "respuesta": 1,
+      "pista": "La primera lesión no sobresale y ya está en adolescentes; la segunda tiene cubierta.",
+      "argumento": "La estría grasa es una mácula plana de macrófagos espumosos en la íntima, presente en casi todos los adolescentes y en los mismos sitios de las placas futuras. La placa es elevada, con cubierta fibrosa y núcleo necrótico. Las demás opciones invierten elevación y composición o cambian la capa afectada.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap11",
+        "vasos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 499, 501"
+    },
+    {
+      "id": "ap-c2-010",
+      "enunciado": "En la hipótesis de la respuesta a la lesión, ¿cuál es el primer paso de la ateroesclerosis?",
+      "alternativas": [
+        "Acumulación de LDL oxidadas en la íntima",
+        "Adhesión de monocitos al endotelio, migración a la íntima y transformación en macrófagos",
+        "Proliferación de células musculares lisas y síntesis de matriz",
+        "Calcificación de la placa y trombosis sobre la cubierta",
+        "Disfunción endotelial con mayor permeabilidad y adhesión leucocitaria"
+      ],
+      "respuesta": 4,
+      "pista": "Todo el proceso parte por el endotelio, antes de que lleguen los lípidos y los leucocitos.",
+      "argumento": "La secuencia comienza con lesión o disfunción endotelial: aumenta la permeabilidad, se adhieren leucocitos y se favorece la trombosis. Después se acumulan LDL oxidadas, llegan monocitos que se vuelven células espumosas, proliferan células musculares lisas y, al final, calcifica la placa.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap11",
+        "vasos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 497"
+    },
+    {
+      "id": "ap-c2-011",
+      "enunciado": "¿Cuál es el orden descendente de afectación por ateroesclerosis?",
+      "alternativas": [
+        "Coronarias > aorta abdominal > poplíteas > carótidas internas",
+        "Carótidas internas y polígono de Willis > coronarias > aorta abdominal > poplíteas",
+        "Aorta abdominal e ilíacas > coronarias > poplíteas > carótidas internas",
+        "Poplíteas > aorta abdominal > coronarias > carótidas internas",
+        "Aorta torácica > coronarias > renales > poplíteas"
+      ],
+      "respuesta": 2,
+      "pista": "El segmento más afectado es la aorta abdominal inferior, seguida por las coronarias.",
+      "argumento": "El orden es aorta abdominal inferior e ilíacas, coronarias, poplíteas y carótidas internas con polígono de Willis. Las opciones que ponen coronarias o carótidas primero alteran el orden; la aorta torácica y las renales se afectan menos; las extremidades superiores y la mesentérica se preservan.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap11",
+        "vasos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 501"
+    },
+    {
+      "id": "ap-c2-012",
+      "enunciado": "¿Qué conjunto de rasgos define una placa vulnerable?",
+      "alternativas": [
+        "Cubierta fibrosa fina, núcleo lipídico grande e inflamación densa",
+        "Cubierta gruesa de colágeno denso, núcleo pequeño y mínima inflamación",
+        "Calcificación extensa de la media con luz permeable",
+        "Núcleo pequeño y fibrosis predominante sin macrófagos",
+        "Trombosis mural organizada y recanalizada"
+      ],
+      "respuesta": 0,
+      "pista": "La estabilidad depende sobre todo del grosor de la cubierta fibrosa.",
+      "argumento": "La vulnerable tiene cubierta fina, núcleo lipídico grande e inflamación densa, con metaloproteinasas que degradan el colágeno. La de cubierta gruesa y núcleo pequeño es estable; la calcificación medial es Mönckeberg; el núcleo pequeño sin macrófagos también es estable; la trombosis organizada es una complicación, no el rasgo definitorio.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap11",
+        "vasos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 503"
+    },
+    {
+      "id": "ap-c2-013",
+      "enunciado": "¿Qué grado de estenosis coronaria se considera crítico y qué cuadro produce?",
+      "alternativas": [
+        "30% del área; angina inestable de reposo",
+        "50% del área; infarto sin angina previa",
+        "90% del área; necrosis transmural",
+        "70-75% del área; angina estable de esfuerzo",
+        "95% del área; muerte súbita como única manifestación"
+      ],
+      "respuesta": 3,
+      "pista": "El corte clásico deja una cuarta parte del área para el flujo, y la clínica aparece con el esfuerzo.",
+      "argumento": "La estenosis crítica reduce el área luminal en 70-75% y produce angina estable de esfuerzo. Los porcentajes menores no generan isquemia en reposo; 90% o 95% son grados extremos que no definen el umbral; la muerte súbita puede ocurrir, pero no es la única manifestación.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap11",
+        "vasos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 502"
+    },
+    {
+      "id": "ap-c2-014",
+      "enunciado": "Un paciente infartado tenía una coronariografía tres meses antes sin estenosis significativa. ¿Cuál es la explicación más probable?",
+      "alternativas": [
+        "La placa que rompió era una estenosis crítica que pasó desapercibida",
+        "La mayoría de los infartos nace de placas no críticas que la angiografía no visualiza",
+        "El infarto se debió a vasoespasmo puro sin placa subyacente",
+        "Las placas coronarias nunca se ven en la angiografía antes de romperse",
+        "La estenosis crítica se define por el diámetro del vaso y no por el área, por eso no se midió"
+      ],
+      "respuesta": 1,
+      "pista": "La angiografía ve la luz, no la pared; una placa pequeña puede romperse.",
+      "argumento": "La mayoría de las placas que rompen y causan infarto eran estenosis leves o moderadas no críticas, que la angiografía convencional no visualiza antes del evento. Una estenosis crítica previa habría sido evidente; el vasoespasmo puro es menos frecuente; las placas sí se ven cuando ya son críticas; la definición no es el diámetro sino el área luminal.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap11",
+        "vasos"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 503"
+    },
+    {
+      "id": "ap-c2-015",
+      "enunciado": "¿Cuál es la diferencia entre aneurisma verdadero, seudoaneurisma y disección?",
+      "alternativas": [
+        "El verdadero es un hematoma extravascular contenido; el falso compromete las tres capas; la disección rompe la adventicia",
+        "El verdadero solo afecta la íntima; el falso las tres capas; la disección ocurre en la adventicia",
+        "El verdadero es siempre sacular; el falso siempre fusiforme; la disección es una rotura completa",
+        "El verdadero y el falso comprometen las tres capas; la disección es una variante del falso",
+        "El verdadero afecta todas las capas atenuadas; el falso es un hematoma comunicado; la disección corre por la media"
+      ],
+      "respuesta": 4,
+      "pista": "Distinga pared completa, hematoma que comunica con la luz y sangre dentro de la media.",
+      "argumento": "El verdadero afecta las tres capas de una pared intacta pero atenuada; el falso es un defecto parietal con hematoma que comunica con la luz; la disección abre un túnel en la media o entre media y adventicia. La primera opción invierte verdadero y falso; las demás asignan capas equivocadas o convierten la disección en una rotura completa.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap11",
+        "vasos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 504-505"
+    },
+    {
+      "id": "ap-c2-016",
+      "enunciado": "Un aneurisma de aorta abdominal mide 6,5 cm. ¿Cuál es el riesgo aproximado de rotura al año y la conducta indicada?",
+      "alternativas": [
+        "1% anual; control ecográfico semestral",
+        "11% anual; endoprótesis solo si aparecen síntomas",
+        "25% anual; reparación con injerto o endoprótesis",
+        "50% anual; cirugía de urgencia inmediata",
+        "Cerca de 0%; observación anual sin intervención"
+      ],
+      "respuesta": 2,
+      "pista": "Sobre 6 cm el riesgo anual se acerca a uno de cada cuatro; el umbral de reparación es 5 cm.",
+      "argumento": "Con más de 6 cm el riesgo es 25% al año y la reparación está indicada desde 5 cm, con injerto o endoprótesis. La cifra de 1% corresponde a 4-5 cm; 11% a 5-6 cm; 50% es la mortalidad de la cirugía de urgencia por rotura, no el riesgo anual; cerca de 0% corresponde a aneurismas de 4 cm o menos.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap11",
+        "vasos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 506-507"
+    },
+    {
+      "id": "ap-c2-017",
+      "enunciado": "¿Qué mecanismo explica el aneurisma aórtico en el síndrome de Marfan?",
+      "alternativas": [
+        "Fibrilina defectuosa que no secuestra TGF-β y deja la señal activa",
+        "Mutación del colágeno III que fragiliza la pared, como en Ehlers-Danlos vascular",
+        "Mutación de los receptores de TGF-β o de SMAD3, típica de Loeys-Dietz",
+        "Endoarteritis obliterante de los vasa vasorum por sífilis terciaria",
+        "Deficiencia de metaloproteinasas con fibrosis y rigidez de la media"
+      ],
+      "respuesta": 0,
+      "pista": "La fibrilina no solo es estructural: también regula una citocina profibrótica.",
+      "argumento": "En Marfan la fibrilina defectuosa no secuestra TGF-β, que queda activo y altera la matriz. El colágeno III corresponde a Ehlers-Danlos vascular; los receptores de TGF-β y SMAD3 a Loeys-Dietz; la sífilis produce endoarteritis de los vasa vasorum; el exceso, no la deficiencia, de metaloproteinasas degrada la media.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap11",
+        "vasos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 505"
+    },
+    {
+      "id": "ap-c2-018",
+      "enunciado": "Una disección aórtica compromete la aorta ascendente. ¿Cómo se clasifica y cuál es la conducta?",
+      "alternativas": [
+        "Tipo B de Stanford (DeBakey III); tratamiento conservador con antihipertensivos",
+        "Tipo A de Stanford (DeBakey I-II); tratamiento conservador con antihipertensivos",
+        "Tipo B de Stanford (DeBakey I-II); cirugía urgente",
+        "Tipo A de Stanford (DeBakey I-II); cirugía urgente",
+        "DeBakey III; cirugía urgente por riesgo de taponamiento"
+      ],
+      "respuesta": 3,
+      "pista": "La ascendente define el tipo A, y ese tipo se opera sin demora.",
+      "argumento": "El compromiso de la ascendente define el tipo A de Stanford (DeBakey I-II), el más frecuente y letal, de cirugía urgente. El tipo B (DeBakey III) queda distal a la subclavia y se maneja con antihipertensivos. La segunda opción acierta el tipo pero erra el tratamiento; las demás confunden tipo o extensión.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap11",
+        "vasos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 508"
+    },
+    {
+      "id": "ap-c2-019",
+      "enunciado": "Mujer de 72 años con cefalea temporal, arteria temporal dolorosa a la palpación y pérdida visual brusca. La biopsia de la arteria temporal es negativa. ¿Cuál es la conducta correcta?",
+      "alternativas": [
+        "Descartar arteritis de células gigantes y buscar otra causa de la ceguera, porque la biopsia negativa excluye el diagnóstico",
+        "Iniciar corticoesteroides de inmediato; la biopsia negativa no descarta la enfermedad",
+        "Repetir la biopsia en seis meses antes de iniciar cualquier tratamiento",
+        "Iniciar antibióticos por sospecha de arteritis infecciosa de la temporal",
+        "Solicitar ANCA-PR3 y esperar el resultado antes de decidir el tratamiento"
+      ],
+      "respuesta": 1,
+      "pista": "Las lesiones son focales y saltadas; el riesgo de ceguera no permite esperar.",
+      "argumento": "El cuadro es arteritis de células gigantes y la biopsia negativa no la descarta porque las lesiones son focales, con segmentos normales intercalados; se trata de inmediato con corticoesteroides. Descartarla por la biopsia, repetirla a los seis meses o esperar ANCA retrasa el tratamiento y arriesga ceguera bilateral; no es una arteritis infecciosa.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap11",
+        "vasos"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 511-512"
+    },
+    {
+      "id": "ap-c2-020",
+      "enunciado": "¿Cuál es la diferencia entre la trombosis de venas superficiales varicosas y la trombosis venosa profunda?",
+      "alternativas": [
+        "La trombosis superficial emboliza con frecuencia porque las varices tienen flujo lento, y la profunda casi nunca lo hace",
+        "Ambas tienen el mismo riesgo embólico cuando las varices son extensas",
+        "La trombosis profunda solo emboliza si compromete la vena safena",
+        "La trombosis superficial se trata con anticoagulación intensiva y la profunda con vendaje compresivo",
+        "La superficial rara vez emboliza; la profunda es la fuente principal de embolia"
+      ],
+      "respuesta": 4,
+      "pista": "El riesgo embólico se concentra en el sistema profundo, no en las varices superficiales.",
+      "argumento": "La embolia desde venas superficiales varicosas es muy infrecuente; las venas profundas de las piernas explican más del 90% de la enfermedad venosa clínica y son la fuente principal de embolia pulmonar. Igualar el riesgo, limitarlo a la safena o invertir los tratamientos son errores; la anticoagulación intensiva no es el manejo de una variz trombosada.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap11",
+        "vasos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 517"
+    },
+    {
+      "id": "ap-c2-021",
+      "enunciado": "Lesión nodular muy dolorosa bajo la uña de un dedo, formada por células musculares lisas modificadas. ¿Cuál es el diagnóstico?",
+      "alternativas": [
+        "Hemangioma capilar",
+        "Angiosarcoma",
+        "Tumor glómico",
+        "Sarcoma de Kaposi",
+        "Granuloma piógeno"
+      ],
+      "respuesta": 2,
+      "pista": "El dolor intenso y el origen en células musculares lisas, no en endotelio, son la clave.",
+      "argumento": "El tumor glómico (glomangioma) deriva de células musculares lisas modificadas de los cuerpos glómicos, es benigno y extremadamente doloroso, típico bajo la uña. El hemangioma capilar y el granuloma piógeno son vasculares benignos pero no dolorosos ni de células musculares; el angiosarcoma y el Kaposi son malignos y no se presentan así.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap11",
+        "vasos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P3",
+      "fuente": "Robbins 10e, p. 520"
+    }
+  ]
+}

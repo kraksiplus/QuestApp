@@ -1,0 +1,443 @@
+{
+  "version": 1,
+  "titulo": "Anatomía Patológica C2: 14 Eritrocitos y trastornos hemorrágicos",
+  "preguntas": [
+    {
+      "id": "ap-c2-076",
+      "enunciado": "¿Qué caracteriza a una anemia microcítica hipocrómica?",
+      "alternativas": [
+        "Alteración de la maduración eritroide por déficit de vitamina B12, con VCM elevado",
+        "Pérdida aguda de volumen plasmático con hemodilución y VCM normal",
+        "Aumento absoluto de la masa eritrocitaria con hemoglobina normal",
+        "Defecto de síntesis de hemoglobina con VCM bajo y CHCM baja",
+        "Hemólisis intravascular con reticulocitosis y VCM elevado"
+      ],
+      "respuesta": 3,
+      "pista": "El tamaño y el color del eritrocito orientan el mecanismo: síntesis, maduración o pérdida.",
+      "argumento": "La anemia microcítica hipocrómica traduce un defecto de síntesis de hemoglobina (ferropenia, talasemia), con VCM bajo y CHCM baja. La opción con B12 describe la macrocitosis megaloblástica; la pérdida aguda es normocítica al inicio; el aumento de masa eritrocitaria es policitemia; y la hemólisis intravascular suele dar VCM normal o alto por reticulocitosis.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap14",
+        "eritrocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 635"
+    },
+    {
+      "id": "ap-c2-077",
+      "enunciado": "Tras una hemorragia aguda masiva, ¿qué secuencia de laboratorio es la esperada en la primera semana?",
+      "alternativas": [
+        "Hemoconcentración con reticulocitopenia y plaquetopenia por consumo",
+        "Hemodilución con reticulocitosis de 10-15% al séptimo día y leucocitosis reactiva",
+        "Anemia microcítica con ferritina baja desde el primer día y respuesta reticulocitaria nula",
+        "Reticulocitosis máxima a las 24 horas con VCM elevado y ferritina normal",
+        "Leucopenia y trombocitopenia por supresión medular transitoria"
+      ],
+      "respuesta": 1,
+      "pista": "La sangre perdida se reemplaza con líquido intersticial antes de que la médula responda.",
+      "argumento": "La pérdida aguda se domina por la caída del volumen intravascular: el líquido intersticial produce hemodilución, la eritropoyetina sube y los reticulocitos alcanzan 10-15% al séptimo día, con leucocitosis y trombocitosis reactivas. La hemoconcentración y la pancitopenia no son la respuesta esperada; la ferropenia con reticulocitopenia es de la pérdida crónica; y un pico reticulocitario a las 24 horas es demasiado precoz.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap14",
+        "eritrocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 636-637"
+    },
+    {
+      "id": "ap-c2-078",
+      "enunciado": "¿Qué hallazgo separa la hemólisis intravascular de la extravascular?",
+      "alternativas": [
+        "Hemoglobinuria y hemosiderinuria con haptoglobina muy baja",
+        "Esplenomegalia con ictericia e hiperbilirrubinemia no conjugada",
+        "Reticulocitosis con hiperplasia eritroide medular",
+        "Aumento de bilirrubina indirecta y litiasis biliar pigmentada",
+        "Descenso variable de la haptoglobina con fagocitosis esplénica"
+      ],
+      "respuesta": 0,
+      "pista": "La hemólisis intravascular libera hemoglobina libre al plasma.",
+      "argumento": "La hemólisis intravascular libera hemoglobina al plasma y produce hemoglobinemia, hemoglobinuria, hemosiderinuria y agotamiento de la haptoglobina, sin esplenomegalia. La esplenomegalia con ictericia y la litiasis pigmentada acompañan a la hemólisis extravascular crónica; la reticulocitosis y la hiperplasia eritroide son comunes a ambas; y el descenso variable de la haptoglobina con fagocitosis esplénica describe la extravascular.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap14",
+        "eritrocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 637"
+    },
+    {
+      "id": "ap-c2-079",
+      "enunciado": "Sospecha de esferocitosis hereditaria con esferocitos en el frotis. ¿Cuál es el estudio que confirma y qué espera en el hemograma?",
+      "alternativas": [
+        "Prueba de Coombs directa con CHCM baja por pérdida de membrana y esplenomegalia",
+        "Electroforesis de hemoglobina con HbA2 elevada sobre 4%",
+        "Citometría de flujo con población CD55 y CD59 negativa",
+        "Ferritina sérica baja con saturación de transferrina bajo 15%",
+        "Prueba de lisis osmótica y CHCM elevada por deshidratación celular"
+      ],
+      "respuesta": 4,
+      "pista": "El esferocito es pequeño, oscuro y sin palidez central; piense qué mide esa densidad.",
+      "argumento": "La esferocitosis hereditaria se confirma con historia familiar, esferocitos y sensibilidad a la lisis osmótica; la CHCM está elevada por deshidratación y la prueba no es patognomónica porque también puede ser positiva en la anemia hemolítica autoinmunitaria. El Coombs directo es de la hemólisis inmunitaria; la HbA2 alta es de la β-talasemia menor; la citometría CD55/CD59 negativa es de la HPN; y la ferritina baja es de la ferropenia.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap14",
+        "eritrocitos"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 638-639"
+    },
+    {
+      "id": "ap-c2-080",
+      "enunciado": "Un paciente presenta hemólisis aguda 2-3 días después de primaquina, con cuerpos de Heinz y células mordidas. ¿Cuál es el defecto?",
+      "alternativas": [
+        "Déficit de espectrina con esferocitos rígidos atrapados en los cordones esplénicos",
+        "Mutación de β-globina con polimerización de HbS desoxigenada",
+        "Déficit de G6PD con incapacidad de generar NADPH y glutatión reducido",
+        "Pérdida del anclaje GPI con lisis por complemento",
+        "Deficiencia de factor intrínseco con absorción de B12 alterada"
+      ],
+      "respuesta": 2,
+      "pista": "El eritrocito viejo no sintetiza proteínas y depende de una vía que neutraliza el peróxido.",
+      "argumento": "El déficit de G6PD impide generar NADPH y mantener el glutatión reducido; los oxidantes precipitan la globina en cuerpos de Heinz, que los macrófagos arrancan dejando células mordidas. La espectrina corresponde a la esferocitosis; la HbS a la drepanocitosis; la pérdida de GPI a la HPN; y el factor intrínseco a la anemia perniciosa.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap14",
+        "eritrocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 640"
+    },
+    {
+      "id": "ap-c2-081",
+      "enunciado": "¿Qué cambio molecular define la drepanocitosis y por qué el lactante no se afecta antes de los 5-6 meses?",
+      "alternativas": [
+        "Glu a Val en la β-globina; la HbF inhibe la polimerización de la HbS",
+        "Deleción de genes α; la HbF compensa el exceso de cadenas β",
+        "Glu a Val en la α-globina; la HbA2 impide la falciformación y protege al lactante",
+        "Defecto de espectrina; la HbF estabiliza la membrana del esferocito",
+        "Mutación del promotor β; la HbF mantiene la síntesis de cadenas β"
+      ],
+      "respuesta": 0,
+      "pista": "La hemoglobina fetal tiene cadenas γ y desplaza la curva de polimerización.",
+      "argumento": "La drepanocitosis es una mutación puntual de la β-globina, Glu a Val, que produce HbS; desoxigenada polimeriza, y la HbF (γ2) inhibe esa polimerización, por eso los síntomas comienzan cuando cae la HbF, a los 5-6 meses. La deleción α es α-talasemia; la mutación en α-globina no es la drepanocitosis; el defecto de espectrina es la esferocitosis; y la mutación del promotor β reduce la síntesis, como en la β-talasemia.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap14",
+        "eritrocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 641"
+    },
+    {
+      "id": "ap-c2-082",
+      "enunciado": "Niño con drepanocitosis, palidez brusca, hipovolemia y shock, con bazo muy aumentado. ¿Qué mecanismo explica el cuadro?",
+      "alternativas": [
+        "Aplasia eritroide por parvovirus B19",
+        "Atrapamiento masivo de sangre en el bazo",
+        "Infarto óseo por oclusión vascular",
+        "Falciformación en lechos pulmonares inflamados",
+        "Hemólisis intravascular mediada por complemento"
+      ],
+      "respuesta": 1,
+      "pista": "Distinga el secuestro de sangre de la falla de producción medular.",
+      "argumento": "El cuadro es una crisis de secuestro: atrapamiento masivo de sangre en el bazo de un niño, con hipovolemia y shock, que exige transfusión de intercambio. La aplasia por parvovirus B19 da reticulocitopenia y empeoramiento brusco sin shock hipovolémico; el infarto óseo produce dolor, con dactilitis en niños; la falciformación pulmonar da la crisis torácica con fiebre e infiltrados; y la hemólisis por complemento no cursa con esplenomegalia masiva.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap14",
+        "eritrocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 643"
+    },
+    {
+      "id": "ap-c2-083",
+      "enunciado": "¿Por qué la β-talasemia mayor produce sobrecarga de hierro incluso antes de las transfusiones?",
+      "alternativas": [
+        "La hemólisis intravascular libera hierro que se deposita en el hígado y el páncreas",
+        "El exceso de cadenas α activa la ferroportina y bloquea la hepcidina",
+        "La hipoxia aumenta la eritropoyetina y esta estimula directamente la absorción de hierro",
+        "La eritropoyesis ineficaz libera eritroferrona, que suprime la hepcidina",
+        "El déficit de transferrina impide transportar el hierro a la médula"
+      ],
+      "respuesta": 3,
+      "pista": "Piense en una señal que la médula libera cuando la eritropoyesis fracasa.",
+      "argumento": "En la β-talasemia grave, 70-85% de los precursores muere por apoptosis (eritropoyesis ineficaz); esa médula libera eritroferrona, que suprime la hepcidina y aumenta la absorción intestinal de hierro, a lo que se suman las transfusiones. La hemólisis no es la vía principal; el exceso de cadenas α precipita, no activa la ferroportina; la eritropoyetina no estimula directamente la absorción; y la transferrina no está deficitaria, sino saturada.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap14",
+        "eritrocitos"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 645-646"
+    },
+    {
+      "id": "ap-c2-084",
+      "enunciado": "¿Qué síndrome corresponde a la deleción de los cuatro genes α y qué hemoglobina predomina?",
+      "alternativas": [
+        "Enfermedad HbH con tetrámeros β4 y anemia moderada en el adulto",
+        "Rasgo α-talasémico con microcitosis leve y dos genes delecionados",
+        "Hidropesía fetal con tetrámeros γ4 (Hb de Bart)",
+        "Portador silente con microcitosis leve y un gen delecionado",
+        "β-talasemia mayor con HbF dominante y anemia grave"
+      ],
+      "respuesta": 2,
+      "pista": "El número de genes α delecionados define el síndrome: cuatro es el extremo.",
+      "argumento": "La deleción de los cuatro genes α deja solo cadenas γ, que forman tetrámeros γ4 (Hb de Bart) y producen hidropesía fetal, letal sin transfusiones intraútero. La enfermedad HbH corresponde a tres genes delecionados y β4 en el adulto; el rasgo α-talasémico a dos; el portador silente a uno; y la β-talasemia mayor es un defecto del gen β, no de los genes α.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap14",
+        "eritrocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 646-648"
+    },
+    {
+      "id": "ap-c2-085",
+      "enunciado": "¿Cuál es el defecto de la hemoglobinuria paroxística nocturna y cómo se diagnostica?",
+      "alternativas": [
+        "Déficit hereditario de ADAMTS13; dosificación de la metaloproteasa",
+        "Autoanticuerpos IgG contra la glucoproteína IIb-IIIa; pruebas de agregación plaquetaria y Coombs",
+        "Déficit de espectrina con esferocitos; prueba de lisis osmótica",
+        "Defecto de la cadena β; electroforesis de hemoglobina en gel alcalino",
+        "Mutación somática de PIGA con pérdida de CD55 y CD59; citometría de flujo"
+      ],
+      "respuesta": 4,
+      "pista": "Es la única anemia hemolítica por defecto genético adquirido; busque el anclaje de proteínas del complemento.",
+      "argumento": "La HPN se debe a mutaciones somáticas de PIGA, que impiden sintetizar el anclaje GPI y dejan al eritrocito sin CD55 ni CD59, indefenso ante C5b-C9; se diagnostica por citometría de flujo con población CD55-/CD59-. El déficit de ADAMTS13 es la PTT; los anticuerpos anti-GpIIb-IIIa son la PTI; la espectrina es la esferocitosis; y el defecto de β-globina es la drepanocitosis o la β-talasemia.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap14",
+        "eritrocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 648-649"
+    },
+    {
+      "id": "ap-c2-086",
+      "enunciado": "¿Qué hallazgo define la anemia megaloblástica en médula ósea?",
+      "alternativas": [
+        "Asincronía núcleo-citoplasma con cromatina inmadura y citoplasma hemoglobinizado",
+        "Médula hipocelular con adipocitos y ausencia de precursores eritroides y megacariocitos",
+        "Hiperplasia eritroide con normoblastos pequeños y citoplasma pálido",
+        "Macrófagos con hierro abundante y eritrocitos en forma de lágrima",
+        "Megacariocitos disminuidos con plaquetas gigantes y gránulos densos"
+      ],
+      "respuesta": 0,
+      "pista": "Compare el grado de madurez del núcleo con el del citoplasma.",
+      "argumento": "El defecto de síntesis de ADN retrasa el núcleo mientras el citoplasma sigue hemoglobinizándose: asincronía núcleo-citoplasma, con megaloblastos, macroovalocitos y neutrófilos hipersegmentados. La médula hipocelular es la anemia aplásica; la hiperplasia con normoblastos pequeños e hipocromos es la ferropenia o talasemia; los macrófagos con hierro y lágrimas son la mieloptisis; y los megacariocitos disminuidos no definen megaloblastosis.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap14",
+        "eritrocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 651-652"
+    },
+    {
+      "id": "ap-c2-087",
+      "enunciado": "Anemia megaloblástica con homocisteína elevada: ¿qué examen separa el déficit de B12 del de folato?",
+      "alternativas": [
+        "Ferritina sérica, que desciende en ambas deficiencias",
+        "HbA2, que aumenta en el déficit de folato",
+        "Ácido metilmalónico, que solo se eleva en el déficit de B12",
+        "Reticulocitos, que aumentan solo con B12",
+        "Bilirrubina indirecta, que se eleva de forma exclusiva en el déficit de vitamina B12"
+      ],
+      "respuesta": 2,
+      "pista": "Solo una de las dos vitaminas participa en la conversión de metilmalonil-CoA.",
+      "argumento": "Ambas deficiencias elevan la homocisteína por falla de la metionina sintasa, pero solo la B12 es cofactor de la metilmalonil-CoA mutasa, de modo que el ácido metilmalónico elevado apunta a B12. La ferritina no distingue; la HbA2 es de la β-talasemia; los reticulocitos están bajos en ambas; y la bilirrubina no es un discriminante fiable.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap14",
+        "eritrocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 653-655"
+    },
+    {
+      "id": "ap-c2-088",
+      "enunciado": "¿Qué combinación de laboratorio corresponde a la ferropenia?",
+      "alternativas": [
+        "Ferritina alta, TBC disminuida y saturación de transferrina normal o baja, con hepcidina alta",
+        "Ferritina normal, TBC aumentada y saturación de transferrina mayor de 30%",
+        "Ferritina <12 µg/l, TBC disminuida y hepcidina alta",
+        "Ferritina <12 µg/l, TBC aumentada y saturación de transferrina <15%",
+        "Ferritina alta, hierro sérico alto y saturación mayor de 50%"
+      ],
+      "respuesta": 3,
+      "pista": "En la ferropenia el hierro falta de verdad; en la inflamación está atrapado.",
+      "argumento": "La ferropenia agota las reservas: ferritina <12 µg/l, hierro sérico bajo, TBC aumentada, saturación <15% y hepcidina baja. La ferritina alta con TBC baja y hepcidina alta es la anemia de la inflamación crónica; la ferritina normal con saturación >30% no es ferropenia; y las combinaciones con ferritina o hierro altos apuntan a sobrecarga o inflamación.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap14",
+        "eritrocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 656-658"
+    },
+    {
+      "id": "ap-c2-089",
+      "enunciado": "Hombre de 55 años con anemia microcítica hipocrómica y ferritina de 8 µg/l. ¿Cuál es la conducta inicial?",
+      "alternativas": [
+        "Suponer anemia de la inflamación crónica y tratar la enfermedad de base",
+        "Estudiar hemorragia digestiva oculta hasta demostrar lo contrario",
+        "Indicar hierro oral y repetir el hemograma en 12 meses sin más estudio",
+        "Solicitar electroforesis de hemoglobina para descartar β-talasemia menor",
+        "Transfundir y observar, dado que la ferropenia es un hallazgo benigno"
+      ],
+      "respuesta": 1,
+      "pista": "En un hombre adulto la ferropenia no se considera fisiológica.",
+      "argumento": "En hombres adultos y mujeres posmenopáusicas la ferropenia debe atribuirse a hemorragia digestiva oculta hasta demostrar lo contrario, por el riesgo de cáncer colorrectal o gástrico. La anemia de la inflamación da ferritina alta, no 8 µg/l; el hierro oral sin estudio retrasa el diagnóstico; la electroforesis no explica la ferritina baja; y transfundir sin investigar la causa es un error.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap14",
+        "eritrocitos"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 657-658"
+    },
+    {
+      "id": "ap-c2-090",
+      "enunciado": "¿Qué patrón de laboratorio y clínica corresponde a la hemofilia A?",
+      "alternativas": [
+        "TP prolongado, TTPa normal y petequias en piel y mucosas",
+        "TP y TTPa normales con recuento plaquetario bajo y megatrombocitos reactivos",
+        "TTPa prolongado, TP prolongado y dímeros D elevados",
+        "TTPa normal, TP normal y tiempo de hemorragia prolongado",
+        "TTPa prolongado, TP normal y hemartrosis recurrentes sin petequias"
+      ],
+      "respuesta": 4,
+      "pista": "La hemofilia afecta la vía intrínseca; el TP explora la extrínseca.",
+      "argumento": "La hemofilia A es déficit de factor VIII, recesivo ligado al X: TTPa prolongado con TP normal, hematomas, hemartrosis y hemorragias profundas, sin petequias. El TP prolongado con petequias sugiere un defecto de la vía extrínseca o plaquetario; TP y TTPa normales con plaquetopenia es un trastorno plaquetario; ambos tiempos prolongados con dímeros D es CID; y el tiempo de hemorragia prolongado con coagulación normal es un defecto plaquetario o de vWF.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap14",
+        "eritrocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 668"
+    },
+    {
+      "id": "ap-c2-091",
+      "enunciado": "¿Cuál es el trastorno hemorrágico hereditario más frecuente y qué tipo predomina?",
+      "alternativas": [
+        "Enfermedad de von Willebrand, tipo 1 en el 70% de los casos",
+        "Hemofilia A, con el 70% de las mutaciones de novo y hemartrosis recurrentes",
+        "Trombastenia de Glanzmann, tipo 1 en el 70%",
+        "Síndrome de Bernard-Soulier, tipo 1 en el 70%",
+        "Hemofilia B, con el 70% de formas leves"
+      ],
+      "respuesta": 0,
+      "pista": "Piense en la proteína que une el factor VIII y media la adhesión plaquetaria.",
+      "argumento": "La enfermedad de von Willebrand afecta al 1% de los adultos y es la diátesis hereditaria más frecuente; el tipo 1 es cuantitativo leve, autosómico dominante, y representa el 70%. La hemofilia A es menos frecuente y ligada al X; la trombastenia de Glanzmann y el Bernard-Soulier son defectos plaquetarios raros sin subtipos 1, 2 y 3; y la hemofilia B es aún menos frecuente.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap14",
+        "eritrocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 668"
+    },
+    {
+      "id": "ap-c2-092",
+      "enunciado": "Mujer de 28 años con petequias, plaquetas de 40.000/µl, TP y TTPa normales, sin esplenomegalia. ¿Cuál es el diagnóstico más probable?",
+      "alternativas": [
+        "Púrpura trombocitopénica trombótica por déficit de ADAMTS13",
+        "Coagulación intravascular diseminada crónica",
+        "Púrpura trombocitopénica inmunitaria crónica",
+        "Enfermedad de von Willebrand tipo 3",
+        "Hemofilia A leve con hematomas"
+      ],
+      "respuesta": 2,
+      "pista": "Trombocitopenia aislada con coagulación normal y bazo normal.",
+      "argumento": "La PTI crónica es una trombocitopenia autoinmunitaria por IgG contra GpIIb-IIIa o Ib-IX, típica de mujeres menores de 40 años; cursa con petequias, TP y TTPa normales, sin esplenomegalia ni adenopatías. La PTT agrega anemia hemolítica microangiopática y déficit de ADAMTS13; la CID prolonga TP y TTPa con dímeros D altos; la vWD tipo 3 y la hemofilia no dan trombocitopenia aislada.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap14",
+        "eritrocitos"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 664"
+    },
+    {
+      "id": "ap-c2-093",
+      "enunciado": "En la PTT, ¿cuál es el defecto y qué espera en el TP y el TTPa?",
+      "alternativas": [
+        "Toxina Shiga con TP y TTPa prolongados",
+        "Déficit de ADAMTS13 con TP prolongado y plaquetas normales",
+        "Déficit de factor H con TP y TTPa prolongados",
+        "Déficit de ADAMTS13 con TP y TTPa normales",
+        "Anticuerpos anti-GpIIb-IIIa con TP y TTPa normales"
+      ],
+      "respuesta": 3,
+      "pista": "Las microangiopatías trombóticas consumen plaquetas sin agotar los factores de la coagulación.",
+      "argumento": "La PTT se debe a déficit de ADAMTS13, hereditario o autoinmunitario, que deja multímeros de vWF activos y trombos plaquetarios; el TP y el TTPa suelen ser normales, a diferencia de la CID. El SHU típico es por toxina Shiga de E. coli O157:H7 y también cursa con TP y TTPa normales, no prolongados; el SHU atípico es por defecto de reguladores del complemento (factor H, CD46), no de ADAMTS13; y los anticuerpos anti-GpIIb-IIIa son de la PTI.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap14",
+        "eritrocitos"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 665-666"
+    },
+    {
+      "id": "ap-c2-094",
+      "enunciado": "¿Qué caracteriza a la CID y qué la separa de las microangiopatías trombóticas?",
+      "alternativas": [
+        "Es primaria, respeta los factores de la coagulación y solo reduce las plaquetas por consumo",
+        "Siempre es secundaria, consume factores y fibrinógeno, y prolonga TP y TTPa",
+        "Se debe a déficit de ADAMTS13 y cursa con TP y TTPa normales",
+        "Es una coagulopatía hereditaria ligada al X con hemartrosis",
+        "Produce trombosis venosa por anticuerpos contra la heparina y PF4"
+      ],
+      "respuesta": 1,
+      "pista": "Piense en un trastorno trombohemorrágico que agota a la vez plaquetas y factores.",
+      "argumento": "La CID es siempre secundaria a liberación de factor tisular o lesión endotelial; activa la coagulación, consume plaquetas, fibrinógeno y factores, y activa la fibrinólisis, con TP y TTPa prolongados y dímeros D elevados. No es primaria ni hereditaria; el déficit de ADAMTS13 es la PTT, que no prolonga TP ni TTPa; y la trombosis por heparina-PF4 es la TIH, un cuadro distinto.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap14",
+        "eritrocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 669-671"
+    }
+  ]
+}

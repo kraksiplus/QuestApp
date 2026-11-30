@@ -1,0 +1,282 @@
+{
+  "version": 1,
+  "titulo": "Anatomía Patológica C2: 19 Páncreas",
+  "preguntas": [
+    {
+      "id": "ap-c2-199",
+      "enunciado": "¿Cuál es la anomalía congénita pancreática más frecuente y cómo drena la glándula?",
+      "alternativas": [
+        "Páncreas anular, con una banda de tejido que rodea la segunda porción del duodeno y puede obstruirla",
+        "Páncreas ectópico, con acinos y a veces islotes en la pared del estómago o del duodeno",
+        "Páncreas dividido, con la mayor parte de la glándula drenando por la papila menor",
+        "Agenesia pancreática, por mutaciones homocigóticas del gen PDX1",
+        "Páncreas invertido, con el conducto de Wirsung drenando en la curvatura gástrica"
+      ],
+      "respuesta": 2,
+      "pista": "Piense en la fusión fallida de los primordios dorsal y ventral.",
+      "argumento": "Es el páncreas dividido (3-10%): los sistemas ductales fetales no se fusionan y el primordio dorsal, que es la mayor parte de la glándula, drena por la papila menor. El anular es una banda que rodea el duodeno, el ectópico es tejido fuera del órgano, la agenesia es excepcional y PDX1 es su gen, y el páncreas invertido no existe como entidad.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap19",
+        "pancreas"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 881"
+    },
+    {
+      "id": "ap-c2-200",
+      "enunciado": "¿Qué proporción de la masa pancreática es exocrina y cuál es su unidad secretora?",
+      "alternativas": [
+        "1-2%, representada por acinos con gránulos de cimógeno",
+        "80-85%, representada por acinos con gránulos de cimógeno",
+        "50%, representada por islotes de Langerhans dispersos",
+        "95%, representada por conductos de epitelio cúbico",
+        "20-25%, representada por células ductales mucinosas y estroma"
+      ],
+      "respuesta": 1,
+      "pista": "El órgano es sobre todo glándula digestiva; los islotes son una minoría.",
+      "argumento": "El exocrino es 80-85% de la masa, con acinos llenos de gránulos de cimógeno; el endocrino son cerca de un millón de islotes, solo 1-2%. Por eso las opciones con 1-2%, 20-25% o 50% describen el compartimento endocrino o inventan cifras, y la de 95% exagera el exocrino.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap19",
+        "pancreas"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 881"
+    },
+    {
+      "id": "ap-c2-201",
+      "enunciado": "Las enzimas pancreáticas se secretan como proenzimas. ¿Qué las activa en el duodeno?",
+      "alternativas": [
+        "La lipasa gástrica, que hidroliza el tripsinógeno dentro de la luz duodenal",
+        "El ácido clorhídrico, que desdobla el quimotripsinógeno en el estómago",
+        "La amilasa salival, que corta el enlace peptídico de los cimógenos",
+        "La enteropeptidasa duodenal, que convierte el tripsinógeno en tripsina",
+        "La calicreína tisular, que libera tripsina desde el epitelio ductal"
+      ],
+      "respuesta": 3,
+      "pista": "La tripsina es la enzima bisagra; pregunte qué la genera.",
+      "argumento": "La enteropeptidasa del borde en cepillo duodenal activa el tripsinógeno en tripsina, y la tripsina activa al resto de los cimógenos. La lipasa gástrica digiere grasa, el ácido no corta proenzimas, la amilasa salival hidroliza almidón y la calicreína participa en la cascada inflamatoria, no en la activación inicial.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap19",
+        "pancreas"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 882"
+    },
+    {
+      "id": "ap-c2-202",
+      "enunciado": "¿Cuáles son las tres vías iniciadoras de la pancreatitis aguda?",
+      "alternativas": [
+        "Obstrucción ductal, lesión acinar primaria y transporte intracelular defectuoso",
+        "Reacción autoinmunitaria con IgG4, fibrosis estoriforme y flebitis obliterante de vasos",
+        "Hipercalcemia, hipertrigliceridemia y fármacos con asociación definida",
+        "Isquemia, infección viral y traumatismo abdominal cerrado con contusión",
+        "Activación de células estrelladas, TGF-β y depósito de colágeno perilobulillar"
+      ],
+      "respuesta": 0,
+      "pista": "Una es mecánica, otra tóxica y otra de tráfico intracelular.",
+      "argumento": "Las tres vías de la figura 19.2 son obstrucción ductal, lesión primaria de células acinares y transporte intracelular defectuoso de proenzimas. La opción con IgG4 y fibrosis estoriforme describe la pancreatitis autoinmunitaria, la de hipercalcemia y fármacos lista causas etiológicas, la de isquemia e infección también son causas y la de TGF-β y células estrelladas corresponde a la pancreatitis crónica.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap19",
+        "pancreas"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 883"
+    },
+    {
+      "id": "ap-c2-203",
+      "enunciado": "Dolor epigástrico de 10 días con amilasa ya normal. ¿Qué examen pides y por qué?",
+      "alternativas": [
+        "Amilasa sérica, que sigue elevada 8-14 días y es más específica",
+        "Lipasa sérica, que se normaliza en 3-5 días y detecta necrosis",
+        "CA19-9, que se eleva en la pancreatitis aguda y confirma el diagnóstico",
+        "Amilasa urinaria, que permanece alterada hasta resolverse el edema",
+        "Lipasa sérica, que sigue elevada 8-14 días y es más específica"
+      ],
+      "respuesta": 4,
+      "pista": "La amilasa tiene semivida corta; busque el marcador que persiste.",
+      "argumento": "La lipasa es más sensible y específica y permanece elevada 8-14 días, mientras la amilasa se normaliza en 3-5 días. Por eso la amilasa sérica ya no sirve a los 10 días, la lipasa no se normaliza en 3-5 días, el CA19-9 no confirma pancreatitis y la amilasa urinaria no es el marcador de elección.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap19",
+        "pancreas"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 885"
+    },
+    {
+      "id": "ap-c2-204",
+      "enunciado": "En la pancreatitis necrosante aguda, ¿qué frecuencia tiene la infección de los residuos y cuál es la mortalidad precoz?",
+      "alternativas": [
+        "5% se infecta por gramnegativos intestinales; 40-60% muere en la primera semana de enfermedad",
+        "75% se infecta por anaerobios; 10% muere durante el primer año",
+        "40-60% se infecta por gramnegativos intestinales; 5% muere en la primera semana",
+        "10% se infecta por grampositivos; 20% muere en el primer mes",
+        "30% se infecta por hongos; 5% muere en la primera semana"
+      ],
+      "respuesta": 2,
+      "pista": "Separe la frecuencia de infección de la mortalidad inicial.",
+      "argumento": "Los residuos acelulares se infectan en 40-60% por gramnegativos intestinales, y 5% de los casos graves muere en la primera semana. La opción que invierte ambas cifras es la trampa clásica; las de anaerobios, grampositivos y hongos cambian el germen y las cifras, y la de 10% al año no corresponde al dato del texto.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap19",
+        "pancreas"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 885"
+    },
+    {
+      "id": "ap-c2-205",
+      "enunciado": "¿Qué citocinas predominan en la pancreatitis crónica y qué células activan?",
+      "alternativas": [
+        "IL-1 y TNF, que activan neutrófilos y producen necrosis grasa e inflamación aguda",
+        "TGF-β y PDGF, que activan células estrelladas pancreáticas y producen fibrosis",
+        "IgG4 y complemento, que activan linfocitos B y producen flebitis obliterante",
+        "Tripsina y lipasa, que activan adipocitos y producen saponificación cálcica",
+        "VEGF y angiopoyetina, que activan el endotelio y producen edema intersticial"
+      ],
+      "respuesta": 1,
+      "pista": "La fibrosis es el rasgo dominante; busque las citocinas que la estimulan.",
+      "argumento": "En la crónica predominan TGF-β y PDGF, que activan y hacen proliferar células estrelladas pancreáticas (miofibroblastos periacinares) con depósito de colágeno. IL-1 y TNF son mediadores de la inflamación aguda, IgG4 corresponde a la pancreatitis autoinmunitaria tipo 1, la tripsina y lipasa producen autodigestión y saponificación, y VEGF y angiopoyetina no son el eje descrito.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap19",
+        "pancreas"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 886"
+    },
+    {
+      "id": "ap-c2-206",
+      "enunciado": "¿Qué hallazgo distingue la pancreatitis autoinmunitaria tipo 2 de la tipo 1?",
+      "alternativas": [
+        "Fibrosis estoriforme y flebitis obliterante con IgG4 abundante",
+        "Compromiso sistémico con células plasmáticas IgG4 en otros órganos",
+        "Quistes mucinosos con estroma de tipo ovárico y atipia epitelial marcada en la pared",
+        "Lesiones epiteliales granulocíticas en conductos medianos, sin IgG4 abundante",
+        "Calcificaciones intraluminales y tapones proteicos en los conductos"
+      ],
+      "respuesta": 3,
+      "pista": "El tipo 2 no es sistémico y carece del marcador IgG4.",
+      "argumento": "El tipo 2 se limita al páncreas (salvo el subgrupo con colitis ulcerosa) y muestra lesiones epiteliales granulocíticas, con neutrófilos en el epitelio y la luz de conductos medianos, sin IgG4 abundante. La fibrosis estoriforme, la flebitis obliterante y la IgG4 sistémica son del tipo 1; los quistes con estroma ovárico son una neoplasia mucinosa y las calcificaciones con tapones proteicos corresponden a la pancreatitis crónica alcohólica.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap19",
+        "pancreas"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 886-887"
+    },
+    {
+      "id": "ap-c2-207",
+      "enunciado": "¿Cuál es el quiste pancreático más frecuente y cuál es su rasgo definitorio?",
+      "alternativas": [
+        "El seudoquiste, sin revestimiento epitelial y de 2-30 cm",
+        "El quiste congénito, revestido por epitelio cúbico uniforme",
+        "El cistoadenoma seroso, con microquistes en panal de abejas",
+        "La neoplasia mucinosa, con estroma ovárico y mucina densa",
+        "El quiste de retención, revestido por epitelio ductal aplanado"
+      ],
+      "respuesta": 0,
+      "pista": "Es una secuela de la pancreatitis, no una neoplasia.",
+      "argumento": "El seudoquiste es 75% de los quistes pancreáticos y carece de revestimiento epitelial: su pared es fibrina y tejido de granulación, mide 2-30 cm y sigue a pancreatitis aguda o traumatismo. El congénito sí tiene epitelio cúbico, el seroso y el mucinoso son neoplasias quísticas y el quiste de retención no es la entidad descrita.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap19",
+        "pancreas"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 888"
+    },
+    {
+      "id": "ap-c2-208",
+      "enunciado": "¿Qué alteración genética es característica de la neoplasia papilar mucinosa intraductal (NMPI)?",
+      "alternativas": [
+        "VHL inactivado en la mayoría de los casos",
+        "CTNNB1 mutado en casi todos los casos",
+        "TP53 y SMAD4 mutados desde la lesión no invasora",
+        "BRCA2 mutado en la línea germinal del paciente",
+        "GNAS mutado en dos tercios de los casos"
+      ],
+      "respuesta": 4,
+      "pista": "Es una mutación casi exclusiva de esta neoplasia quística.",
+      "argumento": "GNAS está mutado en dos tercios de las NMPI y es exclusivo de ellas. VHL corresponde a la neoplasia serosa, CTNNB1 a la sólida-seudopapilar, TP53 y SMAD4 aparecen solo en el carcinoma infiltrante y BRCA2 es un gen de susceptibilidad hereditaria, no el marcador de la NMPI.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap19",
+        "pancreas"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 889"
+    },
+    {
+      "id": "ap-c2-209",
+      "enunciado": "¿Cuál es la secuencia genética que lleva de la PanIN al carcinoma pancreático?",
+      "alternativas": [
+        "TP53 mutado primero, luego SMAD4 y al final KRAS y CDKN2A en la PanIN avanzada",
+        "CDKN2A mutado primero, luego KRAS y al final GNAS y CTNNB1",
+        "Telómeros cortos y KRAS, luego CDKN2A y al final TP53, SMAD4 y BRCA2",
+        "BRCA2 mutado primero, luego KRAS y al final TP53 y SMAD4",
+        "SMAD4 mutado primero, luego TP53 y al final KRAS y CDKN2A"
+      ],
+      "respuesta": 2,
+      "pista": "El primer golpe es el oncogén, el último es el supresor de alto grado.",
+      "argumento": "La secuencia descrita es acortamiento telomérico y KRAS primero, inactivación de CDKN2A (p16) después y TP53, SMAD4 y BRCA2 en la PanIN de alto grado que precede al carcinoma. Las otras opciones invierten el orden y ponen a TP53, CDKN2A, BRCA2 o SMAD4 como evento inicial, o introducen GNAS y CTNNB1, que son de neoplasias quísticas.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap19",
+        "pancreas"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 890-891"
+    },
+    {
+      "id": "ap-c2-210",
+      "enunciado": "Ictericia indolora con vesícula biliar palpable. ¿Qué signo es y qué lo produce?",
+      "alternativas": [
+        "Trousseau: tromboflebitis migratoria por los procoagulantes que libera el tumor",
+        "Courvoisier: obstrucción del colédoco distal por un tumor de cabeza",
+        "Courvoisier: colangitis ascendente con vesícula hidrópica y fiebre",
+        "Trousseau: obstrucción biliar crónica con fibrosis de la vesícula",
+        "Murphy: impactación de un cálculo en el cístico con colecistitis"
+      ],
+      "respuesta": 1,
+      "pista": "Vesícula palpable e indolora más ictericia: piense en obstrucción baja.",
+      "argumento": "El signo de Courvoisier es la vesícula palpable, agrandada e indolora por obstrucción del colédoco distal, típica del carcinoma de cabeza de páncreas. Trousseau es la tromboflebitis migratoria, no la vesícula palpable; la variante con fiebre describe una colangitis, la de fibrosis vesicular no es el mecanismo y Murphy corresponde a colecistitis por cálculo en el cístico.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap19",
+        "pancreas"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 893"
+    }
+  ]
+}

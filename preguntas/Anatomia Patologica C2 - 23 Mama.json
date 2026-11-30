@@ -1,0 +1,328 @@
+{
+  "version": 1,
+  "titulo": "Anatomía Patológica C2: 23 Mama",
+  "preguntas": [
+    {
+      "id": "ap-c2-292",
+      "enunciado": "La unidad lobulillar del conducto terminal, origen de casi todos los adenocarcinomas mamarios, se caracteriza por:",
+      "alternativas": [
+        "Una sola capa de células luminales sin membrana basal, con estroma interlobulillar laxo",
+        "Células mioepiteliales aisladas en el estroma interlobulillar, sin luz ductal",
+        "Dos capas, luminal y mioepitelial, apoyadas sobre membrana basal",
+        "Epitelio escamoso queratinizado con glándulas sebáceas y folículos pilosos",
+        "Linfocitos y plasmocitos periductales con fibrosis"
+      ],
+      "respuesta": 2,
+      "pista": "Piense en las dos capas que separan la luz ductal del estroma.",
+      "argumento": "La unidad lobulillar del conducto terminal tiene doble capa, luminal y mioepitelial, sobre membrana basal, con estroma intralobulillar propio; los términos ductal y lobulillar describen biología tumoral, no la célula de origen. Una sola capa sin membrana basal describe un epitelio simple, no la unidad; las células mioepiteliales aisladas sin luz no forman lobulillo; el epitelio escamoso con anexos corresponde a piel, no a mama; y los linfocitos periductales con fibrosis describen una mastopatía linfocítica.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap23",
+        "mama"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 1038"
+    },
+    {
+      "id": "ap-c2-293",
+      "enunciado": "Una mujer de 60 años consulta por una masa mamaria palpable. ¿Qué probabilidad aproximada tiene de ser maligna?",
+      "alternativas": [
+        "Alrededor de 10% en menores de 40 años",
+        "Alrededor de 60% en mayores de 50 años",
+        "Alrededor de 95% en todas las edades y ambos sexos",
+        "Alrededor de 5% en mayores de 50 años",
+        "Alrededor de 30% en menores de 40 años"
+      ],
+      "respuesta": 1,
+      "pista": "La edad cambia la probabilidad y el examen físico separa benigno de maligno.",
+      "argumento": "La probabilidad de malignidad de una masa palpable sube con la edad: 10% en menores de 40 años y 60% en mayores de 50. El 95% corresponde a la proporción global de masas benignas, no a esta paciente; 5% y 30% no son los cortes descritos; y el 10% es la cifra de las menores de 40, no de una mujer de 60.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap23",
+        "mama"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 1039"
+    },
+    {
+      "id": "ap-c2-294",
+      "enunciado": "En una mama tumefacta, eritematosa y dolorosa, ¿qué diagnóstico debe descartarse siempre antes de tratarla como mastitis?",
+      "alternativas": [
+        "Mastitis granulomatosa",
+        "Ectasia ductal",
+        "Esteatonecrosis",
+        "Carcinoma inflamatorio",
+        "Mastopatía linfocítica esclerosante"
+      ],
+      "respuesta": 3,
+      "pista": "La piel roja también puede ser un cáncer que obstruye linfáticos dérmicos.",
+      "argumento": "Toda mama tumefacta y eritematosa obliga a descartar carcinoma inflamatorio, que produce eritema y piel de naranja por taponamiento de los linfáticos dérmicos por émbolos tumorales. La mastitis granulomatosa, la ectasia ductal, la esteatonecrosis y la mastopatía linfocítica esclerosante son imitadores benignos: dan masa o retracción, pero no el cuadro inflamatorio difuso que exige descartar malignidad.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap23",
+        "mama"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 1040"
+    },
+    {
+      "id": "ap-c2-295",
+      "enunciado": "Según el riesgo relativo de carcinoma infiltrante posterior, ¿en qué grupo se clasifica la hiperplasia ductal atípica?",
+      "alternativas": [
+        "No proliferativa, riesgo relativo 1,0",
+        "Proliferativa con atipia, riesgo relativo 4-5",
+        "Proliferativa sin atipia, riesgo relativo 1,5-2",
+        "Carcinoma in situ, riesgo relativo 8-10",
+        "Proliferativa con atipia, riesgo relativo 8-10"
+      ],
+      "respuesta": 1,
+      "pista": "La atipia sube el riesgo de la proliferación simple, pero no llega al carcinoma in situ.",
+      "argumento": "La hiperplasia ductal atípica integra el grupo proliferativo con atipia, con riesgo relativo 4-5. La no proliferativa es 1,0 y la proliferativa sin atipia 1,5-2: ambas se quedan cortas. El 8-10 corresponde al carcinoma in situ, y la opción con el mismo nombre pero 8-10 confunde el grupo con el carcinoma in situ, que llena y distiende los conductos.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap23",
+        "mama"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 1045"
+    },
+    {
+      "id": "ap-c2-296",
+      "enunciado": "¿Qué rasgo separa al carcinoma lobulillar in situ del carcinoma ductal in situ?",
+      "alternativas": [
+        "Necrosis central con calcificaciones lineales",
+        "Células mioepiteliales conservadas alrededor de los conductos",
+        "Expresión de HER2 sin receptores de estrógeno",
+        "Pérdida de cadherina E con células poco cohesivas",
+        "Diseminación pagetoide cutánea del pezón"
+      ],
+      "respuesta": 3,
+      "pista": "Piense en la proteína que pega las células entre sí.",
+      "argumento": "La pérdida de cadherina E explica las células poco cohesivas y los anillos de sello del CLIS, que no calcifica y es bilateral en 20-40%. La necrosis central con calcificaciones lineales es del CDIS comedoniano; las células mioepiteliales conservadas rodean también al CDIS; HER2 sin RE no define el CLIS, que es RE y RP positivo y HER2 negativo; y la diseminación pagetoide por conductos ocurre en el CLIS, pero la cutánea del pezón es la enfermedad de Paget asociada al CDIS.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap23",
+        "mama"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 1055"
+    },
+    {
+      "id": "ap-c2-297",
+      "enunciado": "Mamografía con calcificaciones pequeñas, irregulares, numerosas y agrupadas. ¿Cuál es el diagnóstico más probable?",
+      "alternativas": [
+        "Fibroadenoma hialinizado",
+        "Quistes apocrinos",
+        "Carcinoma ductal in situ",
+        "Lesión esclerosante compleja",
+        "Papiloma de grandes conductos"
+      ],
+      "respuesta": 2,
+      "pista": "Las calcificaciones sospechosas son pequeñas, irregulares, numerosas y agrupadas.",
+      "argumento": "Calcificaciones pequeñas, irregulares, numerosas y agrupadas son el rasgo mamográfico típico del CDIS. El fibroadenoma hialinizado, los quistes apocrinos y la adenosis esclerosante producen calcificaciones benignas, habitualmente gruesas y dispersas; la lesión esclerosante compleja y el papiloma de grandes conductos se presentan como masa o secreción, sin este patrón agrupado.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap23",
+        "mama"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 1039-1040, 1053"
+    },
+    {
+      "id": "ap-c2-298",
+      "enunciado": "¿Qué caracteriza al grupo molecular HER2 del carcinoma de mama?",
+      "alternativas": [
+        "Amplificación de HER2 en 17q en más del 95%",
+        "Mutación de TP53 en el 70-80% con origen en BRCA1",
+        "PIK3CA mutado en 45% con pérdidas de 16q",
+        "Receptores de estrógeno positivos y recidiva tardía",
+        "Respuesta completa a quimioterapia en menos del 10%"
+      ],
+      "respuesta": 0,
+      "pista": "Piense en el gen amplificado y en el fármaco que lo bloquea.",
+      "argumento": "El grupo HER2 se define por amplificación de HER2 en 17q en más del 95% de los positivos, con respuesta completa a anti-HER2 en más de la mitad. TP53 mutado con BRCA1 es el triple negativo; PIK3CA 45% con pérdidas de 16q es el luminal; receptores de estrógeno con recidiva tardía también es luminal; y la respuesta completa a quimioterapia bajo 10% corresponde al luminal y al triple negativo, no al HER2, que responde en 30%.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap23",
+        "mama"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 1050-1052"
+    },
+    {
+      "id": "ap-c2-299",
+      "enunciado": "¿Cuál es el perfil genético y de recidiva del carcinoma triple negativo?",
+      "alternativas": [
+        "PIK3CA mutado en 45% con pérdidas de 16q y ganancias de 1q",
+        "Amplificación de HER2 en 17q con respuesta a anticuerpos",
+        "TP53 mutado en 70-80% y asociado a BRCA1",
+        "Receptores de estrógeno y progesterona positivos con recidiva tardía",
+        "CDH1 bialélico perdido con metástasis a peritoneo y ovario"
+      ],
+      "respuesta": 2,
+      "pista": "Es el grupo con inestabilidad genómica y peor comportamiento temprano.",
+      "argumento": "El triple negativo tiene TP53 mutado en 70-80%, inestabilidad genómica y nexo con BRCA1, con recidiva casi toda en los primeros 8 años. PIK3CA 45% con 16q y 1q es luminal; la amplificación de HER2 con respuesta a anticuerpos define al grupo HER2; RE y RP positivos con recidiva tardía es luminal; y CDH1 perdido con metástasis peritoneal y ovárica corresponde al carcinoma lobulillar infiltrante.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap23",
+        "mama"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 1050-1053"
+    },
+    {
+      "id": "ap-c2-300",
+      "enunciado": "En el carcinoma infiltrante sin metástasis a distancia, ¿cuál es el factor pronóstico más importante?",
+      "alternativas": [
+        "Tamaño tumoral",
+        "Afectación ganglionar axilar",
+        "Grado histológico de Nottingham",
+        "Invasión linfovascular",
+        "Estado de los receptores de estrógeno"
+      ],
+      "respuesta": 1,
+      "pista": "El ganglio es marcador, no causa de la diseminación.",
+      "argumento": "Sin metástasis a distancia, el estado ganglionar axilar es el factor pronóstico más importante y ordena los tramos de supervivencia a 10 años. El tamaño tumoral, el grado de Nottingham y la invasión linfovascular son factores menores que lo siguen; el estado de RE es predictivo de respuesta hormonal, no el pronóstico principal; y las metástasis a distancia serían el primero, pero el enunciado las excluye.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap23",
+        "mama"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 1059-1060"
+    },
+    {
+      "id": "ap-c2-301",
+      "enunciado": "Mamografía negativa en una mujer con masa palpable y mama densa. ¿Cuál es el siguiente paso y por qué?",
+      "alternativas": [
+        "Repetir la mamografía en 6 meses",
+        "Biopsia quirúrgica a ciegas del cuadrante",
+        "Tomografía de tórax y abdomen",
+        "Ecografía y RM de la mama",
+        "Solo control clínico anual"
+      ],
+      "respuesta": 3,
+      "pista": "La mamografía no lo ve todo: complete con otro método de imagen.",
+      "argumento": "La mamografía bidimensional deja sin ver hasta 10% de los carcinomas invasivos (tejido denso, tumor pequeño, crecimiento difuso, cercanía a la pared torácica); se complementa con ecografía, que separa sólido de quístico, y RM por el realce de la hipervascularización. Repetir la mamografía retrasa el diagnóstico; la biopsia a ciegas no se indica sin guía; la tomografía busca metástasis, no caracteriza la masa; y el control clínico anual es insuficiente ante una masa palpable.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap23",
+        "mama"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 1040"
+    },
+    {
+      "id": "ap-c2-302",
+      "enunciado": "¿Cuál es el mecanismo de la enfermedad de Paget del pezón?",
+      "alternativas": [
+        "Extensión directa de un carcinoma lobulillar infiltrante a la piel",
+        "Metástasis hematógena de un carcinoma medular",
+        "Inflamación crónica del pezón por queratina retenida",
+        "Migración de células del CDIS por los senos galactóforos",
+        "Infección por corinebacterias lipófilas"
+      ],
+      "respuesta": 3,
+      "pista": "El pezón es la vía de salida del conducto, no el origen.",
+      "argumento": "La enfermedad de Paget del pezón es una erupción eritematosa con costra y prurito por migración de células del CDIS por los senos galactóforos a la epidermis, sin romper la membrana basal. La extensión directa de un lobulillar infiltrante a la piel no es su mecanismo; la metástasis hematógena de un medular tampoco; la queratina retenida describe el absceso subareolar por metaplasia escamosa; y las corinebacterias lipófilas producen mastitis granulomatosa neutrofílica quística.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap23",
+        "mama"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 1054"
+    },
+    {
+      "id": "ap-c2-303",
+      "enunciado": "¿Qué distingue al tumor filodes del fibroadenoma?",
+      "alternativas": [
+        "Presencia de un componente epitelial bifásico con estroma mixoide",
+        "Mutaciones de MED12 en el estroma",
+        "Mayor celularidad estromal, mitosis y bordes infiltrantes",
+        "Localización subareolar con secreción por el pezón",
+        "Regresión espontánea después de la menopausia"
+      ],
+      "respuesta": 2,
+      "pista": "Mire el estroma, no el epitelio: es el componente que cambia.",
+      "argumento": "Filodes y fibroadenoma son bifásicos con MED12, pero el filodes se separa por estroma más celular, mitosis, pleomorfismo y bordes infiltrantes. El componente epitelial bifásico con estroma mixoide es común a ambos; MED12 también; la localización subareolar con secreción sugiere papiloma; la regresión posmenopáusica es del fibroadenoma, no un criterio del filodes; y solo el estroma del filodes metastatiza.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap23",
+        "mama"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 1062-1063"
+    },
+    {
+      "id": "ap-c2-304",
+      "enunciado": "¿Qué caracteriza a la ginecomastia?",
+      "alternativas": [
+        "Proliferación lobulillar con quistes y fibrosis",
+        "Hipertrofia subareolar con conductos y estroma, sin lobulillos",
+        "Masa dura retráctil con células en anillo de sello",
+        "Secreción hemorrágica por papiloma de grandes conductos",
+        "Infiltrado linfocítico periductal con membranas basales engrosadas"
+      ],
+      "respuesta": 1,
+      "pista": "Es un botón subareolar, no una masa dura e irregular.",
+      "argumento": "La ginecomastia es hipertrofia subareolar con conductos y estroma denso, sin lobulillos, por desequilibrio estrógeno/andrógeno; la cirrosis es la causa más importante. La proliferación lobulillar con quistes y fibrosis es del tejido femenino; la masa dura retráctil con anillo de sello sugiere carcinoma; la secreción hemorrágica por papiloma es otra entidad; y el infiltrado linfocítico periductal con membranas engrosadas es la mastopatía linfocítica.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap23",
+        "mama"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 1044"
+    },
+    {
+      "id": "ap-c2-305",
+      "enunciado": "¿Cuál es el perfil más frecuente del cáncer de mama masculino?",
+      "alternativas": [
+        "Triple negativo en más del 50% de los casos",
+        "HER2 amplificado con respuesta a anticuerpos en la mayoría",
+        "Luminal, con receptores de estrógeno, en más del 90%",
+        "Lobulillar con pérdida bialélica de CDH1",
+        "Medular con infiltrado linfoplasmocitario denso"
+      ],
+      "respuesta": 2,
+      "pista": "El receptor hormonal manda, igual que en la mujer posmenopáusica.",
+      "argumento": "En el hombre más del 90% de los carcinomas son luminales, con TNBC y HER2 bajo 5%, y BRCA2 es el gen familiar principal. Triple negativo en más de la mitad y HER2 amplificado en la mayoría describen el patrón femenino joven, no el masculino; lobulillar con CDH1 perdido es raro porque la mama masculina casi no tiene lobulillos; y el patrón medular con linfocitos es del triple negativo femenino.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap23",
+        "mama"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 1061"
+    }
+  ]
+}

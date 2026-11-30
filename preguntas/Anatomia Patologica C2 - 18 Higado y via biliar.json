@@ -1,0 +1,673 @@
+{
+  "version": 1,
+  "titulo": "Anatomía Patológica C2: 18 Hígado y vía biliar",
+  "preguntas": [
+    {
+      "id": "ap-c2-170",
+      "enunciado": "¿Por qué el infarto hepático es raro pese a la vulnerabilidad del hepatocito a la isquemia?",
+      "alternativas": [
+        "Porque la vena porta y la arteria hepática aportan flujo redundante",
+        "Porque los sinusoides fenestrados oxigenan el hepatocito desde la bilis",
+        "Porque la cápsula de Glisson recibe colaterales de las arterias frénicas",
+        "Porque las venas hepáticas drenan de inmediato hacia la cava",
+        "Porque las células de Kupffer consumen el oxígeno que sobra"
+      ],
+      "respuesta": 0,
+      "pista": "El hígado tiene dos afluentes y ninguno es exclusivo del parénquima.",
+      "argumento": "La doble irrigación (vena porta 60-70% y arteria hepática 30-40%) hace que la oclusión de un solo vaso no alcance para infartar el parénquima. Los sinusoides fenestrados no oxigenan desde la bilis; la cápsula de Glisson no aporta colaterales frénicas suficientes; las venas hepáticas son de drenaje, no de aporte; y las células de Kupffer son macrófagos, no consumidores protectores de oxígeno.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 823"
+    },
+    {
+      "id": "ap-c2-171",
+      "enunciado": "¿Qué zona del ácino hepático concentra la lesión por isquemia, paracetamol y congestión?",
+      "alternativas": [
+        "Zona 1, periportal, la mejor oxigenada del lobulillo",
+        "Zona 2, intermedia, entre el espacio porta y la vena central",
+        "Zona 3, pericentral, la más distal al aporte portal",
+        "Zona 4, peribiliares, alrededor de los conductillos",
+        "Zona 0, subcapsular, la de menor presión sinusoidal"
+      ],
+      "respuesta": 2,
+      "pista": "La zona más alejada del espacio porta paga el costo de la hipoxia.",
+      "argumento": "La zona 3 pericentral es la más distal al aporte portal y concentra la isquemia, la toxicidad por CYP450 y la congestión. La zona 1 es periportal y la mejor oxigenada, por lo que deposita hierro e inclusiones de α1-antitripsina antes que las demás. La zona 2 es intermedia y no define la lesión; las zonas 0 y 4 no existen en el modelo acinar.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 824"
+    },
+    {
+      "id": "ap-c2-172",
+      "enunciado": "Los cuerpos acidófilos de un hígado con hepatitis aguda, ¿qué proceso representan y cuándo se llaman de Councilman?",
+      "alternativas": [
+        "Necrosis coagulativa zonal; el epónimo Councilman se usa en cualquier hepatitis",
+        "Apoptosis hepatocitaria; Councilman se reserva solo para la fiebre amarilla",
+        "Balonización por hialina de Mallory; Councilman nombra la esteatohepatitis",
+        "Muerte por oncosis con rotura de membrana; Councilman se usa en alcoholismo",
+        "Autofagia de orgánulos dañados; Councilman se aplica solo a la hepatitis B"
+      ],
+      "respuesta": 1,
+      "pista": "El cuerpo acidófilo es una célula retraída, no una célula hinchada.",
+      "argumento": "Los cuerpos acidófilos son hepatocitos apoptóticos retraídos; Councilman se reserva para la fiebre amarilla. La necrosis coagulativa y la oncosis cursan con hinchazón y rotura de membrana, no con retracción. La balonización es tumefacción con aclaramiento y hialina de Mallory, no apoptosis. La autofagia no genera el cuerpo acidófilo.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 825"
+    },
+    {
+      "id": "ap-c2-173",
+      "enunciado": "¿Qué tríada define la insuficiencia hepática aguda?",
+      "alternativas": [
+        "Encefalopatía, coagulopatía e ictericia que aparecen en menos de 26 semanas",
+        "Ascitis, varices esofágicas y encefalopatía en un paciente cirrótico conocido",
+        "Coagulopatía, trombocitopenia y esplenomegalia en menos de 8 semanas",
+        "Encefalopatía y coagulopatía en 26 semanas o menos sin hepatopatía previa",
+        "Encefalopatía, hiperamonemia y hepatomegalia sin límite de tiempo"
+      ],
+      "respuesta": 3,
+      "pista": "Distinga el fallo agudo del cirrótico descompensado: el primero no tiene hepatopatía previa.",
+      "argumento": "La insuficiencia hepática aguda exige encefalopatía y coagulopatía en 26 semanas o menos en un paciente sin hepatopatía previa. La primera opción agrega ictericia como requisito y omite la ausencia de hepatopatía previa. La segunda describe cirrosis descompensada. La tercera es hipertensión portal. La última no tiene límite de tiempo ni exige coagulopatía.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 826"
+    },
+    {
+      "id": "ap-c2-174",
+      "enunciado": "En la sobredosis de paracetamol, ¿cuál es el metabolito tóxico y qué zona hepática necrosa?",
+      "alternativas": [
+        "Acetaldehído por alcohol deshidrogenasa; necrosis de la zona 1 periportal",
+        "Bilirrubina no conjugada; necrosis en puentes portal-portal",
+        "Ácido glucurónico conjugado; necrosis panacinar difusa",
+        "Glutatión oxidado; apoptosis aislada de la zona 2",
+        "NAPQI generado por CYP450; necrosis zonal de la zona 3 pericentral"
+      ],
+      "respuesta": 4,
+      "pista": "El CYP450 de la zona 3 convierte el fármaco en un electrófilo que agota el glutatión.",
+      "argumento": "El paracetamol se activa por el CYP450 a NAPQI, que agota el glutatión y necrosa la zona 3 pericentral. El acetaldehído es el metabolito del alcohol y también prefiere la zona 3, no la 1. La bilirrubina no conjugada no es el tóxico de este cuadro. El glucurónido es una vía de conjugación protectora. El glutatión oxidado es un antioxidante consumido, no el metabolito lesivo.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 842"
+    },
+    {
+      "id": "ap-c2-175",
+      "enunciado": "En un paciente con fallo hepático agudo, las transaminasas caen mientras la ictericia y la coagulopatía empeoran. ¿Cómo se interpreta?",
+      "alternativas": [
+        "Mejoría de la necrosis con recuperación de la función sintética",
+        "Pocos hepatocitos viables, que ya no liberan enzimas al plasma",
+        "Efecto de dilución por la ascitis que se está formando",
+        "Inhibición de la transaminación por el amoníaco elevado",
+        "Resolución de la inflamación con fibrosis en puentes"
+      ],
+      "respuesta": 1,
+      "pista": "Piense qué produce la transaminasa y cuánto tejido queda para producirla.",
+      "argumento": "La caída de transaminasas con ictericia y coagulopatía crecientes traduce pocos hepatocitos viables, no mejoría. La necrosis en recuperación haría descender la bilirrubina y mejorar el tiempo de protrombina. La hemodilución por ascitis no explica la coagulopatía. El amoníaco no inhibe la transaminación. La fibrosis en puentes es crónica y no justifica un cuadro agudo.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 827"
+    },
+    {
+      "id": "ap-c2-176",
+      "enunciado": "¿Cuál afirmación distingue correctamente cirrosis de insuficiencia hepática crónica?",
+      "alternativas": [
+        "Toda cirrosis descompensa y toda hepatopatía terminal es cirrótica",
+        "La cirrosis siempre cursa con encefalopatía; la insuficiencia crónica no",
+        "40% de los cirróticos está asintomático; hay fallos terminales sin cirrosis",
+        "La cirrosis se define por hipertensión portal; el fallo crónico por ictericia",
+        "La cirrosis es reversible; la insuficiencia hepática crónica es irreversible"
+      ],
+      "respuesta": 2,
+      "pista": "Cirrosis es un patrón histológico; insuficiencia es un estado funcional.",
+      "argumento": "La cirrosis no equivale a insuficiencia: cerca de 40% de los cirróticos está asintomático y la hepatopatía terminal puede ocurrir sin cirrosis (CBP, CEP, hiperplasia nodular regenerativa, esquistosomiasis). La primera opción invierte ambas ideas. La segunda exige encefalopatía en toda cirrosis. La cuarta reduce la cirrosis a hipertensión portal. La quinta niega la regresión de la fibrosis y la posibilidad de trasplante.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 828"
+    },
+    {
+      "id": "ap-c2-177",
+      "enunciado": "Un paciente cirrótico tiene ascitis. ¿Qué combinación apoya el origen cirrótico y no otro?",
+      "alternativas": [
+        "Proteínas totales altas y gradiente de albúmina bajo",
+        "Neutrófilos sobre 250 por mm3 y glucosa baja en el líquido",
+        "Predominio de eritrocitos y LDH elevada en la ascitis",
+        "Proteínas bajo 3 g/dl y gradiente de albúmina de 1,1 o más",
+        "Ausencia de gradiente y bilirrubina conjugada en el líquido"
+      ],
+      "respuesta": 3,
+      "pista": "El gradiente compara suero y ascitis; un valor alto apunta a hipertensión portal.",
+      "argumento": "La ascitis cirrótica es un trasudado con proteínas bajo 3 g/dl y gradiente de albúmina suero-ascitis de 1,1 g/dl o más. Proteínas altas con gradiente bajo sugieren causa inflamatoria o neoplásica. Neutrófilos elevados con glucosa baja indican peritonitis bacteriana espontánea. Eritrocitos con LDH alta sugieren tumor o hemoperitoneo. La ausencia de gradiente no es el patrón de la cirrosis.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 829"
+    },
+    {
+      "id": "ap-c2-178",
+      "enunciado": "¿Qué par diferencia el síndrome hepatopulmonar de la hipertensión portopulmonar?",
+      "alternativas": [
+        "El hepatopulmonar dilata vasos e hipoxemia de pie; el portopulmonar es hipertensión pulmonar",
+        "El hepatopulmonar es hipertensión pulmonar; el portopulmonar dilata capilares y da hipoxemia",
+        "El hepatopulmonar aparece solo en cirrosis alcohólica; el portopulmonar en cirrosis biliar",
+        "El hepatopulmonar se corrige con oxígeno; el portopulmonar con diuréticos",
+        "El hepatopulmonar causa derrame pleural derecho; el portopulmonar causa ascitis"
+      ],
+      "respuesta": 0,
+      "pista": "Uno dilata y oxigena mal; el otro contrae y sube la presión arterial pulmonar.",
+      "argumento": "El síndrome hepatopulmonar dilata vasos capilares y precapilares hasta 500 μm, genera derivación derecha-izquierda e hipoxemia que empeora de pie. La hipertensión portopulmonar es hipertensión arterial pulmonar con disnea de esfuerzo y dedos en palillo. La segunda opción invierte los términos; las demás inventan asociaciones por tipo de cirrosis o respuestas terapéuticas que el texto no sostiene.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 830"
+    },
+    {
+      "id": "ap-c2-179",
+      "enunciado": "¿Qué característica serológica y evolutiva corresponde al virus de la hepatitis A?",
+      "alternativas": [
+        "IgM anti-VHA por 3 a 6 meses y cronificación en 10% de los adultos",
+        "IgM anti-VHA que aparece con los síntomas y nunca cronifica",
+        "Anti-VHA IgG que indica infección activa y persistente",
+        "ARN-VHA detectable de por vida en el suero del convaleciente",
+        "HBsAg positivo transitorio que confiere inmunidad cruzada"
+      ],
+      "respuesta": 1,
+      "pista": "El VHA se elimina por vía fecal y no deja portador crónico.",
+      "argumento": "La hepatitis A produce IgM anti-VHA que aparece con los síntomas y dura 3 a 6 meses; la IgG queda de por vida y el virus nunca cronifica. La primera opción acierta la IgM pero inventa cronificación en 10%. La IgG no marca infección activa. El ARN no persiste de por vida. El HBsAg es del VHB.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 832"
+    },
+    {
+      "id": "ap-c2-180",
+      "enunciado": "Un paciente tiene HBsAg negativo, anti-HBs negativo e IgM anti-HBc positiva. ¿Qué explica el perfil?",
+      "alternativas": [
+        "Vacunación reciente contra la hepatitis B",
+        "Infección crónica con replicación suprimida",
+        "Ventana entre HBsAg negativo y anti-HBs aún negativo",
+        "Portador sano con HBeAg negativo y transaminasas normales",
+        "Inmunidad de por vida tras la resolución de la hepatitis B"
+      ],
+      "respuesta": 2,
+      "pista": "Cuando el antígeno ya cayó y el anticuerpo protector aún no sube, queda un marcador de núcleo.",
+      "argumento": "En la ventana inmunológica el HBsAg cayó y el anti-HBs todavía no aparece; la IgM anti-HBc es el único marcador positivo. La vacunación da anti-HBs sin anti-HBc. La infección crónica mantiene HBsAg positivo. El portador sano es HBsAg positivo con anti-HBe. La inmunidad por resolución exige anti-HBs positivo.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 833"
+    },
+    {
+      "id": "ap-c2-181",
+      "enunciado": "¿Qué conjunto de datos corresponde al VHC?",
+      "alternativas": [
+        "ADN parcialmente bicatenario, cronificación en 5-10% y diana NTCP",
+        "ARN defectuoso dependiente del HBsAg y cronificación en 90%",
+        "ARN sin envoltura, transmisión fecal-oral y mortalidad de 20% en embarazadas",
+        "ADN circular cerrado que se integra al genoma y cura con interferón",
+        "ARN monocatenario, cronificación en 80-90% y dianas NS3/4A, NS5A y NS5B"
+      ],
+      "respuesta": 4,
+      "pista": "El VHC es un flavivirus con envoltura y su polimerasa de baja fidelidad genera cuasiespecies.",
+      "argumento": "El VHC es un ARN monocatenario con envoltura que cronifica en 80-90%; los antivirales de acción directa atacan NS3/4A, NS5A y NS5B. El ADN parcialmente bicatenario con NTCP es el VHB. El ARN defectuoso dependiente de HBsAg es el VHD. El ARN sin envoltura fecal-oral con 20% de mortalidad en embarazadas es el VHE. El VHC no se integra al genoma.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 835"
+    },
+    {
+      "id": "ap-c2-182",
+      "enunciado": "¿Qué diferencia la superinfección por VHD de la coinfección VHB-VHD?",
+      "alternativas": [
+        "La coinfección cronifica en más de 80% de los casos; la superinfección se autolimita",
+        "Ambas cursan igual y solo se distinguen por el título de HBsAg",
+        "La superinfección requiere vacuna anti-VHD previa y la coinfección no",
+        "La superinfección cae sobre un portador de VHB y cronifica en más de 80%",
+        "La coinfección exige HDAg positivo y la superinfección anti-HDAg IgM"
+      ],
+      "respuesta": 3,
+      "pista": "El VHD necesita HBsAg: la diferencia es si el huésped ya tenía VHB.",
+      "argumento": "La superinfección es la llegada del VHD a un portador crónico de VHB: da hepatitis grave a los 30-50 días y cronifica en más de 80%. La coinfección simultánea suele ser autolimitada. La primera opción invierte los pronósticos. Ambas no cursan igual. No existe vacuna anti-VHD; la vacuna anti-VHB protege. Los marcadores no separan así los escenarios.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 836"
+    },
+    {
+      "id": "ap-c2-183",
+      "enunciado": "Mujer de 35 años con hepatitis de interfase, muchas células plasmáticas, emperipolesis y rosetas. ¿Qué entidad y marcador espera?",
+      "alternativas": [
+        "Hepatitis autoinmunitaria tipo 1, con ANA y anti-actina",
+        "Hepatitis autoinmunitaria tipo 2, con anti-LKM-1 contra CYP2D6",
+        "Hepatitis C crónica, con agregados linfoides portales y anti-VHC",
+        "Colangitis biliar primaria, con AMA contra PDC-E2",
+        "Hepatitis B crónica, con hepatocitos en vidrio deslustrado"
+      ],
+      "respuesta": 0,
+      "pista": "La emperipolesis y las rosetas son hallazgos de la hepatitis autoinmunitaria, y la edad adulta favorece el tipo 1.",
+      "argumento": "El cuadro es hepatitis autoinmunitaria: predomina en mujeres (78%), con células plasmáticas, emperipolesis y rosetas; en adultos el tipo 1 se marca con ANA y anti-actina. El tipo 2 con anti-LKM-1 es más frecuente en niños. La hepatitis C crónica da folículos linfoides y esteatosis. La CBP destruye conductillos con AMA. La hepatitis B crónica muestra vidrio deslustrado.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 840"
+    },
+    {
+      "id": "ap-c2-184",
+      "enunciado": "¿Qué patrón bioquímico define una lesión hepática hepatocelular por fármacos?",
+      "alternativas": [
+        "Fosfatasa alcalina de 2 veces el límite normal o más",
+        "GPT de 5 veces el límite o más, o relación GPT/FA sobre 5",
+        "Relación GPT/FA entre 2 y 5 con bilirrubina normal",
+        "GGT aislada elevada con bilirrubina conjugada normal",
+        "FA mayor de 2 veces el límite y relación GPT/FA menor de 2"
+      ],
+      "respuesta": 1,
+      "pista": "El patrón se define por cuánto sube la transaminasa respecto de la fosfatasa.",
+      "argumento": "El patrón hepatocelular exige GPT de 5 veces el límite o más, o relación GPT/FA sobre 5. La fosfatasa alcalina a 2 veces o más define el patrón colestásico. La relación 2-5 corresponde al patrón mixto. La GGT aislada no define el patrón. La combinación de FA alta con relación menor de 2 también es colestásica.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 842"
+    },
+    {
+      "id": "ap-c2-185",
+      "enunciado": "¿Qué dato clínico y de laboratorio orienta a hepatitis alcohólica?",
+      "alternativas": [
+        "GPT/GOT mayor de 2:1 en una mujer obesa con esteatosis",
+        "Fosfatasa alcalina mayor de 3 veces con AMA positivo",
+        "GOT/GPT de 2:1 o más en un bebedor con hígado doloroso",
+        "Ferritina baja con transferrina saturada menor de 20%",
+        "Ceruloplasmina baja con cobre urinario elevado"
+      ],
+      "respuesta": 2,
+      "pista": "El alcohol lesiona la mitocondria y libera más GOT que GPT.",
+      "argumento": "La hepatitis alcohólica debuta tras atracones con hepatomegalia dolorosa, hiperbilirrubinemia y leucocitosis, y muestra GOT/GPT de 2:1 o más. La relación invertida con obesidad sugiere EHNA. La FA alta con AMA positivo es CBP. La ferritina baja no es el patrón del alcohol. La ceruloplasmina baja con cobre urinario alto es Wilson.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 844"
+    },
+    {
+      "id": "ap-c2-186",
+      "enunciado": "¿Qué tríada histológica caracteriza la hepatitis alcohólica?",
+      "alternativas": [
+        "Esteatosis microvesicular difusa, hepatocitos gigantes y hematopoyesis extramedular",
+        "Folículos linfoides portales, esteatosis marcada y lesión ductal focal",
+        "Granulomas epitelioides periportales con necrosis caseosa",
+        "Cuerpos acidófilos, rosetas hepatocitarias y emperipolesis",
+        "Esteatosis macrovesicular, balonización con Mallory y neutrófilos"
+      ],
+      "respuesta": 4,
+      "pista": "Los neutrófilos rodean al hepatocito balonizado, más que en la esteatohepatitis no alcohólica.",
+      "argumento": "La hepatitis alcohólica combina esteatosis macrovesicular, hepatocitos balonizados con hialina de Mallory y neutrófilos que los rodean. La esteatosis microvesicular con hepatocitos gigantes es de la colestasis neonatal. Los folículos linfoides con esteatosis son del VHC. Los granulomas epitelioides son de infecciones. Rosetas y emperipolesis son de la hepatitis autoinmunitaria.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 843"
+    },
+    {
+      "id": "ap-c2-187",
+      "enunciado": "¿Qué exige el diagnóstico histológico de esteatohepatitis no alcohólica?",
+      "alternativas": [
+        "Esteatosis en 20% de los hepatocitos y fibrosis portal sin balonización",
+        "Solo esteatosis macrovesicular, sin inflamación ni balonización",
+        "Fibrosis en puentes con nódulos y ausencia de grasa",
+        "Esteatosis en 5% o más, inflamación lobulillar y balonización",
+        "Hialina de Mallory sin esteatosis ni inflamación"
+      ],
+      "respuesta": 3,
+      "pista": "La grasa sola no basta: se necesita actividad, es decir, inflamación y balonización.",
+      "argumento": "La EHNA exige esteatosis en al menos 5% de los hepatocitos, inflamación lobulillar y balonización. La grasa aislada es esteatosis simple, que progresa poco a cirrosis. La fibrosis portal sin balonización es el patrón pediátrico. La fibrosis en puentes sin grasa corresponde a otra causa de cirrosis. La hialina aislada no cumple criterios.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 846"
+    },
+    {
+      "id": "ap-c2-188",
+      "enunciado": "¿Cuál es el patrón de depósito y el gen más frecuente en la hemocromatosis hereditaria?",
+      "alternativas": [
+        "Hierro en hepatocitos periportales, sin inflamación, con HFE C282Y",
+        "Hierro en células de Kupffer centrolobulillares, con inflamación y H63D",
+        "Cobre en hepatocitos periportales, sin inflamación, con ATP7B",
+        "Hierro en conductos biliares con colestasis y mutación de HAMP",
+        "Hierro en páncreas primero, con fibrosis y mutación de TFR2"
+      ],
+      "respuesta": 0,
+      "pista": "El hierro entra por el intestino sin regulación y se deposita donde primero llega.",
+      "argumento": "La hemocromatosis hereditaria deposita hemosiderina primero en hepatocitos periportales, sin inflamación, y la mutación más frecuente es HFE C282Y. Las células de Kupffer con inflamación corresponden a sobrecarga secundaria. El cobre con ATP7B es Wilson. HAMP es una causa rara. El páncreas se afecta después del hígado.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 849"
+    },
+    {
+      "id": "ap-c2-189",
+      "enunciado": "¿Qué combinación diagnóstica corresponde a la enfermedad de Wilson?",
+      "alternativas": [
+        "Ceruloplasmina alta, cobre urinario bajo y saturación de transferrina alta",
+        "Ceruloplasmina baja, cobre hepático alto y anillos de Kayser-Fleischer",
+        "Ceruloplasmina normal, cobre hepático bajo y cuerpos de Councilman",
+        "Ceruloplasmina baja, hierro hepático alto y ausencia de inflamación",
+        "Ceruloplasmina alta, cobre urinario alto y esteatosis microvesicular"
+      ],
+      "respuesta": 1,
+      "pista": "El defecto está en la ATPasa canalicular de cobre, no en la ceruloplasmina como causa primaria.",
+      "argumento": "Wilson: ATP7B defectuosa, ceruloplasmina baja, cobre hepático alto (más sensible) y cobre urinario alto (más específico), con anillos de Kayser-Fleischer en casi todos los neurológicos. La ceruloplasmina alta con cobre urinario bajo no calza. Los cuerpos de Councilman no definen Wilson. El hierro hepático alto es hemocromatosis. La esteatosis microvesicular no es el sello.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 851"
+    },
+    {
+      "id": "ap-c2-190",
+      "enunciado": "¿Qué hallazgo histológico corresponde a la deficiencia de α1-antitripsina?",
+      "alternativas": [
+        "Glóbulos PAS positivos sensibles a la diastasa en hepatocitos centrales",
+        "Inclusiones de hierro azul de Prusia en hepatocitos periportales",
+        "Glóbulos PAS positivos resistentes a la diastasa, periportales",
+        "Hialina de Mallory en hepatocitos balonizados con neutrófilos",
+        "Vidrio deslustrado por HBsAg en el retículo endoplásmico"
+      ],
+      "respuesta": 2,
+      "pista": "La proteína mal plegada se agrega en el retículo y se tiñe con PAS, pero la diastasa no la borra.",
+      "argumento": "La α1-antitripsina PiZZ se agrega en el retículo y forma glóbulos PAS positivos resistentes a la diastasa, primero periportales. La variante sensible a la diastasa describe glucógeno. El hierro con azul de Prusia es hemocromatosis. La hialina de Mallory con neutrófilos es hepatitis alcohólica. El vidrio deslustrado es HBsAg.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 851"
+    },
+    {
+      "id": "ap-c2-191",
+      "enunciado": "¿Qué hiperbilirrubinemia hereditaria cursa con bilirrubina conjugada, pigmento negro en el hígado y mutación de MRP2?",
+      "alternativas": [
+        "Crigler-Najjar tipo 1",
+        "Rotor",
+        "Gilbert",
+        "Crigler-Najjar tipo 2",
+        "Dubin-Johnson"
+      ],
+      "respuesta": 4,
+      "pista": "El pigmento melánico ennegrece el hígado y la bilirrubina es conjugada.",
+      "argumento": "Dubin-Johnson: MRP2 defectuoso, hiperbilirrubinemia conjugada inocua y pigmento pardo-negruzco que ennegrece el hígado. Rotor también es conjugada e inocua, pero sin pigmento. Gilbert y Crigler-Najjar son no conjugadas por déficit de UGT1A1; el tipo 1 es grave y mortal.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 853"
+    },
+    {
+      "id": "ap-c2-192",
+      "enunciado": "¿Qué par diferencia la colangitis biliar primaria de la colangitis esclerosante primaria?",
+      "alternativas": [
+        "CBP: ANCA-p y conductos grandes; CEP: AMA contra PDC-E2 y conductos pequeños",
+        "CBP: hombres jóvenes con EII; CEP: mujeres de 50 años con Sjögren",
+        "CBP: estenosis arrosariada en CPRE; CEP: imagen normal",
+        "CBP: AMA contra PDC-E2 y conductos pequeños; CEP: capas de cebolla y EII",
+        "CBP: riesgo de colangiocarcinoma de 20%; CEP: respuesta al ácido ursodesoxicólico"
+      ],
+      "respuesta": 3,
+      "pista": "Una destruye conductos pequeños con AMA; la otra fibrosa conductos grandes en capas de cebolla.",
+      "argumento": "La CBP afecta mujeres de 50 años, destruye conductillos con lesión florida y tiene AMA contra PDC-E2 en 95%; la CEP afecta hombres de 30 años, se asocia a EII en 70% y muestra capas de cebolla y arrosariado. La primera opción invierte los marcadores. La segunda invierte edad y sexo. La tercera invierte la imagen. La quinta intercambia el riesgo de colangiocarcinoma con la respuesta al ácido ursodesoxicólico.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 858"
+    },
+    {
+      "id": "ap-c2-193",
+      "enunciado": "Lactante de 2 meses con ictericia persistente, heces acólicas y vesícula pequeña en ecografía. ¿Qué cuadro y qué primera cirugía corresponden?",
+      "alternativas": [
+        "Atresia biliar extrahepática; portoenterostomía de Kasai",
+        "Colestasis por Alagille; derivación portosistémica",
+        "Quiste de colédoco; resección con hepaticoyeyunostomía",
+        "Hepatitis neonatal idiopática; tratamiento con ursodesoxicolato",
+        "Enfermedad de Caroli; lobectomía hepática"
+      ],
+      "respuesta": 0,
+      "pista": "La ictericia que pasa de 14 a 21 días con heces sin pigmento obliga a descartar obstrucción anatómica.",
+      "argumento": "El cuadro es atresia biliar extrahepática: ictericia persistente, heces acólicas, vesícula pequeña o ausente y HIDA sin secreción; la primera cirugía es la portoenterostomía de Kasai. Alagille es no obstructiva, con escasez de conductos y dismorfia. El quiste de colédoco da dilatación quística. La hepatitis neonatal idiopática no deja vesícula ausente. Caroli es dilatación quística intrahepática.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 856"
+    },
+    {
+      "id": "ap-c2-194",
+      "enunciado": "¿Qué distingue el síndrome de Budd-Chiari del síndrome de obstrucción sinusoidal?",
+      "alternativas": [
+        "Budd-Chiari lesiona el endotelio sinusoidal por quimioterapia; la obstrucción sinusoidal trombosa las venas hepáticas",
+        "Budd-Chiari trombosa venas hepáticas mayores; la sinusoidal lesiona el endotelio",
+        "Ambos son idénticos y solo difieren por la presencia de policitemia vera",
+        "Budd-Chiari afecta la arteria hepática; la obstrucción sinusoidal, la vena porta",
+        "Budd-Chiari es reversible con ácido ursodesoxicólico; la sinusoidal requiere Kasai"
+      ],
+      "respuesta": 1,
+      "pista": "Uno es trombosis de vasos grandes; el otro, lesión tóxica del endotelio sinusoidal.",
+      "argumento": "Budd-Chiari es trombosis de las venas hepáticas mayores, con hepatomegalia, dolor, ascitis y necrosis centrolobulillar. La obstrucción sinusoidal es lesión tóxica del endotelio, por alcaloides de pirrolizidina, trasplante de células madre o quimioterapia. La primera opción invierte los mecanismos; la tercera los iguala; las dos últimas inventan vasos y tratamientos.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 863"
+    },
+    {
+      "id": "ap-c2-195",
+      "enunciado": "¿Qué lesión hepática benigna muestra cicatriz estrellada central, arterias de pared gruesa y ausencia de conductos biliares interlobulillares?",
+      "alternativas": [
+        "Adenoma hepatocelular",
+        "Hemangioma cavernoso",
+        "Hiperplasia nodular focal",
+        "Hiperplasia nodular regenerativa",
+        "Complejo de von Meyenburg"
+      ],
+      "respuesta": 2,
+      "pista": "La cicatriz central con arterias gruesas y glutamina sintetasa en mapa es un patrón casi patognomónico.",
+      "argumento": "La hiperplasia nodular focal tiene cicatriz estrellada central, arterias de pared gruesa, reacción ductulillar, ausencia de conductos interlobulillares y glutamina sintetasa en mapa; es benigna y no requiere tratamiento. El adenoma no tiene cicatriz central. El hemangioma son canales vasculares. La HNR nodula todo el hígado sin fibrosis. El complejo de von Meyenburg tiene conductos dilatados.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 866"
+    },
+    {
+      "id": "ap-c2-196",
+      "enunciado": "¿Qué combinación de mutaciones y marcador corresponde al carcinoma hepatocelular?",
+      "alternativas": [
+        "KRAS e IDH1/2 con α-fetoproteína normal en todo estadio",
+        "TP53 ausente, HFE C282Y y ferritina baja",
+        "APC y CDKN1C con α-fetoproteína elevada en etapas tempranas",
+        "FGFR2 y BAP1 con alfafetoproteína útil para tamizaje",
+        "CTNNB1 40%, TERT 50-60% y AFP elevada en etapa avanzada"
+      ],
+      "respuesta": 4,
+      "pista": "La AFP no sirve para detección temprana y es negativa en la variante fibrolaminar.",
+      "argumento": "El CHC acumula CTNNB1 (40%), mutación del promotor de TERT (50-60%) y TP53 (hasta 60%); la AFP se eleva en enfermedad avanzada. KRAS e IDH1/2 son del colangiocarcinoma intrahepático. HFE y ferritina corresponden a hemocromatosis. APC y CDKN1C son del hepatoblastoma. FGFR2 y BAP1 también son del colangiocarcinoma.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 870"
+    },
+    {
+      "id": "ap-c2-197",
+      "enunciado": "¿Qué tipo de cálculo predomina en EE. UU. y Europa occidental y qué lo favorece?",
+      "alternativas": [
+        "Pigmentario negro, favorecido por anemia hemolítica crónica",
+        "Pigmentario marrón, favorecido por infección biliar por E. coli",
+        "De bilirrubinato de calcio, favorecido por hepatolitiasis",
+        "Colesterol en 90%, con edad, mujer, estrógenos y obesidad",
+        "Mixto de carbonato, favorecido por fibrosis quística"
+      ],
+      "respuesta": 3,
+      "pista": "El cálculo amarillo, granular y radiotransparente en la mayoría no es el pigmentario.",
+      "argumento": "Los cálculos de colesterol son 90% en EE. UU. y Europa occidental y se favorecen por edad, mujer, estrógenos, obesidad y estasis. Los pigmentarios negros se asocian a hemólisis; los marrones, a infección biliar. El bilirrubinato de calcio intrahepático es la hepatolitiasis primaria. La fibrosis quística predispone a pigmentarios, no a un cálculo mixto de carbonato.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 873"
+    },
+    {
+      "id": "ap-c2-198",
+      "enunciado": "¿Qué dato epidemiológico y patogénico corresponde al carcinoma de vesícula biliar?",
+      "alternativas": [
+        "Predomina en Chile y Bolivia, con cálculos en 95% de los casos",
+        "Es más frecuente en Japón, sin relación con cálculos biliares",
+        "Predomina en hombres y se asocia a colangitis esclerosante primaria",
+        "Su incidencia máxima está en África subsahariana y se asocia a VHB",
+        "Deriva de adenomas y no de displasia plana in situ"
+      ],
+      "respuesta": 0,
+      "pista": "El país con las tasas más altas está en Sudamérica y la inflamación crónica por cálculos es el motor.",
+      "argumento": "El carcinoma de vesícula es la neoplasia maligna más frecuente de la vía biliar extrahepática, con máximo en Chile, Bolivia y norte de la India; los cálculos están en 95% de los casos. Japón no es el máximo. Predomina en mujeres. El VHB no es el factor principal. Sus precursoras incluyen displasia plana in situ y neoplasia tubular papilar.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 877"
+    }
+  ]
+}

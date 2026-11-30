@@ -1,0 +1,788 @@
+{
+  "version": 1,
+  "titulo": "Anatomía Patológica C2: 24 Sistema endocrino",
+  "preguntas": [
+    {
+      "id": "ap-c2-306",
+      "enunciado": "En la histología de un adenoma hipofisario, ¿qué par de rasgos lo separa del parénquima adenohipofisario normal?",
+      "alternativas": [
+        "Monotonía celular con red de reticulina escasa o ausente y sin atipia",
+        "Acinos de tamaños distintos con reticulina intacta alrededor de cada nido",
+        "Pleomorfismo intenso con mitosis atípicas y necrosis geográfica",
+        "Nidos de células sustentaculares S-100 positivas que rodean los cordones",
+        "Folículos con coloide y células de Hürthle dispuestas en capas"
+      ],
+      "respuesta": 0,
+      "pista": "El adenoma pierde el armazón reticular que envuelve cada acino normal.",
+      "argumento": "El adenoma muestra células poligonales monomorfas en láminas o cordones, con reticulina escasa o ausente, y esa pérdida del armazón reticular es el rasgo distintivo. Los acinos de tamaños distintos con reticulina intacta describen la adenohipófisis normal; el pleomorfismo con necrosis no es el criterio de adenoma y apunta a agresividad; los nidos S-100 positivos con células sustentaculares son de un feocromocitoma o paraganglioma; los folículos con coloide y células de Hürthle pertenecen a la tiroides.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap24",
+        "endocrino"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 1069-1072"
+    },
+    {
+      "id": "ap-c2-307",
+      "enunciado": "¿Qué factor de transcripción define la estirpe corticótropa y se conserva en sus adenomas?",
+      "alternativas": [
+        "PIT-1, que marca la estirpe somatolactótropa",
+        "SF-1, propio de las células gonadótropas",
+        "GATA-2, que también marca la estirpe gonadótropa",
+        "TPIT, que define la estirpe corticótropa",
+        "MEN1, cuya mutación define las células nulas"
+      ],
+      "respuesta": 3,
+      "pista": "Es el mismo factor que explica el linaje de los adenomas productores de ACTH.",
+      "argumento": "TPIT define la estirpe corticótropa y se conserva en los adenomas productores de ACTH. PIT-1 corresponde a la línea somatolactótropa y tirótropa; SF-1 y GATA-2 marcan la estirpe gonadótropa; MEN1 es un gen de predisposición familiar y no un factor de linaje, y las células nulas no expresan marcadores.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap24",
+        "endocrino"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 1066-1068"
+    },
+    {
+      "id": "ap-c2-308",
+      "enunciado": "Mujer de 28 años con amenorrea, galactorrea y prolactina elevada por un microadenoma hipofisario. ¿Cuál es la primera medida farmacológica y su fundamento?",
+      "alternativas": [
+        "Bromocriptina, agonista dopaminérgico que reduce prolactina y tumor",
+        "Un análogo de somatostatina que bloquea la secreción de GH",
+        "Un antagonista del receptor de GH que baja la IGF-1",
+        "Metimazol, que inhibe la peroxidasa tiroidea y frena la síntesis hormonal",
+        "Dexametasona en dosis alta para suprimir el eje corticótropo"
+      ],
+      "respuesta": 0,
+      "pista": "El fármaco imita el freno dopaminérgico fisiológico sobre la lactótropa.",
+      "argumento": "La bromocriptina es un agonista dopaminérgico que frena la prolactina y reduce el tamaño del adenoma lactótropo. Los análogos de somatostatina y los antagonistas del receptor de GH se usan en el adenoma somatótropo; el metimazol es un antitiroideo; y la dexametasona suprime el eje corticótropo, sin efecto sobre la prolactina.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap24",
+        "endocrino"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 1070-1071"
+    },
+    {
+      "id": "ap-c2-309",
+      "enunciado": "¿Qué resultado confirma la hipersecreción de GH en la acromegalia?",
+      "alternativas": [
+        "GH que desciende a cifras indetectables después de la sobrecarga de glucosa",
+        "IGF-1 baja con GH alta y prolactina dentro de lo normal",
+        "GH que no suprime con la sobrecarga oral de glucosa e IGF-1 alta",
+        "Prolactina alta que se corrige con bromocriptina",
+        "Cortisol libre urinario alto con pérdida del ritmo diurno"
+      ],
+      "respuesta": 2,
+      "pista": "La glucosa debería apagar la GH; en la acromegalia no lo logra.",
+      "argumento": "En la acromegalia la GH no se suprime tras la sobrecarga oral de glucosa y la IGF-1 está alta. El descenso a cifras indetectables es la respuesta normal; IGF-1 baja con GH alta no es el patrón; la prolactina alta que corrige con bromocriptina apunta a un prolactinoma; y el cortisol libre urinario alto con pérdida del ritmo diurno es de Cushing.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap24",
+        "endocrino"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 1071"
+    },
+    {
+      "id": "ap-c2-310",
+      "enunciado": "Tras una suprarrenalectomía bilateral por enfermedad de Cushing, un paciente presenta hiperpigmentación, cefalea y un adenoma hipofisario invasivo, sin hipercortisolismo. ¿Cuál es el diagnóstico?",
+      "alternativas": [
+        "Síndrome de Cushing ectópico",
+        "Síndrome de Nelson tardío",
+        "Apoplejía hipofisaria",
+        "Enfermedad de Addison",
+        "Síndrome de silla vacía"
+      ],
+      "respuesta": 1,
+      "pista": "La suprarrenalectomía retira el cortisol que frenaba el adenoma hipofisario.",
+      "argumento": "Es el síndrome de Nelson: tras la suprarrenalectomía bilateral desaparece el freno del cortisol y crece un adenoma corticótropo destructivo, con hiperpigmentación por POMC y MSH, sin hipercortisolismo. El Cushing ectópico mantiene el cortisol alto; la apoplejía hipofisaria es un infarto hemorrágico agudo; Addison da hiperpigmentación pero con insuficiencia suprarrenal; y la silla vacía es una hernia de aracnoides en la silla.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap24",
+        "endocrino"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 1072"
+    },
+    {
+      "id": "ap-c2-311",
+      "enunciado": "¿Por qué en el síndrome de Sheehan se infarta la adenohipófisis y se conserva la neurohipófisis?",
+      "alternativas": [
+        "La neurohipófisis sintetiza ADH y oxitocina, lo que la protege de la isquemia",
+        "La adenohipófisis consume más oxígeno y se lesiona primero en la hemorragia",
+        "La adenohipófisis recibe solo ramas arteriales de alta presión que se espasman",
+        "La neurohipófisis recibe ramas arteriales directas y no depende del flujo venoso",
+        "La adenohipófisis duplica su tamaño sin aumentar el flujo venoso en el embarazo"
+      ],
+      "respuesta": 4,
+      "pista": "El embarazo agranda la glándula anterior más de lo que crece su drenaje.",
+      "argumento": "En el embarazo la adenohipófisis duplica su tamaño sin aumento proporcional del flujo venoso de baja presión, y la hemorragia obstétrica o el shock precipitan el infarto. La neurohipófisis se conserva por su irrigación arterial directa; la síntesis de ADH no protege de la isquemia; el consumo de oxígeno no es el mecanismo; y la adenohipófisis no recibe solo ramas arteriales de alta presión.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap24",
+        "endocrino"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 1073"
+    },
+    {
+      "id": "ap-c2-312",
+      "enunciado": "¿Cuál es el eje que separa la diabetes insípida central de la nefrógena?",
+      "alternativas": [
+        "El nivel de ADH: en la central está alto y en la nefrógena bajo",
+        "La osmolaridad urinaria: en la central es alta y en la nefrógena baja",
+        "La respuesta tubular a la ADH: en la nefrógena el túbulo es insensible",
+        "La presencia de hipernatremia: solo aparece en la forma nefrógena",
+        "El volumen sanguíneo: en la central hay hipovolemia y en la nefrógena edema"
+      ],
+      "respuesta": 2,
+      "pista": "Una es un déficit de hormona; la otra, un riñón que no responde.",
+      "argumento": "La central es un déficit de ADH y la nefrógena, una insensibilidad tubular a la ADH, que es el eje del diagnóstico diferencial. En la central la ADH está baja, no alta; la orina es diluida en ambas; la hipernatremia aparece en las dos si no hay acceso a agua; y el volumen no es el criterio.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap24",
+        "endocrino"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 1073-1074"
+    },
+    {
+      "id": "ap-c2-313",
+      "enunciado": "¿Cuál de estas causas de tirotoxicosis cursa sin hiperfunción glandular?",
+      "alternativas": [
+        "Enfermedad de Graves",
+        "Tiroiditis granulomatosa subaguda",
+        "Bocio multinodular hiperfuncional",
+        "Bocio difuso tóxico con TSI",
+        "Adenoma tiroideo hiperfuncional"
+      ],
+      "respuesta": 1,
+      "pista": "Piense en una glándula inflamada que vierte hormona almacenada, no que la fabrica de más.",
+      "argumento": "La tiroiditis granulomatosa subaguda libera hormona almacenada y da tirotoxicosis con captación baja, sin hiperfunción. Graves, el bocio multinodular hiperfuncional, el bocio difuso tóxico y el adenoma hiperfuncional comparten hiperfunción glandular, con captación difusa o nodular aumentada.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap24",
+        "endocrino"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 1075-1076"
+    },
+    {
+      "id": "ap-c2-314",
+      "enunciado": "Hipertiroidea con proptosis, retracción palpebral y mixedema pretibial. ¿Qué mecanismo produce la oftalmopatía?",
+      "alternativas": [
+        "Linfocitos T CD4+ que activan fibroblastos retroorbitarios y adipocitos",
+        "Hiperactividad simpática que contrae el músculo de Müller y abre la hendidura",
+        "Depósito de inmunocomplejos en el músculo extraocular con necrosis fibrinoide",
+        "Infiltración del globo ocular por células de Hürthle y fibrosis densa",
+        "Aumento de la presión venosa orbitaria por un bocio intratorácico"
+      ],
+      "respuesta": 0,
+      "pista": "La proptosis no es simpática: hay infiltración del tejido retroorbitario.",
+      "argumento": "La oftalmopatía de Graves se debe a linfocitos T CD4+ que activan fibroblastos retroorbitarios y aumentan glucosaminoglucanos, con edema de músculos extraoculares y adipocitos. La hiperactividad simpática explica la mirada fija y la retracción, pero no la proptosis; los inmunocomplejos con necrosis no son el mecanismo; las células de Hürthle son tiroideas; y la compresión venosa por bocio no produce exoftalmos infiltrante.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap24",
+        "endocrino"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 1081"
+    },
+    {
+      "id": "ap-c2-315",
+      "enunciado": "¿Qué hallazgo histológico de la enfermedad de Graves la distingue del carcinoma papilar?",
+      "alternativas": [
+        "Papilas ramificadas con tallo fibrovascular y núcleos en vidrio esmerilado",
+        "Folículos pequeños con invasión capsular y vascular en la periferia",
+        "Nidos de células C con amiloide estromal y gránulos electrodensos",
+        "Papilas sin eje fibrovascular, coloide pálido festoneado e hiperplasia",
+        "Fibrosis densa que invade los tejidos cervicales contiguos"
+      ],
+      "respuesta": 3,
+      "pista": "Las papilas del bocio tóxico son un pliegue del epitelio, no una estructura con vaso central.",
+      "argumento": "En Graves hay papilas sin eje fibrovascular, epitelio cilíndrico alto y coloide pálido con bordes festoneados. Las papilas con tallo fibrovascular y núcleos en vidrio esmerilado son del carcinoma papilar; la invasión capsular y vascular es del carcinoma folicular; el amiloide con células C es del carcinoma medular; y la fibrosis que invade tejidos contiguos es de la tiroiditis de Riedel.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap24",
+        "endocrino"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 1081-1082"
+    },
+    {
+      "id": "ap-c2-316",
+      "enunciado": "En la tirotoxicosis por predominio de T3, ¿qué combinación de laboratorio espera?",
+      "alternativas": [
+        "TSH baja, T4 libre normal y T3 alta",
+        "TSH alta, T4 libre alta y T3 normal",
+        "TSH baja, T4 libre alta y T3 baja",
+        "TSH normal, T4 libre baja y T3 baja",
+        "TSH alta con T4 libre normal y T3 elevada"
+      ],
+      "respuesta": 0,
+      "pista": "La hormona que predomina no es la que se mide primero.",
+      "argumento": "En la toxicosis T3 predominante la TSH está baja, la T4 libre puede ser normal y la T3 está alta. TSH alta con T4 alta es un hipertiroidismo central; TSH baja con T4 alta y T3 baja es una tirotoxicosis con T4 predominante; TSH normal con T4 y T3 bajas no es tirotoxicosis; y TSH alta con T3 alta no calza con el eje suprimido.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap24",
+        "endocrino"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 1077"
+    },
+    {
+      "id": "ap-c2-317",
+      "enunciado": "¿Qué patrón de captación de yodo radiactivo corresponde a la tiroiditis subaguda?",
+      "alternativas": [
+        "Captación difusa aumentada",
+        "Captación baja y difusa en la gammagrafía",
+        "Nódulo solitario caliente con supresión del resto",
+        "Captación irregular con áreas frías y calientes",
+        "Captación aumentada en el lóbulo derecho y ausente en el izquierdo"
+      ],
+      "respuesta": 1,
+      "pista": "La glándula inflamada no atrapa yodo aunque el paciente esté tirotóxico.",
+      "argumento": "La tiroiditis subaguda destruye folículos y libera hormona, por lo que la captación es baja y difusa pese a la tirotoxicosis. La captación difusa aumentada es de Graves; el nódulo caliente con supresión del resto, de un adenoma tóxico; la captación irregular, del bocio multinodular; y la captación asimétrica lobar no es un patrón descrito de tiroiditis.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap24",
+        "endocrino"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 1077"
+    },
+    {
+      "id": "ap-c2-318",
+      "enunciado": "¿Qué neoplasia se asocia a la tiroiditis de Hashimoto?",
+      "alternativas": [
+        "Carcinoma medular de células C",
+        "Carcinoma anaplásico de células gigantes",
+        "Linfoma B de zona marginal tiroideo",
+        "Carcinoma papilar variante de células altas",
+        "Adenoma folicular con células de Hürthle"
+      ],
+      "respuesta": 2,
+      "pista": "El infiltrado linfoide crónico con centros germinales es el terreno.",
+      "argumento": "Hashimoto aumenta el riesgo de linfoma B de zona marginal tiroideo sobre el infiltrado linfocítico crónico. El carcinoma medular se asocia a MEN-2 y RET; el anaplásico surge por desdiferenciación de carcinomas diferenciados; la variante de células altas es del carcinoma papilar; y el adenoma folicular no tiene relación con Hashimoto.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap24",
+        "endocrino"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 1078-1080"
+    },
+    {
+      "id": "ap-c2-319",
+      "enunciado": "Un nódulo tiroideo sin papilas recibe el informe de carcinoma papilar. ¿Qué hallazgo justifica el diagnóstico?",
+      "alternativas": [
+        "Núcleos en vidrio esmerilado con seudoinclusiones y surcos",
+        "Cuerpos de psamoma en el eje de las papilas y fibrosis",
+        "Invasión capsular y vascular demostrada en la cápsula",
+        "Células de Hürthle con citoplasma oxifílico y centros germinales",
+        "Amiloide estromal con gránulos electrodensos de calcitonina"
+      ],
+      "respuesta": 0,
+      "pista": "El diagnóstico del papilar es nuclear, no arquitectural.",
+      "argumento": "El carcinoma papilar se define por los cambios nucleares: vidrio esmerilado, seudoinclusiones y surcos, aunque no haya papilas. Los psamomas acompañan al papilar pero no lo definen; la invasión capsular y vascular es del carcinoma folicular; las células de Hürthle con centros germinales son de Hashimoto; y el amiloide con calcitonina es del carcinoma medular.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap24",
+        "endocrino"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 1088-1089"
+    },
+    {
+      "id": "ap-c2-320",
+      "enunciado": "¿Qué dato separa un carcinoma folicular de un adenoma folicular?",
+      "alternativas": [
+        "Presencia de núcleos en vidrio esmerilado y seudoinclusiones",
+        "Tapones de células tumorales en vasos dentro del tumor",
+        "Atipia endocrina con células de Hürthle y pleomorfismo",
+        "Cápsula intacta con folículos uniformes llenos de coloide",
+        "Invasión capsular y vascular en la cápsula y los vasos"
+      ],
+      "respuesta": 4,
+      "pista": "Hay que mirar la cápsula, no el centro del tumor.",
+      "argumento": "El diagnóstico de carcinoma folicular exige invasión capsular o vascular en la cápsula; los tapones en vasos intratumorales no cuentan. Los núcleos en vidrio esmerilado son del papilar; la atipia endocrina y las células de Hürthle también existen en adenomas; y la cápsula intacta con folículos uniformes es propia del adenoma.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap24",
+        "endocrino"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 1089-1090"
+    },
+    {
+      "id": "ap-c2-321",
+      "enunciado": "¿Qué tríada histológica y bioquímica caracteriza al carcinoma medular de tiroides?",
+      "alternativas": [
+        "Células foliculares, coloide denso y tiroglobulina elevada",
+        "Células C, amiloide derivado de calcitonina y CEA elevado",
+        "Células gigantes pleomorfas, necrosis y pérdida de tiroglobulina",
+        "Células de Hürthle, centros germinales y anticuerpos antiperoxidasa",
+        "Papilas con tallo fibrovascular y cuerpos de psamoma"
+      ],
+      "respuesta": 1,
+      "pista": "El tumor viene de las células parafoliculares que secretan calcitonina.",
+      "argumento": "El carcinoma medular deriva de células C, secreta calcitonina y CEA, y muestra amiloide estromal derivado de calcitonina. Las células foliculares con tiroglobulina son de tumores diferenciados; las células gigantes con pérdida de tiroglobulina son del anaplásico; las células de Hürthle con centros germinales son de Hashimoto; y las papilas con psamoma son del papilar.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap24",
+        "endocrino"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 1091-1092"
+    },
+    {
+      "id": "ap-c2-322",
+      "enunciado": "¿Qué distingue al carcinoma anaplásico del carcinoma poco diferenciado de tiroides?",
+      "alternativas": [
+        "Células C con amiloide y calcitonina, de crecimiento lento",
+        "Papilas con núcleos en vidrio esmerilado y buen pronóstico",
+        "Folículos invasores con diseminación hematógena y tiroglobulina alta",
+        "Células pleomorfas sin tiroglobulina y mortalidad casi total",
+        "Patrón insular con necrosis y mitosis, aún bien diferenciado"
+      ],
+      "respuesta": 3,
+      "pista": "El anaplásico perdió toda la diferenciación folicular.",
+      "argumento": "El anaplásico tiene células gigantes o fusiformes pleomorfas, perdió la tiroglobulina y mata a casi todos los pacientes en menos de un año. Las células C con amiloide son del medular; las papilas con núcleos en vidrio son del papilar; los folículos invasores con tiroglobulina son del folicular; y el patrón insular con necrosis y mitosis define al poco diferenciado, no al anaplásico.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap24",
+        "endocrino"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 1090-1091"
+    },
+    {
+      "id": "ap-c2-323",
+      "enunciado": "¿Cuál es la causa más frecuente de hipercalcemia asintomática detectada en un examen de rutina?",
+      "alternativas": [
+        "Adenoma paratiroideo solitario",
+        "Carcinoma pulmonar con secreción de PTHrP",
+        "Metástasis osteolíticas múltiples",
+        "Hiperplasia paratiroidea de las cuatro glándulas",
+        "Intoxicación por vitamina D"
+      ],
+      "respuesta": 0,
+      "pista": "Piense en la glándula que produce PTH, no en el tumor que la imita.",
+      "argumento": "El adenoma paratiroideo solitario causa el 85-95% del hiperparatiroidismo primario, la causa más frecuente de hipercalcemia asintomática. El carcinoma con PTHrP y las metástasis osteolíticas producen hipercalcemia sintomática con PTH baja; la hiperplasia de las cuatro glándulas es el 5-10% de los casos; y la intoxicación por vitamina D es una causa no paratiroidea.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap24",
+        "endocrino"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 1093-1095"
+    },
+    {
+      "id": "ap-c2-324",
+      "enunciado": "¿Qué lesión ósea del hiperparatiroidismo primario combina osteoclastos tunelando trabéculas y microfracturas con hemosiderina?",
+      "alternativas": [
+        "Osteodistrofia renal con osteoesclerosis",
+        "Tumor pardo aislado sin osteítis disecante",
+        "Osteítis fibrosa quística con tumores pardos",
+        "Metástasis osteolíticas con PTH baja e hipercalcemia",
+        "Osteoporosis con fracturas vertebrales por glucocorticoides"
+      ],
+      "respuesta": 2,
+      "pista": "Es el nombre que reúne la osteítis disecante y los tumores pardos.",
+      "argumento": "La combinación de osteítis disecante (osteoclastos tunelando el centro de las trabéculas, en vías de tren) y tumores pardos (microfracturas con hemorragia, macrófagos y hemosiderina) define la osteítis fibrosa quística generalizada o enfermedad de Recklinghausen. La osteodistrofia renal es del hiperparatiroidismo secundario; el tumor pardo aislado no es el nombre del conjunto; las metástasis osteolíticas y la osteoporosis por glucocorticoides tienen otro mecanismo.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap24",
+        "endocrino"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 1095"
+    },
+    {
+      "id": "ap-c2-325",
+      "enunciado": "Paciente con tetania tras una tiroidectomía total. ¿Qué hallazgos espera?",
+      "alternativas": [
+        "Hipercalcemia con PTH baja y PTHrP elevada",
+        "Hipercalcemia con PTH alta e hipofosfatemia",
+        "Hipocalcemia con PTH alta por resistencia del órgano diana",
+        "Hipocalcemia con PTH normal y mutación activadora de CASR",
+        "Hipocalcemia con PTH baja, Chvostek y Trousseau"
+      ],
+      "respuesta": 4,
+      "pista": "La cirugía dejó sin paratiroides funcionantes.",
+      "argumento": "El hipoparatiroidismo postquirúrgico da hipocalcemia con PTH baja, tetania, Chvostek y Trousseau, QT largo y calcificación de ganglios basales. La hipercalcemia con PTH baja y PTHrP es tumoral; la hipercalcemia con PTH alta e hipofosfatemia es del hiperparatiroidismo primario; la PTH alta con resistencia es el seudohipoparatiroidismo; y la mutación activadora de CASR da hipocalcemia con PTH normal, no postquirúrgica.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap24",
+        "endocrino"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 1096-1097"
+    },
+    {
+      "id": "ap-c2-326",
+      "enunciado": "¿Cuál de estas combinaciones cumple un criterio diagnóstico de diabetes?",
+      "alternativas": [
+        "Glucemia en ayunas de 118 mg/dl con HbA1c de 6,1%",
+        "Glucemia en ayunas de 126 mg/dl o HbA1c de 6,5% confirmada",
+        "Glucemia al azar de 180 mg/dl sin síntomas ni confirmación",
+        "PTGO de 180 mg/dl a las 2 horas con 75 g de glucosa",
+        "HbA1c de 6,0% con glucemia de ayuno de 110 mg/dl"
+      ],
+      "respuesta": 1,
+      "pista": "Recuerde los cortes de ayuno y de hemoglobina glicada.",
+      "argumento": "Diabetes se define con glucemia en ayunas ≥126 mg/dl o HbA1c ≥6,5%, entre otros criterios. Los valores de 118, 110 y 6,1% son prediabetes; la glucemia al azar de 180 mg/dl solo diagnostica si hay síntomas; y la PTGO de 180 mg/dl a las 2 horas no alcanza el corte de 200 mg/dl.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap24",
+        "endocrino"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 1098-1099"
+    },
+    {
+      "id": "ap-c2-327",
+      "enunciado": "¿Qué par de rasgos separa la diabetes tipo 1 de la tipo 2?",
+      "alternativas": [
+        "Ausencia de HLA y amiloide islotal con resistencia a la insulina y obesidad",
+        "Herencia monogénica con mutación de GCK y debut en la infancia",
+        "Obesidad visceral con insulinemia alta y acantosis nigricans",
+        "Autoanticuerpos antiislotes e insulitis con depleción de células β",
+        "Anticuerpos anti-GAD con insulinemia alta y sin insulitis"
+      ],
+      "respuesta": 3,
+      "pista": "Una es autoinmunitaria y destruye la célula beta; la otra resiste a la insulina.",
+      "argumento": "La DT1 tiene autoanticuerpos antiislotes (anti-GAD, anti-ICA512), insulitis y depleción de células β. La ausencia de HLA con amiloide y resistencia es de la DT2; la mutación de GCK es una forma MODY, no DT1; la obesidad con insulinemia alta y acantosis es de la DT2 o de la resistencia tipo A; y anticuerpos anti-GAD con insulinemia alta sin insulitis no es el patrón de la DT1.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap24",
+        "endocrino"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 1099-1103"
+    },
+    {
+      "id": "ap-c2-328",
+      "enunciado": "¿Cuál es la secuencia correcta de la secreción de insulina estimulada por glucosa?",
+      "alternativas": [
+        "Entrada por GLUT-2, ATP, cierre del canal de K+, calcio y exocitosis",
+        "Entrada por GLUT-4, cierre del canal de calcio y exocitosis de insulina",
+        "Entrada por GLUT-2, apertura del canal de K+ y salida de calcio",
+        "Activación de la adenilato ciclasa por Gs y liberación de AMPc",
+        "Fosforilación del receptor tirosina cinasa y translocación de GLUT-4"
+      ],
+      "respuesta": 0,
+      "pista": "La glucosa entra, genera ATP y despolariza la célula beta.",
+      "argumento": "La glucosa entra por GLUT-2, genera ATP, cierra el canal de K+ sensible a ATP, despolariza, entra calcio y libera la insulina almacenada. GLUT-4 es la puerta de la captación periférica, no de la célula β; la apertura del canal de K+ hiperpolariza; la vía Gs-AMPc es del receptor de TSH o de la PTH; y la fosforilación del receptor tirosina cinasa describe la acción de la insulina, no su secreción.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap24",
+        "endocrino"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 1100-1101"
+    },
+    {
+      "id": "ap-c2-329",
+      "enunciado": "¿Por qué el estado hiperglucémico hiperosmolar no cursa con cetoacidosis?",
+      "alternativas": [
+        "La hiperosmolaridad inhibe directamente la lipasa sensible a hormonas",
+        "El exceso de glucagón desvía los ácidos grasos a triglicéridos",
+        "La insulina portal residual frena la cetogénesis hepática",
+        "La diuresis osmótica elimina los cuerpos cetónicos por la orina",
+        "La deshidratación bloquea la beta oxidación mitocondrial"
+      ],
+      "respuesta": 2,
+      "pista": "En la DT2 queda algo de insulina que basta para frenar la cetogénesis.",
+      "argumento": "En el estado hiperglucémico hiperosmolar la insulina portal residual evita la cetogénesis, por eso no hay cetoacidosis y el paciente consulta más tarde. La hiperosmolaridad no inhibe la lipasa; el glucagón favorece, no desvía, la cetogénesis; la diuresis no elimina los cuerpos cetónicos; y la deshidratación no bloquea la beta oxidación.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap24",
+        "endocrino"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 1107"
+    },
+    {
+      "id": "ap-c2-330",
+      "enunciado": "¿Cuál de estos mecanismos no explica las complicaciones crónicas de la hiperglucemia?",
+      "alternativas": [
+        "Formación de AGE que activan RAGE y TGF-β",
+        "Activación de PKC por diacilglicerol con VEGF y PAI-1",
+        "Vía de los polioles con sorbitol y glutatión agotado",
+        "Vía de la hexosamina con alteración de la O-GlcNAc",
+        "Aumento de la captación de glucosa por GLUT-4"
+      ],
+      "respuesta": 4,
+      "pista": "Cuatro opciones son vías de daño por glucosa; una es la acción normal de la insulina.",
+      "argumento": "Las complicaciones crónicas se explican por AGE-RAGE, activación de PKC por DAG, vía de los polioles con sorbitol y vía de la hexosamina. El aumento de la captación de glucosa por GLUT-4 es la acción normal de la insulina en músculo y tejido adiposo, no un mecanismo de lesión crónica.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap24",
+        "endocrino"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 1108"
+    },
+    {
+      "id": "ap-c2-331",
+      "enunciado": "¿Qué estructura describe los nódulos PAS positivos y acelulares del mesangio en la nefropatía diabética?",
+      "alternativas": [
+        "Esclerosis mesangial difusa",
+        "Glomeruloesclerosis nodular de Kimmelstiel-Wilson",
+        "Hialinosis de la arteriola aferente",
+        "Engrosamiento de la membrana basal capilar",
+        "Microaneurisma capilar con gotas capsulares y cubiertas de fibrina"
+      ],
+      "respuesta": 1,
+      "pista": "Son nódulos PAS positivos y acelulares en el eje mesangial.",
+      "argumento": "La glomeruloesclerosis nodular de Kimmelstiel-Wilson corresponde a nódulos PAS positivos acelulares en el eje mesangial, con mesangiólisis, microaneurismas y gotas capsulares. La esclerosis mesangial difusa es más extensa y no nodular; la hialinosis arteriolar es vascular; el engrosamiento de la membrana basal es el cambio más precoz; y el microaneurisma con gotas capsulares acompaña, pero no define, el nódulo.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap24",
+        "endocrino"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 1110-1112"
+    },
+    {
+      "id": "ap-c2-332",
+      "enunciado": "¿Qué caracteriza al insulinoma?",
+      "alternativas": [
+        "Ulceración péptica múltiple y resistente por gastrina alta",
+        "Diabetes leve con eritema migratorio necrolítico y glucagón alto",
+        "Diarrea acuosa, hipopotasemia y aclorhidria por VIP",
+        "Hipoglucemia en ayunas con índice insulina/glucosa alto",
+        "Hipoglucemia con insulina baja y péptido C indetectable"
+      ],
+      "respuesta": 3,
+      "pista": "El tumor secreta insulina de más y el azúcar baja en el ayuno.",
+      "argumento": "El insulinoma da hipoglucemia en ayunas o con ejercicio, con insulina alta e índice insulina/glucosa elevado; 90% son benignos y solitarios. La úlcera péptica resistente es del gastrinoma; la diabetes con eritema necrolítico, del glucagonoma; la diarrea con hipopotasemia, del VIPoma; y la hipoglucemia con insulina baja y péptido C indetectable sugiere inyección exógena de insulina.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap24",
+        "endocrino"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 1113"
+    },
+    {
+      "id": "ap-c2-333",
+      "enunciado": "¿Qué caracteriza al síndrome de Zollinger-Ellison?",
+      "alternativas": [
+        "Gastrinoma con úlceras yeyunales múltiples y resistentes",
+        "Gastrinoma duodenal único, casi siempre benigno y sin metástasis",
+        "Insulinoma con hipoglucemia de ayuno que cede con glucosa",
+        "VIPoma con diarrea acuosa, hipopotasemia y aclorhidria",
+        "Glucagonoma con diabetes y eritema migratorio necrolítico"
+      ],
+      "respuesta": 0,
+      "pista": "La gastrina de más produce úlceras en sitios poco habituales.",
+      "argumento": "El gastrinoma causa úlceras pépticas graves en 90-95%, múltiples, yeyunales y resistentes, con más de la mitad invasivas o metastásicas al diagnóstico y 25% en MEN-1. Un gastrinoma duodenal único y benigno no es la regla; el insulinoma, el VIPoma y el glucagonoma tienen otros síndromes.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap24",
+        "endocrino"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 1113-1114"
+    },
+    {
+      "id": "ap-c2-334",
+      "enunciado": "¿Qué prueba separa el Cushing hipofisario del ectópico?",
+      "alternativas": [
+        "Cortisol libre urinario de 24 horas, que se eleva en ambos",
+        "ACTH sérica basal, que está baja en el ectópico y alta en el hipofisario",
+        "Supresión con dexametasona en dosis alta solo en el hipofisario",
+        "Prueba de supresión con dosis baja, que suprime solo el ectópico",
+        "Ritmo diurno de cortisol, que se conserva en el hipofisario"
+      ],
+      "respuesta": 2,
+      "pista": "El adenoma hipofisario aún responde al freno con dexametasona en dosis alta.",
+      "argumento": "En el Cushing hipofisario la dexametasona en dosis alta suprime el cortisol; el ectópico no se suprime con ninguna dosis. El cortisol libre urinario está alto en ambos; la ACTH está alta en el ectópico, no baja; la dosis baja no suprime al ectópico; y el ritmo diurno se pierde en todos.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap24",
+        "endocrino"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 1118"
+    },
+    {
+      "id": "ap-c2-335",
+      "enunciado": "¿Cuál es el hallazgo bioquímico del hiperaldosteronismo primario?",
+      "alternativas": [
+        "Aldosterona alta con renina alta por hipoperfusión renal",
+        "Aldosterona baja con renina alta y potasio normal",
+        "Cortisol alto con ACTH baja y aldosterona normal",
+        "Renina alta con angiotensina II alta y aldosterona normal",
+        "Aldosterona alta con renina suprimida y cociente elevado"
+      ],
+      "respuesta": 4,
+      "pista": "La aldosterona autónoma frena la renina.",
+      "argumento": "El hiperaldosteronismo primario da aldosterona alta con renina suprimida y cociente aldosterona/renina elevado. La aldosterona alta con renina alta es secundaria, por hipoperfusión renal; la aldosterona baja con renina alta no es hiperaldosteronismo; el cortisol alto con ACTH baja es Cushing suprarrenal; y la renina alta con angiotensina II alta es secundaria.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap24",
+        "endocrino"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 1118-1120"
+    },
+    {
+      "id": "ap-c2-336",
+      "enunciado": "¿Qué enzima deficitaria causa más del 90% de la hiperplasia suprarrenal congénita?",
+      "alternativas": [
+        "17-alfa-hidroxilasa (CYP17A1)",
+        "21-hidroxilasa (CYP21A2) suprarrenal",
+        "11-beta-hidroxilasa (CYP11B1)",
+        "Aldosterona sintasa (CYP11B2)",
+        "3-beta-hidroxiesteroide deshidrogenasa"
+      ],
+      "respuesta": 1,
+      "pista": "Es el bloqueo más frecuente de la esteroidogenia suprarrenal.",
+      "argumento": "La deficiencia de 21-hidroxilasa (CYP21A2) causa más del 90% de la HSC, con cortisol bajo, ACTH alta, hiperplasia y desvío hacia andrógenos. La 17-alfa-hidroxilasa y la 11-beta-hidroxilasa producen formas menos frecuentes; la aldosterona sintasa no es el defecto de la HSC; y la 3-beta-hidroxiesteroide deshidrogenasa causa una forma rara y grave.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap24",
+        "endocrino"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 1120-1121"
+    },
+    {
+      "id": "ap-c2-337",
+      "enunciado": "¿Qué distingue la insuficiencia suprarrenal primaria de la secundaria?",
+      "alternativas": [
+        "Ausencia de hiperpigmentación con aldosterona normal",
+        "Hiperpotasemia con aldosterona alta y renina baja",
+        "Hiponatremia con ADH alta y volumen plasmático normal",
+        "Hiperpigmentación con POMC alta y aldosterona baja",
+        "Respuesta del cortisol a la ACTH exógena conservada"
+      ],
+      "respuesta": 3,
+      "pista": "Solo en la primaria se pierde el freno de la ACTH y suben POMC y MSH.",
+      "argumento": "La primaria tiene ACTH y POMC altas, hiperpigmentación y aldosterona baja con hiperpotasemia; la secundaria no pigmenta y conserva la aldosterona. La ausencia de hiperpigmentación con aldosterona normal describe la secundaria; la hiperpotasemia con aldosterona alta no es de Addison; la hiponatremia con ADH alta es de SIADH; y la respuesta conservada a la ACTH exógena también es de la secundaria.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap24",
+        "endocrino"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 1123-1125"
+    },
+    {
+      "id": "ap-c2-338",
+      "enunciado": "¿Cómo se establece la malignidad de un feocromocitoma?",
+      "alternativas": [
+        "Solo por la presencia de metástasis a distancia",
+        "Por el pleomorfismo celular y las mitosis atípicas",
+        "Por la monotonía celular y la cromatina en sal y pimienta",
+        "Por la positividad de cromogranina y sinaptofisina",
+        "Por el tamaño mayor de 100 g y la hemorragia interna"
+      ],
+      "respuesta": 0,
+      "pista": "Ni la atipia ni el tamaño bastan: hace falta diseminación.",
+      "argumento": "En el feocromocitoma la malignidad se define solo por metástasis; el pleomorfismo y las mitosis existen en tumores benignos y la monotonía se asocia a agresividad. La cromatina en sal y pimienta y los marcadores neuroendocrinos confirman el origen cromafín, no la malignidad; el tamaño y la hemorragia tampoco la definen.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap24",
+        "endocrino"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 1127-1128"
+    },
+    {
+      "id": "ap-c2-339",
+      "enunciado": "¿Qué combinación corresponde al MEN-2B?",
+      "alternativas": [
+        "Carcinoma medular, feocromocitoma e hiperparatiroidismo",
+        "Tumores de paratiroides, páncreas e hipófisis",
+        "Medular agresivo, feocromocitoma, neuromas y hábito marfanoide",
+        "Carcinoma medular, hiperparatiroidismo y mutación de CDKN1B",
+        "Carcinoma medular esporádico con hiperplasia de células C y RET somático"
+      ],
+      "respuesta": 2,
+      "pista": "El subtipo sin hiperparatiroidismo, pero con neuromas y fenotipo marfanoide.",
+      "argumento": "El MEN-2B asocia carcinoma medular agresivo, feocromocitoma, neuromas o ganglioneuromas y hábito marfanoide, sin hiperparatiroidismo. La primera opción es MEN-2A (Sipple); la segunda es MEN-1 (las tres P); la tercera mezcla MEN-2 con CDKN1B, que define el MEN-4; y la cuarta describe un medular esporádico, no un síndrome MEN.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap24",
+        "endocrino"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 1130"
+    }
+  ]
+}
