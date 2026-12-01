@@ -1,0 +1,486 @@
+{
+  "version": 1,
+  "titulo": "Anatomía Patológica C2 Extra: 14 Eritrocitos y trastornos hemorrágicos",
+  "preguntas": [
+    {
+      "id": "ap-c2e-086",
+      "enunciado": "¿Qué cambios iónicos acompañan a la polimerización de la HbS y vuelven irreversible la falciformación?",
+      "alternativas": [
+        "Entrada de potasio y agua con salida de calcio",
+        "Salida de calcio y entrada de potasio con retención de agua",
+        "Entrada de sodio y calcio con expansión del volumen y pérdida de deformabilidad",
+        "Salida de potasio y agua con entrada de calcio y deshidratación",
+        "Salida de sodio y calcio con hiperhidratación del eritrocito"
+      ],
+      "respuesta": 3,
+      "pista": "La célula se deshidrata y el calcio se acumula: la membrana queda dañada.",
+      "argumento": "La polimerización de la HbS desoxigenada abre canales que sacan K+ y agua y dejan entrar Ca2+; la deshidratación concentra la HbS y facilita más polimerización, mientras el calcio daña la membrana. Tras ciclos repetidos aparece la célula falciforme irreversible, cuya proporción se correlaciona con la hemólisis. La entrada de potasio o de sodio con expansión del volumen es el patrón inverso y no ocurre en la drepanocitosis.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap14",
+        "eritrocitos"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 641-642",
+      "diapo": "Clase 14, diapo 14"
+    },
+    {
+      "id": "ap-c2e-087",
+      "enunciado": "¿Qué cambio esplénico caracteriza a la drepanocitosis del adulto?",
+      "alternativas": [
+        "Atrofia fibrosa por infartos repetidos, con autoesplenectomía",
+        "Esplenomegalia progresiva con pulpa blanca hiperplásica",
+        "Bazo normal con sinusoides congestionados por eritrocitos normales",
+        "Quistes múltiples por infartos antiguos con parénquima conservado",
+        "Congestión de la pulpa roja con sinusoides dilatados llenos de falciformes"
+      ],
+      "respuesta": 0,
+      "pista": "La eritroestasia crónica no deja tejido: infarta y fibrosa el bazo.",
+      "argumento": "En la primera infancia el bazo crece por congestión de la pulpa roja y atrapamiento de falciformes; la eritroestasia crónica produce infartos, fibrosis y reducción progresiva, de modo que en la adolescencia o adultez queda una masa fibrosa atrófica, la autoesplenectomía. La esplenomegalia progresiva con pulpa blanca hiperplásica no corresponde; el bazo normal congestionado y la congestión con sinusoides dilatados describen la etapa inicial; y los quistes no son el patrón.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap14",
+        "eritrocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 642-643",
+      "diapo": "Clase 14, diapo 15"
+    },
+    {
+      "id": "ap-c2e-088",
+      "enunciado": "¿Qué hallazgo del frotis es propio de la drepanocitosis y traduce la asplenia?",
+      "alternativas": [
+        "Cuerpos de Heinz por oxidación de la globina",
+        "Esferocitos sin palidez central con CHCM elevada",
+        "Cuerpos de Howell-Jolly por asplenia funcional",
+        "Macroovalocitos con neutrófilos hipersegmentados",
+        "Esquistocitos con fragmentos triangulares"
+      ],
+      "respuesta": 2,
+      "pista": "Son restos nucleares que el bazo sano retira de la circulación.",
+      "argumento": "En la drepanocitosis el frotis muestra células falciformes irreversibles, reticulocitosis y dianocitos por deshidratación, además de cuerpos de Howell-Jolly, restos nucleares que persisten por la asplenia funcional. Los cuerpos de Heinz son globina precipitada del déficit de G6PD; los esferocitos son de la esferocitosis o de la hemólisis inmunitaria; los macroovalocitos son megaloblásticos; y los esquistocitos son de la hemólisis mecánica.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap14",
+        "eritrocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 642",
+      "diapo": "Clase 14, diapo 16"
+    },
+    {
+      "id": "ap-c2e-089",
+      "enunciado": "¿Qué consecuencia tiene el exceso de cadenas α en la β-talasemia?",
+      "alternativas": [
+        "Forma tetrámeros solubles γ4 que no dañan al precursor",
+        "Aumenta la afinidad de la hemoglobina por el oxígeno y prolonga la vida celular",
+        "Se une al hierro y lo deposita en el hígado sin daño medular",
+        "Es degradado por el bazo y no altera la eritropoyesis",
+        "Precipita en agregados insolubles y causa apoptosis de los precursores"
+      ],
+      "respuesta": 4,
+      "pista": "La cadena sin pareja no se pliega bien: se agrega y mata al precursor.",
+      "argumento": "En la β-talasemia falta la cadena β y el exceso de α forma agregados insolubles que dañan la membrana y provocan apoptosis de los precursores: es la eritropoyesis ineficaz. En la α-talasemia el exceso de γ forma Hb de Bart γ4 y el de β forma HbH β4, que son solubles y explican un cuadro más leve. El aumento de afinidad por el oxígeno es de la HbH; y el daño por hierro es secundario a la sobrecarga, no a la unión directa de la cadena α.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap14",
+        "eritrocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 645",
+      "diapo": "Clase 14, diapo 20"
+    },
+    {
+      "id": "ap-c2e-090",
+      "enunciado": "¿Qué parámetro separa la β-talasemia menor de la ferropenia?",
+      "alternativas": [
+        "Ferritina baja con saturación de transferrina bajo 15%",
+        "HbA2 elevada al 4-8% con ferritina y hierro sérico normales",
+        "VCM alto con macrocitosis y neutrófilos hipersegmentados en sangre",
+        "Electroforesis con banda de HbS y reticulocitosis marcada",
+        "Prueba de lisis osmótica positiva con esferocitos"
+      ],
+      "respuesta": 1,
+      "pista": "Las dos dan microcitosis; cambia el hierro y el porcentaje de HbA2.",
+      "argumento": "La β-talasemia menor es heterocigota, asintomática o con anemia leve, microcitosis e hipocromía, con ferritina y hierro normales y HbA2 elevada al 4-8% (normal 2,5%); en la ferropenia hay ferritina baja, TBC alta y saturación bajo 15%, y la HbA2 no sube. La macrocitosis con neutrófilos hipersegmentados es megaloblástica; la banda de HbS es drepanocitosis; y la lisis osmótica positiva es esferocitosis.",
+      "tipo": "suficiencia",
+      "tags": [
+        "c2e",
+        "cap14",
+        "eritrocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 647",
+      "diapo": "Clase 14, diapo 21"
+    },
+    {
+      "id": "ap-c2e-091",
+      "enunciado": "¿Qué hallazgo del frotis orienta a talasemia más que a ferropenia?",
+      "alternativas": [
+        "Microcitosis con palidez central que supera un tercio del diámetro eritrocitario",
+        "Células en lápiz y ausencia de hierro teñible en los macrófagos",
+        "Esferocitos hipercrómicos con CHCM elevada",
+        "Células en diana y punteado basófilo con reticulocitos bajos para la anemia",
+        "Esquistocitos y fragmentos triangulares con plaquetopenia"
+      ],
+      "respuesta": 3,
+      "pista": "La eritropoyesis ineficaz deja un frotis llamativo con reticulocitos insuficientes.",
+      "argumento": "En la talasemia el frotis muestra anisocitosis, poiquilocitosis, microcitosis, hipocromía, células en diana y punteado basófilo, con reticulocitos elevados pero menores de lo esperado por la eritropoyesis ineficaz, y normoblastos circulantes. La palidez central amplia y las células en lápiz son de la ferropenia; los esferocitos son de la esferocitosis; y los esquistocitos con plaquetopenia son de una microangiopatía.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap14",
+        "eritrocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 647",
+      "diapo": "Clase 14, diapo 22"
+    },
+    {
+      "id": "ap-c2e-092",
+      "enunciado": "¿Cuál es el defecto común a todas las anemias megaloblásticas?",
+      "alternativas": [
+        "Defecto de la síntesis de hemoglobina con microcitosis e hipocromía",
+        "Pérdida de membrana eritrocítica con esferocitos y eritroestasia esplénica",
+        "Alteración de la síntesis de ADN con hematopoyesis ineficaz",
+        "Falla de la célula madre con médula hipocelular y pancitopenia",
+        "Hemólisis intravascular por lisis mediada por complemento"
+      ],
+      "respuesta": 2,
+      "pista": "El denominador común es un problema de replicación, no de hemoglobina ni de membrana.",
+      "argumento": "Todas las causas de anemia megaloblástica (B12, folato, antagonistas) alteran la síntesis de ADN: la timidina no se forma y la replicación falla, con precursores grandes y apoptosis medular. La microcitosis hipocrómica es ferropenia o talasemia; los esferocitos son de la esferocitosis; la médula hipocelular es la aplasia; y la lisis por complemento es la HPN.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap14",
+        "eritrocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 651",
+      "diapo": "Clase 14, diapo 26"
+    },
+    {
+      "id": "ap-c2e-093",
+      "enunciado": "¿Qué alteración explica la anemia perniciosa?",
+      "alternativas": [
+        "Autoanticuerpos contra células parietales que eliminan el factor intrínseco",
+        "Déficit dietético de folato que bloquea la conversión de dUMP en dTMP",
+        "Resección yeyunal que suprime la absorción de metiltetrahidrofolato",
+        "Anticuerpos contra la transcobalamina II que impiden el transporte de cobalamina",
+        "Sobrecrecimiento bacteriano que consume el factor intrínseco gástrico"
+      ],
+      "respuesta": 0,
+      "pista": "El defecto no es la vitamina sino la proteína gástrica que la transporta al íleon.",
+      "argumento": "La anemia perniciosa es una gastritis autoinmunitaria del fondo: se pierden las células parietales, falta el factor intrínseco y la B12 no se absorbe en el íleon; hay además anticuerpos tipo I y II contra el complejo. El déficit de folato es otra causa de megaloblastosis, con absorción yeyunal; la resección ileal, no yeyunal, causa déficit de B12; la transcobalamina II transporta B12 en plasma y no participa en la ferropenia; y el sobrecrecimiento bacteriano compite por la vitamina sin destruir el factor intrínseco.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap14",
+        "eritrocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 652-654",
+      "diapo": "Clase 14, diapo 27"
+    },
+    {
+      "id": "ap-c2e-094",
+      "enunciado": "Además de los macroovalocitos, ¿qué hallazgo de sangre periférica caracteriza a la anemia megaloblástica?",
+      "alternativas": [
+        "Plaquetas gigantes con gránulos densos y agregación conservada",
+        "Esquistocitos con fragmentos triangulares y haptoglobina baja",
+        "Eritrocitos en lápiz con palidez central amplia",
+        "Cuerpos de Heinz con células mordidas en el frotis",
+        "Neutrófilos con cinco o más lóbulos en el núcleo"
+      ],
+      "respuesta": 4,
+      "pista": "El retraso de la síntesis de ADN también afecta a los precursores granulocíticos.",
+      "argumento": "El defecto de síntesis de ADN retrasa la maduración nuclear también en los granulocitos: aparecen neutrófilos hipersegmentados, con cinco o más lóbulos en lugar de los tres o cuatro normales, junto con macrocitos ovalados y reticulocitopenia. Las plaquetas gigantes son de la trombopoyesis acelerada; los esquistocitos y los cuerpos de Heinz pertenecen a otras hemólisis; y los eritrocitos en lápiz son de la ferropenia.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap14",
+        "eritrocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 651-652",
+      "diapo": "Clase 14, diapo 29"
+    },
+    {
+      "id": "ap-c2e-095",
+      "enunciado": "¿Qué lesión gástrica define la anemia perniciosa?",
+      "alternativas": [
+        "Hiperplasia de células G antrales con gastrinemia baja y úlceras múltiples",
+        "Gastritis atrófica del fondo con pérdida de células parietales y metaplasia",
+        "Infiltración linfocítica de la submucosa con engrosamiento de los pliegues",
+        "Atrofia vellositaria del duodeno con pérdida de vellosidades yeyunales",
+        "Metaplasia escamosa del antro con glándulas mucosas hipertróficas"
+      ],
+      "respuesta": 1,
+      "pista": "La lesión se ubica en el fondo y respeta el antro; busque qué células desaparecen.",
+      "argumento": "En la anemia perniciosa hay gastritis crónica atrófica del fondo, con pérdida de células parietales y principales, metaplasia intestinal y glositis atrófica; los cambios megaloblásticos de la mucosa revierten con B12, pero la atrofia y la metaplasia persisten porque son autoinmunitarias. La hiperplasia de células G es de la gastrinemia alta; la infiltración submucosa describe linfoma o enfermedad de Ménétrier; la atrofia vellositaria es de la enfermedad celíaca; y la metaplasia escamosa antral no corresponde.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap14",
+        "eritrocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 654",
+      "diapo": "Clase 14, diapo 32"
+    },
+    {
+      "id": "ap-c2e-096",
+      "enunciado": "¿Qué conjunto de hallazgos de frotis y médula corresponde a la ferropenia?",
+      "alternativas": [
+        "Macroovalocitos con neutrófilos hipersegmentados e hipercelularidad medular",
+        "Esferocitos hipercrómicos con prueba de lisis osmótica positiva",
+        "Células en diana con punteado basófilo y HbA2 elevada",
+        "Microcitosis con palidez central amplia y ausencia de hierro teñible",
+        "Dacriocitos con leucoeritroblastosis y médula infiltrada"
+      ],
+      "respuesta": 3,
+      "pista": "La tinción con azul de Prusia revela el dato medular decisivo.",
+      "argumento": "La ferropenia da eritrocitos microcíticos e hipocrómicos, con palidez central mayor de un tercio del diámetro y células en lápiz; en la médula, la tinción con azul de Prusia muestra ausencia de hierro en los macrófagos. Los macroovalocitos con neutrófilos hipersegmentados son megaloblásticos; los esferocitos son de la esferocitosis; las células en diana con HbA2 alta son de la β-talasemia menor; y los dacriocitos con leucoeritroblastosis son de la mieloptisis.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap14",
+        "eritrocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 658",
+      "diapo": "Clase 14, diapo 36"
+    },
+    {
+      "id": "ap-c2e-097",
+      "enunciado": "¿Qué caracteriza a la anemia aplásica adquirida idiosincrásica?",
+      "alternativas": [
+        "Depende de la dosis del tóxico y respeta la célula madre",
+        "Se debe a una mutación somática de PIGA en la célula madre",
+        "Reacción imprevisible a fármacos como cloranfenicol o carbamacepina",
+        "Es hereditaria por defecto de la telomerasa en todos los casos",
+        "Se debe a la infiltración de la médula por células neoplásicas metastásicas"
+      ],
+      "respuesta": 2,
+      "pista": "El cloranfenicol figura en las dos listas: una por dosis y otra por idiosincrasia.",
+      "argumento": "La anemia aplásica adquirida se divide en dosis-dependiente (alquilantes, antimetabolitos, benceno, radiación) e idiosincrásica, imprevisible y sin relación con la dosis (cloranfenicol, fenilbutazona, carbamacepina, sales de oro). Las hereditarias son la anemia de Fanconi y los defectos de la telomerasa, que no explican todos los casos; la mutación de PIGA es la HPN; y la infiltración neoplásica corresponde a la anemia mieloptísica.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap14",
+        "eritrocitos"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 659-660",
+      "diapo": "Clase 14, diapo 39"
+    },
+    {
+      "id": "ap-c2e-098",
+      "enunciado": "¿Qué distingue a la aplasia eritrocítica pura de la anemia aplásica?",
+      "alternativas": [
+        "Compromete solo los progenitores eritroides y deja intactas las demás líneas",
+        "Afecta las tres líneas con médula hipocelular y pancitopenia",
+        "Se debe siempre a una mutación hereditaria de la telomerasa",
+        "Produce pancitopenia con esplenomegalia y reticulocitosis",
+        "Es la forma que adopta siempre la infección por parvovirus B19 en inmunocompetentes"
+      ],
+      "respuesta": 0,
+      "pista": "Distinga una línea comprometida de las tres líneas.",
+      "argumento": "La aplasia eritrocítica pura suprime solo los progenitores eritroides: hay anemia con reticulocitopenia, pero leucocitos y plaquetas se conservan. La forma aguda la produce el parvovirus B19, sobre todo como crisis aplásica en anemias hemolíticas crónicas; la forma persistente aparece en inmunodeprimidos. La pancitopenia con médula hipocelular es la anemia aplásica; las formas crónicas se asocian a timoma y leucemia linfocítica de gránulos grandes, no a telomerasa; y la esplenomegalia no forma parte del cuadro.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap14",
+        "eritrocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 661",
+      "diapo": "Clase 14, diapo 43"
+    },
+    {
+      "id": "ap-c2e-099",
+      "enunciado": "¿Qué mecanismo de trombocitopenia corresponde al hiperesplenismo?",
+      "alternativas": [
+        "Secuestro de plaquetas viables en el bazo",
+        "Menor producción por reemplazo medular",
+        "Destrucción inmunitaria por autoanticuerpos",
+        "Consumo por microtrombos de fibrina",
+        "Dilución por transfusión masiva de hemoderivados"
+      ],
+      "respuesta": 0,
+      "pista": "El bazo guarda plaquetas sin destruirlas: la esplenectomía las recupera.",
+      "argumento": "El bazo secuestra normalmente 30-35% de las plaquetas y hasta 80-90% cuando está aumentado, sin destruirlas. La producción disminuida es de fármacos, infecciones, déficit de B12 o folato, aplasia o reemplazo medular; la destrucción inmunitaria es la PTI; el consumo por microtrombos es la CID y las microangiopatías; y la dilución es de la transfusión masiva.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap14",
+        "eritrocitos"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 663-664",
+      "diapo": "Clase 14, diapo 50"
+    },
+    {
+      "id": "ap-c2e-100",
+      "enunciado": "¿Qué hallazgo medular y periférico refleja la trombopoyesis acelerada de la PTI?",
+      "alternativas": [
+        "Megacariocitos disminuidos con plaquetas de tamaño normal",
+        "Megacariocitos normales con plaquetas hipogranulares y esferocitos",
+        "Médula hipocelular con ausencia de megacariocitos y pancitopenia",
+        "Médula infiltrada por linfocitos con plaquetas gigantes y dacriocitos",
+        "Megacariocitos aumentados e inmaduros con megatrombocitos periféricos"
+      ],
+      "respuesta": 4,
+      "pista": "La médula responde al descenso periférico: busque el signo de producción acelerada.",
+      "argumento": "En la PTI, los autoanticuerpos opsonizan las plaquetas para el bazo y la médula compensa con megacariocitos aumentados, algunos inmaduros y de núcleo único, mientras en sangre aparecen megatrombocitos; el bazo tiene tamaño normal. La médula hipocelular con ausencia de megacariocitos es la aplasia; la infiltración medular es la mieloptisis; y los esferocitos pertenecen a la hemólisis, no a la PTI.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap14",
+        "eritrocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 664",
+      "diapo": "Clase 14, diapo 52"
+    },
+    {
+      "id": "ap-c2e-101",
+      "enunciado": "¿Qué separa el SHU típico del atípico?",
+      "alternativas": [
+        "Déficit de ADAMTS13 en el típico y anticuerpos neutralizantes contra el factor VIII en el atípico",
+        "Toxina Shiga de E. coli O157:H7 en el típico y defectos del complemento en el atípico",
+        "Herencia por mutación de VHL en el típico y origen postinfeccioso en el atípico",
+        "TP prolongado en el típico y TP y TTPa normales en el atípico",
+        "Afectación exclusiva de adultos en el típico y de niños con diarrea en el atípico"
+      ],
+      "respuesta": 1,
+      "pista": "Uno daña el endotelio por una toxina bacteriana y el otro por falta de control del complemento.",
+      "argumento": "El SHU típico sigue a una infección por E. coli O157:H7 productora de toxina Shiga, que lesiona el endotelio; el atípico se debe a deficiencias hereditarias o adquiridas de reguladores de la vía alterna (factor H, CD46, factor I). El déficit de ADAMTS13 define la PTT, y el SHU mantiene ADAMTS13 normal; la mutación de VHL es la policitemia de Chuvash; el TP y el TTPa suelen ser normales en ambas; y la edad no las separa.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap14",
+        "eritrocitos"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 665-666",
+      "diapo": "Clase 14, diapo 54"
+    },
+    {
+      "id": "ap-c2e-102",
+      "enunciado": "En la enfermedad de von Willebrand, ¿qué tipo corresponde a un defecto cualitativo del factor?",
+      "alternativas": [
+        "Tipo 1, con déficit leve o moderado de una proteína estructuralmente normal",
+        "Tipo 3, con síntesis casi nula y factor VIII también descendido",
+        "Tipo 1, con multímeros gigantes que activan plaquetas de forma espontánea",
+        "Tipo 3, con proteína presente pero incapaz de unirse al colágeno",
+        "Tipo 2, con pérdida de los multímeros de alto y mediano peso molecular"
+      ],
+      "respuesta": 4,
+      "pista": "Separe cantidad de calidad: el tipo 3 es el déficit cuantitativo extremo.",
+      "argumento": "Los tipos 1 y 3 son cuantitativos: el 1 es un déficit leve o moderado con proteína normal y el 3 una síntesis casi nula, recesiva, con factor VIII bajo. El tipo 2 es cualitativo, sobre todo el 2A, con ausencia de multímeros grandes e intermedios. Los multímeros gigantes que activan plaquetas corresponden al déficit de ADAMTS13, no a la enfermedad de von Willebrand.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap14",
+        "eritrocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 668",
+      "diapo": "Clase 14, diapo 56"
+    },
+    {
+      "id": "ap-c2e-103",
+      "enunciado": "¿Qué distingue la hemofilia B de la hemofilia A?",
+      "alternativas": [
+        "La herencia autosómica dominante de la B frente a la recesiva ligada al cromosoma X de la A",
+        "El factor deficitario, IX en la B y VIII en la A, con clínica y pruebas idénticas",
+        "El TP prolongado en la B y el TTPa prolongado en la A",
+        "La presencia de petequias en la B y de hemartrosis en la A",
+        "La ausencia de hemorragias profundas en la hemofilia B"
+      ],
+      "respuesta": 1,
+      "pista": "Las dos comparten herencia y patrón de laboratorio; cambia la proteína deficitaria.",
+      "argumento": "Ambas son recesivas ligadas al X, con TTPa prolongado y TP normal, hemartrosis y hematomas sin petequias; se distinguen solo por la dosificación del factor, VIII en la A y IX en la B, que activan juntos el factor X. La herencia autosómica es de la enfermedad de von Willebrand; el TP no se prolonga en ninguna; las petequias son de la trombocitopenia; y la hemofilia B también da hemorragias profundas.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap14",
+        "eritrocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 669",
+      "diapo": "Clase 14, diapo 58"
+    },
+    {
+      "id": "ap-c2e-104",
+      "enunciado": "¿Qué dos mecanismos desencadenan la coagulación intravascular diseminada?",
+      "alternativas": [
+        "Déficit de ADAMTS13 con acumulación de multímeros de von Willebrand gigantes",
+        "Autoanticuerpos contra GpIIb-IIIa y secuestro esplénico de plaquetas",
+        "Déficit de factor H y activación espontánea de la vía alterna",
+        "Liberación de factor tisular a la circulación y lesión extensa del endotelio",
+        "Toxina Shiga sobre el endotelio glomerular y agregación plaquetaria"
+      ],
+      "respuesta": 3,
+      "pista": "Uno es un procoagulante soluble y el otro, la pérdida de la barrera antitrombótica.",
+      "argumento": "La CID se desencadena por liberación de factor tisular o procoagulantes (placenta, feto muerto, moco de adenocarcinomas) y por lesión endotelial extensa (sepsis con TNF, meningococos, rickettsias). El déficit de ADAMTS13 es la PTT; los anticuerpos anti-GpIIb-IIIa, la PTI; el déficit de factor H, el SHU atípico; y la toxina Shiga, el SHU típico.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap14",
+        "eritrocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 669-670",
+      "diapo": "Clase 14, diapo 59"
+    },
+    {
+      "id": "ap-c2e-105",
+      "enunciado": "¿Qué lesión de la CID se asocia a la meningococemia?",
+      "alternativas": [
+        "Necrosis cortical renal bilateral por microtrombos glomerulares",
+        "Membranas hialinas alveolares con edema pulmonar y exudado de fibrina denso",
+        "Hemorragias suprarrenales bilaterales masivas por trombos de la cortical",
+        "Microinfartos cerebrales con hemorragia simultánea",
+        "Infartos esplénicos múltiples con fibrosis capsular"
+      ],
+      "respuesta": 2,
+      "pista": "El síndrome de Waterhouse-Friderichsen une meningococemia, CID y colapso.",
+      "argumento": "En la meningococemia, los trombos de fibrina en la microcirculación de la corteza suprarrenal producen hemorragias suprarrenales masivas, el síndrome de Waterhouse-Friderichsen. Las membranas hialinas alveolares son del daño pulmonar difuso; los microinfartos cerebrales con hemorragia y la necrosis cortical renal son otras lesiones de la CID, pero no las suprarrenales; y la fibrosis esplénica no es un hallazgo de CID.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap14",
+        "eritrocitos"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 670",
+      "diapo": "Clase 14, diapo 61"
+    }
+  ]
+}

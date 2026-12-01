@@ -1,0 +1,438 @@
+{
+  "version": 1,
+  "titulo": "Anatomía Patológica C2 Extra: 20 Riñón",
+  "preguntas": [
+    {
+      "id": "ap-c2e-237",
+      "enunciado": "¿En qué cuatro componentes morfológicos se dividen las nefropatías para facilitar su estudio?",
+      "alternativas": [
+        "Glomérulos, cápsula de Bowman, pelvis y uréter",
+        "Glomérulos, túbulos, intersticio y vasos sanguíneos renales",
+        "Corteza, médula, papila y seno renal",
+        "Túbulos proximales, asas de Henle, túbulos distales y conductos colectores",
+        "Arterias renales, arteriolas, capilares glomerulares y vénulas"
+      ],
+      "respuesta": 1,
+      "pista": "Cuatro estructuras del parénquima, no segmentos de la nefrona.",
+      "argumento": "La clase abre con la división de las nefropatías según el componente afectado: glomerular, tubular, intersticial y vascular. Esa división ordena el estudio y explica por qué cada grupo da un síndrome distinto. Los segmentos de la nefrona son subdivisiones del componente tubular, y corteza, médula, pelvis y uréter son regiones anatómicas, no componentes.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap20",
+        "rinon"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 896",
+      "diapo": "Clase 20, diapo 2"
+    },
+    {
+      "id": "ap-c2e-238",
+      "enunciado": "¿Cómo se agrupan las glomerulopatías en la tabla 20.2?",
+      "alternativas": [
+        "Primarias, sistémicas con afectación glomerular y hereditarias",
+        "Primarias, secundarias a infección y por depósito de complemento",
+        "Glomerulonefritis proliferativas, no proliferativas y esclerosantes",
+        "Inmunomediadas, metabólicas y por microangiopatía trombótica",
+        "Agudas, subagudas y crónicas según el tiempo de evolución"
+      ],
+      "respuesta": 0,
+      "pista": "El criterio es de dónde viene la lesión: riñón solo, enfermedad general o mutación.",
+      "argumento": "La tabla 20.2 ordena las glomerulopatías en primarias (la lesión nace en el riñón: GN aguda proliferativa, GNRP, membranosa, cambios mínimos, GEFS, GNMP, depósitos densos, nefropatía IgA), sistémicas con afectación glomerular (LES, diabetes, amiloidosis, Goodpasture, vasculitis, Schönlein-Henoch) y hereditarias (Alport, MBG delgada, Fabry).",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap20",
+        "rinon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 897",
+      "diapo": "Clase 20, diapo 4"
+    },
+    {
+      "id": "ap-c2e-239",
+      "enunciado": "¿Qué síndrome glomerular se define por hematuria glomerular o proteinuria subnefrótica, sin síndrome nefrítico ni nefrótico?",
+      "alternativas": [
+        "Síndrome nefrítico, con hematuria, azoemia y oliguria",
+        "Síndrome nefrótico, con proteinuria sobre 3,5 g/día e hipoalbuminemia",
+        "Glomerulonefritis rápidamente progresiva, con nefritis aguda, proteinuria e insuficiencia renal aguda",
+        "Anomalías urinarias aisladas, con hematuria glomerular o proteinuria subnefrótica",
+        "Enfermedad renal crónica, con azoemia que evoluciona a uremia"
+      ],
+      "respuesta": 3,
+      "pista": "El enunciado niega los dos grandes síndromes; queda el hallazgo urinario puro.",
+      "argumento": "La tabla 20.3 lista cinco síndromes glomerulares: nefrítico, GNRP, nefrótico, enfermedad renal crónica y anomalías urinarias aisladas. Este último se define justamente por hematuria glomerular o proteinuria subnefrótica, sin edema, hipertensión ni proteinuria masiva. El nefrítico exige hematuria con azoemia y oliguria; el nefrótico, proteinuria sobre 3,5 g/día con hipoalbuminemia; la GNRP agrega insuficiencia renal aguda.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap20",
+        "rinon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 897",
+      "diapo": "Clase 20, diapo 5"
+    },
+    {
+      "id": "ap-c2e-240",
+      "enunciado": "¿Qué rasgos separan clínicamente las nefropatías tubulointersticiales de las glomerulopatías?",
+      "alternativas": [
+        "Proteinuria masiva con hipoalbuminemia y cilindros hemáticos",
+        "Hematuria con hipertensión y oliguria de instalación brusca",
+        "Ausencia de síndrome nefrítico o nefrótico y defectos de función tubular",
+        "Descenso del filtrado glomerular sin alteración de la concentración urinaria",
+        "Edema generalizado con hiperlipidemia y lipiduria"
+      ],
+      "respuesta": 2,
+      "pista": "Lo que falta y lo que sobra: no hay síndrome glomerular, pero sí falla tubular.",
+      "argumento": "La clase enumera los marcadores: ausencia de síndrome nefrítico o nefrótico, presencia de defectos de función tubular, deterioro de la capacidad de concentrar la orina con poliuria o nicturia, pérdida de sal, menor excreción de ácidos con acidosis metabólica y defectos aislados de reabsorción o secreción. El filtrado glomerular puede caer, pero lo característico es el defecto tubular.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap20",
+        "rinon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 926",
+      "diapo": "Clase 20, diapo 14"
+    },
+    {
+      "id": "ap-c2e-241",
+      "enunciado": "¿Qué diferencia el patrón de necrosis tubular de la LTA isquémica y la tóxica?",
+      "alternativas": [
+        "Isquémica extensa y continua en el túbulo proximal; tóxica parcheada con tramos cortos",
+        "Ambas afectan solo el túbulo distal y respetan el túbulo proximal",
+        "Isquémica con necrosis papilar; tóxica con necrosis cortical",
+        "Isquémica parcheada con tramos cortos; tóxica extensa y continua en el túbulo proximal",
+        "Ambas respetan la rama ascendente del asa de Henle y dejan cilindros solo en el túbulo proximal"
+      ],
+      "respuesta": 3,
+      "pista": "Compare extensión de la necrosis y segmento más afectado.",
+      "argumento": "En la isquémica la necrosis es parcheada, con longitudes cortas de túbulo afectadas y zonas intactas entre ellas, con tubulorrexis y cilindros; los segmentos rectos proximales y la rama ascendente del asa son los más vulnerables. En la tóxica la necrosis es extensa y continua del túbulo contorneado proximal, con necrosis también del asa ascendente. Ambos tipos dejan cilindros en túbulos distales y conductos colectores.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap20",
+        "rinon"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 925",
+      "diapo": "Clase 20, diapo 12"
+    },
+    {
+      "id": "ap-c2e-242",
+      "enunciado": "¿Qué hallazgo tubular caracteriza la intoxicación por etilenglicol?",
+      "alternativas": [
+        "Inclusiones acidófilas grandes en el túbulo proximal que luego se descaman y calcifican",
+        "Necrosis papilar con conservación de los esbozos tubulares",
+        "Balonamiento y degeneración hidrópica del túbulo proximal con cristales de oxalato",
+        "Cilindros de cadenas ligeras rodeados de células gigantes",
+        "Infiltrado eosinofílico intersticial con granulomas no necrosantes"
+      ],
+      "respuesta": 2,
+      "pista": "Dos datos juntos: degeneración vacuolar y un cristal.",
+      "argumento": "La clase contrapone dos tóxicos: el cloruro mercúrico produce inclusiones acidófilas grandes que luego se descaman y calcifican, y el etilenglicol produce balonamiento y degeneración hidrópica o vacuolar de los túbulos contorneados proximales, con cristales de oxalato cálcico en la luz. Los cilindros de cadenas ligeras son del mieloma y el infiltrado eosinofílico es de la nefritis medicamentosa.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap20",
+        "rinon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 925",
+      "diapo": "Clase 20, diapo 11"
+    },
+    {
+      "id": "ap-c2e-243",
+      "enunciado": "¿Qué tres mecanismos de lesión renal describen los agentes nefrotóxicos?",
+      "alternativas": [
+        "Necrosis papilar, pionefrosis y absceso perinéfrico",
+        "Glomerulonefritis, vasculitis y amiloidosis",
+        "Obstrucción ureteral, reflujo vesicoureteral y litiasis",
+        "Reacción intersticial inmunitaria, necrosis tubular aguda y lesión acumulativa subclínica",
+        "Nefroesclerosis hialina benigna, hiperplasia fibroelástica de arterias interlobulillares y trombosis arteriolar"
+      ],
+      "respuesta": 3,
+      "pista": "Una es inmunitaria, una es aguda y una es lenta y silenciosa.",
+      "argumento": "La clase enumera tres mecanismos: desencadenar una reacción intersticial inmunitaria, como la nefritis aguda por hipersensibilidad por meticilina; causar lesión o necrosis tubular aguda; y producir una lesión subclínica pero acumulativa de los túbulos que tarda años en evolucionar a nefropatía crónica. La nefritis medicamentosa es la segunda causa más habitual de lesión renal aguda.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap20",
+        "rinon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 931",
+      "diapo": "Clase 20, diapo 28"
+    },
+    {
+      "id": "ap-c2e-244",
+      "enunciado": "¿Qué hallazgos histológicos definen la nefritis intersticial aguda medicamentosa?",
+      "alternativas": [
+        "Edema intersticial con eosinófilos, tubulitis y granulomas no necrosantes",
+        "Necrosis caseosa con células gigantes de Langhans y fibrosis periférica",
+        "Proliferación mesangial difusa con semilunas y depósitos granulares de IgG y C3 en la membrana basal",
+        "Infiltrado neutrofílico intratubular con abscesos corticales en cuña",
+        "Túbulos dilatados con cilindros coloides y glomérulos esclerosados"
+      ],
+      "respuesta": 0,
+      "pista": "Piense en una reacción de hipersensibilidad: qué célula sobra y qué estructura se inflama.",
+      "argumento": "La morfología muestra edema intersticial variable y a menudo pronunciado, con infiltrado de células mononucleadas, sobre todo linfocitos y macrófagos, más eosinófilos y neutrófilos; la inflamación es más manifiesta en la médula. Con meticilina y tiacidas aparecen granulomas intersticiales no necrosantes al romperse los túbulos, y la tubulitis linfocitaria es frecuente. Los glomérulos son normales, salvo con AINE, donde puede coexistir enfermedad con cambios mínimos.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap20",
+        "rinon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 932",
+      "diapo": "Clase 20, diapo 30"
+    },
+    {
+      "id": "ap-c2e-245",
+      "enunciado": "¿En qué entidades se describe la necrosis papilar y qué territorio afecta?",
+      "alternativas": [
+        "En glomerulonefritis crónica y nefropatía IgA; afecta la corteza superficial con cicatrices simétricas",
+        "En diabetes, drepanocitosis y obstrucción; afecta las puntas o los dos tercios distales de las pirámides",
+        "En pielonefritis xantogranulomatosa; afecta los cálices y la pelvis",
+        "En nefroesclerosis maligna; afecta las arteriolas y los glomérulos",
+        "En poliquistosis del adulto; afecta la médula con quistes"
+      ],
+      "respuesta": 1,
+      "pista": "Tres contextos con médula hipóxica o presión alta, y el tercio apical de la pirámide.",
+      "argumento": "La necrosis papilar se describe en diabéticos, en la drepanocitosis y en la obstrucción de vías urinarias; suele ser bilateral y afecta una o todas las pirámides. Al corte, las puntas o los dos tercios distales muestran áreas de necrosis blanca grisácea o amarilla, con necrosis coagulativa isquémica y conservación de los esbozos tubulares; la respuesta leucocítica se limita al borde entre tejido conservado y destruido.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap20",
+        "rinon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 928",
+      "diapo": "Clase 20, diapo 18"
+    },
+    {
+      "id": "ap-c2e-246",
+      "enunciado": "¿Qué distingue la pionefrosis del absceso perinéfrico?",
+      "alternativas": [
+        "La pionefrosis es un absceso que cruza la cápsula; el absceso perinéfrico llena la pelvis",
+        "Ambas son colecciones de pus en el parénquima, sin relación con la obstrucción",
+        "La pionefrosis llena pelvis, cálices y uréter de pus por obstrucción total; el absceso perinéfrico cruza la cápsula",
+        "La pionefrosis es una forma de pielonefritis crónica con macrófagos espumosos; el absceso perinéfrico es una necrosis papilar",
+        "La pionefrosis afecta solo la médula; el absceso perinéfrico afecta solo la corteza"
+      ],
+      "respuesta": 2,
+      "pista": "Una queda dentro del sistema colector; la otra atraviesa un límite anatómico.",
+      "argumento": "La pionefrosis aparece cuando la obstrucción es total o casi completa, sobre todo alta: el exudado supurativo no puede drenar y la pelvis, los cálices y el uréter se llenan de pus. El absceso perinéfrico es la extensión de la inflamación supurada a través de la cápsula renal hacia el tejido perinéfrico. Los macrófagos espumosos corresponden a la pielonefritis xantogranulomatosa.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap20",
+        "rinon"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 928-929",
+      "diapo": "Clase 20, diapo 19"
+    },
+    {
+      "id": "ap-c2e-247",
+      "enunciado": "¿Qué es la nefroesclerosis?",
+      "alternativas": [
+        "La fibrosis intersticial difusa que sigue a cualquier glomerulonefritis crónica, con cicatrices simétricas",
+        "La patología renal por esclerosis de arteriolas y pequeñas arterias, ligada a hipertensión",
+        "La necrosis fibrinoide de arteriolas aferentes por microangiopatía trombótica",
+        "El depósito de amiloide en las arteriolas renales con proteinuria",
+        "La esclerosis glomerular global por pérdida de nefronas tras ablación"
+      ],
+      "respuesta": 1,
+      "pista": "El nombre describe el vaso afectado y su desencadenante habitual.",
+      "argumento": "La clase define la nefroesclerosis como la patología renal asociada a la esclerosis de las arteriolas y pequeñas arterias renales, estrechamente ligada a la hipertensión, que puede ser causa o consecuencia. El estrechamiento luminal produce isquemia focal con glomeruloesclerosis y daño tubulointersticial, y deja una superficie granular fina y correosa.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap20",
+        "rinon"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 935",
+      "diapo": "Clase 20, diapo 32"
+    },
+    {
+      "id": "ap-c2e-248",
+      "enunciado": "¿Qué anomalías congénitas y del desarrollo renal enumera la clase?",
+      "alternativas": [
+        "Agenesia renal, hipoplasia, riñones ectópicos y riñones en herradura",
+        "Poliquistosis dominante, poliquistosis recesiva, riñón esponjoso medular y nefronoptisis",
+        "Displasia multiquística, quistes simples y enfermedad quística adquirida",
+        "Reflujo vesicoureteral, estenosis ureteropélvica y válvulas uretrales",
+        "Síndrome de Alport, MBG delgada y enfermedad de Fabry"
+      ],
+      "respuesta": 0,
+      "pista": "Cuatro defectos de número, tamaño y posición, no de parénquima quístico.",
+      "argumento": "La clase agrupa en anomalías congénitas y del desarrollo la agenesia renal, la hipoplasia, los riñones ectópicos y los riñones en herradura. Las poliquistosis, el esponjoso medular, la nefronoptisis y la displasia multiquística forman el grupo aparte de nefropatías quísticas; el reflujo y la estenosis son obstructivas; Alport, MBG delgada y Fabry son glomerulopatías hereditarias.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap20",
+        "rinon"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P2",
+      "fuente": "Solo clase",
+      "diapo": "Clase 20, diapo 37"
+    },
+    {
+      "id": "ap-c2e-249",
+      "enunciado": "¿Qué caracteriza a la nefronoptisis juvenil familiar?",
+      "alternativas": [
+        "Autosómica recesiva, quistes corticomedulares, pérdida de sal y poliuria con insuficiencia progresiva",
+        "Herencia autosómica dominante, quistes grandes bilaterales de 3 a 4 cm y aneurismas del polígono de Willis",
+        "Sin herencia, quistes medulares visibles en la urografía y evolución benigna",
+        "Sin herencia, riñones irregulares con quistes de tamaño variable y cartílago",
+        "Adquirida en diálisis, con degeneración quística y riesgo de neoplasia"
+      ],
+      "respuesta": 0,
+      "pista": "Quistes pequeños en la unión corticomedular y un túbulo que no reabsorbe sal.",
+      "argumento": "En la tabla 20.12 la nefronoptisis juvenil familiar es autosómica recesiva, con quistes corticomedulares y disminución del volumen renal; clínicamente da pérdida de sal, poliuria, retraso del crecimiento y anemia, y evoluciona a insuficiencia renal progresiva de inicio en la infancia. El esponjoso medular no tiene herencia y es benigno; la displasia multiquística es irregular y con cartílago; la quística adquirida aparece en diálisis.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap20",
+        "rinon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 944",
+      "diapo": "Clase 20, diapo 39"
+    },
+    {
+      "id": "ap-c2e-250",
+      "enunciado": "¿Qué caracteriza a la enfermedad renal quística adquirida?",
+      "alternativas": [
+        "Quistes corticales de 1 a 5 cm con líquido claro y evolución benigna",
+        "Quistes medulares visibles en la urografía excretora, con litiasis recurrente",
+        "Degeneración quística en nefropatía terminal, con hemorragia, eritrocitosis y riesgo de neoplasia",
+        "Riñones irregulares con quistes de tamaño variable y asociación con otras anomalías renales, con cartílago",
+        "Quistes hepáticos en el 40% de los casos con aneurismas saculares"
+      ],
+      "respuesta": 2,
+      "pista": "Depende de la diálisis y es la única quística con riesgo tumoral alto.",
+      "argumento": "La enfermedad quística adquirida aparece en la nefropatía terminal por diálisis prolongada: degeneración quística con hemorragia, eritrocitosis y neoplasia, y dependencia de la diálisis como evolución. Los quistes simples son benignos, el esponjoso medular da litiasis recurrente y la displasia multiquística se asocia a otras anomalías renales. El riesgo de carcinoma de células renales llega a ser hasta 100 veces mayor.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap20",
+        "rinon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 945",
+      "diapo": "Clase 20, diapo 39"
+    },
+    {
+      "id": "ap-c2e-251",
+      "enunciado": "¿Qué mecanismo explica la dilatación de la pelvis y los cálices en la hidronefrosis?",
+      "alternativas": [
+        "La filtración glomerular cesa de inmediato y la orina retenida distiende la pelvis",
+        "La filtración persiste y el filtrado difunde retrógradamente al intersticio",
+        "El aumento de la presión venosa renal produce trasudación hacia el sistema colector",
+        "La obstrucción linfática impide la reabsorción de la orina pelviana",
+        "La necrosis papilar libera detritus que obstruyen los cálices"
+      ],
+      "respuesta": 1,
+      "pista": "El glomérulo sigue filtrando aunque la salida esté cerrada.",
+      "argumento": "Pese a la obstrucción completa, la filtración glomerular persiste y el filtrado difunde retrógradamente al intersticio y a los espacios perirrenales, por lo que la pelvis y los cálices se dilatan mucho. La presión retrógrada atrofia los túbulos y comprime la vasculatura medular; los primeros déficits funcionales son tubulares, con pérdida de la capacidad de concentración, y el filtrado glomerular falla más tarde.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap20",
+        "rinon"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 946",
+      "diapo": "Clase 20, diapo 47"
+    },
+    {
+      "id": "ap-c2e-252",
+      "enunciado": "¿Qué distingue al cálculo de ácido úrico del resto de las litiasis?",
+      "alternativas": [
+        "Es el más frecuente y deriva de la hipercalciuria idiopática",
+        "Se forma por infección urinaria por bacterias ureasa positivas y da fosfato amónico magnésico",
+        "Depende de la cistinuria hereditaria y es el más raro de todos",
+        "Se asocia a hiperuricemia y a orina ácida, y es menos frecuente que el cálcico",
+        "Es el único que carece de matriz orgánica de mucoproteína"
+      ],
+      "respuesta": 3,
+      "pista": "Recuerde el trastorno metabólico y el pH que lo precipita.",
+      "argumento": "En la tabla 20.13 el ácido úrico es menos frecuente que el cálcico y se asocia a hiperuricemia, a hiperuricuria o es idiopático en la mitad de las litiasis úricas. El cálcico es el grupo mayoritario, la estruvita deriva de bacterias ureasa positivas y la cistina de la cistinuria hereditaria. Todos los cálculos contienen matriz orgánica de mucoproteína.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap20",
+        "rinon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 947",
+      "diapo": "Clase 20, diapo 50"
+    },
+    {
+      "id": "ap-c2e-253",
+      "enunciado": "¿Qué caracteriza al adenoma papilar renal?",
+      "alternativas": [
+        "Tumor medular de células cromófobas con halo perinuclear e hipodiploidía",
+        "Tumor de vasos, músculo liso y grasa asociado a esclerosis tuberosa",
+        "Tumor cortical menor de 1,5 cm, sin atipias, con trisomías 7 y 17",
+        "Masa amarilla de células claras con pérdida de 3p y gen VHL",
+        "Células eosinófilas con abundantes mitocondrias y cicatriz central"
+      ],
+      "respuesta": 2,
+      "pista": "Comparte citogenética con el carcinoma papilar y se separa por tamaño.",
+      "argumento": "El adenoma papilar renal es un hallazgo de autopsia en 7 a 22%, cortical, menor de 1,5 cm, pálido amarillento o gris, papilar y sin atipias. Comparte la inmunohistoquímica y la citogenética con el carcinoma papilar de bajo grado, con trisomías 7 y 17; el umbral clásico de 3 cm separa los que metastatizan, aunque algunos expertos consideran malignos todos los adenomas. El oncocitoma es marrón con cicatriz central y el angiomiolipoma tiene los tres tejidos.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap20",
+        "rinon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 948",
+      "diapo": "Clase 20, diapo 53"
+    },
+    {
+      "id": "ap-c2e-254",
+      "enunciado": "¿Qué caracteriza al carcinoma del conducto colector?",
+      "alternativas": [
+        "Variante frecuente, cortical, con células claras ricas en glucógeno y lípidos",
+        "Variante rara, medular, con canales irregulares y epitelio atípico en tachuela",
+        "Tumor papilar multifocal con macrófagos espumosos y cuerpos de psamoma",
+        "Tumor de células eosinófilas pálidas con halo perinuclear en láminas sólidas",
+        "Tumor de células cúbicas en papilas, con trisomías 7 y 17 y pérdida del cromosoma Y"
+      ],
+      "respuesta": 1,
+      "pista": "Es la variante de peor pronóstico por histología, con un patrón de células en clavo.",
+      "argumento": "El carcinoma del conducto colector, también llamado de Bellini, es una variante rara que muestra canales irregulares revestidos por un epitelio intensamente atípico con patrón en tachuela. Los cambios sarcomatoides son infrecuentes en todos los tipos y marcan mal pronóstico. Las células claras corresponden al carcinoma de células claras, las papilas con macrófagos espumosos al papilar y el halo perinuclear al cromófobo.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap20",
+        "rinon"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 950",
+      "diapo": "Clase 20, diapo 55"
+    }
+  ]
+}

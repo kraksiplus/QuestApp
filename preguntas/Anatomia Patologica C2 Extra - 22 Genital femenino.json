@@ -1,0 +1,678 @@
+{
+  "version": 1,
+  "titulo": "Anatomía Patológica C2 Extra: 22 Genital femenino",
+  "preguntas": [
+    {
+      "id": "ap-c2e-272",
+      "enunciado": "¿Qué hallazgo histológico define la infección por molusco contagioso?",
+      "alternativas": [
+        "Inclusiones víricas intracitoplásmicas en una pápula en cúpula con el centro hundido",
+        "Células escamosas multinucleadas con inclusiones intranucleares de aspecto en vidrio esmerilado",
+        "Hifas y seudoesporas entre el exudado cremoso que cubre la mucosa vaginal",
+        "Coilocitos con núcleo agrandado e hipercromático y halo perinuclear",
+        "Trofoblasto hiperplásico con vellosidades coriónicas hidrópicas y cisternas"
+      ],
+      "respuesta": 0,
+      "pista": "El centro hundido de la pápula y el compartimento donde se ven las inclusiones.",
+      "argumento": "El molusco contagioso es un poxvirus que produce pápulas en cúpula con centro umbilicado y, en la biopsia, inclusiones víricas intracitoplásmicas. El VHS deja células multinucleadas con inclusiones intranucleares en vidrio esmerilado; Candida muestra hifas y seudoesporas; el VPH produce coilocitos; la mola hidatidiforme muestra trofoblasto hiperplásico con vellosidades hidrópicas.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap22",
+        "genital_femenino"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 988",
+      "diapo": "Clase 22, diapo 4"
+    },
+    {
+      "id": "ap-c2e-273",
+      "enunciado": "¿Cuál es la constitución histológica del hidroadenoma papilar vulvar?",
+      "alternativas": [
+        "Nidos de células pequeñas inmaduras que infiltran la dermis sin maduración superficial",
+        "Proyecciones papilares con epitelio cilíndrico secretor y células mioepiteliales",
+        "Células grandes de citoplasma claro dispersas en la epidermis, PAS positivas",
+        "Quiste revestido por epitelio transicional o escamoso por obstrucción del conducto",
+        "Glándulas adosadas y ramificadas con pérdida de polaridad y nucléolos prominentes"
+      ],
+      "respuesta": 1,
+      "pista": "Es la lesión que se confunde con un carcinoma por su patrón papilar.",
+      "argumento": "El hidroadenoma papilar es un nódulo bien delimitado de los labios mayores o pliegues interlabiales, con proyecciones papilares revestidas por epitelio cilíndrico secretor y una capa de células mioepiteliales, idéntico al papiloma intraductal de la mama. Los nidos infiltrantes corresponden al carcinoma basaloide; las células claras PAS positivas, a la enfermedad de Paget; el quiste transicional, a Bartholin; las glándulas adosadas, a la hiperplasia endometrial atípica.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap22",
+        "genital_femenino"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 993",
+      "diapo": "Clase 22, diapo 12"
+    },
+    {
+      "id": "ap-c2e-274",
+      "enunciado": "¿Qué rasgos definen la neoplasia intraepitelial vulvar clásica?",
+      "alternativas": [
+        "Atipia de la capa basal con maduración de las capas superficiales conservada",
+        "Hiperqueratosis y acantosis sin atipia, con infiltrado linfocítico ocasional",
+        "Atipia nuclear, mitosis y ausencia de maduración en todo el espesor del epitelio",
+        "Células de Paget grandes de citoplasma claro que se disponen una a una dentro de la epidermis",
+        "Nidos invasores de células escamosas con perlas de queratina en el centro"
+      ],
+      "respuesta": 2,
+      "pista": "La VIN clásica reproduce en la vulva el espectro de las SIL cervicales.",
+      "argumento": "La VIN clásica, positiva para VPH, muestra atipia nuclear, mitosis y ausencia de maduración en todo el espesor del epitelio, análoga a las SIL del cérvix, sin invasión. La atipia basal con maduración superficial conservada define la VIN diferenciada, negativa para VPH; la hiperqueratosis sin atipia es hiperplasia escamosa; las células claras intraepidérmicas son de Paget; los nidos con perlas corresponden al carcinoma queratinizante.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap22",
+        "genital_femenino"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 992",
+      "diapo": "Clase 22, diapo 9"
+    },
+    {
+      "id": "ap-c2e-275",
+      "enunciado": "¿Qué par morfológico distingue el carcinoma vulvar basaloide del queratinizante?",
+      "alternativas": [
+        "El basaloide muestra perlas escamosas centrales y queratinización abundante; el queratinizante, células pequeñas con necrosis central",
+        "El basaloide nace de la VIN diferenciada y el queratinizante de la VIN clásica, ambos sin relación con el VPH",
+        "El basaloide expresa VPH de bajo riesgo y el queratinizante VPH-16, por lo que solo el segundo es multicéntrico",
+        "El basaloide forma nidos de células pequeñas inmaduras sin perlas; el queratinizante, nidos con perlas escamosas",
+        "El basaloide permanece intraepitelial y el queratinizante invade la dermis desde las primeras mitosis"
+      ],
+      "respuesta": 3,
+      "pista": "Uno es VPH positivo y de células inmaduras; el otro, VPH negativo y queratinizante.",
+      "argumento": "El carcinoma basaloide, VPH positivo, está formado por nidos de células pequeñas inmaduras sin maduración ni perlas, a menudo con necrosis central. El queratinizante, VPH negativo, muestra nidos invasores con perlas escamosas. La VIN clásica precede al basaloide y la VIN diferenciada al queratinizante; ambos son carcinomas invasores, no lesiones intraepiteliales.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap22",
+        "genital_femenino"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 992",
+      "diapo": "Clase 22, diapo 9"
+    },
+    {
+      "id": "ap-c2e-276",
+      "enunciado": "¿De qué depende la vía de diseminación ganglionar del carcinoma epidermoide de vagina?",
+      "alternativas": [
+        "Del tamaño tumoral: los mayores de 4 cm drenan a los ganglios inguinales y los menores a los iliacos",
+        "De la presencia de VPH: los positivos drenan a ingle y los negativos a iliacos",
+        "De la edad: antes de la menopausia drena a iliacos y después a ingle",
+        "Del grado histológico: los bien diferenciados drenan a iliacos y los indiferenciados a ingle",
+        "De la altura: los dos tercios inferiores drenan a ganglios inguinales y la parte superior a iliacos"
+      ],
+      "respuesta": 4,
+      "pista": "Siga el drenaje linfático desde la vagina hacia arriba.",
+      "argumento": "Los dos tercios inferiores de la vagina drenan a los ganglios inguinales y la parte superior a los iliacos. El carcinoma epidermoide primario se asocia a VPH de alto riesgo, surge sobre neoplasia intraepitelial vaginal y afecta con más frecuencia la pared posterior cerca del ectocérvix. El tamaño, el estado de VPH, la edad y el grado no definen la vía de drenaje.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap22",
+        "genital_femenino"
+      ],
+      "dificultad": "media",
+      "prioridad": "P3",
+      "fuente": "Robbins 10e, p. 994",
+      "diapo": "Clase 22, diapo 15"
+    },
+    {
+      "id": "ap-c2e-277",
+      "enunciado": "¿Qué rasgo histológico distingue al carcinoma epidermoide del adenocarcinoma de cérvix?",
+      "alternativas": [
+        "El epidermoide forma glándulas mucinosas y el adenocarcinoma queratiniza",
+        "Queratiniza con puentes intercelulares; el adenocarcinoma forma glándulas",
+        "El epidermoide crece en sábanas sin atipia y el adenocarcinoma es siempre in situ",
+        "El epidermoide deriva del endocérvix y el adenocarcinoma del ectocérvix",
+        "El epidermoide se asocia a adenovirus y el adenocarcinoma a VPH de bajo riesgo"
+      ],
+      "respuesta": 1,
+      "pista": "El epidermoide sigue siendo ampliamente el más frecuente.",
+      "argumento": "La queratinización con perlas y puentes intercelulares define al epidermoide; las luces glandulares con mucina definen al adenocarcinoma. Ambos derivan de la zona de transformación y se asocian a VPH de alto riesgo.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap22",
+        "genital_femenino"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 998-999",
+      "diapo": "Clase 22, diapo 22"
+    },
+    {
+      "id": "ap-c2e-278",
+      "enunciado": "¿Qué proteína del VPH participa en la formación del halo perinuclear del coilocito?",
+      "alternativas": [
+        "E6, que degrada p53 y permite la acumulación de vacuolas citoplasmáticas",
+        "E7, que degrada RB y libera el freno del ciclo celular",
+        "L1, que forma la cápside del virión maduro",
+        "E5, que se sitúa en las membranas del retículo endoplásmico",
+        "E2, que regula la transcripción y la replicación episómica"
+      ],
+      "respuesta": 3,
+      "pista": "El halo es una vacuola perinuclear, no un efecto sobre p53 ni sobre RB.",
+      "argumento": "E5 se ubica en las membranas del retículo endoplásmico y crea vacuolas perinucleares que se ven como halos; junto con las alteraciones nucleares constituye la atipia coilocítica. E6 degrada p53 y E7 degrada RB, lo que explica la proliferación pero no la vacuola; L1 es proteína de cápside y E2 regula la transcripción y la replicación del genoma episómico.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap22",
+        "genital_femenino"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 997",
+      "diapo": "Clase 22, diapo 19"
+    },
+    {
+      "id": "ap-c2e-279",
+      "enunciado": "¿Qué mecanismo mantiene el pH vaginal ácido y qué lo rompe?",
+      "alternativas": [
+        "Los estrógenos acidifican de forma directa la mucosa vaginal y su descenso en la menopausia elimina toda la protección",
+        "Los bacilos de Döderlein secretan un moco alcalino que neutraliza la flora vaginal y la mantiene estable durante el ciclo",
+        "La progesterona induce vacuolas de glucógeno y su caída eleva el pH por encima de 6",
+        "Las células escamosas superficiales liberan ácido nítrico que inhibe el crecimiento bacteriano",
+        "Los lactobacilos fermentan el glucógeno a ácido láctico; la hemorragia, el coito o los antibióticos alcalinizan el medio"
+      ],
+      "respuesta": 4,
+      "pista": "El glucógeno epitelial es el sustrato y la flora lo convierte en ácido.",
+      "argumento": "En la menarquia los estrógenos inducen vacuolas de glucógeno en el epitelio escamoso; los lactobacilos lo fermentan a ácido láctico, mantienen el pH bajo 4,5 y producen peróxido de hidrógeno. La hemorragia, el coito, las duchas o los antibióticos que suprimen lactobacilos alcalinizan el medio y permiten el sobrecrecimiento de otros gérmenes, con cervicitis o vaginitis.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap22",
+        "genital_femenino"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 995",
+      "diapo": "Clase 22, diapo 18"
+    },
+    {
+      "id": "ap-c2e-280",
+      "enunciado": "Según el grupo de edad, ¿qué causa de hemorragia uterina anómala corresponde a la posmenopausia?",
+      "alternativas": [
+        "Atrofia endometrial y lesiones anatómicas como carcinoma, hiperplasia y pólipos",
+        "Ciclo anovulatorio y trastornos de la coagulación, con lesiones anatómicas excepcionales",
+        "Pubertad precoz de origen hipotalámico, hipofisario u ovárico",
+        "Complicaciones de la gestación, como aborto y embarazo ectópico",
+        "Fase lútea inadecuada como única causa funcional"
+      ],
+      "respuesta": 0,
+      "pista": "En la posmenopausia falta el estímulo estrogénico y predominan las lesiones anatómicas.",
+      "argumento": "En la posmenopausia la causa funcional es la atrofia endometrial y se suman lesiones anatómicas como carcinoma, hiperplasia y pólipos. El ciclo anovulatorio y los trastornos de la coagulación corresponden a la adolescencia; la pubertad precoz a la prepubertad; las complicaciones de la gestación y la fase lútea inadecuada a la edad fértil.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap22",
+        "genital_femenino"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 1003",
+      "diapo": "Clase 22, diapo 29"
+    },
+    {
+      "id": "ap-c2e-281",
+      "enunciado": "¿En qué contexto aparece la endometritis aguda y qué la caracteriza?",
+      "alternativas": [
+        "Por tuberculosis miliar, con granulomas caseosos y células gigantes de Langhans",
+        "Tras partos o abortos, por bacterias, con inflamación inespecífica del estroma",
+        "Por DIU o tejido gestacional retenido, con células plasmáticas en el estroma",
+        "Por Chlamydia en el 15% de los casos, con glándulas en hoja de sierra",
+        "En la posmenopausia, con glándulas quísticas dilatadas y estroma denso"
+      ],
+      "respuesta": 1,
+      "pista": "Es poco frecuente y se limita a las infecciones bacterianas posparto.",
+      "argumento": "La endometritis aguda es infrecuente y se limita a infecciones bacterianas que aparecen después de partos o abortos, con inflamación inespecífica del estroma rica en neutrófilos; el legrado con antibióticos la resuelve rápido. La tuberculosis y las células plasmáticas corresponden a la endometritis crónica; Chlamydia se asocia a EIP crónica; la atrofia con glándulas quísticas es un patrón posmenopáusico.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap22",
+        "genital_femenino"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 1004",
+      "diapo": "Clase 22, diapo 30"
+    },
+    {
+      "id": "ap-c2e-282",
+      "enunciado": "¿Con qué carcinomas ováricos se vincula la endometriosis peritoneal y ovárica?",
+      "alternativas": [
+        "Con el carcinoma seroso de alto grado y el carcinoma mucinoso primario",
+        "Con el tumor de células de la granulosa y el disgerminoma",
+        "Con el carcinoma endometrioide y el carcinoma de células claras",
+        "Con el tumor de Brenner y el teratoma inmaduro",
+        "Con el tumor de Krukenberg y el carcinoma de células transicionales"
+      ],
+      "respuesta": 2,
+      "pista": "Los dos carcinomas comparten mutaciones con la endometriosis asociada.",
+      "argumento": "La endometriosis peritoneal y ovárica puede preceder a carcinomas endometrioides y de células claras, que comparten mutaciones de ARID1A, PIK3CA y PTEN y aparecen una década antes. El seroso de alto grado se origina en el epitelio tubárico; el mucinoso se mueve por KRAS; granulosa, disgerminoma, Brenner, teratoma y Krukenberg pertenecen a otros grupos.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap22",
+        "genital_femenino"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 1005",
+      "diapo": "Clase 22, diapo 33"
+    },
+    {
+      "id": "ap-c2e-283",
+      "enunciado": "¿Qué alteraciones moleculares definen la vía PI3K/AKT del carcinoma endometrioide?",
+      "alternativas": [
+        "TP53 mutado en más del 90%, aneuploidía y amplificación de CCNE1",
+        "Fusión JAZF1-SUZ12 y sobreexpresión de receptores de estrógeno",
+        "Mutaciones de CTNNB1 y de POLE con la mayor carga mutacional conocida",
+        "Pérdida de PTEN, PIK3CA activadora, KRAS y pérdida de ARID1A",
+        "Amplificación de ERBB2 y BRAF con TP53 conservado"
+      ],
+      "respuesta": 3,
+      "pista": "El tipo I pierde el freno de PTEN y activa PI3K.",
+      "argumento": "La vía PI3K/AKT se activa por pérdida de PTEN en 30 a 80%, PIK3CA activadora en cerca del 40%, KRAS en cerca del 25% y pérdida de ARID1A en un tercio. TP53 y la aneuploidía son del tipo II seroso; JAZF1-SUZ12 corresponde al sarcoma del estroma endometrial; POLE y CTNNB1 definen otros subtipos moleculares; ERBB2 y BRAF pertenecen al seroso ovárico de bajo grado.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap22",
+        "genital_femenino"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 1009-1010",
+      "diapo": "Clase 22, diapo 38"
+    },
+    {
+      "id": "ap-c2e-284",
+      "enunciado": "¿Qué lesión precede al carcinoma seroso endometrial y qué tinción la identifica?",
+      "alternativas": [
+        "La hiperplasia atípica o neoplasia intraepitelial endometrial, con pérdida de PTEN y tinción negativa para p53",
+        "El adenosarcoma, con estroma maligno y glándulas benignas",
+        "El carcinosarcoma, con componentes epitelial y mesenquimatoso malignos",
+        "El pólipo endometrial, con reordenamientos cromosómicos estromales",
+        "El carcinoma intraepitelial endometrial seroso, con expresión intensa y difusa de p53"
+      ],
+      "respuesta": 4,
+      "pista": "El precursor in situ del seroso ya acumula p53 en los núcleos.",
+      "argumento": "El carcinoma intraepitelial endometrial seroso reviste las glándulas sin invasión patente y muestra p53 intensa y difusa, igual que el carcinoma seroso invasor; TP53 está mutado en más del 90% de los carcinomas y en cerca del 75% del precursor, lo que lo convierte en evento temprano. La hiperplasia atípica precede al endometrioide; adenosarcoma y carcinosarcoma son otras neoplasias; el pólipo rara vez maligniza.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap22",
+        "genital_femenino"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 1011",
+      "diapo": "Clase 22, diapo 40"
+    },
+    {
+      "id": "ap-c2e-285",
+      "enunciado": "¿Qué alteración molecular caracteriza al leiomioma uterino frente al leiomiosarcoma?",
+      "alternativas": [
+        "Mutación de MED12 con cariotipo simple en el leiomioma",
+        "Cariotipo complejo con TP53 mutado en el leiomioma",
+        "Fusión JAZF1-SUZ12 con infiltración del miometrio en el leiomioma",
+        "Mutación de DICER1 con diferenciación de Sertoli-Leydig en el leiomioma",
+        "Inestabilidad de microsatélites por hipermetilación de MLH1 en el leiomioma"
+      ],
+      "respuesta": 0,
+      "pista": "El leiomioma tiene cariotipo simple, a diferencia del sarcoma.",
+      "argumento": "El leiomioma es monoclonal y tiene alteraciones simples, sobre todo MED12, con cariotipo estable. El cariotipo complejo con TP53 mutado y atipia marcada corresponde al leiomiosarcoma, que es la distinción pronóstica clave.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap22",
+        "genital_femenino"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 1014",
+      "diapo": "Clase 22, diapo 44"
+    },
+    {
+      "id": "ap-c2e-286",
+      "enunciado": "¿Cómo se clasifican los tumores ováricos según su célula de origen?",
+      "alternativas": [
+        "Benignos, borderline y malignos según el grado de atipia nuclear",
+        "Epiteliales de superficie y estroma, de cordones sexuales y estroma, germinales y metastásicos",
+        "Serosos, mucinosos, endometrioides y de células claras según el tipo de mucina y de diferenciación epitelial",
+        "Funcionantes y no funcionantes según la producción hormonal",
+        "Unilaterales y bilaterales según el comportamiento clínico"
+      ],
+      "respuesta": 1,
+      "pista": "La clasificación de la OMS sigue el linaje celular, no el grado ni la lateralidad.",
+      "argumento": "Se clasifican en tumores del epitelio superficial y estroma (serosos, mucinosos, endometrioides, células claras, Brenner), de cordones sexuales y estroma (granulosa, fibroma, tecoma, Sertoli-Leydig), de células germinales y metastásicos. Benigno, borderline y maligno es el grado; seroso y mucinoso es la diferenciación epitelial; funcionante y la lateralidad son descriptores clínicos.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap22",
+        "genital_femenino"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 1017",
+      "diapo": "Clase 22, diapo 50"
+    },
+    {
+      "id": "ap-c2e-287",
+      "enunciado": "¿Qué distingue un tumor seroso borderline de un cistoadenoma seroso benigno?",
+      "alternativas": [
+        "Invasión franca del estroma con atipia nuclear marcada y mitosis atípicas",
+        "Ausencia de cilios y mucina apical abundante en células cilíndricas altas",
+        "Mayor complejidad de las papilas estromales y estratificación epitelial, sin invasión del estroma",
+        "Presencia de cuerpos de psamoma como único criterio de malignidad",
+        "Bilateralidad obligatoria con afectación difusa de la superficie ovárica y del epiplón en todos los casos"
+      ],
+      "respuesta": 2,
+      "pista": "El borderline gana complejidad papilar y atipia leve, pero respeta el estroma.",
+      "argumento": "El borderline muestra mayor complejidad de las papilas estromales, estratificación epitelial y atipia nuclear leve, sin invasión del estroma; el benigno tiene pared quística lisa con papilas mínimas y células ciliadas. La invasión franca define carcinoma; la mucina apical es del mucinoso; los psamomas son frecuentes pero inespecíficos; la bilateralidad es frecuente, no obligatoria.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap22",
+        "genital_femenino"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 1019",
+      "diapo": "Clase 22, diapo 52"
+    },
+    {
+      "id": "ap-c2e-288",
+      "enunciado": "¿Qué perfil genético separa el carcinoma seroso ovárico de bajo grado del de alto grado?",
+      "alternativas": [
+        "Bajo grado: TP53 mutado con alta frecuencia; alto grado: KRAS, BRAF o ERBB2 con TP53 conservado",
+        "Ambos: TP53 mutado, con distinta carga de amplificaciones",
+        "Bajo grado: PTEN y ARID1A; alto grado: CTNNB1 y POLE",
+        "Bajo grado: KRAS, BRAF o ERBB2 con TP53 nativo; alto grado: TP53 mutado en casi todos",
+        "Bajo grado: BRCA1 en línea germinal; alto grado: MED12 mutado"
+      ],
+      "respuesta": 3,
+      "pista": "El de bajo grado viene de un borderline y conserva TP53.",
+      "argumento": "Los serosos de bajo grado derivan de tumores borderline y llevan mutaciones de KRAS, BRAF o ERBB2 con TP53 nativo. Los de alto grado tienen TP53 mutado en casi todos, sin KRAS ni BRAF, con amplificaciones como PIK3CA y deleciones como RB. BRCA en línea germinal predispone al alto grado; PTEN y ARID1A son del endometrioide; MED12 es del leiomioma.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap22",
+        "genital_femenino"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 1019",
+      "diapo": "Clase 22, diapo 53"
+    },
+    {
+      "id": "ap-c2e-289",
+      "enunciado": "¿Qué patrón se considera precursor del carcinoma seroso ovárico de bajo grado?",
+      "alternativas": [
+        "El carcinoma intraepitelial tubárico seroso de las fimbrias, con células idénticas al seroso de alto grado",
+        "El endometrioma con atipia del revestimiento quístico",
+        "El teratoma quístico maduro con transformación epidermoide",
+        "El tumor de Brenner con nidos de epitelio transicional",
+        "El carcinoma micropapilar, con papilas frágiles y complejidad creciente"
+      ],
+      "respuesta": 4,
+      "pista": "Es un patrón papilar delicado dentro del grupo seroso de bajo grado.",
+      "argumento": "El carcinoma micropapilar, con papilas frágiles y complejidad creciente, es el precursor del carcinoma seroso de bajo grado. El carcinoma intraepitelial tubárico seroso de las fimbrias precede al seroso de alto grado; la endometriosis atípica precede al endometrioide y de células claras; el teratoma maligniza a carcinoma epidermoide; el tumor de Brenner pertenece al grupo transicional.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap22",
+        "genital_femenino"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 1019-1020",
+      "diapo": "Clase 22, diapo 53"
+    },
+    {
+      "id": "ap-c2e-290",
+      "enunciado": "¿Qué oncogén se encuentra mutado de forma constante en los tumores mucinosos ováricos?",
+      "alternativas": [
+        "KRAS, con la misma mutación en las áreas benignas, borderline y carcinomatosas",
+        "TP53, mutado desde el cistoadenoma benigno hasta el carcinoma mucinoso invasor",
+        "BRCA1, presente en la mayoría de los carcinomas mucinosos primarios de alto grado",
+        "MED12, la misma mutación que comparten los leiomiomas y leiomiosarcomas uterinos",
+        "JAZF1, fusionado con genes polycomb"
+      ],
+      "respuesta": 0,
+      "pista": "La mutación se repite en todos los componentes del mismo tumor.",
+      "argumento": "KRAS está mutado en cerca del 58% de los cistoadenomas, 75 a 86% de los borderline y 85% de los carcinomas mucinosos, con mutaciones idénticas en las áreas benignas, borderline y malignas del mismo tumor, lo que apoya una progresión secuencial. TP53 es del seroso de alto grado; BRCA1 predispone al seroso; MED12 es uterino; JAZF1 corresponde al sarcoma del estroma endometrial.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap22",
+        "genital_femenino"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 1020",
+      "diapo": "Clase 22, diapo 57"
+    },
+    {
+      "id": "ap-c2e-291",
+      "enunciado": "¿Qué rasgos morfológicos orientan a que un tumor mucinoso ovárico sea metastásico y no primario?",
+      "alternativas": [
+        "Unilateral, grande y con epitelio mucinoso de tipo intestinal",
+        "Bilateral, con implantes de superficie y patrón multinodular",
+        "Quístico, multiloculado y con mucina en la luz de los quistes",
+        "Con células caliciformes y sin atipia en el revestimiento",
+        "Con cuerpos de psamoma y papilas en el revestimiento"
+      ],
+      "respuesta": 1,
+      "pista": "La superficie ovárica casi nunca se afecta y la bilateralidad es rara.",
+      "argumento": "La bilateralidad, los implantes de superficie y el crecimiento multinodular hablan de diseminación desde otro órgano, casi siempre el tubo digestivo. El mucinoso primario suele ser unilateral, quístico y multiloculado.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap22",
+        "genital_femenino"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 1020",
+      "diapo": "Clase 22, diapo 57"
+    },
+    {
+      "id": "ap-c2e-292",
+      "enunciado": "¿Qué hallazgos morfológicos definen al teratoma quístico maduro del ovario?",
+      "alternativas": [
+        "Masa sólida con neuroepitelio inmaduro y gradación histológica",
+        "Quiste con pelo y sebo, revestido por epitelio escamoso con anejos",
+        "Quiste con células en anillo de sello y mucina extracelular",
+        "Papilas con cuerpos de psamoma en el revestimiento",
+        "Tejido tiroideo funcionante con síndrome carcinoide"
+      ],
+      "respuesta": 1,
+      "pista": "Es el quiste dermoide: pelo, sebo y una pared de piel.",
+      "argumento": "El teratoma maduro es quístico, con pelo y sebo, revestido por epitelio escamoso y anejos cutáneos, y puede tener tejido de las tres capas. El neuroepitelio inmaduro corresponde al teratoma inmaduro y el anillo de sello al tumor mucinoso.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap22",
+        "genital_femenino"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 1023-1024",
+      "diapo": "Clase 22, diapo 64"
+    },
+    {
+      "id": "ap-c2e-293",
+      "enunciado": "¿De qué depende el grado histológico del teratoma ovárico inmaduro?",
+      "alternativas": [
+        "Del número de mitosis en el epitelio escamoso maduro y de la necrosis",
+        "De la presencia de pelo y material sebáceo dentro de la masa",
+        "Del tamaño tumoral y de la bilateralidad al momento del diagnóstico",
+        "De la proporción de neuroepitelio inmaduro presente en el tumor",
+        "De la cantidad de tejido tiroideo funcionante y de la elevación de hCG"
+      ],
+      "respuesta": 3,
+      "pista": "El neuroepitelio primitivo es el tejido que manda en el pronóstico.",
+      "argumento": "El grado I a III depende de la proporción de neuroepitelio inmaduro y predice la diseminación extraovárica. El teratoma inmaduro es voluminoso, sólido, con necrosis y hemorragia y tejidos inmaduros como neuroepitelio, cartílago, hueso y músculo. El pelo y el sebo son del teratoma maduro; el tamaño y la lateralidad no gradúan; el tejido tiroideo define el estruma ovárico.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap22",
+        "genital_femenino"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 1024",
+      "diapo": "Clase 22, diapo 68"
+    },
+    {
+      "id": "ap-c2e-294",
+      "enunciado": "¿Qué morfología corresponde al disgerminoma ovárico?",
+      "alternativas": [
+        "Cordones de células con cuerpos de Call-Exner rellenos de material acidófilo y tinción positiva para inhibina",
+        "Células en anillo de sello con mucina, bilaterales y de origen gástrico",
+        "Vellosidades hidrópicas con proliferación trofoblástica circunferencial",
+        "Nidos de epitelio transicional dentro de un estroma fibroso denso",
+        "Células grandes vesiculosas de citoplasma claro en láminas, con estroma infiltrado por linfocitos"
+      ],
+      "respuesta": 4,
+      "pista": "Es el homólogo ovárico del seminoma.",
+      "argumento": "El disgerminoma muestra células grandes vesiculosas de citoplasma transparente, límites definidos y núcleos centrales, en láminas o cordones separados por estroma escaso infiltrado por linfocitos, a veces con granulomas no necrosantes; es el homólogo del seminoma. Los cuerpos de Call-Exner con inhibina son del tumor granuloso; los anillos de sello del Krukenberg; las vellosidades hidrópicas de la mola; los nidos transicionales del Brenner.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap22",
+        "genital_femenino"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 1024-1025",
+      "diapo": "Clase 22, diapo 70"
+    },
+    {
+      "id": "ap-c2e-295",
+      "enunciado": "¿Qué tumor ovárico produce virilización y muestra túbulos de Sertoli?",
+      "alternativas": [
+        "El tumor de Sertoli-Leydig, con túbulos y células de Leydig eosinófilas",
+        "El fibroma, con células fusiformes productoras de colágeno y síndrome de Meigs asociado",
+        "El tecoma, con células cargadas de lípidos y estrogenización",
+        "El tumor de células de la granulosa, con FOXL2 mutado e inhibina elevada",
+        "El disgerminoma, con células claras y linfocitos en el estroma"
+      ],
+      "respuesta": 0,
+      "pista": "Es un tumor de cordones sexuales con diferenciación testicular.",
+      "argumento": "El tumor de Sertoli-Leydig es unilateral, sólido y de color pardo dorado, con túbulos de Sertoli y células de Leydig eosinófilas; produce andrógenos y causa masculinización o desfeminización, con DICER1 mutado en más del 50%. El fibroma y el tecoma son del estroma; el tumor granuloso estrogeniza; el disgerminoma es germinal.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap22",
+        "genital_femenino"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 1027",
+      "diapo": "Clase 22, diapo 78"
+    },
+    {
+      "id": "ap-c2e-296",
+      "enunciado": "¿Qué diferencia las vellosidades coriónicas del primer trimestre de las del tercero?",
+      "alternativas": [
+        "En el primero el estroma es fibroso y avascular, mientras que en el tercero reaparecen las dos capas epiteliales completas",
+        "Dos capas, sincitio y citotrofoblasto; al final el citotrofoblasto es ralo",
+        "En el primero predomina el citotrofoblasto y en el tercero el sincitio desaparece por completo",
+        "En el primero hay nudos sincitiales abundantes y vellosidades con cisternas, y en el tercero el trofoblasto se estratifica",
+        "En el primero las vellosidades son avasculares y en el tercero el trofoblasto se hace estratificado"
+      ],
+      "respuesta": 1,
+      "pista": "Compare el número de capas epiteliales y la densidad de capilares.",
+      "argumento": "Las vellosidades del primer trimestre tienen estroma laxo y dos capas, sincitiotrofoblasto externo y citotrofoblasto interno. En el tercero el citotrofoblasto es muy ralo y el estroma muestra una red densa de capilares dilatados. Los nudos sincitiales y las cisternas son cambios isquémicos o molares, no parte de la maduración normal.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap22",
+        "genital_femenino"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 1028-1030",
+      "diapo": "Clase 22, diapo 81"
+    },
+    {
+      "id": "ap-c2e-297",
+      "enunciado": "¿Qué lesión de los vasos deciduales caracteriza a la preeclampsia?",
+      "alternativas": [
+        "Conversión fisiológica completa de las arterias espirales en vasos de gran capacidad",
+        "Trombosis venosa masiva del espacio intervelloso sin lesión arterial",
+        "Aterosis aguda, con necrosis fibrinoide y depósito de lípidos en la íntima",
+        "Hiperplasia de la media con hipertrofia del músculo liso y endotelio intacto",
+        "Vellositis crónica con infiltrado linfocítico en el estroma velloso"
+      ],
+      "respuesta": 2,
+      "pista": "La conversión fisiológica normal es justamente lo que falta.",
+      "argumento": "En la preeclampsia los vasos deciduales muestran trombos, ausencia de la conversión fisiológica normal, necrosis fibrinoide y aterosis aguda, con depósito de lípidos en la íntima y macrófagos subendoteliales. La conversión completa es el hallazgo normal; la trombosis venosa aislada no define la lesión; la vellositis crónica corresponde a una infección placentaria hematógena.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap22",
+        "genital_femenino"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 1032-1033",
+      "diapo": "Clase 22, diapo 87"
+    },
+    {
+      "id": "ap-c2e-298",
+      "enunciado": "¿Qué distingue la infección placentaria ascendente de la hematógena?",
+      "alternativas": [
+        "La ascendente produce vellositis crónica por agentes del grupo TORCH y la hematógena, corioamnionitis neutrofílica",
+        "Ambas producen vellositis granulomatosa y se distinguen solo por el cultivo",
+        "La ascendente afecta solo la decidua y la hematógena solo el cordón umbilical",
+        "La ascendente da corioamnionitis aguda con neutrófilos y vasculitis umbilical; la hematógena, vellositis",
+        "La ascendente es siempre vírica y la hematógena siempre bacteriana"
+      ],
+      "respuesta": 3,
+      "pista": "Una sube desde el canal del parto y la otra llega por la sangre materna.",
+      "argumento": "La vía ascendente es la más frecuente, bacteriana, con corioamnionitis aguda de neutrófilos, rotura prematura de membranas y respuesta fetal de vasculitis umbilical. La hematógena produce vellositis aguda, como con Listeria, o vellositis crónica con el grupo TORCH. Las demás opciones invierten las vías o reducen la infección a un solo compartimento.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap22",
+        "genital_femenino"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 1031",
+      "diapo": "Clase 22, diapo 83"
+    },
+    {
+      "id": "ap-c2e-299",
+      "enunciado": "¿Qué caracteriza al tumor trofoblástico del lecho placentario?",
+      "alternativas": [
+        "Vellosidades hidrópicas que invaden el miometrio y los vasos y pueden embolizar al pulmón y al encéfalo",
+        "Citotrofoblasto y sincitiotrofoblasto malignos sin vellosidades coriónicas",
+        "Diploide androgenético con proliferación trofoblástica circunferencial",
+        "Trofoblasto con hCG muy elevada y vellosidades festoneadas con cisternas",
+        "Proliferación del trofoblasto intermedio extravelloso, con lactógeno placentario humano"
+      ],
+      "respuesta": 4,
+      "pista": "Es la cuarta entidad del grupo y deriva del trofoblasto extravelloso.",
+      "argumento": "El TTLP es una proliferación del trofoblasto intermedio extravelloso que produce lactógeno placentario humano, con hCG moderadamente elevada y una masa uterina que sangra o causa amenorrea; puede seguir a gestación normal, aborto o mola. La mola invasiva tiene vellosidades hidrópicas; el coriocarcinoma carece de vellosidades; la mola completa es diploide androgenética con hCG muy elevada.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap22",
+        "genital_femenino"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P3",
+      "fuente": "Robbins 10e, p. 1035",
+      "diapo": "Clase 22, diapo 88"
+    }
+  ]
+}

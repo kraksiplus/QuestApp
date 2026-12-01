@@ -1,0 +1,726 @@
+{
+  "version": 1,
+  "titulo": "Anatomía Patológica C2 Extra: 13 Leucocitos, ganglios, bazo y timo",
+  "preguntas": [
+    {
+      "id": "ap-c2e-056",
+      "enunciado": "¿Cómo se agrupan los mecanismos que producen neutropenia?",
+      "alternativas": [
+        "Granulocitopoyesis inadecuada o ineficaz frente a destrucción o confinamiento periférico",
+        "Aumento de producción medular frente a descenso de la extravasación hacia los tejidos periféricos",
+        "Secuestro esplénico aislado frente a hemodilución por expansión del volumen plasmático",
+        "Falla de autorrenovación de la célula madre frente a bloqueo de la diferenciación",
+        "Déficit de inmunoglobulinas frente a déficit de factores de crecimiento de estirpe"
+      ],
+      "respuesta": 0,
+      "pista": "Separe lo que falla en la fábrica medular de lo que se pierde en la periferia.",
+      "argumento": "El texto agrupa las neutropenias en granulocitopoyesis inadecuada o ineficaz, por supresión de células madre, fármacos, hematopoyesis ineficaz o formas congénitas, y en aumento de la destrucción o del confinamiento periférico de neutrófilos, por mecanismo inmunitario, esplenomegalia o mayor utilización periférica. El aumento de producción y el descenso de la extravasación son mecanismos de leucocitosis. El secuestro esplénico es una causa dentro del segundo grupo y la hemodilución no produce una neutropenia verdadera. La falla de autorrenovación y el bloqueo de la diferenciación describen neoplasias mieloides. El déficit de inmunoglobulinas no es la agrupación que usa el capítulo.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap13",
+        "leucocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 586",
+      "diapo": "Clase 13, diapo 3"
+    },
+    {
+      "id": "ap-c2e-057",
+      "enunciado": "¿Qué mecanismo explica la leucocitosis que aparece durante el ejercicio?",
+      "alternativas": [
+        "Aumento de la producción medular por factores de crecimiento",
+        "Aumento de la liberación desde las reservas medulares",
+        "Descenso de la migración de los leucocitos desde la sangre",
+        "Descenso de la extravasación de los leucocitos hacia los tejidos",
+        "Reducción del secuestro esplénico de los elementos formes"
+      ],
+      "respuesta": 2,
+      "pista": "El ejercicio no fabrica células ni las devuelve desde la médula.",
+      "argumento": "El ejercicio y las catecolaminas elevan el recuento por descenso de la migración, es decir, por menor salida de leucocitos desde la sangre. Los glucocorticoides actúan por descenso de la extravasación hacia los tejidos. El aumento de producción medular corresponde a inflamación crónica, causas paraneoplásicas y neoplasias mieloproliferativas. El aumento de liberación desde reservas medulares es el mecanismo de la inflamación aguda. La reducción del secuestro esplénico no es un mecanismo descrito en la tabla.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap13",
+        "leucocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 587",
+      "diapo": "Clase 13, diapo 5"
+    },
+    {
+      "id": "ap-c2e-058",
+      "enunciado": "¿Qué hallazgo distingue la linfoadenitis aguda inespecífica causada por microorganismos piógenos?",
+      "alternativas": [
+        "Bandas de colágeno que dividen el ganglio en nódulos",
+        "Inmunoblastos que borran los folículos de linfocitos B",
+        "Macrófagos intrasinusoidales que distorsionan los sinusoides",
+        "Folículos de tamaño uniforme con tinción BCL2 intensa",
+        "Centros germinales con necrosis y neutrófilos que forman pus"
+      ],
+      "respuesta": 4,
+      "pista": "El pus dentro del ganglio delata el agente piógeno.",
+      "argumento": "En la linfoadenitis aguda por piógenos los neutrófilos son prominentes, los centros foliculares presentan necrosis y a veces todo el ganglio se convierte en pus. Las bandas de colágeno que dividen el ganglio en nódulos corresponden a la esclerosis nodular del linfoma de Hodgkin. Los inmunoblastos que borran los folículos definen la hiperplasia paracortical. Los macrófagos intrasinusoidales con distorsión de los sinusoides son la histiocitosis sinusal. Los folículos uniformes con BCL2 intensa corresponden al linfoma folicular.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap13",
+        "leucocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 588",
+      "diapo": "Clase 13, diapo 8"
+    },
+    {
+      "id": "ap-c2e-059",
+      "enunciado": "¿Qué caracteriza a la hiperplasia paracortical de un ganglio linfático?",
+      "alternativas": [
+        "Centros germinales alargados con zonas clara y oscura y macrófagos de cuerpos tingible",
+        "Inmunoblastos de 3 a 4 veces un linfocito en reposo que pueden borrar los folículos",
+        "Aumento de células endoteliales y macrófagos que expanden los sinusoides",
+        "Proliferación de células de Reed-Sternberg sobre un fondo polimorfo",
+        "Nódulos monótonos sin zona del manto ni polarización"
+      ],
+      "respuesta": 1,
+      "pista": "La respuesta es de linfocitos T, no de linfocitos B.",
+      "argumento": "La hiperplasia paracortical responde a estímulos de linfocitos T, como las infecciones víricas agudas, y se compone de inmunoblastos de 3 a 4 veces el tamaño de un linfocito en reposo, con cromatina abierta y varios nucléolos, que pueden borrar los folículos B. Los centros germinales alargados con zonas clara y oscura y cuerpos tingible son la hiperplasia folicular. El aumento de células endoteliales y macrófagos intrasinusoidales es la histiocitosis sinusal. Las células de Reed-Sternberg sobre fondo polimorfo corresponden al linfoma de Hodgkin. Los nódulos monótonos sin zona del manto son del linfoma folicular.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap13",
+        "leucocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 589",
+      "diapo": "Clase 13, diapo 12"
+    },
+    {
+      "id": "ap-c2e-060",
+      "enunciado": "¿Qué marcador de la tabla de CD corresponde al receptor del virus de Epstein-Barr?",
+      "alternativas": [
+        "CD10, en prelinfocitos B y linfocitos B del centro germinal y en el linfoma folicular",
+        "CD23, en linfocitos B maduros activados",
+        "CD15, en granulocitos y células de Reed-Sternberg",
+        "CD21, en linfocitos B maduros y células dendríticas foliculares",
+        "CD34, en células progenitoras de varias estirpes"
+      ],
+      "respuesta": 3,
+      "pista": "Es también un marcador de células dendríticas foliculares.",
+      "argumento": "CD21 es el receptor del virus de Epstein-Barr y se expresa en linfocitos B maduros y células dendríticas foliculares. CD10 marca prelinfocitos B y linfocitos B del centro germinal. CD23 marca linfocitos B maduros activados y distingue la LLC del manto. CD15 marca granulocitos y células de Reed-Sternberg. CD34 marca células pluripotentes y progenitores de muchas estirpes.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap13",
+        "leucocitos"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 593",
+      "diapo": "Clase 13, diapo 18"
+    },
+    {
+      "id": "ap-c2e-061",
+      "enunciado": "¿Qué rasgo morfológico diferencia a los linfoblastos de los mieloblastos?",
+      "alternativas": [
+        "Cromatina más condensada, nucléolos menos llamativos y menos citoplasma sin gránulos",
+        "Mayor cantidad de citoplasma con gránulos azurófilos finos peroxidasa positivos",
+        "Cuerpos de Auer numerosos con mieloperoxidasa positiva intensa",
+        "Núcleos plegados o lobulados con esterasa inespecífica positiva",
+        "Citoplasma azul marino con vacuolas claras y varios nucléolos, típico del Burkitt en el aspirado medular"
+      ],
+      "respuesta": 0,
+      "pista": "El linfoblasto es más pequeño y más discreto que el mieloblasto.",
+      "argumento": "Frente a los mieloblastos, los linfoblastos tienen cromatina más condensada, nucléolos menos llamativos y menos citoplasma, habitualmente sin gránulos. El citoplasma voluminoso con gránulos azurófilos peroxidasa positivos y los cuerpos de Auer son propios del mieloblasto. Los núcleos plegados o lobulados con esterasa inespecífica positiva corresponden a los monoblastos. El citoplasma azul marino con vacuolas claras describe las células del Burkitt en un aspirado medular.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap13",
+        "leucocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 596",
+      "diapo": "Clase 13, diapo 23"
+    },
+    {
+      "id": "ap-c2e-062",
+      "enunciado": "¿Qué estructura ganglionar es patognomónica de la leucemia linfocítica crónica?",
+      "alternativas": [
+        "Folículos con centroblastos y centrocitos polarizados",
+        "Nódulos de células en palomita de maíz",
+        "Centros de proliferación con prolinfocitos y parainmunoblastos",
+        "Bandas fibrosas que subdividen el ganglio",
+        "Sinusoides dilatados por macrófagos y células endoteliales activadas, propios de la histiocitosis sinusal"
+      ],
+      "respuesta": 2,
+      "pista": "Son agregados laxos de células activadas, no folículos.",
+      "argumento": "Los centros de proliferación son agregados laxos de prolinfocitos y parainmunoblastos con células mitóticamente activas y, cuando están presentes, son patognomónicos de la LLC y del LLP. Los folículos con centroblastos y centrocitos polarizados son de la hiperplasia folicular. Los nódulos de células en palomita de maíz definen el predominio linfocítico nodular. Las bandas fibrosas son de la esclerosis nodular. Los sinusoides dilatados por macrófagos y células endoteliales corresponden a la histiocitosis sinusal.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap13",
+        "leucocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 598",
+      "diapo": "Clase 13, diapo 27"
+    },
+    {
+      "id": "ap-c2e-063",
+      "enunciado": "¿Qué patrón adopta la infiltración de la médula ósea en el linfoma folicular?",
+      "alternativas": [
+        "Infiltrado intersticial difuso en una matriz de reticulina",
+        "Infiltrado sinusoidal con patrón de cielo estrellado",
+        "Nódulos de pulpa blanca con centros germinales polarizados",
+        "Sustitución completa por células grandes",
+        "Agregados paratrabeculares en el 85% de los casos"
+      ],
+      "respuesta": 4,
+      "pista": "Se pegan a las trabéculas óseas, no al intersticio.",
+      "argumento": "La afectación medular del linfoma folicular se observa en el 85% de los casos y adopta la forma de agregados linfoides paratrabeculares. El infiltrado intersticial difuso en matriz de reticulina es de la tricoleucemia. El infiltrado sinusoidal con cielo estrellado no es el patrón medular del folicular. Los nódulos de pulpa blanca corresponden al bazo, no a la médula. La sustitución por sábanas de células grandes es del linfoma B difuso de células grandes.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap13",
+        "leucocitos"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 599",
+      "diapo": "Clase 13, diapo 32"
+    },
+    {
+      "id": "ap-c2e-064",
+      "enunciado": "¿Dónde se detecta BCL2 en un folículo reactivo normal?",
+      "alternativas": [
+        "En los linfocitos B centrofoliculares, con ausencia en la zona del manto",
+        "En la zona del manto, con ausencia en los linfocitos B centrofoliculares",
+        "En toda la población folicular de forma intensa y homogénea",
+        "Solo en las células dendríticas foliculares del centro germinal",
+        "En los macrófagos de cuerpos tingible y no en los linfocitos"
+      ],
+      "respuesta": 1,
+      "pista": "El centro germinal normal apaga BCL2 para permitir la apoptosis.",
+      "argumento": "En los folículos reactivos la tinción de BCL2 aparece en las células de la zona del manto y no en los linfocitos B centrofoliculares, mientras que las células del linfoma folicular muestran tinción intensa. La tinción homogénea de todo el folículo es la del linfoma. Las células dendríticas foliculares y los macrófagos de cuerpos tingible no son las que definen el patrón. El centro germinal normal es BCL2 negativo.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap13",
+        "leucocitos"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 600",
+      "diapo": "Clase 13, diapo 36"
+    },
+    {
+      "id": "ap-c2e-065",
+      "enunciado": "¿Qué alteración genética es la más frecuente en el linfoma B difuso de células grandes?",
+      "alternativas": [
+        "t(14;18) con BCL2 en el 60% de los casos",
+        "t(8;14) con MYC en el 50% de los casos",
+        "t(11;14) con ciclina D1 en el 100% de los casos",
+        "Reordenamientos de BCL6 en cerca del 30% de los casos",
+        "t(15;17) con PML-RARA en el 90% de las leucemias agudas"
+      ],
+      "respuesta": 3,
+      "pista": "El gen más comprometido está en 3q27 y regula la diferenciación del centro germinal.",
+      "argumento": "Los reordenamientos de BCL6, en 3q27, aparecen en cerca del 30% de los casos. La t(14;18) con BCL2 se ve en un 10 a 20%, no en el 60%. La t(8;14) con MYC está en alrededor del 5%, no en el 50%. La t(11;14) con ciclina D1 define al linfoma de células del manto. La t(15;17) con PML-RARA define la leucemia promielocítica aguda.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap13",
+        "leucocitos"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 600",
+      "diapo": "Clase 13, diapo 37"
+    },
+    {
+      "id": "ap-c2e-066",
+      "enunciado": "¿Qué diferencia la localización típica del linfoma de Burkitt endémico y del esporádico?",
+      "alternativas": [
+        "Endémico con masa mandibular y esporádico con masa ileocecal",
+        "Endémico con masa ileocecal y esporádico con masa mandibular",
+        "Endémico con masa mediastínica y esporádico con masa cutánea",
+        "Endémico con masa nasofaríngea y esporádico con masa ósea",
+        "Endémico con masa ganglionar y esporádico con masa esplénica"
+      ],
+      "respuesta": 0,
+      "pista": "La mandíbula es la presentación africana; el abdomen, la occidental.",
+      "argumento": "El Burkitt endémico se presenta como masa mandibular con predilección por riñones, ovarios y suprarrenales; el esporádico, como masa de la zona ileocecal y del peritoneo. Invertir las localizaciones es el error. Las masas mediastínica, nasofaríngea, ganglionar y esplénica no son las presentaciones descritas para estas formas.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap13",
+        "leucocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 602",
+      "diapo": "Clase 13, diapo 40"
+    },
+    {
+      "id": "ap-c2e-067",
+      "enunciado": "¿Qué efecto celular explica la proteína MYC en el linfoma de Burkitt?",
+      "alternativas": [
+        "Bloqueo de la apoptosis por sobreexpresión de una proteína antiapoptótica",
+        "Activación del factor de transcripción NF-kB por la proteína LMP-1 viral",
+        "Impulso del metabolismo de Warburg y crecimiento tumoral muy rápido",
+        "Sobreexpresión de ciclina D1 con avance de G1 a S",
+        "Pérdida de la función de TP53 con cariotipo complejo"
+      ],
+      "respuesta": 2,
+      "pista": "MYC cambia el metabolismo de la glucosa, no frena la apoptosis.",
+      "argumento": "MYC impulsa el metabolismo de Warburg y hace del Burkitt uno de los tumores humanos de crecimiento más rápido. El bloqueo de la apoptosis por una proteína antiapoptótica es el efecto de BCL2 en el linfoma folicular. La activación de NF-kB por LMP-1 pertenece al linfoma de Hodgkin asociado al VEB. La ciclina D1 sobreexpresada es del linfoma de células del manto. La pérdida de TP53 con cariotipo complejo es de la LMA y del SMD.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap13",
+        "leucocitos"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 602",
+      "diapo": "Clase 13, diapo 41"
+    },
+    {
+      "id": "ap-c2e-068",
+      "enunciado": "¿Qué patrón de diseminación intestinal es más característico del linfoma de células del manto?",
+      "alternativas": [
+        "Masa única en la zona ileocecal con invaginación",
+        "Engrosamiento difuso del estómago sobre gastritis crónica",
+        "Úlceras múltiples con angioinvasión y necrosis isquémica",
+        "Placas elevadas con linfocitos cerebriformes en la epidermis",
+        "Lesiones polipoideas múltiples en intestino delgado y colon"
+      ],
+      "respuesta": 4,
+      "pista": "El intestino se cubre de pólipos, no de una masa única.",
+      "argumento": "La poliposis linfomatosa, con lesiones polipoideas en intestino delgado o colon, es el patrón de diseminación que el linfoma de células del manto produce con más frecuencia entre los LNH. La masa ileocecal única corresponde al Burkitt esporádico. El engrosamiento gástrico sobre gastritis crónica es del linfoma de la zona marginal asociado a Helicobacter. Las úlceras con angioinvasión y necrosis son del linfoma NK/T extraganglionar. Las placas con linfocitos cerebriformes son de la micosis fungoide.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap13",
+        "leucocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 603",
+      "diapo": "Clase 13, diapo 44"
+    },
+    {
+      "id": "ap-c2e-069",
+      "enunciado": "¿Qué secuencia describe la patogenia de un linfoma de la zona marginal asociado a inflamación crónica?",
+      "alternativas": [
+        "Clon monoclonal desde el inicio, con pérdida de la arquitectura ganglionar y diseminación hematógena precoz",
+        "Reacción policlonal, luego clon dependiente de linfocitos T y al final clones independientes del antígeno",
+        "Expansión de linfocitos T citotóxicos que transforman los linfocitos B por contacto",
+        "Infección latente de linfocitos B por VEB con expresión de LMP-1 y activación de NF-kB",
+        "Translocación t(11;14) en la célula madre con diferenciación plasmocítica"
+      ],
+      "respuesta": 1,
+      "pista": "Primero depende del antígeno y de los linfocitos T; después ya no.",
+      "argumento": "El tumor avanza de reacción policlonal a clon dependiente de linfocitos T y luego a clones independientes del antígeno, momento en que aparecen las translocaciones t(11;18), t(14;18) y t(1;14) que activan BCL10 o MALT1 y NF-kB. El clon monoclonal desde el inicio no refleja la secuencia descrita. Los linfocitos T citotóxicos no transforman los B por contacto en este modelo. La infección por VEB con LMP-1 es del Hodgkin. La t(11;14) con diferenciación plasmocítica corresponde al manto y al linfoplasmocítico.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap13",
+        "leucocitos"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 603",
+      "diapo": "Clase 13, diapo 46"
+    },
+    {
+      "id": "ap-c2e-070",
+      "enunciado": "¿Qué hallazgo esplénico caracteriza a la tricoleucemia?",
+      "alternativas": [
+        "Pulpa blanca expandida por nódulos linfoides prominentes, como en el linfoma folicular",
+        "Fibrosis capsular con infartos en cuña subcapsulares",
+        "Congestión aguda con folículos borrados y abscesos múltiples",
+        "Pulpa roja intensamente infiltrada con obliteración de la pulpa blanca",
+        "Depósito amiloide en los cordones esplénicos y en los sinusoides"
+      ],
+      "respuesta": 3,
+      "pista": "El bazo se vuelve rojo carnoso porque la pulpa roja desplaza la blanca.",
+      "argumento": "En la tricoleucemia la pulpa roja esplénica está intensamente infiltrada, lo que oblitera la pulpa blanca y da un aspecto macroscópico rojo carnoso. La pulpa blanca expandida por nódulos es el patrón del linfoma folicular y de otros linfomas B indolentes. La fibrosis capsular con infartos en cuña no define la tricoleucemia. La congestión aguda con folículos borrados y abscesos es de la esplenitis aguda inespecífica. El amiloide esplénico corresponde a la amiloidosis AL.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap13",
+        "leucocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 604",
+      "diapo": "Clase 13, diapo 48"
+    },
+    {
+      "id": "ap-c2e-071",
+      "enunciado": "¿Qué hallazgo define al linfoma anaplásico de células grandes ALK positivo?",
+      "alternativas": [
+        "Células con núcleos en herradura y tinción positiva para la proteína de fusión ALK",
+        "Células cerebriformes que infiltran la epidermis y la dermis superior",
+        "Masa nasofaríngea destructiva con angioinvasión, necrosis isquémica y CD56 positivo",
+        "Linfocitos con gránulos azurófilos groseros y neutropenia",
+        "Núcleos multilobulados en hoja de trébol con HTLV-1 integrado"
+      ],
+      "respuesta": 0,
+      "pista": "La tinción es fiable porque el linfocito normal no expresa esa cinasa.",
+      "argumento": "El linfoma anaplásico de células grandes se define por reordenamientos de ALK que generan una tirosina cinasa de fusión, con células anaplásicas de núcleos en herradura llamadas distintivas y tinción positiva para ALK. Las células cerebriformes en epidermis y dermis superior son de la micosis fungoide. La masa nasofaríngea con angioinvasión y CD56 es del linfoma NK/T extraganglionar. Los gránulos azurófilos groseros con neutropenia son de la leucemia de gránulos grandes. Los núcleos en hoja de trébol con HTLV-1 son de la leucemia/linfoma T del adulto.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap13",
+        "leucocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 605",
+      "diapo": "Clase 13, diapo 54"
+    },
+    {
+      "id": "ap-c2e-072",
+      "enunciado": "¿Qué aspecto adoptan las lesiones óseas del mieloma múltiple en la radiografía?",
+      "alternativas": [
+        "Esclerosis difusa de la columna con vértebras en marfil",
+        "Reacción perióstica en capas de cebolla en la diáfisis femoral, típica del osteosarcoma",
+        "Defectos en sacabocados de 1 a 4 cm, más evidentes en la bóveda craneal",
+        "Osteopenia difusa con fracturas vertebrales en las esquinas",
+        "Lesiones líticas con calcificación en anillo del cartílago"
+      ],
+      "respuesta": 2,
+      "pista": "Son huecos bien delimitados, como sacados con un sacabocados.",
+      "argumento": "Las lesiones del mieloma aparecen como defectos en sacabocados de 1 a 4 cm, más evidentes en la bóveda craneal, y corresponden a masas tumorales blandas y gelatinosas. La esclerosis difusa con vértebras en marfil es del linfoma de Hodgkin y de metástasis osteoblásticas. La reacción perióstica en capas de cebolla es del osteosarcoma y del tumor de Ewing. La osteopenia difusa puede aparecer en el mieloma avanzado, pero no es el patrón focal descrito. La calcificación en anillo del cartílago es del condrosarcoma.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap13",
+        "leucocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 608",
+      "diapo": "Clase 13, diapo 60"
+    },
+    {
+      "id": "ap-c2e-073",
+      "enunciado": "¿Qué variante celular del mieloma se describe con gotículas citoplásmicas en racimo de uvas?",
+      "alternativas": [
+        "Célula flameada, con citoplasma rojo brillante",
+        "Plasmoblasto, con cromatina vesicular y nucléolo único",
+        "Célula de Dutcher, con inclusión nuclear",
+        "Célula de Russell, con inclusión citoplásmica",
+        "Célula de Mott, con múltiples gotículas citoplásmicas"
+      ],
+      "respuesta": 4,
+      "pista": "El nombre evoca un racimo, no una llama ni un núcleo.",
+      "argumento": "Las células de Mott acumulan múltiples gotículas citoplásmicas en racimo de uvas por alteración de la síntesis y secreción de inmunoglobulina. La célula flameada tiene citoplasma rojo brillante. El plasmoblasto muestra cromatina vesicular y un nucléolo único prominente. El cuerpo de Dutcher es una inclusión nuclear y el de Russell una inclusión citoplásmica, no una variante celular con gotículas.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap13",
+        "leucocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 608",
+      "diapo": "Clase 13, diapo 61"
+    },
+    {
+      "id": "ap-c2e-074",
+      "enunciado": "¿Qué explica la formación de pilas de monedas en el frotis de un mieloma?",
+      "alternativas": [
+        "Autoanticuerpos fríos que aglutinan los eritrocitos a temperatura ambiente en la sangre periférica",
+        "Concentraciones altas de proteína M que aglutinan los eritrocitos en series lineales",
+        "Aumento del fibrinógeno por respuesta inflamatoria aguda",
+        "Hemodilución con descenso del hematocrito y macrocytosis",
+        "Lesión de la membrana eritrocítica por cadenas ligeras libres"
+      ],
+      "respuesta": 1,
+      "pista": "La inmunoglobulina monoclonal pegotea los hematíes.",
+      "argumento": "Las concentraciones altas de proteína M hacen que los eritrocitos se peguen en series lineales, fenómeno llamado pilas de monedas. Es un signo característico pero no específico, porque también aparece en el lupus y en las primeras etapas de la infección por VIH. Los autoanticuerpos fríos producen aglutinación, no pilas de monedas. El fibrinógeno elevado se asocia a sedimentación acelerada, no a este patrón. La hemodilución y la lesión de membrana por cadenas ligeras no lo explican.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap13",
+        "leucocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 609",
+      "diapo": "Clase 13, diapo 62"
+    },
+    {
+      "id": "ap-c2e-075",
+      "enunciado": "¿Qué distingue a la gammapatía monoclonal de significado incierto del mieloma quiescente?",
+      "alternativas": [
+        "GMSI con lesiones óseas líticas y quiescente sin compromiso del esqueleto",
+        "GMSI con cadenas ligeras en orina y quiescente solo con IgG sérica",
+        "GMSI con hipercalcemia y quiescente con anemia y falla renal",
+        "GMSI con proteína M bajo 3 g/dl y quiescente con 10 a 30% de plasmocitos",
+        "GMSI con IgM monoclonal y quiescente con IgG monoclonal"
+      ],
+      "respuesta": 3,
+      "pista": "El quiescente ya tiene masa tumoral, pero no síntomas.",
+      "argumento": "La GMSI cursa con proteína M menor de 3 g/dl y es asintomática, con progresión de alrededor del 1% anual; el mieloma quiescente tiene enfermedad diseminada con 10 a 30% de células plasmáticas medulares y proteína M mayor de 3 g/dl sin síntomas. Ninguna de las dos produce lesiones líticas, hipercalcemia ni falla renal, que definen al mieloma sintomático. La GMSI no se define por cadenas ligeras en orina ni por el isotipo IgM.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap13",
+        "leucocitos"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 610",
+      "diapo": "Clase 13, diapo 67"
+    },
+    {
+      "id": "ap-c2e-076",
+      "enunciado": "¿Qué patrón de diseminación distingue al linfoma de Hodgkin de los linfomas no hodgkinianos?",
+      "alternativas": [
+        "Surge en un ganglio o cadena ganglionar y avanza por contigüidad",
+        "Afecta de entrada múltiples territorios ganglionares no contiguos",
+        "Se disemina por vía hematógena hacia médula ósea y piel",
+        "Compromete primero el anillo de Waldeyer y los ganglios mesentéricos",
+        "Invade la cavidad peritoneal con implantes peritoneales múltiples"
+      ],
+      "respuesta": 0,
+      "pista": "Avanza de vecino en vecino, siguiendo cadenas anatómicas.",
+      "argumento": "El linfoma de Hodgkin surge de un ganglio único o de una cadena ganglionar y se disemina primero hacia los tejidos linfoides anatómicamente contiguos. Los linfomas no hodgkinianos suelen afectar de entrada múltiples territorios no contiguos y con frecuencia son extraganglionares. La diseminación hematógena precoz a médula y piel no es el patrón del Hodgkin. El anillo de Waldeyer y los ganglios mesentéricos rara vez se afectan en el Hodgkin. Los implantes peritoneales no son su forma de extensión.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap13",
+        "leucocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 611",
+      "diapo": "Clase 13, diapo 69"
+    },
+    {
+      "id": "ap-c2e-077",
+      "enunciado": "¿Qué define a la variante lagunar de la célula de Reed-Sternberg?",
+      "alternativas": [
+        "Dos lóbulos nucleares con nucléolos grandes a modo de inclusiones",
+        "Núcleo único con nucléolo prominente y citoplasma escaso",
+        "Núcleo plegado o multilobulado en un espacio abierto por retracción del citoplasma",
+        "Célula momificada con núcleo picnótico y citoplasma condensado",
+        "Membranas nucleares muy plegadas con nucléolos pequeños y citoplasma pálido abundante"
+      ],
+      "respuesta": 2,
+      "pista": "El espacio que la rodea es un artefacto de corte.",
+      "argumento": "La variante lagunar tiene un núcleo plegado o multilobulado y se sitúa dentro de un espacio abierto que corresponde a un artefacto por rotura del citoplasma al cortar el tejido. Los dos lóbulos con nucléolos en inclusión definen la célula diagnóstica. El núcleo único con nucléolo prominente es la variante mononuclear. La célula momificada tiene núcleo picnótico y citoplasma condensado. Las membranas muy plegadas con nucléolos pequeños y citoplasma pálido corresponden a la variante linfohistiocítica.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap13",
+        "leucocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 612",
+      "diapo": "Clase 13, diapo 71"
+    },
+    {
+      "id": "ap-c2e-078",
+      "enunciado": "¿Qué subtipo de linfoma de Hodgkin muestra variante reticular, escasez de células reactivas de fondo y células de Reed-Sternberg CD15 positivas y CD30 positivas?",
+      "alternativas": [
+        "Esclerosis nodular con células lagunares",
+        "Celularidad mixta con eosinófilos abundantes",
+        "Rico en linfocitos con fondo de linfocitos T",
+        "Predominio linfocítico nodular con células en palomitas",
+        "Depleción linfocítica con fibrosis difusa"
+      ],
+      "respuesta": 4,
+      "pista": "Es el subtipo con menos linfocitos de fondo y más VEB.",
+      "argumento": "La depleción linfocítica se define por la variante reticular, con muchas células de Reed-Sternberg y poco fondo reactivo, fenotipo CD15 positivo y CD30 positivo. El predominio linfocítico nodular es el único con fenotipo B, CD20 positivo y CD15 negativo.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap13",
+        "leucocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 614",
+      "diapo": "Clase 13, diapo 72"
+    },
+    {
+      "id": "ap-c2e-079",
+      "enunciado": "¿Qué inmunofenotipo corresponde al linfoma de Hodgkin de predominio linfocítico nodular?",
+      "alternativas": [
+        "CD15 positivo, CD30 positivo, CD20 negativo y CD45 negativo",
+        "CD20 positivo, BCL6 positivo, CD15 negativo y CD30 negativo",
+        "CD15 positivo, CD30 positivo, CD20 positivo y CD45 positivo",
+        "CD15 negativo, CD30 positivo, CD20 negativo y CD138 positivo",
+        "CD3 positivo, CD5 positivo, CD23 positivo y CD10 negativo"
+      ],
+      "respuesta": 1,
+      "pista": "Es el único subtipo con fenotipo de linfocito B y sin CD15 ni CD30.",
+      "argumento": "El predominio linfocítico nodular expresa marcadores de linfocitos B, con CD20 y BCL6 positivos, CD15 y CD30 negativos, y no se asocia al VEB. El perfil CD15 y CD30 positivos con CD45 negativo es el de los subtipos clásicos. La combinación con CD20 y CD45 positivos no corresponde al Hodgkin. CD138 positivo define células plasmáticas. CD3, CD5 y CD23 positivos con CD10 negativo es un perfil de linfocito T y B mezclado que no describe este subtipo.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap13",
+        "leucocitos"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 614",
+      "diapo": "Clase 13, diapo 76"
+    },
+    {
+      "id": "ap-c2e-080",
+      "enunciado": "¿Qué rasgo distingue a los monoblastos de los mieloblastos en la leucemia mieloide aguda?",
+      "alternativas": [
+        "Cromatina delicada con 2 a 4 nucléolos y gránulos azurófilos finos peroxidasa positivos",
+        "Cuerpos de Auer numerosos con mieloperoxidasa positiva intensa",
+        "Citoplasma azul marino con vacuolas claras y varios nucléolos",
+        "Núcleos plegados o lobulados, sin cuerpos de Auer y esterasa inespecífica positiva",
+        "Núcleo redondeado con cromatina condensada y citoplasma agranular escaso"
+      ],
+      "respuesta": 3,
+      "pista": "El monoblasto se pliega y no fabrica cuerpos de Auer.",
+      "argumento": "Los monoblastos tienen núcleos plegados o lobulados, carecen de cuerpos de Auer y su reacción de esterasa inespecífica es positiva. La cromatina delicada con 2 a 4 nucléolos y gránulos azurófilos peroxidasa positivos, junto con los cuerpos de Auer, corresponde a los mieloblastos. El citoplasma azul marino con vacuolas claras es del Burkitt en aspirado medular. El núcleo redondeado con cromatina condensada y citoplasma agranular escaso describe al linfoblasto.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap13",
+        "leucocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 618",
+      "diapo": "Clase 13, diapo 80"
+    },
+    {
+      "id": "ap-c2e-081",
+      "enunciado": "¿Qué proporción de blastos define al síndrome mielodisplásico frente a la leucemia mieloide aguda?",
+      "alternativas": [
+        "Menos del 20% en médula y menos del 10% en sangre periférica",
+        "Al menos 20% en médula y menos del 10% en sangre periférica",
+        "Menos del 10% en médula y menos del 5% en sangre periférica",
+        "Al menos 30% en médula y menos del 20% en sangre periférica",
+        "Menos del 5% en médula y ausencia total en sangre periférica"
+      ],
+      "respuesta": 0,
+      "pista": "El corte de la LMA es el techo que el SMD no alcanza en médula.",
+      "argumento": "En el SMD los blastos mieloides pueden estar elevados, pero suponen menos del 20% de la celularidad medular y menos del 10% de los leucocitos en sangre; con 20% o más en médula se diagnostica LMA. La opción con al menos 20% en médula describe el umbral de la LMA. Los cortes de 10% y de 5% en médula no son los usados. El 30% medular corresponde a los criterios de mieloma, no a la leucemia.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap13",
+        "leucocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 621",
+      "diapo": "Clase 13, diapo 84"
+    },
+    {
+      "id": "ap-c2e-082",
+      "enunciado": "¿Qué hallazgo medular es característico de la leucemia mieloide crónica?",
+      "alternativas": [
+        "Sideroblastos en anillo con gránulos perinucleares teñidos con azul de Prusia",
+        "Megacariocitos con múltiples núcleos separados tipo pawn ball",
+        "Macrófagos con citoplasma verde azulado y volumen bajo, los histiocitos mar azul",
+        "Fibrosis difusa con dacriocitos y leucoeritroblastosis",
+        "Infiltrado intersticial de células con núcleos reniformes en matriz de reticulina"
+      ],
+      "respuesta": 2,
+      "pista": "Son macrófagos teñidos por el recambio granulocítico.",
+      "argumento": "En la LMC aparecen macrófagos dispersos con abundante citoplasma verde o azul y volumen reducido, llamados histiocitos mar azul, junto con hipercelularidad a base de precursores granulocíticos en maduración. Los sideroblastos en anillo y los megacariocitos pawn ball son del SMD. La fibrosis difusa con dacriocitos y leucoeritroblastosis es de la mielofibrosis primaria. El infiltrado intersticial con núcleos reniformes en matriz de reticulina es de la tricoleucemia.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap13",
+        "leucocitos"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 623",
+      "diapo": "Clase 13, diapo 88"
+    },
+    {
+      "id": "ap-c2e-083",
+      "enunciado": "¿En qué consiste la fase de gasto de la policitemia vera?",
+      "alternativas": [
+        "Aumento aislado de la masa eritrocítica con eritropoyetina baja",
+        "Transformación a leucemia aguda en la mayoría de los pacientes",
+        "Trombocitosis aislada con plaquetas gigantes y eritromelalgia",
+        "Hipoplasia medular con grasa residual y pancitopenia progresiva por fibrosis",
+        "Fibrosis medular extensa con hematopoyesis extramedular y esplenomegalia"
+      ],
+      "respuesta": 4,
+      "pista": "La médula se fibrosa y el bazo vuelve a fabricar sangre.",
+      "argumento": "La fase de gasto se caracteriza por fibrosis medular extensa que desplaza las células hematopoyéticas, con aumento de la hematopoyesis extramedular en bazo e hígado y organomegalia prominente. El aumento aislado de la masa eritrocítica con eritropoyetina baja es la fase inicial de la enfermedad. La transformación a LMA ocurre en alrededor del 1 a 2%, no en la mayoría. La trombocitosis aislada con eritromelalgia es de la trombocitosis esencial. La hipoplasia medular con grasa residual no corresponde a esta fase.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap13",
+        "leucocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 625",
+      "diapo": "Clase 13, diapo 91"
+    },
+    {
+      "id": "ap-c2e-084",
+      "enunciado": "¿Qué mecanismo común comparten las neoplasias mieloproliferativas?",
+      "alternativas": [
+        "Bloqueo de la diferenciación por factores de transcripción anómalos con acumulación medular de blastos mieloides inmaduros no funcionales",
+        "Tirosina cinasas constitutivamente activas que vuelven a los progenitores independientes de factores de crecimiento",
+        "Hematopoyesis ineficaz con displasia de varias estirpes y citopenias",
+        "Pérdida de TP53 con cariotipo complejo y resistencia al tratamiento",
+        "Fibrosis medular por fibroblastos clonales que desplazan la hematopoyesis"
+      ],
+      "respuesta": 1,
+      "pista": "La célula no deja de madurar: prolifera sin necesitar el factor.",
+      "argumento": "Las neoplasias mieloproliferativas comparten tirosina cinasas constitutivamente activas, BCR-ABL en la LMC y JAK2 mutada en la policitemia vera y la mielofibrosis, que hacen a los progenitores independientes de factores de crecimiento sin bloquear la diferenciación. El bloqueo de la diferenciación con acumulación de blastos define la LMA. La hematopoyesis ineficaz con displasia y citopenias define el SMD. La pérdida de TP53 con cariotipo complejo es un rasgo de mal pronóstico en la LMA y el SMD. Los fibroblastos de la fibrosis medular no son clonales en la mielofibrosis primaria.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap13",
+        "leucocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 622",
+      "diapo": "Clase 13, diapo 93"
+    },
+    {
+      "id": "ap-c2e-085",
+      "enunciado": "¿Qué criterio separa un timoma maligno tipo I de un timoma benigno cortical?",
+      "alternativas": [
+        "El inmunofenotipo CD5 y CD117 positivo en las células epiteliales del timo",
+        "La presencia de corpúsculos de Hassall calcificados en la médula",
+        "La proporción de timocitos inmaduros dentro del tumor",
+        "El comportamiento invasor, porque la citología de ambos es idéntica",
+        "La positividad para VEB en las células epiteliales neoplásicas"
+      ],
+      "respuesta": 3,
+      "pista": "Al microscopio se ven iguales; la diferencia está en lo que invaden.",
+      "argumento": "El timoma maligno tipo I es citológicamente idéntico al timoma benigno de tipo cortical y se define por su comportamiento localmente agresivo, con invasión de pulmón y pericardio. El inmunofenotipo CD5 y CD117 positivo es del carcinoma tímico. Los corpúsculos de Hassall calcificados son normales en la médula tímica. La proporción de timocitos inmaduros no separa estas formas. La positividad para VEB en el 50% corresponde al linfoepitelioma, un carcinoma tímico.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap13",
+        "leucocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 633",
+      "diapo": "Clase 13, diapo 99"
+    }
+  ]
+}

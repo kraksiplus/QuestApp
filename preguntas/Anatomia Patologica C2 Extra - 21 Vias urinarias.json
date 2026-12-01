@@ -1,0 +1,414 @@
+{
+  "version": 1,
+  "titulo": "Anatomía Patológica C2 Extra: 21 Vías urinarias y genital masculino",
+  "preguntas": [
+    {
+      "id": "ap-c2e-255",
+      "enunciado": "¿Qué consecuencias produce en cadena la obstrucción ureteral?",
+      "alternativas": [
+        "Dilatación del segmento distal al bloqueo, esclerosis de la pelvis renal y atrofia vesical por desuso",
+        "Necrosis papilar aislada, hematuria y fibrosis intersticial del riñón contralateral sin dilatación",
+        "Hidrouréter y hidronefrosis por encima del bloqueo, con estasis que predispone a pielonefritis",
+        "Reflujo vesicoureteral bilateral, hipertrofia compensadora del detrusor y litiasis vesical secundaria",
+        "Granulomas ureterales con estenosis fibrosa y fístula hacia la pelvis renal dilatada"
+      ],
+      "respuesta": 2,
+      "pista": "El bloqueo dilata aguas arriba y deja orina estancada.",
+      "argumento": "La obstrucción ureteral, intrínseca o extrínseca, dilata la vía por encima del bloqueo y produce hidrouréter e hidronefrosis; la orina estancada se infecta y lleva a pielonefritis. El segmento dilatado es el proximal, no el distal; el reflujo vesicoureteral es una malformación congénita distinta; la necrosis papilar y los granulomas son lesiones renales o inflamatorias específicas y no la consecuencia general del bloqueo.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap21",
+        "vias_urinarias"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 954",
+      "diapo": "Clase 21, diapo 2"
+    },
+    {
+      "id": "ap-c2e-256",
+      "enunciado": "¿En qué puntos del uréter impactan preferentemente los cálculos y por qué?",
+      "alternativas": [
+        "En la unión pieloureteral, el cruce de los vasos iliacos y la entrada a la vejiga, por el estrechamiento",
+        "En el tercio medio lumbar, el cruce de la arteria gonadal y el meato ureteral interno de la vejiga",
+        "En el uréter pélvico, junto a la unión ureterovesical y el cuello vesical, por la hiperplasia prostática",
+        "En la pelvis renal, los cálices menores y la unión ureteropiélica, donde el calibre ureteral es mayor",
+        "En el trayecto intramural, el trígono y la uretra posterior, por el reflujo vesicoureteral crónico del adulto"
+      ],
+      "respuesta": 0,
+      "pista": "Los tres lugares donde el uréter se angosta a lo largo de su recorrido.",
+      "argumento": "Los cálculos de origen renal, habitualmente de 5 mm o menos, impactan en los tres estrechamientos del uréter: la unión pieloureteral, el cruce de los vasos iliacos y la entrada a la vejiga, y provocan un cólico renal intenso. Los demás puntos corresponden a segmentos de calibre amplio o a estructuras vecinas que no generan el estrechamiento descrito; el reflujo y la hiperplasia prostática son fenómenos funcionales u obstructivos distales que no explican la impactación.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap21",
+        "vias_urinarias"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 954",
+      "diapo": "Clase 21, diapo 4"
+    },
+    {
+      "id": "ap-c2e-257",
+      "enunciado": "¿Qué distingue a la neoplasia urotelial papilar de bajo potencial maligno del carcinoma papilar de bajo grado?",
+      "alternativas": [
+        "La primera forma frondas revestidas por urotelio de aspecto normal, con recidiva y progresión infrecuentes en el joven",
+        "La primera carece de eje fibrovascular, la segunda lo posee y conserva una capa de células paraguas bien desarrollada",
+        "La primera es plana y de alto grado, la segunda es exofítica, ordenada y con mitosis basales escasas",
+        "La primera engruesa el urotelio con citología casi normal; la segunda agrega núcleos hipercromáticos y mitosis",
+        "La primera invade la lámina propia, la segunda queda confinada al urotelio y no muestra atipia citológica"
+      ],
+      "respuesta": 3,
+      "pista": "Una engrosa el urotelio sin atipia; la otra ya tiene núcleos oscuros y mitosis.",
+      "argumento": "La NUPBPM muestra un urotelio más grueso y denso, con mayor densidad celular y citología casi normal; recidiva con la misma morfología y rara vez progresa. El carcinoma papilar de bajo grado mantiene una arquitectura ordenada y la polaridad, pero agrega núcleos hipercromáticos dispersos y figuras mitóticas. Las frondas con urotelio normal corresponden al papiloma exofítico; la falta de eje fibrovascular no define a la NUPBPM; la lesión plana de alto grado es el CIS; y la invasión de la lámina propia es un criterio de estadio, no de esta distinción.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap21",
+        "vias_urinarias"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 959-960",
+      "diapo": "Clase 21, diapo 15"
+    },
+    {
+      "id": "ap-c2e-258",
+      "enunciado": "¿Qué rasgos citoarquitecturales definen al carcinoma urotelial papilar de alto grado?",
+      "alternativas": [
+        "Frondas ordenadas con polaridad conservada, células cohesivas y mitosis basales escasas en todo el espesor",
+        "Células no cohesionadas, núcleos hipercromáticos grandes, anaplasia y pérdida de la polaridad",
+        "Urotelio engrosado y denso con citología casi normal y arquitectura papilar conservada",
+        "Cordones interanastomosados de urotelio inocuo que se extienden hacia la lámina propia",
+        "Lesión plana con urotelio desorganizado y células de núcleos pleomorfos muy agrandados"
+      ],
+      "respuesta": 1,
+      "pista": "Busque la pérdida de cohesión y de polaridad, no solo el grosor.",
+      "argumento": "El carcinoma papilar de alto grado muestra células no cohesionadas, núcleos hipercromáticos grandes, anaplasia, desorden y pérdida de la polaridad, y por eso progresa a invasión muscular, metástasis ganglionares y muerte. Las frondas ordenadas con células cohesivas son del carcinoma de bajo grado; el urotelio engrosado sin atipia es la NUPBPM; los cordones de urotelio inocuo en la lámina propia son el papiloma invertido; la lesión plana desorganizada corresponde al CIS.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap21",
+        "vias_urinarias"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 960",
+      "diapo": "Clase 21, diapo 15"
+    },
+    {
+      "id": "ap-c2e-259",
+      "enunciado": "¿Cómo se ordenan los cuatro patrones morfológicos de los tumores vesicales?",
+      "alternativas": [
+        "Un único eje de progresión que va del papiloma al carcinoma plano infiltrante pasando por el CIS",
+        "Tres linajes definidos por el grado citológico, cada uno con una forma infiltrante y otra no infiltrante",
+        "Dos linajes paralelos, papilar y plano, cada uno con una forma no infiltrante y otra infiltrante",
+        "Cuatro estadios sucesivos de un mismo tumor que avanza desde la mucosa hasta la serosa vesical",
+        "Dos linajes según el VPH, con el papiloma y el carcinoma escamoso como extremos de cada uno"
+      ],
+      "respuesta": 2,
+      "pista": "El eje no es el grado, sino la forma de crecimiento y su capacidad de invadir.",
+      "argumento": "Los cuatro patrones se ordenan en dos linajes paralelos: el papilar, con papiloma y carcinoma papilar no infiltrante que puede infiltrar, y el plano, con carcinoma in situ y carcinoma plano infiltrante. El eje es no invasivo frente a invasivo, no una progresión del papiloma al CIS ni cuatro estadios de un mismo tumor; el grado y el VPH no definen los cuatro patrones.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap21",
+        "vias_urinarias"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 959",
+      "diapo": "Clase 21, diapo 12"
+    },
+    {
+      "id": "ap-c2e-260",
+      "enunciado": "¿Por qué la mitad de los carcinomas uroteliales infiltrantes no muestra lesión precursora en la pieza quirúrgica?",
+      "alternativas": [
+        "Porque todo carcinoma infiltrante nace de un papiloma exofítico que la propia invasión reemplaza",
+        "Porque la lesión precursora plana se queratiniza y descama por completo antes de la invasión",
+        "Porque la metaplasia intestinal extensa borra el urotelio y deja solo glándulas residuales",
+        "Porque el tumor induce apoptosis del urotelio vecino y borra todo rastro de la lesión previa",
+        "Porque el componente infiltrante destruye el carcinoma in situ que le dio origen en la mucosa"
+      ],
+      "respuesta": 4,
+      "pista": "El tumor que invade arrasa con la lesión de la que nació.",
+      "argumento": "Aproximadamente la mitad de los carcinomas infiltrantes de la vejiga no muestran una lesión precursora visible porque el componente infiltrante destruyó el carcinoma in situ que le dio origen. El papiloma exofítico no es el precursor obligado; la queratinización y descamación no son el mecanismo descrito; la metaplasia intestinal es una vía hacia el adenocarcinoma, no un borrado del urotelio; y la apoptosis del urotelio vecino no explica la ausencia del precursor.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap21",
+        "vias_urinarias"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 960",
+      "diapo": "Clase 21, diapo 11"
+    },
+    {
+      "id": "ap-c2e-261",
+      "enunciado": "¿Qué distingue al carcinoma verrugoso del carcinoma basaloide de pene?",
+      "alternativas": [
+        "El verrugoso es exofítico, bien diferenciado y sin VPH; el basaloide es VPH positivo y destructivo",
+        "El verrugoso es VPH positivo y de invasión destructiva; el basaloide es exofítico, queratinizante y compresivo",
+        "El verrugoso es una lesión plana in situ; el basaloide es una variante infiltrante de células gigantes multinucleadas",
+        "El verrugoso deriva de la enfermedad de Bowen; el basaloide surge de la balanitis xerótica obliterante sin VPH",
+        "El verrugoso invade en sábanas y metastatiza pronto; el basaloide crece en coliflor y queda confinado al glande"
+      ],
+      "respuesta": 0,
+      "pista": "Uno crece hacia fuera y casi no metastatiza; el otro destruye y es viral.",
+      "argumento": "El carcinoma verrugoso es una variante exofítica, verrugosa y bien diferenciada, no relacionada con el VPH, que infiltra localmente con un frente de avance compresivo amplio y rara vez metastatiza. El carcinoma basaloide está relacionado con el VPH, se compone de células hipercromáticas relativamente pequeñas, tiene un patrón destructivo de invasión y evoluciona de forma agresiva. Invertir el VPH y el tipo de avance es el error clásico.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap21",
+        "vias_urinarias"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 965-966",
+      "diapo": "Clase 21, diapo 22"
+    },
+    {
+      "id": "ap-c2e-262",
+      "enunciado": "¿Dónde se origina habitualmente el carcinoma epidermoide de pene y qué formas macroscópicas adopta?",
+      "alternativas": [
+        "En el cuerpo del pene y el escroto, como placas blancas queratósicas múltiples, simétricas y pruriginosas",
+        "En la uretra distal y el meato externo, como estenosis anular indurada con fibrosis progresiva, retención urinaria y fístulización perineal",
+        "En el prepucio proximal y la base del glande, como quiste epidermoide de pared fina y contenido caseoso",
+        "En el glande o la cara interna del prepucio junto al surco coronal, como masa en coliflor, placa indurada o tumor verrugoso",
+        "En los cuerpos cavernosos y la túnica albugínea, como nódulo profundo doloroso que deforma la erección"
+      ],
+      "respuesta": 3,
+      "pista": "El sitio es el glande y el prepucio interno, cerca del surco.",
+      "argumento": "El carcinoma epidermoide de pene se origina en el glande o en la superficie interna del prepucio cerca del surco coronal, y macroscópicamente adopta masas irregulares en coliflor fungoide, lesiones planas e induradas o grandes tumores verrugosos y papilares. El cuerpo del pene y el escroto corresponden a la enfermedad de Bowen; la uretra distal tiene sus propios tumores epidermoides; el quiste epidermoide es una lesión quística benigna; y los cuerpos cavernosos con nódulo doloroso sugieren enfermedad de Peyronie.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap21",
+        "vias_urinarias"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 965",
+      "diapo": "Clase 21, diapo 22"
+    },
+    {
+      "id": "ap-c2e-263",
+      "enunciado": "¿Qué caracteriza a la neoplasia intraepitelial del pene diferenciada frente a la enfermedad de Bowen?",
+      "alternativas": [
+        "Deriva del VPH 16, aparece como placa opaca solitaria y progresa a carcinoma infiltrante en un 10%",
+        "No se relaciona con VPH, se asocia a balanitis xerótica obliterante y conserva maduración parcial",
+        "Es múltiple en adultos jóvenes, remite espontáneamente y comparte histología con la papulosis",
+        "Es una variante del carcinoma verrugoso con avance compresivo y sin atipia citológica",
+        "Se asocia a VPH 6 y 11, muestra coilocitosis y no se considera lesión precursora"
+      ],
+      "respuesta": 1,
+      "pista": "La vía diferenciada es la no viral, sobre piel crónicamente inflamada.",
+      "argumento": "La PeIN diferenciada no se relaciona con el VPH, se asocia a balanitis xerótica obliterante y conserva maduración parcial; progresa a carcinoma por la vía no viral. La enfermedad de Bowen es una PeIN indiferenciada por VPH 16, con placa opaca solitaria y 10% de invasión. La descripción múltiple y autorresolutiva corresponde a la papulosis bowenoide; el carcinoma verrugoso es una variante infiltrante bien diferenciada; y el VPH 6 y 11 pertenece al condiloma acuminado.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap21",
+        "vias_urinarias"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 965",
+      "diapo": "Clase 21, diapo 18"
+    },
+    {
+      "id": "ap-c2e-264",
+      "enunciado": "¿Qué caracteriza a la neoplasia de células germinales in situ como lesión precursora?",
+      "alternativas": [
+        "Un foco invasor de células grandes con isocromosoma 12p que sustituye los túbulos y forma una masa palpable",
+        "Una proliferación de células de Leydig con cristaloides de Reinke que aparece después de la pubertad en el adulto",
+        "Una célula germinal primordial detenida con mutación de KIT, originada in utero y quiescente hasta la pubertad",
+        "Una atrofia tubular con células de Sertoli, membranas basales engrosadas y ausencia completa de espermatogenia",
+        "Un infiltrado linfocitario intersticial con fibrosis tubular que precede a todos los tumores germinales"
+      ],
+      "respuesta": 2,
+      "pista": "Nace en la vida intrauterina y despierta con la pubertad.",
+      "argumento": "La GCNIS se origina in utero a partir de una célula germinal primordial con diferenciación detenida y mutaciones activadoras de KIT; es una neoplasia no invasiva, quiescente hasta la pubertad, que conserva OCT3/4 y NANOG y precede a casi todos los tumores germinales salvo el espermatocítico. El isocromosoma 12p aparece en los tumores invasores; los cristaloides de Reinke son del tumor de Leydig; la atrofia tubular de Sertoli es el patrón de la criptorquidia; y el infiltrado linfocitario no es el precursor.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap21",
+        "vias_urinarias"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 970",
+      "diapo": "Clase 21, diapo 30"
+    },
+    {
+      "id": "ap-c2e-265",
+      "enunciado": "¿Qué implica la transformación maligna de tipo somático en un teratoma pospuberal?",
+      "alternativas": [
+        "Es un cambio hacia coriocarcinoma puro, de pronóstico favorable y marcado por hCG sérica muy alta",
+        "Indica que el teratoma era prepuberal y que conserva un comportamiento benigno, autolimitado y sin riesgo de diseminación",
+        "Convierte el tumor en un seminoma clásico con KIT positivo y mejor pronóstico que el primitivo",
+        "Demuestra la pérdida del isocromosoma 12p y la aparición de un tumor independiente del primitivo",
+        "Genera un carcinoma, sarcoma u otro tumor somático quimiorresistente que conserva el isocromosoma 12p"
+      ],
+      "respuesta": 4,
+      "pista": "El tumor secundario no responde a la quimioterapia y sigue siendo clonal.",
+      "argumento": "En raras ocasiones los teratomas pospuberales desarrollan un carcinoma epidermoide, un adenocarcinoma mucinoso, un sarcoma u otro tumor maligno somático; estas neoplasias secundarias son quimiorresistentes y conservan el isocromosoma 12p, lo que demuestra su relación clonal con el teratoma previo. No es un viraje a coriocarcinoma ni a seminoma, no convierte el tumor en benigno y no implica pérdida del isocromosoma.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap21",
+        "vias_urinarias"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 972-973",
+      "diapo": "Clase 21, diapo 39"
+    },
+    {
+      "id": "ap-c2e-266",
+      "enunciado": "¿Qué poblaciones celulares componen el coriocarcinoma y cómo se disponen?",
+      "alternativas": [
+        "Sincitiotrofoblasto multinucleado con hCG junto a citotrofoblasto de núcleo único, en un tumor hemorrágico",
+        "Células de Sertoli y de Leydig íntimamente mezcladas en nidos sólidos, con cristaloides de Reinke",
+        "Sábanas de células anaplásicas con glándulas mal formadas y citoqueratina positiva, sin componente trofoblástico",
+        "Red reticular de células cúbicas con cuerpos de Schiller-Duval y glóbulos hialinos positivos para AFP",
+        "Cordones de urotelio inocuo, cartílago y epitelio escamoso con estructuras anexiales en estroma mixoide"
+      ],
+      "respuesta": 0,
+      "pista": "Dos trofoblastos yuxtapuestos: uno multinucleado y otro de núcleo único.",
+      "argumento": "El coriocarcinoma está compuesto por sincitiotrofoblasto, células grandes multinucleadas con citoplasma vacuolado eosinófilo que contiene hCG, y citotrofoblasto, células más uniformes y poligonales de núcleo único, íntimamente yuxtapuestas en un tumor pequeño con hemorragia y necrosis extensas. Las células de Sertoli y Leydig son del estroma gonadal; las sábanas anaplásicas con glándulas corresponden al carcinoma embrionario; la red reticular con cuerpos de Schiller-Duval es del tumor del saco vitelino; y los cordones con cartílago y epitelio escamoso son de un teratoma.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap21",
+        "vias_urinarias"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 972",
+      "diapo": "Clase 21, diapo 37"
+    },
+    {
+      "id": "ap-c2e-267",
+      "enunciado": "¿Qué hallazgos histológicos e inmunohistoquímicos caracterizan al seminoma?",
+      "alternativas": [
+        "Masa heterogénea hemorrágica con células anaplásicas, citoqueratina positiva, KIT negativo y podoplanina negativa",
+        "Tumor pequeño y hemorrágico con sincitiotrofoblasto multinucleado y hCG sérica muy elevada",
+        "Masa quística heterogénea con cartílago, epitelio respiratorio y tejido neural maduro e inmaduro",
+        "Masa lobulada pálida sin hemorragia, con tabiques linfocíticos, citoplasma claro y KIT positivo",
+        "Red reticular mixoide con cuerpos de Schiller-Duval y AFP elevada en un lactante"
+      ],
+      "respuesta": 3,
+      "pista": "Pálido, lobulado y con linfocitos en los tabiques.",
+      "argumento": "El seminoma forma una masa lobulada, homogénea y blanco grisácea, sin hemorragia ni necrosis, compuesta por láminas de células uniformes de citoplasma claro rico en glucógeno, divididas por tabiques fibrosos con infiltrado linfocítico; es KIT, OCT3/4 y podoplanina positivo y citoqueratina negativo. La masa hemorrágica con citoqueratina positiva es el carcinoma embrionario; el tumor pequeño con hCG muy alta es el coriocarcinoma; la masa quística con múltiples tejidos es el teratoma; y la red reticular con cuerpos de Schiller-Duval es el tumor del saco vitelino.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap21",
+        "vias_urinarias"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 971",
+      "diapo": "Clase 21, diapo 31"
+    },
+    {
+      "id": "ap-c2e-268",
+      "enunciado": "¿Qué hallazgo histológico caracteriza a los nódulos de la hiperplasia benigna de próstata?",
+      "alternativas": [
+        "Glándulas pequeñas y aglomeradas revestidas por una sola capa, sin células basales y con nucléolos grandes",
+        "Ácinos ramificados con células atípicas de nucléolos prominentes que conservan la capa basal",
+        "Glándulas de tamaño variable con dos capas, secretora y basal, separadas por estroma fusiforme inocente",
+        "Láminas sólidas de células malignas sin formación de glándulas, con necrosis central extensa",
+        "Cordones de células en anillo de sello con mucina intracitoplásmica y estroma desmoplásico"
+      ],
+      "respuesta": 2,
+      "pista": "Cuente las capas: la benignidad conserva la capa basal.",
+      "argumento": "Los nódulos de HBP contienen glándulas de pequeñas a grandes o quísticamente dilatadas, revestidas por dos capas, una interna de células secretoras cilíndricas y otra externa de epitelio basal cúbico o aplanado, separadas por células del estroma fusiformes de aspecto inocente; el plegamiento glandular puede dar una arquitectura papilar. La ausencia de capa basal y los nucléolos grandes son del adenocarcinoma; los ácinos con atipia y capa basal conservada son la PIN; las láminas sin glándulas y los anillos de sello corresponden a carcinomas de alto grado.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap21",
+        "vias_urinarias"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 977",
+      "diapo": "Clase 21, diapo 43"
+    },
+    {
+      "id": "ap-c2e-269",
+      "enunciado": "¿Qué rasgos separan las glándulas del adenocarcinoma prostático de las glándulas benignas?",
+      "alternativas": [
+        "Son más grandes, ramificadas y papilares, con doble capa y membrana basal intacta",
+        "Son más pequeñas, de una sola capa, sin células basales, con núcleos agrandados y nucléolos",
+        "Muestran atipia marcada, pleomorfismo intenso y mitosis abundantes en casi todas las glándulas afectadas",
+        "Presentan células caliciformes con mucina apical y luces quísticamente dilatadas",
+        "Conservan la capa basal, expresan AMACR en el estroma y pierden la membrana basal"
+      ],
+      "respuesta": 1,
+      "pista": "La glándula maligna es pequeña, simple y sin capa basal.",
+      "argumento": "Las glándulas del adenocarcinoma son más pequeñas que las benignas, están revestidas por una sola capa uniforme de epitelio cúbico o cilíndrico bajo, carecen de la capa externa de células basales, pierden los pliegues ramificados y papilares y muestran núcleos agrandados con nucléolos prominentes, citoplasma claro o anfófilo, poco pleomorfismo y mitosis escasas. Las glándulas benignas son grandes, ramificadas y con dos capas; el pleomorfismo intenso y la mucina de células caliciformes no son característicos.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap21",
+        "vias_urinarias"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 979-980",
+      "diapo": "Clase 21, diapo 45"
+    },
+    {
+      "id": "ap-c2e-270",
+      "enunciado": "¿Qué arquitectura define el patrón 4 y cuál el patrón 5 de Gleason?",
+      "alternativas": [
+        "El 4 son glándulas discretas bien formadas y el 5 son glándulas cribiformes o ampliamente fusionadas",
+        "El 4 son glándulas uniformes en nódulos circunscritos y el 5 son glándulas mal formadas sueltas",
+        "El 4 son nódulos sólidos con necrosis central y el 5 son células aisladas con luces glandulares",
+        "El 4 son glándulas pequeñas con nucléolos y el 5 son glándulas grandes, ramificadas y papilares",
+        "El 4 son glándulas cribiformes, mal formadas o fusionadas y el 5 son láminas, cordones o necrosis"
+      ],
+      "respuesta": 4,
+      "pista": "El 4 todavía forma luces; el 5 las pierde.",
+      "argumento": "El patrón 4 corresponde a glándulas cribiformes, mal formadas o fusionadas; el patrón 5 corresponde a láminas, cordones, células aisladas, nidos sólidos o necrosis, sin glándulas identificables. Las glándulas discretas bien formadas son los patrones 1 a 3, que dan el grupo de grado 1 cuando son 3+3; el patrón 4 no es sólido con necrosis ni se define por el tamaño o los nucléolos, y las glándulas grandes ramificadas son benignas.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap21",
+        "vias_urinarias"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 981",
+      "diapo": "Clase 21, diapo 54"
+    },
+    {
+      "id": "ap-c2e-271",
+      "enunciado": "¿Qué infiltra localmente el adenocarcinoma de próstata y cuál es su primera estación ganglionar?",
+      "alternativas": [
+        "Tejido periprostático, vesículas seminales y base vesical; ganglios obturadores",
+        "Vejiga, recto y pared pélvica; ganglios inguinales superficiales y presacros",
+        "Uretra proximal, cuerpo esponjoso y escroto; ganglios ilíacos externos e inguinales",
+        "Conducto deferente, epidídimo y testículo; ganglios paraaórticos altos",
+        "Glándulas bulbouretrales, periné y muslo; ganglios ilíacos internos y obturadores"
+      ],
+      "respuesta": 0,
+      "pista": "La próstata empuja hacia sus vecinos inmediatos y drena primero a la pelvis.",
+      "argumento": "El adenocarcinoma de próstata infiltra con mayor frecuencia el tejido periprostático, las vesículas seminales y la base de la vejiga, lo que en la enfermedad avanzada puede obstruir el uréter; la diseminación linfática va primero a los ganglios obturadores y luego a los paraaórticos. Las demás opciones mezclan estructuras de estadios avanzados o de otros tumores: la pared pélvica y el recto son pT4, los ganglios inguinales corresponden a tumores de pene y escroto, y el epidídimo y el testículo son sitios de extensión de otros primarios.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap21",
+        "vias_urinarias"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 980",
+      "diapo": "Clase 21, diapo 46"
+    }
+  ]
+}

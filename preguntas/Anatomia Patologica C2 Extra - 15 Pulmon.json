@@ -1,0 +1,846 @@
+{
+  "version": 1,
+  "titulo": "Anatomía Patológica C2 Extra: 15 Pulmón",
+  "preguntas": [
+    {
+      "id": "ap-c2e-106",
+      "enunciado": "¿Qué distingue al secuestro pulmonar intralobular del extralobular?",
+      "alternativas": [
+        "El intralobular es externo al pulmón y se manifiesta como masa en el lactante",
+        "El intralobular conserva conexión bronquial y drena por venas pulmonares",
+        "El intralobular está dentro del pulmón y se detecta por infecciones repetidas",
+        "El intralobular carece de irrigación sistémica y recibe sangre pulmonar",
+        "El intralobular se asocia a hernia diafragmática y a oligohidramnios"
+      ],
+      "respuesta": 2,
+      "pista": "El prefijo alude a la ubicación respecto del parénquima.",
+      "argumento": "El secuestro intralobular está dentro del pulmón, afecta a niños mayores y se detecta por infecciones recidivantes localizadas o bronquiectasias. El extralobular es externo, se presenta en el lactante como masa y puede acompañarse de otras malformaciones. Ambos carecen de conexión con las vías respiratorias y reciben irrigación anómala de la aorta o sus ramas. Las opciones con conexión bronquial y drenaje pulmonar normal describen pulmón normal; la irrigación pulmonar es falsa en ambos tipos; y la hernia diafragmática produce hipoplasia, no secuestro.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap15",
+        "pulmon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 674",
+      "diapo": "Clase 15, diapo 2"
+    },
+    {
+      "id": "ap-c2e-107",
+      "enunciado": "¿Qué mecanismo produce la atelectasia por contracción?",
+      "alternativas": [
+        "Fibrosis pulmonar o pleural que retrae e impide la expansión",
+        "Obstrucción bronquial con reabsorción del aire distal",
+        "Acumulación pleural de líquido o aire que comprime el lóbulo",
+        "Déficit de surfactante con colapso alveolar difuso",
+        "Pérdida de la tracción radial por destrucción de tabiques"
+      ],
+      "respuesta": 0,
+      "pista": "El pulmón no puede expandirse porque el tejido fibroso lo tracciona.",
+      "argumento": "La atelectasia por contracción se debe a fibrosis pulmonar focal o generalizada, o a fibrosis pleural, que retrae el parénquima e impide su expansión; es la única forma no reversible. La obstrucción bronquial con reabsorción del aire distal es la atelectasia por reabsorción; el líquido o aire pleural que comprime el lóbulo es la atelectasia por compresión; el déficit de surfactante corresponde al colapso neonatal o al daño alveolar difuso; y la pérdida de tracción radial por destrucción de tabiques es el mecanismo del enfisema.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap15",
+        "pulmon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 675",
+      "diapo": "Clase 15, diapo 3"
+    },
+    {
+      "id": "ap-c2e-108",
+      "enunciado": "¿Cuál es el mecanismo del edema pulmonar hemodinámico?",
+      "alternativas": [
+        "Aumento de la permeabilidad capilar por lesión del endotelio",
+        "Aumento de la presión hidrostática por falla cardiaca izquierda",
+        "Descenso de la presión oncótica por hipoalbuminemia",
+        "Obstrucción linfática por carcinomatosis mediastínica",
+        "Lesión directa del neumocito de tipo II por toxinas inhaladas"
+      ],
+      "respuesta": 1,
+      "pista": "El líquido se acumula por presión, no por una pared alveolar rota.",
+      "argumento": "El edema hemodinámico se debe al aumento de la presión hidrostática, principalmente por insuficiencia cardiaca congestiva del lado izquierdo; el líquido es un trasudado que se acumula primero en las zonas declives. El aumento de la permeabilidad por lesión endotelial corresponde al edema lesional o no cardiógeno; el descenso de la presión oncótica y la obstrucción linfática son causas menos frecuentes; y la lesión directa del neumocito integra el edema por lesión de la pared alveolar.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap15",
+        "pulmon"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 675",
+      "diapo": "Clase 15, diapo 6"
+    },
+    {
+      "id": "ap-c2e-109",
+      "enunciado": "¿Qué define la lesión pulmonar aguda?",
+      "alternativas": [
+        "Disnea progresiva con fibrosis intersticial y panal subpleural difuso",
+        "Consolidación de un lóbulo con broncograma aéreo y exudado neutrofílico",
+        "Obstrucción del flujo aéreo con VEMS/CVF menor de 0,7 e hiperinsuflación",
+        "Hipoxemia brusca con edema pulmonar bilateral sin falla cardiaca",
+        "Hipertensión arterial pulmonar con presión media de 25 mmHg"
+      ],
+      "respuesta": 3,
+      "pista": "El edema es bilateral y no hay falla cardiaca que lo explique.",
+      "argumento": "La lesión pulmonar aguda se define por hipoxemia de inicio brusco y edema pulmonar bilateral en ausencia de insuficiencia cardiaca, es decir, edema no cardiógeno. El SDRA es una manifestación grave de esa lesión y su sustrato es el daño alveolar difuso. La fibrosis con panal es una neumopatía intersticial crónica; la consolidación lobar con broncograma es neumonía; la obstrucción con VEMS/CVF bajo es enfermedad obstructiva; y la presión pulmonar elevada define hipertensión pulmonar.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap15",
+        "pulmon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 676",
+      "diapo": "Clase 15, diapo 7"
+    },
+    {
+      "id": "ap-c2e-110",
+      "enunciado": "¿Qué caracteriza la fase proliferativa u organizada del daño alveolar difuso?",
+      "alternativas": [
+        "Membranas hialinas de fibrina y restos epiteliales necróticos",
+        "Exudado purulento con neutrófilos y destrucción de tabiques",
+        "Fibrosis densa con panal de abeja subpleural",
+        "Granulomas no necrosantes con células gigantes",
+        "Proliferación de neumocitos de tipo II y granulación"
+      ],
+      "respuesta": 4,
+      "pista": "Después del exudado viene la reparación del epitelio alveolar.",
+      "argumento": "En la fase proliferativa u organizada del daño alveolar difuso proliferan los neumocitos de tipo II y se forma tejido de granulación en las paredes y los espacios alveolares; en la mayoría se resuelve con deterioro mínimo, pero en otros evoluciona a fibrosis cicatricial de los tabiques. Las membranas hialinas pertenecen a la fase exudativa aguda; el exudado purulento con destrucción de tabiques es una neumonía necrosante; el panal subpleural es fibrosis crónica avanzada; y los granulomas corresponden a enfermedades granulomatosas.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap15",
+        "pulmon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 677",
+      "diapo": "Clase 15, diapo 10"
+    },
+    {
+      "id": "ap-c2e-111",
+      "enunciado": "¿Qué define el enfisema?",
+      "alternativas": [
+        "Dilatación reversible de alvéolos por pérdida de parénquima vecino",
+        "Dilatación permanente de bronquios por destrucción de músculo y elástica",
+        "Aumento irreversible de espacios aéreos distales con destrucción parietal",
+        "Engrosamiento de la pared bronquiolar con fibrosis e inflamación crónica",
+        "Aumento del espacio aéreo por atrapamiento en obstrucción subtotal"
+      ],
+      "respuesta": 2,
+      "pista": "Lo esencial es la destrucción de la pared, no solo la dilatación.",
+      "argumento": "El enfisema es el aumento irreversible del tamaño de los espacios aéreos distales al bronquiolo terminal, acompañado de destrucción de sus paredes. La dilatación por pérdida de parénquima vecino es la hiperinsuflación compensadora, que no destruye paredes; la dilatación permanente de bronquios por destrucción de músculo y elástica es bronquiectasia; el engrosamiento bronquiolar con fibrosis e inflamación corresponde a bronquiolitis; y el atrapamiento por obstrucción subtotal es hiperinsuflación obstructiva.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap15",
+        "pulmon"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 679",
+      "diapo": "Clase 15, diapo 17"
+    },
+    {
+      "id": "ap-c2e-112",
+      "enunciado": "¿Qué desequilibrio explica la destrucción de la pared alveolar en el enfisema?",
+      "alternativas": [
+        "Proteasas de neutrófilos sin antiproteasas suficientes",
+        "Exceso de antiproteasas sobre las elastasas neutrofílicas",
+        "Déficit de elastasas con fibrosis de la pared bronquiolar",
+        "Exceso de surfactante con sobredistensión alveolar",
+        "Depósito de colágeno por fibroblastos con señalización PI3K/AKT"
+      ],
+      "respuesta": 0,
+      "pista": "El humo recluta neutrófilos y la antiproteasa que falta es la alfa1-antitripsina.",
+      "argumento": "La destrucción de la pared alveolar se debe a un desequilibrio proteasa-antiproteasa: las proteasas de neutrófilos y del epitelio actúan sin antiproteasas suficientes, y la alfa1-antitripsina es la antiproteasa deficitaria en la forma hereditaria. El exceso de antiproteasas protegería, no destruiría; el déficit de elastasas no explica la lesión; el exceso de surfactante no es el mecanismo; y el depósito de colágeno con PI3K/AKT corresponde a la fibrosis pulmonar idiopática.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap15",
+        "pulmon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 680",
+      "diapo": "Clase 15, diapo 20"
+    },
+    {
+      "id": "ap-c2e-113",
+      "enunciado": "¿Qué mide el índice de Reid y cuál es su valor normal?",
+      "alternativas": [
+        "Grosor de la membrana subbasal respecto del epitelio, normal de 0,4",
+        "Relación entre glándulas mucosas y pared bronquial, normal de 0,4",
+        "Número de células caliciformes por milímetro de epitelio, normal de 4",
+        "Dilatación bronquial respecto del calibre normal, con valor de 4",
+        "Espesor del músculo liso respecto de la submucosa, con valor de 0,8"
+      ],
+      "respuesta": 1,
+      "pista": "Relaciona el espesor de las glándulas con el de la pared bronquial.",
+      "argumento": "El índice de Reid es el cociente entre el espesor de la capa de glándulas mucosas y el de la pared entre el epitelio y el cartílago, con valor normal de 0,4. Está aumentado en la bronquitis crónica en proporción a la intensidad y la duración de la enfermedad. El grosor de la membrana subbasal es un hallazgo del asma; el número de células caliciformes y la dilatación bronquial no son el índice; y el espesor del músculo liso se evalúa en el asma y la bronquitis, no con este cociente.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap15",
+        "pulmon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 681",
+      "diapo": "Clase 15, diapo 23"
+    },
+    {
+      "id": "ap-c2e-114",
+      "enunciado": "¿Qué perfil corresponde al soplador rosado?",
+      "alternativas": [
+        "Tos temprana con esputo abundante e infecciones frecuentes",
+        "Corazón pulmonar frecuente con insuficiencia respiratoria precoz",
+        "Resistencia de vías respiratorias aumentada con corazón grande",
+        "Disnea intensa y temprana con retracción elástica baja",
+        "Retracción elástica normal con hipercapnia e hipoxemia crónicas"
+      ],
+      "respuesta": 3,
+      "pista": "Predomina el enfisema, no la bronquitis.",
+      "argumento": "El soplador rosado tiene predominio enfisematoso: disnea intensa y temprana, tos tardía con esputo escaso, infecciones ocasionales, insuficiencia respiratoria terminal, corazón pulmonar infrecuente y terminal, resistencia de vías respiratorias normal o levemente aumentada y retracción elástica baja. La tos temprana con esputo abundante e infecciones frecuentes, el corazón pulmonar frecuente y la resistencia aumentada con corazón grande corresponden al abotargado azul; la retracción elástica normal con hipercapnia e hipoxemia también es del bronquítico.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap15",
+        "pulmon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 682",
+      "diapo": "Clase 15, diapo 24"
+    },
+    {
+      "id": "ap-c2e-115",
+      "enunciado": "¿Qué hallazgo de remodelación caracteriza al asma bronquial?",
+      "alternativas": [
+        "Engrosamiento de la pared por amiloide y células plasmáticas",
+        "Destrucción del músculo liso con dilatación permanente de bronquios",
+        "Metaplasia escamosa del epitelio con queratinización extensa",
+        "Nódulos de colágeno arremolinado con macrófagos cargados de polvo",
+        "Fibrosis de la membrana subbasal por colágeno de tipos I y III"
+      ],
+      "respuesta": 4,
+      "pista": "El depósito de colágeno se ubica justo bajo el epitelio bronquial.",
+      "argumento": "La remodelación del asma incluye engrosamiento de la pared, fibrosis de la membrana subbasal por depósito de colágeno de tipos I y III, aumento de la vascularización, hiperplasia de glándulas y células caliciformes e hipertrofia o hiperplasia del músculo liso. El amiloide y las células plasmáticas no son el rasgo; la destrucción del músculo con dilatación permanente es bronquiectasia; la metaplasia escamosa con queratinización es del carcinoma epidermoide; y los nódulos de colágeno arremolinado son silicosis.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap15",
+        "pulmon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 686",
+      "diapo": "Clase 15, diapo 29"
+    },
+    {
+      "id": "ap-c2e-116",
+      "enunciado": "¿De qué proteína están formados los cristales de Charcot-Leyden?",
+      "alternativas": [
+        "Galectina 10, proteína derivada de los eosinófilos",
+        "Fibrina polimerizada del exudado alveolar organizado",
+        "Colágeno de tipo III depositado en la membrana subbasal",
+        "Inmunoglobulina E unida a receptores de mastocitos",
+        "Surfactante precipitado dentro de los alvéolos"
+      ],
+      "respuesta": 0,
+      "pista": "Proviene del gránulo de una célula que predomina en el asma atópica.",
+      "argumento": "Los cristales de Charcot-Leyden están formados por galectina 10, proteína derivada de los eosinófilos; aparecen en el esputo y el lavado broncoalveolar del asma atópica junto con eosinófilos abundantes. La fibrina polimerizada forma las membranas hialinas del daño alveolar difuso; el colágeno subbasal produce la fibrosis de la remodelación; la IgE unida a mastocitos media la fase temprana; y el surfactante precipitado corresponde a la proteinosis alveolar.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap15",
+        "pulmon"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 686",
+      "diapo": "Clase 15, diapo 29"
+    },
+    {
+      "id": "ap-c2e-117",
+      "enunciado": "¿Qué cambio epitelial aparece en las bronquiectasias crónicas?",
+      "alternativas": [
+        "Hiperplasia de neumocitos de tipo II",
+        "Granulomas no necrosantes submucosos",
+        "Metaplasia escamosa del epitelio residual",
+        "Células de Langerhans con núcleos hendidos",
+        "Células espumosas con atipia de fibroblastos"
+      ],
+      "respuesta": 2,
+      "pista": "La inflamación crónica cambia el epitelio de revestimiento.",
+      "argumento": "En las bronquiectasias crónicas, la inflamación persistente induce metaplasia escamosa del epitelio residual, lo que reduce aún más el aclaramiento mucociliar; también hay exudado agudo y crónico, ulceración, abscesos y fibrosis parietal. La hiperplasia de neumocitos de tipo II es reparativa alveolar; los granulomas no necrosantes corresponden a sarcoidosis o hipersensibilidad; las células de Langerhans definen histiocitosis; y las células espumosas con atipia de fibroblastos aparecen en la neumonitis por radiación.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap15",
+        "pulmon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 687",
+      "diapo": "Clase 15, diapo 33"
+    },
+    {
+      "id": "ap-c2e-118",
+      "enunciado": "¿Qué variante genética se asocia a la fibrosis pulmonar idiopática?",
+      "alternativas": [
+        "Mutación del gen TSC2 con activación de mTOR",
+        "Deleción homocigótica de CDKN2A en 9p",
+        "Mutación germinal del gen BMPR2",
+        "Fusión NAB2-STAT6 por inversión del cromosoma 12",
+        "Variante en el promotor del gen MUC5B"
+      ],
+      "respuesta": 4,
+      "pista": "El gen codifica una mucina y su variante aparece en cerca de un tercio de los casos.",
+      "argumento": "La fibrosis pulmonar idiopática se asocia a una variante del promotor de MUC5B en alrededor de un tercio de los casos, además de mutaciones de los genes de telomerasa y del surfactante. La mutación de TSC2 corresponde a la linfangioleiomiomatosis; la deleción de CDKN2A al mesotelioma; la mutación de BMPR2 a la hipertensión arterial pulmonar; y la fusión NAB2-STAT6 al tumor fibroso solitario.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap15",
+        "pulmon"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 689",
+      "diapo": "Clase 15, diapo 38"
+    },
+    {
+      "id": "ap-c2e-119",
+      "enunciado": "¿Qué aspecto macroscópico tiene la superficie pleural en la fibrosis pulmonar idiopática?",
+      "alternativas": [
+        "Placas fibrocálcicas bien delimitadas sobre el diafragma",
+        "Empedrado por retracción de cicatrices interlobulillares",
+        "Membrana gelatinosa que envuelve todo el pulmón",
+        "Nódulos ennegrecidos de un centímetro con centro necrótico",
+        "Bullas subpleurales gigantes en los vértices"
+      ],
+      "respuesta": 1,
+      "pista": "Las cicatrices que siguen los tabiques retraen la pleura.",
+      "argumento": "En la fibrosis pulmonar idiopática la superficie pleural muestra un aspecto en empedrado por la retracción de las cicatrices que siguen los tabiques interlobulillares, y el corte muestra fibrosis gomosa, firme y blanca en lóbulos inferiores y regiones subpleurales. Las placas fibrocálcicas son del amianto; la membrana gelatinosa que envuelve el pulmón es el mesotelioma; los nódulos ennegrecidos con centro necrótico son la fibrosis masiva progresiva; y las bullas subpleurales corresponden al enfisema.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap15",
+        "pulmon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 689",
+      "diapo": "Clase 15, diapo 39"
+    },
+    {
+      "id": "ap-c2e-120",
+      "enunciado": "¿A qué corresponde la neumonía en organización criptógena?",
+      "alternativas": [
+        "Fibrosis progresiva de causa desconocida con panal subpleural",
+        "Neumonía bacteriana con hepatización gris y resolución",
+        "Proliferación de células de Langerhans con quistes",
+        "Respuesta a una infección o a una lesión inflamatoria pulmonar",
+        "Neumonitis por hipersensibilidad a antígenos orgánicos"
+      ],
+      "respuesta": 3,
+      "pista": "No es una enfermedad idiopática pura: suele seguir a una agresión previa.",
+      "argumento": "La neumonía en organización criptógena se observa como respuesta a una infección o a una lesión inflamatoria de los pulmones, con tapones polipoideos de tejido conjuntivo laxo (cuerpos de Masson) en conductos alveolares, alvéolos y bronquiolos, arquitectura conservada y sin fibrosis intersticial ni panal. La fibrosis progresiva con panal es la neumonía intersticial habitual; la hepatización gris es neumonía lobular; la proliferación de células de Langerhans es histiocitosis; y la neumonitis por hipersensibilidad requiere antígenos orgánicos inhalados.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap15",
+        "pulmon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 690",
+      "diapo": "Clase 15, diapo 44"
+    },
+    {
+      "id": "ap-c2e-121",
+      "enunciado": "¿Qué manifestación pulmonar corresponde a la artritis reumatoide?",
+      "alternativas": [
+        "Nódulos reumatoideos intrapulmonares múltiples",
+        "Granulomas no necrosantes peribronquiales",
+        "Pleuritis crónica con derrame y fibrosis intersticial difusa",
+        "Quistes de pared fina con células de Langerhans",
+        "Precipitados alveolares de surfactante"
+      ],
+      "respuesta": 0,
+      "pista": "La lesión reproduce en el pulmón el nódulo subcutáneo de la enfermedad.",
+      "argumento": "La artritis reumatoide afecta el pulmón en 30 a 40% de los casos con pleuritis crónica con o sin derrame, neumonitis intersticial difusa con fibrosis, nódulos reumatoideos intrapulmonares, bronquiolitis folicular e hipertensión pulmonar; la combinación con neumoconiosis define el síndrome de Caplan. Los granulomas no necrosantes corresponden a sarcoidosis; la fibrosis intersticial difusa es también de la esclerosis sistémica; los quistes con células de Langerhans son histiocitosis; y los precipitados de surfactante son proteinosis alveolar.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap15",
+        "pulmon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 691",
+      "diapo": "Clase 15, diapo 46"
+    },
+    {
+      "id": "ap-c2e-122",
+      "enunciado": "¿Qué tamaño de partícula alcanza las vías terminales y los sacos aéreos en las neumoconiosis?",
+      "alternativas": [
+        "Menos de 0,1 µm, porque se disuelven antes de alcanzar el alvéolo",
+        "De 5 a 10 µm, que quedan retenidas en el bronquio principal",
+        "De 1 a 5 µm, que alcanzan las vías terminales y los sacos aéreos",
+        "De 10 a 20 µm, que penetran el intersticio peribronquial",
+        "Mayor de 20 µm, que se depositan en la pleura parietal"
+      ],
+      "respuesta": 2,
+      "pista": "El diámetro debe permitir llegar a la vía terminal sin quedar retenido arriba.",
+      "argumento": "Las partículas de 1 a 5 µm son las más peligrosas porque alcanzan las vías respiratorias terminales y los sacos aéreos, donde se retienen y desencadenan la lesión. Las menores de 0,1 µm se comportan como gases y se exhalan o difunden; las de 5 a 10 µm quedan retenidas en vías proximales; las de 10 a 20 µm y las mayores de 20 µm se depositan en la vía aérea superior o en la pleura y no alcanzan el parénquima distal.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap15",
+        "pulmon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 691",
+      "diapo": "Clase 15, diapo 52"
+    },
+    {
+      "id": "ap-c2e-123",
+      "enunciado": "¿Qué caracteriza el centro de una cicatriz de fibrosis masiva progresiva?",
+      "alternativas": [
+        "Colágeno arremolinado con macrófagos cargados de polvo",
+        "Granulomas no necrosantes con células gigantes",
+        "Exudado fibrinoso con neutrófilos y membranas hialinas",
+        "Quistes tapizados por neumocitos de tipo II hiperplásicos",
+        "Necrosis por isquemia local con colágeno denso y pigmento"
+      ],
+      "respuesta": 4,
+      "pista": "La lesión es grande y su vascularización se pierde en el centro.",
+      "argumento": "La fibrosis masiva progresiva forma cicatrices ennegrecidas de 1 cm o más, de colágeno denso y pigmento, cuyo centro es a menudo necrótico por isquemia local. El colágeno arremolinado con macrófagos cargados de polvo en la periferia es el nódulo silicótico; los granulomas no necrosantes son sarcoidosis o hipersensibilidad; el exudado fibrinoso con membranas hialinas es daño alveolar difuso; y los quistes con neumocitos hiperplásicos corresponden al panal de abeja.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap15",
+        "pulmon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 692",
+      "diapo": "Clase 15, diapo 54"
+    },
+    {
+      "id": "ap-c2e-124",
+      "enunciado": "¿Qué citocinas libera la activación del inflamasoma en la silicosis?",
+      "alternativas": [
+        "IL-4 e IL-13, con respuesta Th2 y eosinofilia",
+        "IL-1 e IL-18, tras la fagocitosis del cristal",
+        "IL-5 e IL-9, con reclutamiento de eosinófilos",
+        "TGF-β y PDGF, con fibrosis por fibroblastos",
+        "TNF e IFN-γ, con granulomas de macrófagos"
+      ],
+      "respuesta": 1,
+      "pista": "El cristal de sílice activa el inflamasoma del macrófago.",
+      "argumento": "En la silicosis, los macrófagos fagocitan los cristales de sílice y activan el inflamasoma, con liberación de IL-1 e IL-18, que reclutan células inflamatorias y activan fibroblastos con depósito de colágeno. La IL-4, la IL-13, la IL-5 y la IL-9 son citocinas Th2 del asma; el TGF-β y el PDGF participan en la fibrosis de la fibrosis pulmonar idiopática; y el TNF con el IFN-γ corresponden a la respuesta granulomatosa Th1 de la sarcoidosis.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap15",
+        "pulmon"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 693",
+      "diapo": "Clase 15, diapo 52"
+    },
+    {
+      "id": "ap-c2e-125",
+      "enunciado": "¿Qué diferencia al crisotilo de los anfiboles en su efecto patógeno?",
+      "alternativas": [
+        "El crisotilo es más recto y rígido, por lo que llega más profundo",
+        "El crisotilo tiene mayor potencial fibrogénico y carcinógeno",
+        "El crisotilo se asocia a mesotelioma y los anfiboles no",
+        "El crisotilo es más soluble y se elimina por vía mucociliar",
+        "El crisotilo forma placas pleurales y los anfiboles no"
+      ],
+      "respuesta": 3,
+      "pista": "La forma ensortillada se aclara mejor que la fibra recta.",
+      "argumento": "El crisotilo es la forma serpentina, ensortijada y más soluble, y se elimina por aclaramiento mucociliar; los anfiboles son rectos y rígidos, llegan a zonas profundas y penetran el epitelio y el intersticio, por lo que tienen mayor potencial fibrogénico y carcinógeno, en particular para el mesotelioma. Las opciones que atribuyen al crisotilo la rigidez, el mayor potencial carcinógeno, la asociación exclusiva con mesotelioma o la formación exclusiva de placas pleurales invierten la relación.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap15",
+        "pulmon"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 694",
+      "diapo": "Clase 15, diapo 66"
+    },
+    {
+      "id": "ap-c2e-126",
+      "enunciado": "¿Qué caracteriza a las placas pleurales por amianto?",
+      "alternativas": [
+        "Placas de colágeno denso que a menudo se calcifican",
+        "Su tamaño y número se correlacionan con la exposición",
+        "Contienen cuerpos de amianto identificables con facilidad",
+        "Producen fibrosis pleural difusa con panal de abeja",
+        "Aparecen solo en pulmones con asbestosis avanzada"
+      ],
+      "respuesta": 0,
+      "pista": "Son la manifestación más frecuente de la exposición y suelen ser asintomáticas.",
+      "argumento": "Las placas pleurales son la manifestación más frecuente de la exposición al amianto: placas bien delimitadas de colágeno denso, a menudo calcificadas, en la pleura parietal anterior y posterolateral y sobre las cúpulas diafragmáticas. Su tamaño y número no se correlacionan con el nivel de exposición ni con el tiempo transcurrido, tampoco contienen cuerpos de amianto identificables y pueden aparecer sin asbestosis. La fibrosis pleural difusa es una forma poco frecuente y el panal de abeja pertenece al parénquima.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap15",
+        "pulmon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 695",
+      "diapo": "Clase 15, diapo 63"
+    },
+    {
+      "id": "ap-c2e-127",
+      "enunciado": "¿Qué distingue un trombo de un coágulo post mortem en la arteria pulmonar?",
+      "alternativas": [
+        "La ausencia de fibrina en el coágulo",
+        "El color rojo intenso del coágulo reciente",
+        "La adherencia del coágulo a la pared arterial",
+        "La presencia de líneas de Zahn en el trombo",
+        "La ausencia de eritrocitos en el trombo organizado"
+      ],
+      "respuesta": 3,
+      "pista": "El trombo muestra un patrón laminar propio de su formación en vida.",
+      "argumento": "El trombo se distingue del coágulo post mortem por las líneas de Zahn, un patrón laminar de plaquetas y fibrina que se forma con el flujo sanguíneo. La fibrina está presente en ambos; el color rojo no distingue; la adherencia a la pared es propia del trombo organizado, pero no es el criterio citado; y el trombo organizado conserva eritrocitos y fibrina, no los pierde.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap15",
+        "pulmon"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P3",
+      "fuente": "Robbins 10e, p. 701",
+      "diapo": "Clase 15, diapo 84"
+    },
+    {
+      "id": "ap-c2e-128",
+      "enunciado": "¿Qué es la lesión plexiforme de la hipertensión pulmonar?",
+      "alternativas": [
+        "Una placa de ateroma calcificada en la arteria principal",
+        "Un penacho capilar que llena la luz de arterias pequeñas",
+        "Una hipertrofia de la media con fibrosis de la íntima",
+        "Un trombo organizado y recanalizado en una arteria elástica",
+        "Un granuloma con necrosis fibrinoide en la pared vascular"
+      ],
+      "respuesta": 1,
+      "pista": "Es un ovillo de capilares dentro de la luz de una arteria pequeña dilatada.",
+      "argumento": "La lesión plexiforme es un penacho de formaciones capilares que llena la luz de arterias pequeñas dilatadas de pared fina y puede extenderse fuera del vaso; es característica de la hipertensión pulmonar avanzada, sobre todo la idiopática y familiar, la cardiopatía congénita con derivación izquierda-derecha y la asociada a VIH y fármacos. La placa de ateroma se limita a los vasos grandes; la hipertrofia de la media con fibrosis de la íntima es un cambio previo y menos específico; el trombo recanalizado apunta a embolias de repetición; y el granuloma con necrosis fibrinoide pertenece a las vasculitis.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap15",
+        "pulmon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 703",
+      "diapo": "Clase 15, diapo 90"
+    },
+    {
+      "id": "ap-c2e-129",
+      "enunciado": "¿Qué compone el exudado de la hepatización roja?",
+      "alternativas": [
+        "Escasos neutrófilos, líquido de edema y bacterias",
+        "Exudado fibrinoso supurativo con eritrocitos desintegrados",
+        "Restos granulares semilíquidos reabsorbidos por macrófagos",
+        "Tapones polipoideos de tejido conjuntivo laxo",
+        "Neutrófilos, eritrocitos y fibrina en el alvéolo"
+      ],
+      "respuesta": 4,
+      "pista": "Es el estadio en que el lóbulo adquiere consistencia hepática y color rojo.",
+      "argumento": "En la hepatización roja se produce un exudado masivo confluente en el que neutrófilos, eritrocitos y fibrina llenan los espacios alveolares, y el lóbulo se ve rojo, firme y sin aire. Los escasos neutrófilos con líquido de edema y bacterias corresponden al estadio de congestión; el exudado fibrinoso supurativo con eritrocitos desintegrados es la hepatización gris; los restos granulares reabsorbidos por macrófagos son la resolución; y los tapones polipoideos son la neumonía en organización.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap15",
+        "pulmon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 708",
+      "diapo": "Clase 15, diapo 103"
+    },
+    {
+      "id": "ap-c2e-130",
+      "enunciado": "¿Qué es el empiema?",
+      "alternativas": [
+        "Trasudado pleural seroso por insuficiencia cardiaca",
+        "Derrame pleural lechoso por obstrucción del conducto torácico",
+        "Exudado pleural purulento por siembra bacteriana o micótica",
+        "Derrame sanguinolento por rotura de aneurisma aórtico",
+        "Fibrosis pleural difusa que adhiere el pulmón a la pared"
+      ],
+      "respuesta": 2,
+      "pista": "El líquido pleural es pus, no un trasudado.",
+      "argumento": "El empiema es el exudado pleural purulento por siembra bacteriana o micótica, habitualmente por extensión desde el pulmón o desde abscesos subdiafragmáticos, más a menudo del lado derecho; el pus es cremoso, amarillo-verde y loculado. El trasudado seroso por insuficiencia cardiaca es el hidrotórax; el derrame lechoso por obstrucción del conducto torácico es el quilotórax; el derrame sanguinolento por rotura de aneurisma es el hemotórax; y la fibrosis pleural difusa es una secuela, no un empiema.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap15",
+        "pulmon"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 708",
+      "diapo": "Clase 15, diapo 102"
+    },
+    {
+      "id": "ap-c2e-131",
+      "enunciado": "¿Qué patrón inflamatorio distingue la neumonía bacteriana de la vírica?",
+      "alternativas": [
+        "La bacteriana es neutrofílica y la vírica linfocítica intersticial",
+        "La bacteriana es linfocítica intersticial y la vírica neutrofílica alveolar",
+        "Ambas son granulomatosas con células gigantes multinucleadas",
+        "Ambas producen membranas hialinas sin infiltrado celular",
+        "La bacteriana es eosinófila y la vírica plasmocitaria"
+      ],
+      "respuesta": 0,
+      "pista": "El neutrófilo llena el alvéolo en la bacteria; el linfocito queda en el tabique en el virus.",
+      "argumento": "Las neumonías bacterianas se caracterizan por inflamación neutrofílica predominantemente intraalveolar, mientras que las víricas muestran inflamación linfocítica intersticial con tabiques engrosados y edematosos. La opción que invierte los patrones es falsa; los granulomas con células gigantes corresponden a micobacterias u hongos; las membranas hialinas aparecen solo si se complican con daño alveolar difuso, no en todas; y la inflamación eosinófila o plasmocitaria no es el patrón habitual.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap15",
+        "pulmon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 710",
+      "diapo": "Clase 15, diapo 108"
+    },
+    {
+      "id": "ap-c2e-132",
+      "enunciado": "¿Qué define la gangrena de pulmón?",
+      "alternativas": [
+        "Cavidad única de pared fibrosa en el lóbulo superior",
+        "Abscesos pequeños diseminados por émbolos sépticos",
+        "Consolidación cuneiforme de vértice hacia el hilio",
+        "Cavidades multiloculadas, fétidas y verde-negruzcas",
+        "Quistes de pared fina con espacios aéreos aumentados"
+      ],
+      "respuesta": 3,
+      "pista": "Es una progresión del absceso con sobreinfección saprofítica.",
+      "argumento": "La gangrena de pulmón corresponde a cavidades multiloculadas grandes, mal delimitadas, de olor fétido y color verde-negruzco, que aparecen cuando la infección del absceso continúa con sobreinfección saprofítica de los restos necróticos. La cavidad única de pared fibrosa es un absceso crónico; los abscesos pequeños diseminados son sépticos; la consolidación cuneiforme con vértice hiliar es el infarto pulmonar; y los quistes de pared fina con espacios aéreos aumentados corresponden al enfisema.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap15",
+        "pulmon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 712",
+      "diapo": "Clase 15, diapo 110"
+    },
+    {
+      "id": "ap-c2e-133",
+      "enunciado": "¿Qué hallazgo identifica Blastomyces dermatitidis en tejidos?",
+      "alternativas": [
+        "Levaduras intracelulares de 3 a 5 µm de pared fina",
+        "Levaduras de 5 a 15 µm con gemación de base amplia",
+        "Esférulas de 20 a 60 µm llenas de endosporas",
+        "Hifas septadas con conidios en forma de pera",
+        "Seudohifas con blastoconidios agrupados en racimo"
+      ],
+      "respuesta": 1,
+      "pista": "La pared es gruesa y de doble contorno, y la gemación deja una base ancha.",
+      "argumento": "Blastomyces dermatitidis se identifica como una levadura redonda de 5 a 15 µm que se divide por gemación de base amplia, con pared celular gruesa de doble contorno y núcleos visibles. Las levaduras intracelulares de 3 a 5 µm de pared fina son Histoplasma; las esférulas de 20 a 60 µm con endosporas son Coccidioides; las hifas septadas con conidios en pera no corresponden a la forma tisular; y las seudohifas con blastoconidios son de Candida.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap15",
+        "pulmon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 713",
+      "diapo": "Clase 15, diapo 114"
+    },
+    {
+      "id": "ap-c2e-134",
+      "enunciado": "¿Qué estructura identifica Coccidioides immitis en los tejidos?",
+      "alternativas": [
+        "Levaduras de 5 a 15 µm con gemación de base amplia",
+        "Levaduras intracelulares de 3 a 5 µm de pared fina",
+        "Hifas ramificadas con artroconidias en la pared alveolar",
+        "Granulomas con cuerpos de Schaumann y asteroides",
+        "Esférulas de doble pared de 20 a 60 µm con endosporas"
+      ],
+      "respuesta": 4,
+      "pista": "Es una estructura grande que se rompe para liberar las endosporas.",
+      "argumento": "Coccidioides immitis se identifica dentro de macrófagos o células gigantes como esférulas de doble pared de 20 a 60 µm de diámetro, que no gemulan y están llenas de endosporas pequeñas; al romperse liberan las endosporas y producen una reacción piógena superpuesta. Las levaduras de 5 a 15 µm con gemación de base amplia son Blastomyces; las intracelulares de 3 a 5 µm son Histoplasma; las hifas con artroconidias son la forma infectante, no la tisular; y los cuerpos de Schaumann corresponden a sarcoidosis.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap15",
+        "pulmon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 713",
+      "diapo": "Clase 15, diapo 116"
+    },
+    {
+      "id": "ap-c2e-135",
+      "enunciado": "¿Cuál es el correlato morfológico del rechazo crónico del aloinjerto pulmonar?",
+      "alternativas": [
+        "Infiltrados linfocitarios alrededor de vasos pequeños",
+        "Membranas hialinas con neumocitos hiperplásicos",
+        "Bronquiolitis obliterante de las vías pequeñas",
+        "Granulomas mal formados con capilaritis",
+        "Pleuritis fibrinosa con derrame organizado"
+      ],
+      "respuesta": 2,
+      "pista": "La fibrosis ocluye las vías respiratorias pequeñas y es parcheada.",
+      "argumento": "El rechazo crónico del aloinjerto pulmonar tiene como correlato principal la bronquiolitis obliterante, con oclusión parcial o completa de las vías pequeñas por fibrosis, con o sin inflamación activa; su distribución parcheada dificulta el diagnóstico por biopsia transbronquial y a largo plazo puede dar bronquiectasias y fibrosis. Los infiltrados alrededor de vasos pequeños corresponden al rechazo agudo; las membranas hialinas con neumocitos hiperplásicos son daño alveolar difuso; los granulomas mal formados con capilaritis son poliangitis con granulomatosis; y la pleuritis fibrinosa es una pleuritis.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap15",
+        "pulmon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 715",
+      "diapo": "Clase 15, diapo 120"
+    },
+    {
+      "id": "ap-c2e-136",
+      "enunciado": "¿Qué criterios definen un adenocarcinoma in situ?",
+      "alternativas": [
+        "Tumor de 3 cm o menos, lepídico puro y sin invasión",
+        "Tumor de 5 cm con patrón acinar y ganglios positivos",
+        "Tumor central con queratinización y puentes intercelulares",
+        "Tumor de 2 cm con invasión del estroma en 8 mm",
+        "Tumor con células pequeñas, amoldamiento y necrosis"
+      ],
+      "respuesta": 0,
+      "pista": "Crece siguiendo los tabiques preexistentes, sin atravesarlos.",
+      "argumento": "El adenocarcinoma in situ se define por un tumor de 3 cm o menos de diámetro con crecimiento puro siguiendo estructuras preexistentes, es decir, patrón lepídico, y sin invasión del estroma; antes se llamaba carcinoma bronquioloalveolar. El tumor de 5 cm con ganglios positivos es invasivo y avanzado; la queratinización con puentes intercelulares es del carcinoma epidermoide; la invasión del estroma en 8 mm supera el límite del microinvasivo; y las células pequeñas con amoldamiento y necrosis corresponden al carcinoma de células pequeñas.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap15",
+        "pulmon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 717",
+      "diapo": "Clase 15, diapo 127"
+    },
+    {
+      "id": "ap-c2e-137",
+      "enunciado": "¿Cómo se establece el diagnóstico de carcinoma de células grandes?",
+      "alternativas": [
+        "Por queratinización con perlas escamosas",
+        "Por amoldamiento nuclear y cromogranina positiva",
+        "Por patrón lepídico con TTF-1 positivo",
+        "Por exclusión, sin TTF-1, napsina A ni p40",
+        "Por menos de 2 mitosis y ausencia de necrosis"
+      ],
+      "respuesta": 3,
+      "pista": "No tiene marcador propio: se define por lo que le falta.",
+      "argumento": "El carcinoma de células grandes es un diagnóstico de exclusión: no expresa TTF-1 ni napsina A, marcadores del adenocarcinoma, ni p40 o p63, marcadores del epidermoide. La queratinización con perlas escamosas define el epidermoide; el amoldamiento nuclear con cromogranina define el microcítico; el patrón lepídico con TTF-1 es del adenocarcinoma; y menos de 2 mitosis sin necrosis corresponde al carcinoide típico.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap15",
+        "pulmon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 719",
+      "diapo": "Clase 15, diapo 124"
+    },
+    {
+      "id": "ap-c2e-138",
+      "enunciado": "¿Qué es la lesión en ojal de un tumor carcinoide?",
+      "alternativas": [
+        "Una masa polipoidea que protruye a la luz con mucosa intacta",
+        "Tumor que atraviesa la pared bronquial y se abre en abanico",
+        "Nódulo periférico sólido con estroma fibrovascular delicado",
+        "Proliferación en empalizada con necrosis central",
+        "Engrosamiento fibroso de la pleura visceral"
+      ],
+      "respuesta": 1,
+      "pista": "El tumor cruza la pared del bronquio y se expande hacia fuera.",
+      "argumento": "La lesión en ojal se produce cuando el carcinoide atraviesa la pared bronquial y se abre en abanico hacia el tejido peribronquial; la mayoría se confina a los bronquios principales. La masa polipoidea que protruye a la luz con mucosa intacta es la forma central habitual; el nódulo periférico sólido con estroma fibrovascular delicado es la variante periférica; la proliferación en empalizada con necrosis central no describe el ojal; y el engrosamiento fibroso pleural es del mesotelioma.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap15",
+        "pulmon"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 723",
+      "diapo": "Clase 15, diapo 129"
+    },
+    {
+      "id": "ap-c2e-139",
+      "enunciado": "¿Qué alteración genética caracteriza al tumor fibroso solitario pleural?",
+      "alternativas": [
+        "Deleción homocigótica de CDKN2A en 9p",
+        "Mutación del gen supresor TSC2",
+        "Inactivación de TP53 y RB con amplificación del gen MYC",
+        "Mutación germinal de BMPR2",
+        "Fusión NAB2-STAT6 por inversión del cromosoma 12"
+      ],
+      "respuesta": 4,
+      "pista": "La fusión explica la positividad nuclear para STAT6.",
+      "argumento": "El tumor fibroso solitario pleural se debe a la fusión NAB2-STAT6 por inversión del cromosoma 12, que explica su positividad para CD34 y STAT6 y su negatividad para queratina. La deleción de CDKN2A es del mesotelioma; la mutación de TSC2 de la linfangioleiomiomatosis; la inactivación de TP53 y RB con amplificación de MYC del carcinoma de células pequeñas; y la mutación de BMPR2 de la hipertensión arterial pulmonar.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap15",
+        "pulmon"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 726",
+      "diapo": "Clase 15, diapo 135"
+    },
+    {
+      "id": "ap-c2e-140",
+      "enunciado": "¿Qué tipos histológicos incluye el mesotelioma maligno?",
+      "alternativas": [
+        "Lepídico, acinar y sólido",
+        "Típico y atípico según mitosis y necrosis",
+        "Epitelioide, sarcomatoide y bifásico",
+        "Queratinizante, no queratinizante y basaloide",
+        "Células pequeñas y neuroendocrino de células grandes"
+      ],
+      "respuesta": 2,
+      "pista": "El mesotelio puede adoptar fenotipo epitelial o mesenquimatoso.",
+      "argumento": "El mesotelioma maligno se clasifica en epitelioide (60 a 80%), sarcomatoide (10 a 20%) y bifásico (10 a 15%), lo que refleja la capacidad del mesotelio de adoptar fenotipo epitelial o del estroma mesenquimatoso. Lepídico, acinar y sólido son patrones del adenocarcinoma; típico y atípico es la división del carcinoide; queratinizante, no queratinizante y basaloide son variantes del carcinoma epidermoide; y células pequeñas con neuroendocrino de células grandes son tumores neuroendocrinos.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap15",
+        "pulmon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 727",
+      "diapo": "Clase 15, diapo 138"
+    }
+  ]
+}

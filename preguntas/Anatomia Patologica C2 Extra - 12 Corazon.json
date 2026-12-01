@@ -1,0 +1,846 @@
+{
+  "version": 1,
+  "titulo": "Anatomía Patológica C2 Extra: 12 Corazón",
+  "preguntas": [
+    {
+      "id": "ap-c2e-021",
+      "enunciado": "¿Cuáles son los seis mecanismos generales que llevan a disfunción cardiaca?",
+      "alternativas": [
+        "Insuficiencia de bomba, estenosis valvular, fibrosis, hipertrofia, dilatación y arritmia ventricular",
+        "Obstrucción al flujo, regurgitación, cortocircuito, hipertrofia, fibrosis y calcificación valvular",
+        "Insuficiencia de bomba, obstrucción al flujo, regurgitación, derivación, trastornos de conducción y rotura",
+        "Derivación del flujo, rotura cardiaca, trombosis, embolia, inflamación y sustitución grasa",
+        "Trastornos de conducción, rotura de un vaso principal, hipertrofia, dilatación, amiloidosis y fibrosis intersticial difusa"
+      ],
+      "respuesta": 2,
+      "pista": "Separe los mecanismos por su efecto: falla de bomba, obstrucción, regurgitación, derivación, conducción y rotura.",
+      "argumento": "El grupo correcto combina falla de bomba, obstrucción al flujo, regurgitación, derivación, trastornos de conducción y rotura del corazón o de un vaso principal. Las listas que cambian la rotura por fibrosis, hipertrofia o calcificación describen consecuencias estructurales y no mecanismos primarios. Incluir trombosis o embolia mezcla el evento desencadenante de la isquemia con la categoría fisiopatológica. Sustituir la derivación por estenosis valvular repite la obstrucción y deja fuera los cortocircuitos.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap12",
+        "corazon"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 529",
+      "diapo": "Clase 12, diapo 3"
+    },
+    {
+      "id": "ap-c2e-022",
+      "enunciado": "¿Cómo se define la insuficiencia cardiaca?",
+      "alternativas": [
+        "Incapacidad de bombear sangre para la demanda metabólica, o solo con presiones de llenado elevadas",
+        "Incapacidad de bombear sangre por una obstrucción mecánica fija del tracto de salida ventricular izquierdo",
+        "Falla de la bomba que siempre cursa con fracción de eyección bajo 40 por ciento",
+        "Dilatación de las cuatro cavidades con paredes adelgazadas y trombo apical",
+        "Rigidez ventricular que impide el llenado y reduce el volumen sistólico"
+      ],
+      "respuesta": 0,
+      "pista": "La definición incluye dos vías: no alcanzar la demanda o lograrlo solo con presiones de llenado altas.",
+      "argumento": "La definición admite ambas posibilidades: gasto insuficiente para la demanda metabólica o gasto suficiente solo a expensas de presiones de llenado elevadas. Reducirla a una obstrucción mecánica fija deja fuera la falla miocárdica y la sobrecarga de volumen. Exigir fracción de eyección bajo 40 por ciento confunde insuficiencia cardiaca con disfunción sistólica. Describir cuatro cavidades dilatadas con trombo apical corresponde a la miocardiopatía dilatada. La rigidez que impide el llenado es solo la forma diastólica.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap12",
+        "corazon"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 530",
+      "diapo": "Clase 12, diapo 4"
+    },
+    {
+      "id": "ap-c2e-023",
+      "enunciado": "¿Qué mecanismo sostiene el gasto cardiaco según Frank-Starling?",
+      "alternativas": [
+        "La activación adrenérgica eleva la frecuencia y la contractilidad de forma sostenida en el tiempo",
+        "El mayor volumen de llenado distiende el corazón y aumenta los enlaces actina-miosina",
+        "El sistema renina-angiotensina-aldosterona retiene sodio y agua en el riñón",
+        "El péptido natriurético auricular produce vasodilatación y natriuresis",
+        "La hipertrofia ventricular agrega sarcómeros y reduce la tensión de pared"
+      ],
+      "respuesta": 1,
+      "pista": "El llenado estira el sarcómero y mejora la interacción entre actina y miosina.",
+      "argumento": "Frank-Starling depende de la distensión: el volumen creciente separa los filamentos y aumenta los enlaces cruzados actina-miosina, con mayor volumen sistólico. La vía adrenérgica y el sistema renina-angiotensina-aldosterona son mecanismos neurohumorales compensadores distintos. El péptido natriurético auricular contrarresta la retención hidrosalina y no explica el aumento agudo del gasto. La hipertrofia es una adaptación estructural de largo plazo.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap12",
+        "corazon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 530",
+      "diapo": "Clase 12, diapo 5"
+    },
+    {
+      "id": "ap-c2e-024",
+      "enunciado": "¿Por qué el miocardio hipertrófico es vulnerable a la isquemia?",
+      "alternativas": [
+        "Reduce la densidad capilar por una fibrosis pericárdica difusa que comprime el miocardio",
+        "Consume menos oxígeno porque expresa un programa génico fetal con miosina lenta",
+        "Pierde arterias coronarias epicárdicas por ateroesclerosis acelerada de la hipertrofia",
+        "Disminuye la tensión de pared y comprime las arterias intramiocárdicas",
+        "Aumenta la masa muscular sin un crecimiento proporcional de la densidad de capilares"
+      ],
+      "respuesta": 4,
+      "pista": "Compare el crecimiento de la masa muscular con el de la red vascular.",
+      "argumento": "La hipertrofia patológica aumenta la masa sin crecimiento proporcional de capilares, de modo que el miocardio queda vulnerable a la isquemia. Una fibrosis pericárdica difusa reduciría la distensibilidad y no la densidad capilar. El programa génico fetal reaparece en la hipertrofia, pero no reduce el consumo de oxígeno. La ateroesclerosis coronaria es un proceso independiente y no una consecuencia obligada. La tensión de pared aumenta, no disminuye, en el ventrículo hipertrófico.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap12",
+        "corazon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 531",
+      "diapo": "Clase 12, diapo 8"
+    },
+    {
+      "id": "ap-c2e-025",
+      "enunciado": "¿Cuál es la localización anatómica de la comunicación interauricular tipo ostium secundum?",
+      "alternativas": [
+        "En la porción inferior del tabique, adyacente a las válvulas auriculoventriculares",
+        "En la región de la fosa oval, en el centro del tabique interauricular",
+        "En el tabique seno venoso, junto a la desembocadura de la cava superior",
+        "En el tabique auriculoventricular, con una valva común para ambas cámaras",
+        "En el ápex del ventrículo derecho, por defecto del tabique muscular"
+      ],
+      "respuesta": 1,
+      "pista": "La variedad central es la habitual; la que está junto a las válvulas AV comparte el defecto con el tabique auriculoventricular.",
+      "argumento": "La ostium secundum es un defecto central en la fosa oval, el más frecuente en la práctica, pero lo que la define es la ubicación. La ostium primum es baja, junto a las válvulas auriculoventriculares, y la del seno venoso es alta, junto a la cava.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap12",
+        "corazon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 537",
+      "diapo": "Clase 12, diapo 19"
+    },
+    {
+      "id": "ap-c2e-026",
+      "enunciado": "¿Qué alteraciones anatómicas definen la atresia tricúspide?",
+      "alternativas": [
+        "Oclusión del orificio tricúspide por división desigual del canal AV, con mitral grande y VD hipoplásico",
+        "Estenosis del orificio tricúspide con VD dilatado, aurícula derecha hipoplásica y ventrículo izquierdo dominante",
+        "CIV amplia con aorta acabalgada, estenosis subpulmonar e hipertrofia del VD",
+        "Discordancia ventrículoarterial con VD sistémico, VI atrófico y mezcla por CIV",
+        "Atresia pulmonar con VD hipoplásico y CIA que permite el paso de sangre"
+      ],
+      "respuesta": 0,
+      "pista": "La válvula tricúspide está ocluida y el ventrículo derecho no se desarrolla.",
+      "argumento": "La atresia tricúspide ocluye el orificio por división desigual del canal AV, deja una mitral grande y un ventrículo derecho hipoplásico. Una tricúspide estenosada con ventrículo derecho dilatado describe una estenosis, no una atresia. La CIV con aorta acabalgada y estenosis subpulmonar corresponde a la tetralogía de Fallot. La discordancia ventrículoarterial define la transposición. La atresia pulmonar también da un ventrículo derecho hipoplásico, pero la lesión obstructiva está en la salida pulmonar.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap12",
+        "corazon"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 540",
+      "diapo": "Clase 12, diapo 17"
+    },
+    {
+      "id": "ap-c2e-027",
+      "enunciado": "¿Qué hallazgo anatómico caracteriza la coartación posductal del adulto?",
+      "alternativas": [
+        "Un estrechamiento tubular del cayado proximal a un conducto arterioso que permanece abierto y permeable",
+        "Una hipoplasia difusa de la aorta ascendente con fibroelastosis endocárdica del VI",
+        "Una cresta de músculo liso y fibras elásticas de la media junto al ligamento arterioso cerrado",
+        "Un anillo fibroso subvalvular que obstruye el tracto de salida del ventrículo izquierdo",
+        "Una dilatación aneurismática de la aorta descendente con pared adelgazada y frágil"
+      ],
+      "respuesta": 2,
+      "pista": "Compare la coartación del lactante, con conducto abierto, con la del adulto, junto al ligamento cerrado.",
+      "argumento": "La forma posductal muestra una cresta de músculo liso y fibras elásticas de la media junto al ligamento arterioso cerrado, con cayado dilatado y ventrículo izquierdo hipertrófico. El estrechamiento tubular proximal a un conducto abierto define la forma preductal del lactante. La hipoplasia de la aorta ascendente con fibroelastosis pertenece al corazón izquierdo hipoplásico. El anillo subvalvular es una estenosis aórtica congénita. La dilatación aneurismática de la aorta descendente es otra lesión.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap12",
+        "corazon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 541",
+      "diapo": "Clase 12, diapo 28"
+    },
+    {
+      "id": "ap-c2e-028",
+      "enunciado": "¿Qué define la levotransposición de las grandes arterias llamada corregida?",
+      "alternativas": [
+        "Discordancia ventrículoarterial aislada con aurículas concordantes y cianosis neonatal",
+        "Doble discordancia auriculoventricular y ventrículoarterial, no cianótica y tolerada hasta la adultez",
+        "Transposición completa con VD sistémico, VI atrófico y mezcla por una CIV amplia o un conducto arterioso persistente",
+        "Aorta acabalgada sobre una CIV con estenosis subpulmonar e hipertrofia del VD",
+        "Cabalgamiento aórtico con hipertrofia del VD y cortocircuito derecha-izquierda"
+      ],
+      "respuesta": 1,
+      "pista": "Cuente las discordancias: una entre aurícula y ventrículo y otra entre ventrículo y arteria.",
+      "argumento": "La forma corregida asocia discordancia auriculoventricular y ventrículoarterial, no es cianótica y suele tolerarse hasta la vida adulta, cuando falla el ventrículo derecho morfológico. La discordancia ventrículoarterial aislada con aurículas concordantes corresponde a la transposición completa. El ventrículo derecho sistémico con ventrículo izquierdo atrófico describe la D-TGA. La aorta acabalgada con estenosis subpulmonar es la tetralogía de Fallot.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap12",
+        "corazon"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 540",
+      "diapo": "Clase 12, diapo 25"
+    },
+    {
+      "id": "ap-c2e-029",
+      "enunciado": "¿Qué par de gen y cardiopatía corresponde al síndrome de Holt-Oram?",
+      "alternativas": [
+        "TBX1 con CIA, CIV u obstrucción al tracto de salida",
+        "JAG1 con estenosis pulmonar o tetralogía de Fallot",
+        "PTPN11, proteína señalizadora, con estenosis pulmonar o miocardiopatía hipertrófica",
+        "CHD7 con CIA, CIV o corazón derecho hipoplásico",
+        "TBX5, factor de transcripción, con CIA, CIV o defecto de conducción"
+      ],
+      "respuesta": 4,
+      "pista": "El gen del síndrome de Holt-Oram es un factor de transcripción ligado al desarrollo del tabique y la conducción.",
+      "argumento": "Holt-Oram corresponde a TBX5, con CIA, CIV o defecto de conducción. TBX1 define el síndrome de DiGeorge. JAG1 y NOTCH2 corresponden a Alagille, con estenosis pulmonar o tetralogía de Fallot. PTPN11 y KRAS definen Noonan. CHD7 corresponde a CHARGE.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap12",
+        "corazon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 535",
+      "diapo": "Clase 12, diapo 16"
+    },
+    {
+      "id": "ap-c2e-030",
+      "enunciado": "¿Qué mecanismo explica la angina variante de Prinzmetal?",
+      "alternativas": [
+        "Estenosis fija crónica que produce dolor reproducible con el esfuerzo",
+        "Rotura de placa con trombosis superpuesta, embolización distal y vasoespasmo reflejo del lecho",
+        "Hipoperfusión global por caída de la presión arterial sistémica",
+        "Espasmo de la arteria coronaria, sin relación con el esfuerzo, la frecuencia ni la presión",
+        "Hipertrofia miocárdica con desequilibrio entre aporte y demanda de oxígeno"
+      ],
+      "respuesta": 3,
+      "pista": "El dolor no depende del esfuerzo ni de la frecuencia, porque el vaso se cierra por contracción.",
+      "argumento": "La angina de Prinzmetal se debe a espasmo coronario y aparece en reposo, sin relación con el esfuerzo, la frecuencia o la presión. La estenosis fija crónica produce angina estable reproducible con el esfuerzo. La rotura de placa con trombosis y embolización define la angina inestable. La hipoperfusión global y el desequilibrio por hipertrofia son mecanismos de isquemia de otro origen.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap12",
+        "corazon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 543",
+      "diapo": "Clase 12, diapo 32"
+    },
+    {
+      "id": "ap-c2e-031",
+      "enunciado": "¿Cómo evoluciona el ATP del miocardiocito durante la isquemia grave?",
+      "alternativas": [
+        "Cae al 50% a los 10 minutos y al 10% a los 40 minutos",
+        "Cae al 50% a los 40 minutos y al 10% a los 90 minutos",
+        "Se mantiene hasta los 20 minutos y luego cae en forma abrupta",
+        "Cae al 50% a los 2 minutos y al 10% a los 10 minutos",
+        "Se agota en segundos y la lesión irreversible ocurre a los 5 minutos"
+      ],
+      "respuesta": 0,
+      "pista": "Siga la caída del ATP en dos cortes: la mitad y la décima parte.",
+      "argumento": "El ATP cae al 50 por ciento a los 10 minutos y al 10 por ciento a los 40 minutos. Las cifras de 40 y 90 minutos retrasan la depleción. Suponer que el ATP se mantiene 20 minutos contradice la caída temprana. Llevar la caída al 50 por ciento a los 2 minutos confunde la pérdida de contractilidad con el consumo energético. El agotamiento en segundos corresponde al inicio de la reducción, no al consumo total.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap12",
+        "corazon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 545",
+      "diapo": "Clase 12, diapo 35"
+    },
+    {
+      "id": "ap-c2e-032",
+      "enunciado": "¿Qué patrón de infarto produce una hipotensión global sostenida?",
+      "alternativas": [
+        "Infarto transmural en el territorio de una coronaria epicárdica ocluida",
+        "Microinfartos multifocales por oclusión de vasos intramurales pequeños",
+        "Necrosis subendocárdica circunferencial, sin compromiso de la pared transmural",
+        "Infarto transmural de la pared anterior por oclusión de la descendente anterior",
+        "Infarto del ventrículo derecho por oclusión de la coronaria derecha"
+      ],
+      "respuesta": 2,
+      "pista": "La hipotensión global compromete el subendocardio de todo el corazón, no un territorio coronario.",
+      "argumento": "La hipotensión global produce necrosis subendocárdica circunferencial, porque el subendocardio es la zona más vulnerable y no hay una arteria única ocluida. El infarto transmural corresponde a la oclusión de una coronaria epicárdica. Los microinfartos multifocales derivan de la oclusión de vasos intramurales pequeños. El infarto anterior y el del ventrículo derecho dependen de territorios arteriales definidos.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap12",
+        "corazon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 546",
+      "diapo": "Clase 12, diapo 38"
+    },
+    {
+      "id": "ap-c2e-033",
+      "enunciado": "¿Qué hallazgo microscópico define un infarto de miocardio de 12 a 24 horas?",
+      "alternativas": [
+        "Necrosis coagulativa con pérdida de núcleos y estriaciones, e infiltrado intersticial rico en neutrófilos",
+        "Hipereosinofilia de los miocardiocitos con bandas de contracción marginales y neutrófilos iniciales",
+        "Fagocitosis de células muertas por macrófagos y tejido de granulación periférico",
+        "Cicatriz colágena densa con menos celularidad y fibrosis establecida",
+        "Ondulación de las fibras en el borde con edema y hemorragia intersticial"
+      ],
+      "respuesta": 1,
+      "pista": "A las 12 a 24 horas ya hay necrosis coagulativa con hipereosinofilia y llegan los primeros neutrófilos.",
+      "argumento": "Entre 12 y 24 horas aparecen hipereosinofilia, necrosis de bandas de contracción marginales e infiltrado inicial de neutrófilos. La pérdida de núcleos con neutrófilos abundantes corresponde a 1 a 3 días. La fagocitosis con tejido de granulación se ve entre 7 y 10 días. La cicatriz colágena densa aparece después de 2 semanas. La ondulación de las fibras con edema y hemorragia corresponde a las primeras 4 a 12 horas.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap12",
+        "corazon"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 547",
+      "diapo": "Clase 12, diapo 39"
+    },
+    {
+      "id": "ap-c2e-034",
+      "enunciado": "¿Qué caracteriza morfológicamente a un infarto de miocardio reperfundido?",
+      "alternativas": [
+        "Es pálido, sin hemorragia, con necrosis coagulativa de bordes nítidos",
+        "Muestra una cicatriz colágena densa con hipertrofia compensadora del borde",
+        "Presenta un centro amarillo parduzco con borde hiperémico y ablandamiento",
+        "Desarrolla un aneurisma de pared adelgazada con trombo mural organizado y calcificación",
+        "Es hemorrágico y muestra bandas de contracción oscuras que abarcan miofibrillas"
+      ],
+      "respuesta": 4,
+      "pista": "La reperfusión añade hemorragia y bandas oscuras de hipercontractura.",
+      "argumento": "El infarto reperfundido es hemorrágico y muestra bandas de contracción oscuras por hipercontractura sin ATP. Un infarto pálido sin hemorragia corresponde al no reperfundido. La cicatriz colágena densa es la fase final. El centro amarillo parduzco con borde hiperémico describe el infarto de 7 a 10 días. El aneurisma de pared adelgazada es una complicación tardía y no la morfología de la reperfusión.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap12",
+        "corazon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 550",
+      "diapo": "Clase 12, diapo 43"
+    },
+    {
+      "id": "ap-c2e-035",
+      "enunciado": "¿Cómo cambia la curva de troponina cuando el infarto se reperfunde?",
+      "alternativas": [
+        "El pico es más bajo y más tardío por lavado del miocardio necrótico",
+        "La curva se aplana y la troponina no supera el límite de referencia",
+        "La elevación se retrasa más allá de las 24 horas y dura varias semanas",
+        "El pico es más alto y más precoz que en el infarto sin reperfusión",
+        "La troponina cae a cifras normales en las primeras 6 horas"
+      ],
+      "respuesta": 3,
+      "pista": "La reperfusión lava la troponina desde el miocardio necrótico.",
+      "argumento": "Con reperfusión el pico de troponina es más alto y más precoz. Un pico más bajo y tardío corresponde al infarto sin reperfusión. La curva no se aplana: la troponina supera el límite de referencia. El retraso más allá de 24 horas no es el efecto de la reperfusión. La normalización en 6 horas no ocurre porque la troponina persiste días.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap12",
+        "corazon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 550",
+      "diapo": "Clase 12, diapo 44"
+    },
+    {
+      "id": "ap-c2e-036",
+      "enunciado": "¿Qué distingue la pericarditis precoz del síndrome de Dressler tras un infarto?",
+      "alternativas": [
+        "La precoz es fibrinohemorrágica a los 2 o 3 días; el Dressler aparece semanas después por autoanticuerpos",
+        "La precoz aparece semanas después por autoanticuerpos; el Dressler es fibrinohemorrágico a los 2 o 3 días",
+        "Ambas son purulentas y dependen de una siembra bacteriana desde el pericardio",
+        "La precoz es serosa y el Dressler es una constricción fibrosa calcificada",
+        "La precoz deriva de la rotura cardiaca y el Dressler de una disección aórtica"
+      ],
+      "respuesta": 0,
+      "pista": "Separe la fecha de aparición y el mecanismo inmunitario.",
+      "argumento": "La pericarditis precoz es fibrinohemorrágica y aparece a los 2 o 3 días del infarto transmural. El síndrome de Dressler surge semanas después por autoanticuerpos antimiocardio. Invertir ambas cronologías es el error clásico. La pericarditis purulenta depende de siembra bacteriana. Una constricción fibrosa calcificada es una pericarditis constrictiva crónica, no el Dressler. La disección aórtica no es un mecanismo del Dressler.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap12",
+        "corazon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 552",
+      "diapo": "Clase 12, diapo 45"
+    },
+    {
+      "id": "ap-c2e-037",
+      "enunciado": "¿Dónde comienza la calcificación en la estenosis aórtica degenerativa?",
+      "alternativas": [
+        "En la capa esponjosa central, con matriz hidrófila y desorganización del colágeno",
+        "En la capa ventricular, con elastina fragmentada y fibrosis transmural",
+        "En la capa fibrosa, en los puntos de máxima flexión de la cúspide aórtica",
+        "En las comisuras, que se fusionan y estrechan la salida en boca de pez",
+        "En el anillo mitral, desde donde se extiende al miocardio subyacente"
+      ],
+      "respuesta": 2,
+      "pista": "El calcio se deposita donde la cúspide flexiona más, no en la capa laxa central.",
+      "argumento": "La calcificación comienza en la capa fibrosa, en los puntos de máxima flexión de la cúspide expuesta al flujo. La capa esponjosa con matriz hidrófila corresponde a la degeneración mixomatosa. La capa ventricular con elastina fragmentada describe la arquitectura normal alterada, no el inicio del calcio. Las comisuras fusionadas pertenecen a la estenosis reumática. El anillo mitral es otro sitio de calcificación.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap12",
+        "corazon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 558",
+      "diapo": "Clase 12, diapo 70"
+    },
+    {
+      "id": "ap-c2e-038",
+      "enunciado": "¿Qué hallazgo anatómico caracteriza la válvula aórtica bicúspide?",
+      "alternativas": [
+        "Tres cúspides simétricas con fusión completa de las comisuras",
+        "Dos cúspides desiguales con un rafe que concentra la calcificación",
+        "Cúspides hipoplásicas con anillo fibroso subvalvular y soplo sistólico",
+        "Valvas redundantes en campana con cuerdas alargadas y rotas",
+        "Nódulos pétreos en la base de la valva anterior con conducción alterada"
+      ],
+      "respuesta": 1,
+      "pista": "Piense en dos cúspides desiguales y una línea de fusión parcial.",
+      "argumento": "La válvula bicúspide tiene dos cúspides desiguales con un rafe central, que es el punto de máxima calcificación. Tres cúspides simétricas con comisuras fusionadas describen una válvula reumática. Cúspides hipoplásicas con anillo subvalvular corresponden a la estenosis aórtica congénita subvalvular. Las valvas en campana con cuerdas rotas son del prolapso mitral. Los nódulos en la base de la valva anterior son la calcificación del anillo mitral.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap12",
+        "corazon"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 559",
+      "diapo": "Clase 12, diapo 69"
+    },
+    {
+      "id": "ap-c2e-039",
+      "enunciado": "¿Qué cambios secundarios produce la hipermovilidad del prolapso mitral?",
+      "alternativas": [
+        "Fusión de comisuras, acortamiento de cuerdas y fibrosis transmural de la valva con neovascularización postinflamatoria",
+        "Necrosis fibrinoide en la línea de cierre con vegetaciones verrugosas pequeñas y adherencia laxa",
+        "Matriz hidrófila en la capa fibrosa con pérdida de la capa esponjosa y desorganización",
+        "Absceso anular con destrucción de la cúspide y fuga paravalvular",
+        "Engrosamiento fibroso donde rozan las valvas, trombos auriculares y calcificación de la valva posterior"
+      ],
+      "respuesta": 4,
+      "pista": "La valva hipermóvil roza, emboliza y calcifica en su base.",
+      "argumento": "La hipermovilidad produce engrosamiento fibroso donde las valvas se rozan, trombos en las superficies auriculares y calcificación focal en la base de la valva posterior. La fusión de comisuras con fibrosis transmural pertenece a la cardiopatía reumática. La necrosis fibrinoide con vegetaciones verrugosas corresponde a Libman-Sacks o a la fiebre reumática. La matriz hidrófila en la capa fibrosa invierte la localización de la lesión mixomatosa. El absceso anular es de la endocarditis infecciosa.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap12",
+        "corazon"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 560",
+      "diapo": "Clase 12, diapo 73"
+    },
+    {
+      "id": "ap-c2e-040",
+      "enunciado": "¿Dónde se ubican las vegetaciones de la fiebre reumática aguda y qué son las placas de MacCallum?",
+      "alternativas": [
+        "En ambas caras de la valva; las placas son nódulos calcificados del anillo mitral que invaden el miocardio subyacente y el sistema de conducción",
+        "En la punta de las cuerdas; las placas son trombos estériles de la aurícula derecha",
+        "En el endocardio mural ventricular; las placas son fibrosis que oblitera la punta",
+        "En las líneas de cierre; las placas de MacCallum son engrosamientos subendocárdicos de la aurícula izquierda",
+        "Sobre las cúspides aórticas; las placas son vegetaciones grandes y destructivas"
+      ],
+      "respuesta": 3,
+      "pista": "Distinga dónde se posan las verrugas y qué engrosa el endocardio auricular.",
+      "argumento": "Las vegetaciones de la fiebre reumática aguda se ubican a lo largo de las líneas de cierre, y las placas de MacCallum son engrosamientos subendocárdicos de la aurícula izquierda. Las dos caras de la valva corresponden a Libman-Sacks. Los trombos estériles de la aurícula derecha no son placas de MacCallum. La fibrosis que oblitera la punta es una fibrosis endomiocárdica. Las vegetaciones grandes y destructivas son de la endocarditis infecciosa.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap12",
+        "corazon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 561",
+      "diapo": "Clase 12, diapo 77"
+    },
+    {
+      "id": "ap-c2e-041",
+      "enunciado": "¿Qué cambios valvulares definen la estenosis mitral reumática crónica?",
+      "alternativas": [
+        "Engrosamiento de valvas, fusión de comisuras y acortamiento de cuerdas, con estenosis en boca de pez",
+        "Masas calcificadas en las cúspides sin fusión de comisuras, con los extremos libres respetados y el anillo indemne",
+        "Prolapso de la valva posterior con cuerdas alargadas y degeneración mixomatosa",
+        "Vegetaciones grandes y friables que erosionan la cúspide y forman absceso anular",
+        "Placas fibrosas endocárdicas brillantes con miocardio subyacente indemne"
+      ],
+      "respuesta": 0,
+      "pista": "La válvula reumática crónica fusiona comisuras y cuerdas hasta cerrarse como boca de pez.",
+      "argumento": "La cardiopatía reumática crónica engruesa las valvas, fusiona las comisuras y acorta las cuerdas, con estenosis en boca de pez. Las masas calcificadas sin fusión de comisuras definen la estenosis degenerativa. El prolapso con cuerdas alargadas es una degeneración mixomatosa. Las vegetaciones friables con absceso anular son de la endocarditis infecciosa. Las placas brillantes con miocardio indemne son de la cardiopatía carcinoide.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap12",
+        "corazon"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 561",
+      "diapo": "Clase 12, diapo 77"
+    },
+    {
+      "id": "ap-c2e-042",
+      "enunciado": "¿Qué distingue a la endocarditis infecciosa aguda de la subaguda?",
+      "alternativas": [
+        "La aguda es indolente y se asienta sobre una válvula deformada; la subaguda destruye válvulas normales",
+        "La aguda produce vegetaciones estériles; la subaguda siempre contiene hongos",
+        "La aguda es destructiva sobre válvula normal; la subaguda es indolente sobre válvula deformada",
+        "La aguda se limita a la válvula tricúspide; la subaguda afecta solo la mitral",
+        "La aguda carece de vegetaciones; la subaguda forma absceso anular extenso"
+      ],
+      "respuesta": 2,
+      "pista": "Una destruye una válvula sana; la otra se instala sobre una válvula ya dañada.",
+      "argumento": "La endocarditis aguda es destructiva y ataca válvulas normales, mientras la subaguda es indolente y se asienta sobre válvulas deformadas. Invertir ambas describe lo contrario. Las vegetaciones estériles pertenecen a la endocarditis trombótica no bacteriana. Limitar la aguda a la tricúspide ignora que la aórtica y la mitral son los sitios habituales. La endocarditis infecciosa sí forma vegetaciones y su absceso anular es una complicación, no un rasgo diferencial.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap12",
+        "corazon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 563",
+      "diapo": "Clase 12, diapo 81"
+    },
+    {
+      "id": "ap-c2e-043",
+      "enunciado": "¿Qué combinación de criterios clínicos establece el diagnóstico definitivo de endocarditis infecciosa?",
+      "alternativas": [
+        "Un criterio mayor más un criterio menor, o tres criterios menores",
+        "Dos criterios mayores, uno mayor más tres menores, o cinco menores",
+        "Dos criterios menores y un hemocultivo negativo para un germen habitual",
+        "Un criterio mayor aislado con fiebre y un soplo de insuficiencia nuevo",
+        "Tres criterios mayores y dos criterios menores de forma simultánea"
+      ],
+      "respuesta": 1,
+      "pista": "Sume los criterios: dos mayores, uno mayor con tres menores o cinco menores.",
+      "argumento": "El diagnóstico definitivo exige dos criterios mayores, uno mayor más tres menores o cinco menores. Un mayor más un menor, o tres menores, define endocarditis posible. Un hemocultivo negativo no aporta y resta criterios. Un mayor aislado con fiebre y soplo no alcanza el umbral. Sumar tres mayores y dos menores no es una combinación de las guías.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap12",
+        "corazon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 564",
+      "diapo": "Clase 12, diapo 84"
+    },
+    {
+      "id": "ap-c2e-044",
+      "enunciado": "¿Qué diferencia a las lesiones de Janeway de los nódulos de Osler?",
+      "alternativas": [
+        "Janeway son nódulos dolorosos en los pulpejos de los dedos; Osler son máculas indoloras en palmas y plantas",
+        "Janeway son hemorragias retinianas ovales; Osler son émbolos en las conjuntivas",
+        "Janeway son abscesos del anillo mitral; Osler son infartos sépticos pulmonares",
+        "Janeway son placas fibrosas endocárdicas; Osler son trombos valvulares estériles",
+        "Janeway son máculas indoloras en palmas y plantas; Osler son nódulos dolorosos en los pulpejos"
+      ],
+      "respuesta": 4,
+      "pista": "Una lesión es macular e indolora; la otra es nodular y duele.",
+      "argumento": "Janeway son máculas eritematosas o hemorrágicas indoloras en palmas y plantas por émbolos sépticos. Osler son nódulos subcutáneos dolorosos en los pulpejos. Invertir ambas es el error más común. Las hemorragias retinianas ovales son las manchas de Roth. El absceso anular y los infartos sépticos pulmonares son complicaciones, no lesiones cutáneas. Las placas fibrosas y los trombos estériles pertenecen a otras endocarditis.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap12",
+        "corazon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 564",
+      "diapo": "Clase 12, diapo 84"
+    },
+    {
+      "id": "ap-c2e-045",
+      "enunciado": "¿Qué caracteriza a la endocarditis trombótica no bacteriana?",
+      "alternativas": [
+        "Vegetaciones grandes, friables y destructivas sobre válvulas previamente deformadas por cicatriz",
+        "Nódulos inflamatorios con necrosis fibrinoide en ambas caras de la valva",
+        "Placas fibrosas brillantes en el endocardio derecho con miocardio indemne",
+        "Vegetaciones estériles pequeñas y no destructivas sobre válvulas normales en hipercoagulabilidad",
+        "Abscesos anulares con hemocultivos persistentemente positivos"
+      ],
+      "respuesta": 3,
+      "pista": "Piense en trombos estériles sobre una válvula normal en un estado protrombótico.",
+      "argumento": "La endocarditis trombótica no bacteriana forma vegetaciones estériles pequeñas, no destructivas y firmemente adheridas sobre válvulas normales en estados de hipercoagulabilidad. Las vegetaciones grandes y destructivas son infecciosas. La necrosis fibrinoide en ambas caras corresponde a Libman-Sacks. Las placas brillantes del endocardio derecho son de la cardiopatía carcinoide. Los abscesos anulares con hemocultivos positivos son de la endocarditis infecciosa.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap12",
+        "corazon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 564",
+      "diapo": "Clase 12, diapo 85"
+    },
+    {
+      "id": "ap-c2e-046",
+      "enunciado": "¿Qué lesiones cardiacas produce el síndrome carcinoide?",
+      "alternativas": [
+        "Placas fibrosas endocárdicas en cavidades derechas, con insuficiencia tricúspide y estenosis pulmonar",
+        "Placas fibrosas en cavidades izquierdas, con insuficiencia mitral y estenosis aórtica de origen degenerativo",
+        "Vegetaciones verrugosas en las líneas de cierre de la válvula mitral",
+        "Degeneración mixomatosa de la mitral con cuerdas alargadas y rotas",
+        "Calcificación del anillo mitral con extensión al miocardio subyacente"
+      ],
+      "respuesta": 0,
+      "pista": "Los mediadores se degradan en el pulmón, de modo que el daño queda en el corazón derecho.",
+      "argumento": "La cardiopatía carcinoide deposita placas fibrosas endocárdicas en las cavidades derechas y produce insuficiencia tricúspide con estenosis pulmonar. El corazón izquierdo se afecta solo si hay CIA o un tumor pulmonar primario. Las vegetaciones verrugosas en la línea de cierre son reumáticas. La degeneración mixomatosa con cuerdas rotas es del prolapso. La calcificación anular con extensión al miocardio es otra lesión.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap12",
+        "corazon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 566",
+      "diapo": "Clase 12, diapo 88"
+    },
+    {
+      "id": "ap-c2e-047",
+      "enunciado": "¿Qué complicación caracteriza a cada tipo de prótesis valvular?",
+      "alternativas": [
+        "La mecánica se calcifica y se desgarra; la bioprótesis trombosa por estasis",
+        "Ambas fallan por deterioro estructural temprano, hemólisis intravascular y fuga paravalvular",
+        "La mecánica trombosa por flujo no laminar; la bioprótesis se calcifica y se desgarra",
+        "La mecánica desarrolla endocarditis y la bioprótesis nunca se infecta",
+        "La mecánica se obstruye por cicatrización exuberante y la bioprótesis por fuga"
+      ],
+      "respuesta": 2,
+      "pista": "Una prótesis depende del flujo laminar y la otra del tejido fijado.",
+      "argumento": "La válvula mecánica genera flujo no laminar y estasis, que llevan a trombosis. La bioprótesis no es viable y falla por calcificación y desgarro. Invertir ambas complicaciones es el error clásico. Ambas pueden dar hemólisis y endocarditis, pero no son el rasgo que las separa. La fuga paravalvular y la cicatrización exuberante son disfunciones de cualquier prótesis.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap12",
+        "corazon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 566",
+      "diapo": "Clase 12, diapo 90"
+    },
+    {
+      "id": "ap-c2e-048",
+      "enunciado": "¿Qué distingue a las miocardiopatías primarias de las secundarias?",
+      "alternativas": [
+        "Las primarias son siempre genéticas y hereditarias; las secundarias siempre son adquiridas e inflamatorias",
+        "Las primarias afectan predominantemente al corazón; las secundarias son parte de un trastorno sistémico",
+        "Las primarias respetan el miocardio; las secundarias comprometen solo el pericardio",
+        "Las primarias son dilatadas; las secundarias son hipertróficas o restrictivas",
+        "Las primarias carecen de causa conocida; las secundarias se deben a valvulopatía"
+      ],
+      "respuesta": 1,
+      "pista": "Distinga si toda la enfermedad cabe en el corazón o si forma parte de un cuadro mayor.",
+      "argumento": "Las primarias afectan predominantemente al corazón y las secundarias son un componente de un trastorno sistémico o multiorgánico. Decir que las primarias son siempre genéticas deja fuera las adquiridas, como la miocarditis vírica o la cardiotoxicidad por antraciclinas. Las secundarias no se limitan al pericardio. Reducir las primarias a dilatadas ignora las formas hipertrófica y restrictiva. Atribuir las secundarias a valvulopatía confunde la causa con el trastorno sistémico.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap12",
+        "corazon"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 567",
+      "diapo": "Clase 12, diapo 95"
+    },
+    {
+      "id": "ap-c2e-049",
+      "enunciado": "¿Qué patrón funcional distingue a la miocardiopatía restrictiva de la dilatada?",
+      "alternativas": [
+        "La restrictiva reduce la fracción de eyección por disfunción sistólica; la dilatada la conserva con disfunción diastólica",
+        "Ambas reducen la fracción de eyección y comparten el mismo mecanismo sistólico",
+        "La restrictiva tiene fracción de eyección sobre 80%; la dilatada entre 50 y 80%",
+        "La restrictiva dilata los ventrículos; la dilatada los deja de tamaño normal",
+        "La restrictiva conserva la fracción de eyección y falla la distensibilidad; la dilatada la reduce"
+      ],
+      "respuesta": 4,
+      "pista": "Compare la fracción de eyección y el mecanismo: sistólico en la dilatada, diastólico en la restrictiva.",
+      "argumento": "La restrictiva conserva la fracción de eyección y falla la distensibilidad, con dilatación biauricular y ventrículos de tamaño normal. La dilatada reduce la fracción de eyección por disfunción sistólica. Invertir el par funcional es el error clásico. Ambas no comparten el mecanismo sistólico. La restrictiva no dilata los ventrículos, y la dilatada sí.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap12",
+        "corazon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 567",
+      "diapo": "Clase 12, diapo 96"
+    },
+    {
+      "id": "ap-c2e-050",
+      "enunciado": "¿Qué hallazgo histológico orienta a una mutación truncante de titina en la miocardiopatía dilatada?",
+      "alternativas": [
+        "Núcleos en ovillo de cromatina lazo dentro de los cuerpos de Aschoff",
+        "Células gigantes multinucleadas con pérdida extensa de miocardio",
+        "Miocardiocitos gigantes cargados de glucógeno con aspecto de células araña y núcleos excéntricos",
+        "Núcleos hipercromáticos en estrellas ninja en al menos 5% de los miocardiocitos",
+        "Células estrelladas en una matriz rica en mucopolisacáridos ácidos"
+      ],
+      "respuesta": 3,
+      "pista": "Busque un hallazgo nuclear llamativo en la miocardiopatía dilatada por titina.",
+      "argumento": "La mutación truncante de titina produce núcleos hipercromáticos muy distorsionados en estrellas ninja en al menos 5 por ciento de los miocardiocitos. Los núcleos en ovillo de cromatina lazo son de las células de Anichkov. Las células gigantes multinucleadas son de la miocarditis de células gigantes. Los miocardiocitos con glucógeno y aspecto de células araña son del rabdomioma. Las células estrelladas en matriz mucoide son del mixoma.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap12",
+        "corazon"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 571",
+      "diapo": "Clase 12, diapo 100"
+    },
+    {
+      "id": "ap-c2e-051",
+      "enunciado": "¿Qué hallazgos morfológicos definen la miocardiopatía dilatada?",
+      "alternativas": [
+        "Cuatro cavidades dilatadas, corazón pesado y flácido, trombos murales e hipertrofia variable",
+        "Hipertrofia septal asimétrica con cavidad en plátano y desorganización de miofibrillas con fibrosis intersticial",
+        "Ventrículos de tamaño normal con aurículas dilatadas y fibrosis parcheada",
+        "Pared libre del VD sustituida por grasa y fibrosis con arritmias ventriculares",
+        "Depósito eosinófilo perimiocelular con birrefringencia verde manzana"
+      ],
+      "respuesta": 0,
+      "pista": "Piense en cuatro cavidades grandes, corazón pesado y flácido, con trombos apicales.",
+      "argumento": "La miocardiopatía dilatada muestra cuatro cavidades dilatadas, corazón pesado y flácido, trombos murales e hipertrofia variable, sin valvulopatía primaria ni estenosis coronaria que explique la disfunción. La hipertrofia septal asimétrica con desorganización es la miocardiopatía hipertrófica. Los ventrículos normales con aurículas dilatadas corresponden a la restrictiva. La sustitución grasa del ventrículo derecho define la arritmógena. El depósito con verde manzana es amiloide.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap12",
+        "corazon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 571",
+      "diapo": "Clase 12, diapo 101"
+    },
+    {
+      "id": "ap-c2e-052",
+      "enunciado": "¿Qué genes explican la mayor parte de la miocardiopatía hipertrófica?",
+      "alternativas": [
+        "TTN y distrofina, que codifican proteínas del citoesqueleto y la membrana",
+        "FBN1 y TGF-beta, que alteran la matriz extracelular de la válvula mitral y la pared aórtica",
+        "MYBPC3 y MYH7, que codifican proteínas sarcoméricas del aparato contráctil",
+        "TSC1 y TSC2, que regulan la vía mTOR y el tamaño celular",
+        "GNAS1 y PRKAR1A, que activan la señalización por AMP cíclico"
+      ],
+      "respuesta": 2,
+      "pista": "Casi todas las mutaciones de la hipertrófica son sarcoméricas.",
+      "argumento": "MYBPC3 y MYH7, que codifican proteínas sarcoméricas, explican la mayor parte de la miocardiopatía hipertrófica. TTN y distrofina pertenecen sobre todo a la dilatada. FBN1 y TGF-beta se relacionan con el prolapso y la pared aórtica. TSC1 y TSC2 corresponden al rabdomioma y la esclerosis tuberosa. GNAS1 y PRKAR1A se asocian al mixoma familiar.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap12",
+        "corazon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 572",
+      "diapo": "Clase 12, diapo 105"
+    },
+    {
+      "id": "ap-c2e-053",
+      "enunciado": "¿Qué mecanismo explica la placa endocárdica fibrosa subaórtica de la miocardiopatía hipertrófica?",
+      "alternativas": [
+        "La obstrucción fija por un anillo fibroso congénito situado bajo las cúspides aórticas",
+        "El contacto de la valva mitral anterior con el tabique durante la sístole",
+        "La calcificación de la capa fibrosa en los puntos de máxima flexión",
+        "La fusión de comisuras por una valvulitis reumática previa",
+        "La dilatación de la raíz aórtica con separación de las comisuras"
+      ],
+      "respuesta": 1,
+      "pista": "La valva anterior se acerca al tabique en la sístole y deja una huella fibrosa.",
+      "argumento": "La placa endocárdica subaórtica y el engrosamiento de la valva mitral anterior derivan del contacto entre ambos durante la sístole, con desplazamiento anterior sistólico y obstrucción funcional. Un anillo fibroso congénito es una estenosis subvalvular fija. La calcificación en los puntos de flexión es de la estenosis aórtica degenerativa. La fusión de comisuras es reumática. La dilatación de la raíz aórtica produce insuficiencia aórtica.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap12",
+        "corazon"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 573",
+      "diapo": "Clase 12, diapo 106"
+    },
+    {
+      "id": "ap-c2e-054",
+      "enunciado": "¿Qué hallazgo confirma el depósito de amiloide en el miocardio?",
+      "alternativas": [
+        "Material hialino que se tiñe de azul oscuro con el tricrómico de Masson en la fibrosis intersticial y perivascular",
+        "Gránulos de lipofuscina perinucleares en miocardiocitos atróficos",
+        "Matriz hidrófila azul con pentacrómico de Movat en la capa esponjosa",
+        "Cristales de colesterol con células gigantes en el intersticio",
+        "Material eosinófilo perimiocelular con birrefringencia verde manzana bajo luz polarizada"
+      ],
+      "respuesta": 4,
+      "pista": "El amiloide se reconoce por una tinción especial con luz polarizada.",
+      "argumento": "El amiloide es material eosinófilo hialino perimiocelular que con rojo Congo y luz polarizada da birrefringencia verde manzana. El azul del tricrómico de Masson marca colágeno. La lipofuscina es un pigmento de desgaste. La matriz hidrófila azul del Movat es de la degeneración mixomatosa. Los cristales de colesterol con células gigantes no definen amiloide.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap12",
+        "corazon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 574",
+      "diapo": "Clase 12, diapo 111"
+    },
+    {
+      "id": "ap-c2e-055",
+      "enunciado": "¿Qué hallazgo histológico caracteriza a la miocarditis de células gigantes?",
+      "alternativas": [
+        "Infiltrado linfocítico difuso con apoptosis de miocardiocitos y fibrosis reparativa",
+        "Eosinófilos perivasculares con escaso daño de los miocardiocitos",
+        "Tripanosomas que distienden miofibrillas dispersas con inflamación mixta discreta y necrosis focal",
+        "Macrófagos multinucleados fusionados con linfocitos, eosinófilos y pérdida extensa de miocardio",
+        "Nódulos de linfocitos T y macrófagos con necrosis fibrinoide focal"
+      ],
+      "respuesta": 3,
+      "pista": "Es el extremo fulminante del espectro, con macrófagos fusionados y pérdida extensa de músculo.",
+      "argumento": "La miocarditis de células gigantes muestra macrófagos multinucleados fusionados con linfocitos, eosinófilos y pérdida extensa de miocardio. El infiltrado linfocítico difuso con apoptosis es la forma linfocítica. Los eosinófilos perivasculares con escaso daño corresponden a la miocarditis por hipersensibilidad. Los tripanosomas que distienden miofibrillas son de Chagas. Los nódulos con necrosis fibrinoide corresponden a los cuerpos de Aschoff.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap12",
+        "corazon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 576",
+      "diapo": "Clase 12, diapo 115"
+    }
+  ]
+}

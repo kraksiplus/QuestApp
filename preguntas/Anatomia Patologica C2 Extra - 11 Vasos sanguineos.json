@@ -1,0 +1,486 @@
+{
+  "version": 1,
+  "titulo": "Anatomía Patológica C2 Extra: 11 Vasos sanguíneos",
+  "preguntas": [
+    {
+      "id": "ap-c2e-001",
+      "enunciado": "¿Qué elementos componen la pared de un capilar?",
+      "alternativas": [
+        "Endotelio, membrana elástica interna y adventicia",
+        "Endotelio, pericitos y una fina capa de músculo liso",
+        "Célula endotelial y pericitos, sin media ni adventicia",
+        "Endotelio y matriz extracelular, sin células de soporte",
+        "Endotelio, lámina elástica externa y vasa vasorum"
+      ],
+      "respuesta": 2,
+      "pista": "El capilar es el único segmento del árbol vascular que no tiene tres capas.",
+      "argumento": "El capilar está formado por una célula endotelial y escasos pericitos alrededor, sin media ni adventicia, lo que permite la difusión de oxígeno y nutrientes. Las demás opciones le asignan capas propias de arterias y venas, o células de soporte que el capilar no tiene.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap11",
+        "vasos"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 487",
+      "diapo": "Clase 11, diapo 3"
+    },
+    {
+      "id": "ap-c2e-002",
+      "enunciado": "¿Cuál es la respuesta prototípica de la pared vascular a la lesión?",
+      "alternativas": [
+        "Calcificación de la media sin estrechar la luz",
+        "Migración de células musculares lisas a la íntima con síntesis de matriz",
+        "Necrosis fibrinoide transmural con trombosis de la luz",
+        "Infiltrado de células gigantes alrededor de la elástica interna",
+        "Fragmentación de la elastina con espacios llenos de proteoglucanos y pérdida de células musculares lisas"
+      ],
+      "respuesta": 1,
+      "pista": "La respuesta es un engrosamiento de la íntima, no una necrosis ni una calcificación.",
+      "argumento": "Ante casi cualquier agresión, la pared responde con proliferación de células musculares lisas y depósito de matriz extracelular, que expanden la íntima. Las células de la neointima adoptan un fenotipo proliferativo, sintético y no contráctil. La calcificación medial es Mönckeberg, la necrosis fibrinoide es una vasculitis, el infiltrado con células gigantes es la arteritis de células gigantes y la fragmentación elástica con espacios quísticos es la degeneración quística de la media.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap11",
+        "vasos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 489",
+      "diapo": "Clase 11, diapo 9"
+    },
+    {
+      "id": "ap-c2e-003",
+      "enunciado": "¿Qué efecto tiene el péptido natriurético auricular sobre la presión arterial?",
+      "alternativas": [
+        "Excreta sodio y agua, vasodilata y reduce la volemia",
+        "Retiene sodio y agua, vasoconstriñe y eleva la volemia",
+        "Estimula la secreción de renina en la arteriola aferente",
+        "Aumenta la reabsorción tubular de sodio mediada por aldosterona",
+        "Reduce la frecuencia cardíaca y el volumen sistólico"
+      ],
+      "respuesta": 0,
+      "pista": "Es la hormona que se opone al eje renina-angiotensina-aldosterona.",
+      "argumento": "El péptido natriurético auricular se libera con la sobrecarga de volumen, inhibe la reabsorción distal de sodio, produce natriuresis y diuresis y además vasodilata, con lo que baja la volemia y la presión. Retener sodio, estimular renina o aumentar la reabsorción de sodio son acciones del eje renina-angiotensina-aldosterona; reducir la frecuencia cardíaca no es su efecto principal.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap11",
+        "vasos"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 491",
+      "diapo": "Clase 11, diapo 15"
+    },
+    {
+      "id": "ap-c2e-004",
+      "enunciado": "En la hipertensión de origen renovascular, ¿qué secuencia explica la elevación sostenida de la presión?",
+      "alternativas": [
+        "Aumento primario del gasto cardíaco por hipervolemia",
+        "Exceso de catecolaminas por un feocromocitoma",
+        "Estenosis renal, mayor renina, angiotensina II y aldosterona",
+        "Retención de sodio por mutación activante del canal epitelial de sodio",
+        "Rigidez de la aorta con pérdida de la distensibilidad"
+      ],
+      "respuesta": 2,
+      "pista": "La reducción de la presión en la arteriola aferente es el estímulo inicial.",
+      "argumento": "La estenosis de la arteria renal baja la presión de perfusión glomerular y libera renina; esta convierte el angiotensinógeno en angiotensina I y la ECA endotelial la transforma en angiotensina II, que contrae el músculo liso, estimula la aldosterona y aumenta la reabsorción de sodio. El feocromocitoma, la mutación del canal de sodio y la rigidez aórtica son otras causas de hipertensión secundaria, no la renovascular.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap11",
+        "vasos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 492",
+      "diapo": "Clase 11, diapo 15"
+    },
+    {
+      "id": "ap-c2e-005",
+      "enunciado": "En la hipertensión maligna, ¿qué lesión se superpone a la arterioloesclerosis hiperplásica?",
+      "alternativas": [
+        "Calcificación de la media de arterias musculares",
+        "Depósito hialino homogéneo subendotelial",
+        "Infiltrado linfocitario perivascular con fibrosis",
+        "Necrosis fibrinoide de la pared arteriolar",
+        "Hiperplasia fibromuscular de la íntima"
+      ],
+      "respuesta": 3,
+      "pista": "La presión muy alta destruye la pared del vaso y exuda fibrina a su espesor.",
+      "argumento": "En la hipertensión grave o maligna, la arterioloesclerosis hiperplásica en piel de cebolla se acompaña de necrosis fibrinoide de la pared, llamada arteriolitis necrosante, sobre todo en el riñón. El depósito hialino homogéneo es la forma crónica de la arterioloesclerosis, la calcificación medial es Mönckeberg, el infiltrado con fibrosis es una lesión cicatricial inespecífica y la hiperplasia fibromuscular de la íntima es una respuesta a inflamación o lesión mecánica.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap11",
+        "vasos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 493",
+      "diapo": "Clase 11, diapo 17"
+    },
+    {
+      "id": "ap-c2e-006",
+      "enunciado": "¿Qué material compone el centro necrótico de una placa ateroesclerótica?",
+      "alternativas": [
+        "Colágeno denso, elastina y células musculares lisas",
+        "Lípidos, cristales de colesterol, restos celulares y calcio",
+        "Fibrina, plaquetas y eritrocitos organizados en capas concéntricas",
+        "Macrófagos, linfocitos T y células musculares lisas",
+        "Proteoglucanos y espacios quísticos llenos de mucina"
+      ],
+      "respuesta": 1,
+      "pista": "El colesterol cristalizado deja hendiduras vacías en el corte histológico.",
+      "argumento": "Bajo la cubierta fibrosa se ubica el núcleo necrótico, con lípidos, sobre todo colesterol y ésteres de colesterol, residuos de células muertas, células espumosas, calcio y a veces fibrina y trombos organizados. El colágeno denso y las células musculares lisas pertenecen a la cubierta fibrosa; el infiltrado celular se concentra en el hombro de la placa; los espacios quísticos con mucina corresponden a la degeneración quística de la media.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap11",
+        "vasos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 501",
+      "diapo": "Clase 11, diapo 22"
+    },
+    {
+      "id": "ap-c2e-007",
+      "enunciado": "En la patogenia de la ateroesclerosis, ¿qué paso precede a la adhesión plaquetaria?",
+      "alternativas": [
+        "Acumulación de lipoproteínas en la pared vascular",
+        "Calcificación de la matriz extracelular y de los desechos",
+        "Proliferación de células musculares lisas con síntesis de matriz",
+        "Reclutamiento de linfocitos T hacia la íntima",
+        "Formación del núcleo necrótico con cristales de colesterol"
+      ],
+      "respuesta": 0,
+      "pista": "Es el segundo paso de la secuencia, después de la lesión endotelial.",
+      "argumento": "La secuencia clásica es lesión y disfunción endoteliales, acumulación de lipoproteínas en la pared, adhesión y migración de monocitos con transformación en macrófagos y células espumosas, adhesión plaquetaria, liberación de factores que reclutan células musculares lisas, proliferación de estas con matriz y linfocitos T, acumulación de lípidos y calcificación final. Por lo tanto, la acumulación de lipoproteínas antecede a la adhesión plaquetaria; la calcificación y el núcleo necrótico son pasos tardíos.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap11",
+        "vasos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 497",
+      "diapo": "Clase 11, diapo 26"
+    },
+    {
+      "id": "ap-c2e-008",
+      "enunciado": "¿Qué efecto tienen los cristales de colesterol sobre el macrófago de la placa?",
+      "alternativas": [
+        "Bloquean la captación de LDL oxidadas por el receptor depurador",
+        "Inducen apoptosis por la vía de la caspasa 3 sin liberar mediadores",
+        "Favorecen la síntesis de colágeno por las células musculares lisas",
+        "Activan el inflamasoma NLRP3 y liberan IL-1β e IL-18",
+        "Estimulan la producción de HDL en el hígado"
+      ],
+      "respuesta": 3,
+      "pista": "El daño de los lisosomas es el evento que ensambla el complejo intracelular.",
+      "argumento": "Las LDL oxidadas entran al macrófago y cristalizan; los cristales dañan los lisosomas, lo que ensambla el inflamasoma NLRP3 y activa por proteólisis la IL-1β y la IL-18. Así se reclutan más monocitos y se amplifica la inflamación. La activación previa por TLR y NF-κB induce los precursores, de modo que hay una vía transcripcional y otra postraduccional. Los cristales no bloquean la captación de LDL ni sintetizan colágeno ni HDL.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap11",
+        "vasos"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 498",
+      "diapo": "Clase 11, diapo 32"
+    },
+    {
+      "id": "ap-c2e-009",
+      "enunciado": "¿Qué equilibrio determina la estabilidad de la cubierta fibrosa de una placa?",
+      "alternativas": [
+        "El número de linfocitos T frente al de macrófagos en el hombro",
+        "La actividad de metaloproteinasas frente a la de sus inhibidores tisulares",
+        "La cantidad de calcio depositada en la placa frente al contenido total de colágeno",
+        "El tamaño del núcleo lipídico frente al diámetro de la luz",
+        "La síntesis de elastina frente a la de proteoglucanos"
+      ],
+      "respuesta": 1,
+      "pista": "El colágeno de la cubierta se degrada por enzimas de macrófagos y células musculares lisas.",
+      "argumento": "Las metaloproteinasas de matriz de macrófagos y células musculares lisas degradan el colágeno de la cubierta y sus inhibidores tisulares lo protegen. Cuando predomina la degradación, la cubierta se adelgaza y la placa se vuelve vulnerable. El tamaño del núcleo y la inflamación acompañan el fenómeno, pero el eje que decide la resistencia mecánica de la cubierta es la relación entre metaloproteinasas e inhibidores.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap11",
+        "vasos"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 503",
+      "diapo": "Clase 11, diapo 43"
+    },
+    {
+      "id": "ap-c2e-010",
+      "enunciado": "¿Qué es la ateroembolia?",
+      "alternativas": [
+        "Migración de un trombo venoso a la arteria pulmonar",
+        "Impacto de un émbolo séptico en una arteria de pequeño calibre",
+        "Trombosis in situ de una arteria por hipercoagulabilidad",
+        "Oclusión de la luz por un hematoma contenido en el espesor de la placa",
+        "Residuos de la placa que pasan a la circulación como microémbolos"
+      ],
+      "respuesta": 4,
+      "pista": "El émbolo está formado por material ateroesclerótico desprendido.",
+      "argumento": "La rotura de la placa puede descargar residuos ateroescleróticos al torrente circulatorio y generar microémbolos, que es la ateroembolia. El trombo venoso que llega al pulmón es tromboembolismo pulmonar; el émbolo séptico produce aneurisma micótico; la trombosis in situ es un fenómeno local; el hematoma intraplaca expande o rompe la placa, pero no es una embolia.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap11",
+        "vasos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 502",
+      "diapo": "Clase 11, diapo 39"
+    },
+    {
+      "id": "ap-c2e-011",
+      "enunciado": "¿Qué papel cumple la proteína C reactiva en la ateroesclerosis?",
+      "alternativas": [
+        "Es la lipoproteína que transporta el colesterol desde el plasma hacia la pared arterial",
+        "Es el principal quimioatrayente de monocitos hacia la íntima",
+        "Es un marcador de inflamación asociado a riesgo, no una causa directa",
+        "Es una enzima que oxida las LDL dentro del espacio subendotelial",
+        "Es un inhibidor de la metaloproteinasa que estabiliza la cubierta"
+      ],
+      "respuesta": 2,
+      "pista": "Se mide para estratificar riesgo y desciende cuando baja la inflamación sistémica.",
+      "argumento": "La proteína C reactiva es un reactante de fase aguda hepático; se asocia a infarto, accidente cerebrovascular, enfermedad arterial periférica y muerte súbita, pero no es causal. Se usa para estratificar el riesgo dentro de cada estrato tradicional. No transporta colesterol, no es la quimocina de monocitos, no oxida LDL y no inhibe metaloproteinasas.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap11",
+        "vasos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 496",
+      "diapo": "Clase 11, diapo 25"
+    },
+    {
+      "id": "ap-c2e-012",
+      "enunciado": "¿Qué mecanismo permite que una placa en crecimiento no reduzca el flujo al principio?",
+      "alternativas": [
+        "Expansión de la pared externa del vaso para mantener el diámetro interno",
+        "Desarrollo rápido de circulación colateral en el territorio",
+        "Vasodilatación arteriolar distal mantenida por liberación de óxido nítrico",
+        "Reducción del gasto cardíaco para disminuir la demanda de oxígeno",
+        "Reclutamiento de capilares de reserva en el miocardio"
+      ],
+      "respuesta": 0,
+      "pista": "El vaso crece hacia afuera antes de estrechar su luz.",
+      "argumento": "La pared externa se expande de forma compensadora y mantiene el diámetro interno mientras la placa crece; cuando la estenosis alcanza cerca del 40% el diámetro interno comienza a disminuir. La circulación colateral se desarrolla con estenosis lentas y no es el mecanismo inicial; la vasodilatación distal y el reclutamiento capilar son respuestas al esfuerzo, no la compensación geométrica de la placa.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap11",
+        "vasos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 502",
+      "diapo": "Clase 11, diapo 42"
+    },
+    {
+      "id": "ap-c2e-013",
+      "enunciado": "¿Qué distingue un aneurisma sacular de uno fusiforme?",
+      "alternativas": [
+        "El sacular compromete solo la adventicia y el fusiforme afecta las tres capas de la pared",
+        "El sacular carece de las tres capas y el fusiforme las conserva",
+        "El sacular es siempre congénito y el fusiforme siempre micótico",
+        "El sacular es una evaginación focal y el fusiforme una dilatación circunferencial extensa",
+        "El sacular se forma por disección y el fusiforme por ateroesclerosis"
+      ],
+      "respuesta": 3,
+      "pista": "La diferencia es geométrica: foco esférico frente a segmento dilatado completo.",
+      "argumento": "El aneurisma sacular es una evaginación esférica de una porción de la pared, mientras que el fusiforme es una dilatación circunferencial difusa de un segmento largo. Ambos son aneurismas verdaderos con las tres capas presentes, aunque atenuadas. La pérdida de capas corresponde al seudoaneurisma, y la disección es un fenómeno distinto, con sangre dentro de la media.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap11",
+        "vasos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 505",
+      "diapo": "Clase 11, diapo 46"
+    },
+    {
+      "id": "ap-c2e-014",
+      "enunciado": "¿Qué hallazgo histológico caracteriza la degeneración quística de la media?",
+      "alternativas": [
+        "Necrosis fibrinoide segmentaria de la pared con trombosis",
+        "Fragmentación de la elastina con espacios llenos de proteoglucanos",
+        "Calcificación de la media sin estrechamiento de la luz",
+        "Infiltrado granulomatoso con células gigantes alrededor de la elástica interna",
+        "Hiperplasia concéntrica de la íntima en capas de cebolla"
+      ],
+      "respuesta": 1,
+      "pista": "Los espacios parecen quísticos, pero están rellenos de matriz y no de líquido.",
+      "argumento": "La degeneración quística de la media muestra fragmentación de las fibras elásticas y áreas que semejan quistes, llenas de proteoglucanos, con pérdida de células musculares lisas. Es el sustrato de la debilidad parietal en el síndrome de Marfan y en otras aortopatías. La necrosis fibrinoide es vasculítica, la calcificación medial es Mönckeberg, el infiltrado con células gigantes es la arteritis de células gigantes y la piel de cebolla es la arterioloesclerosis hiperplásica.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap11",
+        "vasos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 505",
+      "diapo": "Clase 11, diapo 47"
+    },
+    {
+      "id": "ap-c2e-015",
+      "enunciado": "En la clasificación de la disección aórtica, ¿qué define el tipo A?",
+      "alternativas": [
+        "Compromete la aorta ascendente, con mayor mortalidad",
+        "Se origina distal a la subclavia y se maneja en forma conservadora",
+        "Afecta solo la aorta abdominal y las ilíacas",
+        "Se limita al cayado y a los grandes vasos del cuello",
+        "Se origina en el tercio externo de la media sin desgarro intimal"
+      ],
+      "respuesta": 0,
+      "pista": "La clave es si la aorta ascendente está comprometida.",
+      "argumento": "El tipo A o proximal compromete la aorta ascendente, sea como disección extensa (DeBakey I) o aislada (DeBakey II), y concentra las complicaciones y la mortalidad. El tipo B o distal (DeBakey III) se desarrolla después del origen de los grandes vasos y no compromete la ascendente. La localización abdominal y la ausencia de desgarro intimal no definen el tipo.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap11",
+        "vasos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 508",
+      "diapo": "Clase 11, diapo 51"
+    },
+    {
+      "id": "ap-c2e-016",
+      "enunciado": "¿Qué mecanismos inmunitarios se reconocen en la vasculitis no infecciosa?",
+      "alternativas": [
+        "Solo inmunocomplejos y activación del complemento",
+        "Invasión directa por bacterias y hongos, con necrosis y trombosis",
+        "Inmunocomplejos, ANCA, anticuerpos antiendotelio y linfocitos T autorreactivos",
+        "Vasoconstricción por catecolaminas y lesión isquémica de la pared",
+        "Invasión directa de la pared por bacterias y hongos, con necrosis y trombosis secundaria"
+      ],
+      "respuesta": 2,
+      "pista": "El esquema de la clase separa cuatro vías inmunitarias de la causa infecciosa.",
+      "argumento": "La vasculitis no infecciosa se produce por depósito de inmunocomplejos, anticuerpos citoplasmáticos antineutrófilos, anticuerpos contra células endoteliales y linfocitos T autorreactivos. La invasión directa por bacterias u hongos define la vasculitis infecciosa, y la vasoconstricción por catecolaminas corresponde a la hiperreactividad vascular, no a una vasculitis.",
+      "tipo": "suficiencia",
+      "tags": [
+        "c2e",
+        "cap11",
+        "vasos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 509",
+      "diapo": "Clase 11, diapo 53"
+    },
+    {
+      "id": "ap-c2e-017",
+      "enunciado": "¿Qué agentes producen vasculitis por invasión directa de la pared y qué complicación parietal generan?",
+      "alternativas": [
+        "Virus como el herpes simple, que infectan el endotelio y ocluyen la luz",
+        "Bacterias como los estreptococos, que producen inmunocomplejos que se depositan en la pared",
+        "Micobacterias que inducen granulomas en la adventicia sin dañar la media",
+        "Espiroquetas que ocluyen los vasa vasorum de la aorta torácica",
+        "Hongos como Aspergillus y Mucor, que debilitan la pared y forman aneurismas"
+      ],
+      "respuesta": 4,
+      "pista": "Son hongos filamentosos que invaden vasos en infecciones tisulares o diseminadas.",
+      "argumento": "Las vasculitis infecciosas se deben a invasión directa por bacterias u hongos, en especial Aspergillus y Mucor. La inflamación y la necrosis destruyen la pared, lo que genera aneurismas micóticos, y también producen trombosis con infarto. Los estreptococos y los virus actúan por mecanismos inmunitarios, las micobacterias no son el ejemplo clásico y las espiroquetas se relacionan con la aortitis sifilítica por endoarteritis de los vasa vasorum.",
+      "tipo": "suficiencia",
+      "tags": [
+        "c2e",
+        "cap11",
+        "vasos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 516",
+      "diapo": "Clase 11, diapo 53"
+    },
+    {
+      "id": "ap-c2e-018",
+      "enunciado": "¿Qué distingue a la polivasculitis microscópica de la panarteritis nudosa en la histología?",
+      "alternativas": [
+        "Compromete arterias de mediano calibre con necrosis fibrinoide segmentaria y lesiones de distintas fases",
+        "Presenta granulomas necrosantes y células gigantes en la media",
+        "Respeta los glomérulos y produce infartos macroscópicos viscerales",
+        "Afecta capilares, arteriolas y vénulas, con lesiones de la misma antigüedad",
+        "Se limita a la aorta y a sus grandes ramas"
+      ],
+      "respuesta": 3,
+      "pista": "El tamaño del vaso y la edad de las lesiones separan a las dos entidades.",
+      "argumento": "La polivasculitis microscópica compromete capilares, arteriolas y vénulas, y todas sus lesiones tienen la misma antigüedad porque derivan de un único episodio de depósito; se asocia a ANCA-MPO y muestra neutrófilos fragmentados. La panarteritis nudosa afecta arterias musculares pequeñas y medianas con necrosis fibrinoide segmentaria y lesiones de distintas fases. Los granulomas con células gigantes corresponden a otras vasculitis y la aorta es territorio de las vasculitis de vasos grandes.",
+      "tipo": "suficiencia",
+      "tags": [
+        "c2e",
+        "cap11",
+        "vasos"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 514",
+      "diapo": "Clase 11, diapo 54"
+    },
+    {
+      "id": "ap-c2e-019",
+      "enunciado": "¿Cuál es la secuencia morfológica de las lesiones cutáneas del sarcoma de Kaposi clásico?",
+      "alternativas": [
+        "Pápula purpúrica, úlcera necrótica y cicatriz fibrosa",
+        "Mácula plana, placa elevada y nódulo con células fusiformes",
+        "Nódulo subcutáneo profundo, placa dérmica elevada y mácula residual plana",
+        "Eritema, vesícula y costra con eosinófilos",
+        "Pústula, absceso y fibrosis con células gigantes"
+      ],
+      "respuesta": 1,
+      "pista": "La lesión avanza de plano a elevado y de ahí a una masa de células fusiformes.",
+      "argumento": "El sarcoma de Kaposi cutáneo evoluciona en tres fases: mácula plana rojizo-morada con espacios vasculares dilatados, placa elevada violácea con conductos irregulares rodeados de células fusiformes y nódulo con láminas de células fusiformes, hendiduras con eritrocitos, hemosiderina y mitosis. El orden inverso o las lesiones vesiculares y pustulosas no corresponden a esta neoplasia.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap11",
+        "vasos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 521",
+      "diapo": "Clase 11, diapo 64"
+    },
+    {
+      "id": "ap-c2e-020",
+      "enunciado": "¿Qué distingue al hemangioma cavernoso del hemangioma capilar?",
+      "alternativas": [
+        "Conductos vasculares grandes y dilatados que no involucionan",
+        "Capilares de pared delgada que desaparecen en la infancia",
+        "Proliferación de células fusiformes con hendiduras llenas de eritrocitos",
+        "Vasos linfáticos dilatados con ausencia de eritrocitos",
+        "Láminas de células endoteliales atípicas con atipia marcada"
+      ],
+      "respuesta": 0,
+      "pista": "El cavernoso está formado por espacios amplios y persiste.",
+      "argumento": "El hemangioma cavernoso tiene grandes conductos dilatados de pared delgada, se ubica en estructuras profundas y no involuciona. El capilar, en cambio, está hecho de capilares pequeños y es el que involuciona en la infancia. Las células fusiformes con hendiduras corresponden al sarcoma de Kaposi, los vasos linfáticos dilatados al linfangioma y la atipia marcada al angiosarcoma.",
+      "tipo": "suficiencia",
+      "tags": [
+        "c2e",
+        "cap11",
+        "vasos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 520",
+      "diapo": "Clase 11, diapo 61"
+    }
+  ]
+}

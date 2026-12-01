@@ -1,0 +1,846 @@
+{
+  "version": 1,
+  "titulo": "Anatomía Patológica C2 Extra: 18 Hígado y vía biliar",
+  "preguntas": [
+    {
+      "id": "ap-c2e-192",
+      "enunciado": "¿Qué separa las causas prehepáticas de las posthepáticas de hipertensión portal?",
+      "alternativas": [
+        "Prehepáticas: cirrosis de cualquier causa e hiperplasia nodular regenerativa; posthepáticas: trombosis portal",
+        "Prehepáticas: esquistosomiasis y cambio graso masivo; posthepáticas: cirrosis biliar",
+        "Prehepáticas: pericarditis constrictiva; posthepáticas: trombosis de la vena porta",
+        "Prehepáticas: trombosis o estenosis de la vena porta; posthepáticas: fallo cardiaco derecho y pericarditis constrictiva",
+        "Prehepáticas: tumores intrahepáticos; posthepáticas: estenosis congénita de la porta"
+      ],
+      "respuesta": 3,
+      "pista": "Piense si el obstáculo está antes de entrar al hígado o en la salida venosa.",
+      "argumento": "Las prehepáticas comprometen la llegada de sangre: trombosis obstructiva de la vena porta y estenosis de la porta antes de ramificarse. Las intrahepáticas son la cirrosis, la hiperplasia nodular regenerativa, la CBP sin cirrosis, el cambio graso masivo y los tumores. Las posthepáticas son la insuficiencia cardiaca derecha, la pericarditis constrictiva y la obstrucción del flujo de salida venoso hepático. Las demás opciones mezclan causas de los tres niveles.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 828",
+      "diapo": "Clase 18, diapo 9"
+    },
+    {
+      "id": "ap-c2e-193",
+      "enunciado": "¿Qué mecanismo explica la pancitopenia en la cirrosis con hipertensión portal?",
+      "alternativas": [
+        "Déficit de trombopoyetina por disfunción de las células estrelladas",
+        "Secuestro y destrucción de células sanguíneas en el bazo congestivo",
+        "Hemodilución por retención de agua en el territorio esplácnico",
+        "Consumo de plaquetas en las derivaciones portosistémicas",
+        "Inhibición medular por hiperamonemia crónica"
+      ],
+      "respuesta": 1,
+      "pista": "El bazo crece por la presión retrógrada y retiene elementos formes.",
+      "argumento": "La esplenomegalia congestiva por hipertensión portal llega a pesar hasta 1.000 g y produce hiperesplenismo: secuestro y destrucción esplénica de eritrocitos, leucocitos y plaquetas, con pancitopenia. El déficit de trombopoyetina contribuye a la trombocitopenia, pero no explica la pancitopenia completa. La hemodilución no destruye células; las derivaciones no consumen plaquetas; y el amoníaco no inhibe la médula.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 830",
+      "diapo": "Clase 18, diapo 11"
+    },
+    {
+      "id": "ap-c2e-194",
+      "enunciado": "¿Qué secuencia hemodinámica sostiene el síndrome hepatorrenal?",
+      "alternativas": [
+        "Vasoconstricción esplácnica intensa que reduce el retorno venoso y la perfusión renal",
+        "Necrosis tubular aguda por depósito de bilis en el túbulo contorneado",
+        "Vasodilatación esplácnica, activación del eje renina-angiotensina y caída del filtrado",
+        "Glomerulonefritis por inmunocomplejos de IgA formados en el hígado",
+        "Obstrucción ureteral por la ascitis a tensión y el edema de la pared"
+      ],
+      "respuesta": 2,
+      "pista": "El riñón está estructuralmente sano; el problema es el flujo que recibe.",
+      "argumento": "La vasodilatación esplácnica mediada por óxido nítrico reduce el volumen arterial efectivo, activa el eje renina-angiotensina-aldosterona y la vasopresina, y produce vasoconstricción renal con caída del filtrado glomerular, sin daño renal intrínseco. No hay necrosis tubular, glomerulonefritis ni obstrucción ureteral; la primera opción invierte el sentido de la vasodilatación esplácnica.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 827",
+      "diapo": "Clase 18, diapo 13"
+    },
+    {
+      "id": "ap-c2e-195",
+      "enunciado": "¿Qué define la insuficiencia hepática aguda sobre crónica?",
+      "alternativas": [
+        "Necrosis masiva en un hígado previamente sano, sin fibrosis",
+        "Encefalopatía y coagulopatía dentro de 26 semanas sin hepatopatía previa",
+        "Descompensación de varices esofágicas con hemorragia digestiva alta",
+        "Cirrosis con ascitis refractaria e hiponatremia dilucional",
+        "Aparición repentina de insuficiencia en una hepatopatía crónica compensada"
+      ],
+      "respuesta": 4,
+      "pista": "El paciente ya tenía cirrosis estable antes del episodio agudo.",
+      "argumento": "La insuficiencia hepática aguda sobre crónica es la aparición repentina de signos de insuficiencia aguda en una hepatopatía crónica avanzada que estaba bien compensada, con mortalidad a corto plazo cercana al 50%. La segunda opción describe la insuficiencia hepática aguda clásica, que exige ausencia de hepatopatía previa. Las demás son descompensaciones o necrosis en hígado sano.",
+      "tipo": "suficiencia",
+      "tags": [
+        "c2e",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 830",
+      "diapo": "Clase 18, diapo 12"
+    },
+    {
+      "id": "ap-c2e-196",
+      "enunciado": "¿Qué representa el aspecto en vidrio deslustrado del hepatocito en la hepatitis B crónica?",
+      "alternativas": [
+        "Acumulación de HBsAg dentro del retículo endoplásmico",
+        "Agregados de linfocitos T citotóxicos en el citoplasma",
+        "Hialina de Mallory formada por queratinas ubiquitinadas",
+        "Glóbulos de α1-antitripsina resistentes a la diastasa",
+        "Pigmento biliar fagocitado por las células de Kupffer"
+      ],
+      "respuesta": 0,
+      "pista": "El retículo endoplásmico se hincha con el antígeno de superficie viral.",
+      "argumento": "En la hepatitis B crónica el retículo endoplásmico se llena de HBsAg y da un citoplasma rosado claro finamente granular, el vidrio deslustrado; la inmunotinción para HBsAg lo confirma. Los linfocitos no forman ese citoplasma; la hialina de Mallory son queratinas 8 y 18; los glóbulos de α1-antitripsina son PAS positivos resistentes a la diastasa; y el pigmento biliar está en la colestasis.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 837",
+      "diapo": "Clase 18, diapo 19"
+    },
+    {
+      "id": "ap-c2e-197",
+      "enunciado": "¿Qué define a la hepatitis crónica y cuál es su lesión histológica característica?",
+      "alternativas": [
+        "Inflamación lobulillar aguda con necrosis en puente y regeneración hepatocitaria",
+        "Fibrosis portal con nódulos completos y derivación portosistémica",
+        "Hepatopatía continua o recidivante por más de 6 meses con lesión de interfase",
+        "Elevación de transaminasas por más de 6 meses sin cambios histológicos",
+        "Inflamación granulomatosa portal con destrucción de conductillos"
+      ],
+      "respuesta": 2,
+      "pista": "Se exige tiempo de evolución y una lesión en el límite entre porta y parénquima.",
+      "argumento": "La hepatitis crónica se define por evidencia de hepatopatía continua o recidivante por más de 6 meses. Su rasgo histológico definitorio es la inflamación linfocítica o linfoplasmocítica portal con fibrosis y lesión de interfase, en la que las células inflamatorias rompen la placa limitante y lesionan hepatocitos periportales. La primera opción es hepatitis aguda; la segunda ya es cirrosis; la cuarta no exige histología; y la granulomatosa corresponde a otras entidades.",
+      "tipo": "suficiencia",
+      "tags": [
+        "c2e",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 837",
+      "diapo": "Clase 18, diapo 17"
+    },
+    {
+      "id": "ap-c2e-198",
+      "enunciado": "¿En qué cuatro elementos se basa el diagnóstico de hepatitis autoinmunitaria?",
+      "alternativas": [
+        "AMA positivo, fosfatasa alcalina elevada, prurito persistente y ductopenia en la biopsia",
+        "HBsAg, ADN viral, transaminasas altas y necrosis en puente portoportal",
+        "Ferritina alta, saturación de transferrina y hierro hepático",
+        "Autoanticuerpos, IgG elevada, histología compatible y exclusión de otras causas",
+        "Ceruloplasmina baja, cobre urinario alto y anillos corneales"
+      ],
+      "respuesta": 3,
+      "pista": "No basta un autoanticuerpo: hay que descartar virus y fármacos.",
+      "argumento": "El diagnóstico combina autoanticuerpos, elevación de la IgG sérica, hallazgos histológicos compatibles y exclusión de otras etiologías como hepatitis vírica o fármacos. El AMA con ductopenia es colangitis biliar primaria; el perfil con HBsAg es hepatitis B; la ferritina alta con hierro hepático es hemocromatosis; y la ceruloplasmina baja con cobre alto es Wilson.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 839",
+      "diapo": "Clase 18, diapo 21"
+    },
+    {
+      "id": "ap-c2e-199",
+      "enunciado": "¿Qué distingue la hepatotoxicidad directa de la reacción idiosincrásica?",
+      "alternativas": [
+        "La directa aparece solo en personas con variantes de acetilación lenta",
+        "La directa es dosis dependiente y predecible; la idiosincrásica no depende de la dosis",
+        "La idiosincrásica es dosis dependiente y afecta a todas las personas expuestas al fármaco",
+        "La directa se debe a hipersensibilidad y la idiosincrásica a un tóxico conocido",
+        "Ambas requieren exposición prolongada de uno a tres meses para manifestarse"
+      ],
+      "respuesta": 1,
+      "pista": "Una respeta la relación dosis-respuesta y la otra no.",
+      "argumento": "La hepatotoxicidad directa depende de la dosis del fármaco o de su metabolito y afecta de manera predecible a todos los expuestos, con el paracetamol como prototipo. La reacción idiosincrásica no depende de la dosis, se basa en hipersensibilidad y susceptibilidad genética, y aparece en una minoría. La acetilación lenta es un ejemplo de susceptibilidad, no la definición; la idiosincrásica no es dosis dependiente; y la exposición prolongada no es requisito de la directa.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 841",
+      "diapo": "Clase 18, diapo 29"
+    },
+    {
+      "id": "ap-c2e-200",
+      "enunciado": "¿De qué están compuestas las madejas de hialina de Mallory?",
+      "alternativas": [
+        "Filamentos de actina polimerizada y miosina no degradada",
+        "Agregados de α1-antitripsina mal plegada en el retículo",
+        "Cristales de colesterol monohidrato fagocitados por macrófagos",
+        "Hemosiderina precipitada en el citoplasma periportal",
+        "Queratinas 8 y 18 parcialmente degradadas y ubiquitinadas"
+      ],
+      "respuesta": 4,
+      "pista": "Son filamentos intermedios del citoesqueleto que fracasaron en su degradación.",
+      "argumento": "La hialina de Mallory son madejas de filamentos intermedios, queratinas 8 y 18 parcialmente degradadas y ubiquitinadas, que se acumulan en el hepatocito balonizado. La actina y la miosina no la componen; la α1-antitripsina forma glóbulos PAS positivos; el colesterol se ve en macrófagos espumosos; y la hemosiderina es hierro.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 843",
+      "diapo": "Clase 18, diapo 32"
+    },
+    {
+      "id": "ap-c2e-201",
+      "enunciado": "¿Qué forma de esteatosis es la excepción microvesicular de la hepatopatía alcohólica?",
+      "alternativas": [
+        "La degeneración espumosa alcohólica, con lesión del retículo y la mitocondria",
+        "La esteatosis macrovesicular centrolobulillar con el núcleo desplazado a la periferia",
+        "La esteatohepatitis con hialina de Mallory y neutrófilos periportales",
+        "La cirrosis micronodular de Laénnec con septos fibrosos completos",
+        "La esteatosis difusa con fibrosis portal de la forma pediátrica"
+      ],
+      "respuesta": 0,
+      "pista": "El alcohol produce sobre todo gotas grandes, pero hay una variante de gotas pequeñas.",
+      "argumento": "La esteatosis macrovesicular es la forma predominante de la hepatopatía alcohólica. La excepción es la degeneración espumosa alcohólica, una esteatosis microvesicular con lesión del retículo endoplásmico y mitocondrial. Las demás opciones describen el patrón macrovesicular habitual, la hepatitis alcohólica, la cirrosis o el patrón pediátrico de la esteatosis no alcohólica.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 843",
+      "diapo": "Clase 18, diapo 31"
+    },
+    {
+      "id": "ap-c2e-202",
+      "enunciado": "¿Qué patrón de fibrosis marca la esteatohepatitis alcohólica temprana?",
+      "alternativas": [
+        "Bandas portoportales gruesas que aíslan nódulos redondeados de hepatocitos",
+        "Fibrosis periductal concéntrica en capas de cebolla",
+        "Fibrosis pericelular perisinusoidal en zona 3 en alambre de gallinero",
+        "Esclerosis centrolobulillar con oclusión de las venas hepáticas",
+        "Fibrosis subcapsular con hematoma disecante"
+      ],
+      "respuesta": 2,
+      "pista": "Empieza donde comenzó la lesión: alrededor de la vena central.",
+      "argumento": "La fibrosis de la esteatohepatitis comienza en la zona acinar 3 como fibrosis pericelular o perisinusoidal con aspecto de alambre de gallinero, y luego progresa a fibrosis portal y periportal, puentes y cirrosis micronodular de Laénnec. Las bandas portoportales gruesas ya son cirrosis; las capas de cebolla son de la CEP; la esclerosis centrolobulillar con oclusión venosa es de la congestión crónica; y el hematoma subcapsular es de la eclampsia.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 843",
+      "diapo": "Clase 18, diapo 33"
+    },
+    {
+      "id": "ap-c2e-203",
+      "enunciado": "¿Qué patrón histológico distingue la esteatosis no alcohólica pediátrica de la del adulto?",
+      "alternativas": [
+        "Esteatosis macrovesicular centrolobulillar con fibrosis perisinusoidal en alambre de gallinero",
+        "Esteatosis microvesicular difusa con disfunción mitocondrial",
+        "Cuerpos de Mallory abundantes con neutrófilos periportales",
+        "Esteatosis más difusa, fibrosis portal y balonización ausente o escasa",
+        "Cirrosis micronodular con depósito de hierro periportal"
+      ],
+      "respuesta": 3,
+      "pista": "En el niño la fibrosis se ubica en el espacio porta y falta el hepatocito balonizado.",
+      "argumento": "La esteatosis no alcohólica pediátrica muestra esteatosis más difusa y fibrosis portal en lugar de central, y a menudo no presenta hepatocitos balonizados. La primera opción describe el patrón del adulto; la microvesicular difusa con disfunción mitocondrial corresponde al hígado graso agudo del embarazo o a fármacos; los cuerpos de Mallory con neutrófilos son de la hepatitis alcohólica; y la cirrosis micronodular con hierro es de la hemocromatosis.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 846",
+      "diapo": "Clase 18, diapo 39"
+    },
+    {
+      "id": "ap-c2e-204",
+      "enunciado": "¿Qué mecanismo explica la absorción excesiva de hierro en la hemocromatosis hereditaria?",
+      "alternativas": [
+        "Aumento de la síntesis de transferrina que satura los receptores de los enterocitos",
+        "Déficit de hepcidina con ferroportina activa en enterocitos y macrófagos",
+        "Mutación de la ferroportina que bloquea la salida del hierro celular",
+        "Sobrecarga secundaria por transfusiones repetidas de eritrocitos",
+        "Pérdida de la capacidad hepática de almacenar hierro en la ferritina"
+      ],
+      "respuesta": 1,
+      "pista": "La hormona que frena la salida de hierro desde la célula está baja.",
+      "argumento": "La mutación con pérdida de función de HFE reduce la hepcidina; sin hepcidina, la ferroportina permanece activa y el enterocito y el macrófago exportan hierro sin freno, lo que aumenta la absorción intestinal. La transferrina no es el defecto primario; la ferroportina mutada bloquea la salida y da otra entidad; las transfusiones son sobrecarga secundaria; y el hierro se acumula en la ferritina, no por falta de almacenamiento.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 848",
+      "diapo": "Clase 18, diapo 51"
+    },
+    {
+      "id": "ap-c2e-205",
+      "enunciado": "¿Qué órganos explican la lesión neurológica y los anillos de Kayser-Fleischer en la enfermedad de Wilson?",
+      "alternativas": [
+        "Corteza cerebral y cristalino, con cataratas precoces",
+        "Médula espinal y retina, con degeneración de los fotorreceptores",
+        "Cerebelo y conjuntiva bulbar, con depósitos verdosos",
+        "Hipófisis y esclera, con pigmentación gris azulada",
+        "Ganglios basales y membrana de Descemet en el limbo corneal"
+      ],
+      "respuesta": 4,
+      "pista": "El cobre libre se deposita en los núcleos grises centrales y en la córnea.",
+      "argumento": "El cobre liberado a la sangre se deposita en los ganglios basales, lo que produce trastornos del movimiento y síntomas psiquiátricos, y en la membrana de Descemet en el limbo corneal, donde forma los anillos verde-marrones de Kayser-Fleischer. Casi todos los pacientes con afectación neurológica los presentan. Corteza, médula, retina, cerebelo, hipófisis y esclera no son los sitios característicos.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 850",
+      "diapo": "Clase 18, diapo 47"
+    },
+    {
+      "id": "ap-c2e-206",
+      "enunciado": "¿Qué mecanismo explica el daño hepático y el enfisema de la deficiencia de α1-antitripsina?",
+      "alternativas": [
+        "Proteína mal plegada que se agrega en el retículo y elastasa sin freno",
+        "Déficit de ceruloplasmina que libera cobre libre al hepatocito",
+        "Ausencia de hepcidina que sobrecarga el hepatocito de hierro",
+        "Mutación de ATP7B que impide la excreción biliar de cobre y su unión a la ceruloplasmina",
+        "Déficit de α1-antitripsina que impide la síntesis de colágeno"
+      ],
+      "respuesta": 0,
+      "pista": "El hígado sufre por acumulación y el pulmón por falta de la proteína.",
+      "argumento": "La variante PiZZ produce una proteína mal plegada que se agrega en el retículo endoplásmico y genera estrés y apoptosis hepatocitaria, un efecto de ganancia tóxica. En el pulmón, la baja concentración circulante deja la elastasa de neutrófilos sin inhibición y produce enfisema. La ceruloplasmina es de Wilson; la hepcidina es de la hemocromatosis; ATP7B es Wilson; y la α1-antitripsina no participa en la síntesis de colágeno.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 851",
+      "diapo": "Clase 18, diapo 51"
+    },
+    {
+      "id": "ap-c2e-207",
+      "enunciado": "¿Qué morfología hepática deja la hemocromatosis avanzada?",
+      "alternativas": [
+        "Hígado aumentado, pálido y graso, con esteatosis macrovesicular",
+        "Hígado verde por colestasis con nódulos irregulares en forma de rompecabezas",
+        "Hígado pequeño y retraído, marrón oscuro, con cirrosis micronodular",
+        "Hígado nodular difuso sin fibrosis, con hiperplasia regenerativa",
+        "Hígado con quistes múltiples y bandas de fibrosis congénita"
+      ],
+      "respuesta": 2,
+      "pista": "El pigmento de hierro oscurece el parénquima y la fibrosis lo contrae.",
+      "argumento": "En etapas iniciales el hígado es algo mayor, denso y de color marrón chocolate; con la progresión aparecen tabiques fibrosos y el órgano queda pequeño y retraído, con cirrosis micronodular y parénquima marrón oscuro a casi negro por el hierro. El hígado graso pálido es de la esteatosis; el verde con nódulos en rompecabezas es la cirrosis biliar; la nodulación sin fibrosis es la hiperplasia nodular regenerativa; y los quistes con bandas fibrosas son la enfermedad fibropoliquística.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 849",
+      "diapo": "Clase 18, diapo 44"
+    },
+    {
+      "id": "ap-c2e-208",
+      "enunciado": "¿Cuál es el sello morfológico de la colestasis en el hígado?",
+      "alternativas": [
+        "Nódulos linfoides portales con esteatosis pericentral",
+        "Granulomas epitelioides con necrosis caseosa periportal",
+        "Hepatocitos gigantes multinucleados con hematopoyesis extramedular",
+        "Tapones pardoverdosos en hepatocitos y canalículos dilatados",
+        "Cuerpos acidófilos dispersos sin dilatación canalicular"
+      ],
+      "respuesta": 3,
+      "pista": "La bilis retenida se ve como pigmento en el hepatocito y en el canalículo.",
+      "argumento": "La colestasis se reconoce por tapones de pigmento biliar pardoverdoso en hepatocitos y canalículos dilatados; la rotura canalicular libera bilis que fagocitan las células de Kupffer y las sales biliares dan al citoplasma aspecto hinchado y espumoso, la degeneración plumosa. Los nódulos linfoides con esteatosis son de la hepatitis C; los granulomas caseosos son infecciosos; los hepatocitos gigantes son de la hepatitis neonatal; y los cuerpos acidófilos son apoptosis.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 853",
+      "diapo": "Clase 18, diapo 52"
+    },
+    {
+      "id": "ap-c2e-209",
+      "enunciado": "¿Qué tríada histológica define la obstrucción aguda de los grandes conductos biliares?",
+      "alternativas": [
+        "Fibrosis periductal concéntrica con cicatriz en lápida",
+        "Edema portal, reacción ductulillar y neutrófilos en los conductillos",
+        "Nódulos linfoides con folículos y lesión ductal focal",
+        "Granulomas mal formados centrados en conductos pequeños",
+        "Dilatación quística multifocal de conductos intrahepáticos con cálculos pigmentados"
+      ],
+      "respuesta": 1,
+      "pista": "El espacio porta se edematiza y los neutrófilos rodean los conductillos.",
+      "argumento": "La obstrucción aguda de grandes conductos expande el espacio porta por edema, produce reacción ductulillar en la interfase portoparenquimatosa y muestra neutrófilos que infiltran los conductillos, fenómeno llamado pericolangitis; en la colangitis ascendente los neutrófilos llegan al epitelio y a la luz. Las capas de cebolla son de la CEP; los folículos linfoides de la hepatitis C; los granulomas de la CBP o de infecciones; y la dilatación quística multifocal es la enfermedad de Caroli.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 854",
+      "diapo": "Clase 18, diapo 55"
+    },
+    {
+      "id": "ap-c2e-210",
+      "enunciado": "¿Qué rasgo distingue los nódulos de la cirrosis biliar de los de otras cirrosis?",
+      "alternativas": [
+        "Son redondeados y uniformes, con tabiques finos incompletos",
+        "Son de gran tamaño y contienen conductos biliares normales",
+        "Son micronodulares de 3 mm con tinción verde por colestasis",
+        "Están ausentes, con fibrosis difusa sin nodulación",
+        "Son irregulares, con aspecto de piezas de rompecabezas"
+      ],
+      "respuesta": 4,
+      "pista": "La obstrucción crónica deforma el parénquima de manera desigual.",
+      "argumento": "En la cirrosis biliar los nódulos suelen ser irregulares, como piezas de rompecabezas, a diferencia de los nódulos redondeados de las hepatopatías médicas; el hígado además está teñido de bilis. La primera opción describe la cirrosis de patrón habitual; los micronódulos de 3 mm con tinte verde son de la cirrosis alcohólica; y la fibrosis difusa sin nódulos es la hiperplasia nodular regenerativa.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 855",
+      "diapo": "Clase 18, diapo 58"
+    },
+    {
+      "id": "ap-c2e-211",
+      "enunciado": "¿Dónde se ubican las concreciones biliares de la colestasis por sepsis?",
+      "alternativas": [
+        "En los conductos de Hering y conductillos dilatados",
+        "En los canalículos entre hepatocitos pericentrales",
+        "En la vesícula biliar, con barro biliar y lodo",
+        "En el colédoco distal, con dilatación de la vía",
+        "En los sinusoides, fagocitadas por células de Kupffer"
+      ],
+      "respuesta": 0,
+      "pista": "La lesión es ductulillar, en la unión entre canalículo y conductillo.",
+      "argumento": "La sepsis produce colestasis ductulillar: concreciones biliares grandes y oscuras dentro de conductos de Hering marcadamente dilatados y de conductillos en la interfase portoparenquimatosa, con inflamación y lesión hepatocitaria leves. No se localizan en los canalículos pericentrales, en la vesícula, en el colédoco ni en los sinusoides.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 855",
+      "diapo": "Clase 18, diapo 59"
+    },
+    {
+      "id": "ap-c2e-212",
+      "enunciado": "¿Qué cálculos definen la hepatolitiasis primaria y dónde se forman?",
+      "alternativas": [
+        "De colesterol, en la vesícula biliar, amarillos y radiotransparentes",
+        "Pigmentarios negros, en la vesícula, con hemólisis crónica",
+        "De bilirrubinato de calcio, en conductos intrahepáticos dilatados",
+        "Mixtos de carbonato, en el colédoco, con estenosis quirúrgica",
+        "De colesterol monohidrato, en los conductos de Hering"
+      ],
+      "respuesta": 2,
+      "pista": "Los cálculos nacen dentro del hígado, en conductos ya dilatados.",
+      "argumento": "La hepatolitiasis primaria se caracteriza por cálculos pigmentados de bilirrubinato de calcio en conductos biliares intrahepáticos dilatados, con inflamación crónica, fibrosis mural e hiperplasia de glándulas peribiliares, sin obstrucción extrahepática. Los de colesterol se forman en la vesícula; los negros vesiculares acompañan a la hemólisis; y los mixtos de carbonato no son una categoría del texto.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 855",
+      "diapo": "Clase 18, diapo 61"
+    },
+    {
+      "id": "ap-c2e-213",
+      "enunciado": "¿Qué caracteriza a la atresia biliar extrahepática?",
+      "alternativas": [
+        "Escasez de conductos interlobulillares con vértebras en mariposa",
+        "Dilatación quística multifocal de los conductos intrahepáticos",
+        "Fibrosis periductal en capas de cebolla con enfermedad inflamatoria intestinal",
+        "Obstrucción del árbol biliar extrahepático en los primeros 3 meses de vida",
+        "Quistes de colédoco con unión pancreatobiliar anómala"
+      ],
+      "respuesta": 3,
+      "pista": "La vía biliar fuera del hígado está inflamada, fibrosada y ocluida.",
+      "argumento": "La atresia biliar extrahepática es la obstrucción total o parcial del árbol biliar extrahepático en los primeros 3 meses; la biopsia muestra edema portal, reacción ductulillar y neutrófilos, y sin corrección aparece cirrosis entre los 3 y 6 meses. La escasez de conductos con vértebras en mariposa es el síndrome de Alagille; la dilatación quística multifocal es la enfermedad de Caroli; las capas de cebolla son de la CEP; y los quistes de colédoco son otra malformación.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 856",
+      "diapo": "Clase 18, diapo 65"
+    },
+    {
+      "id": "ap-c2e-214",
+      "enunciado": "¿Qué lesión histológica es característica de la colangitis biliar primaria?",
+      "alternativas": [
+        "Obliteración fibrosa de conductos grandes con fibrosis periductal en capas de cebolla",
+        "Destrucción granulomatosa de conductos pequeños con pérdida ductal",
+        "Dilatación de los conductos con cálculos de bilirrubinato",
+        "Metaplasia escamosa del epitelio de los conductos mayores",
+        "Fibrosis portal en puentes con nódulos irregulares"
+      ],
+      "respuesta": 1,
+      "pista": "La lesión florida destruye conductillos y deja granulomas mal formados.",
+      "argumento": "La CBP muestra infiltración linfocítica y lesión epitelial de los pequeños conductos interlobulillares, con granulomas epitelioides mal formados centrados en el conducto, la lesión florida, y progresión a ductopenia. La fibrosis en capas de cebolla de conductos grandes es de la CEP; los cálculos de bilirrubinato son de la hepatolitiasis; la metaplasia escamosa no es el rasgo; y la fibrosis en puentes con nódulos corresponde a cirrosis avanzada de cualquier causa.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 857",
+      "diapo": "Clase 18, diapo 72"
+    },
+    {
+      "id": "ap-c2e-215",
+      "enunciado": "¿Qué caracteriza a la fibrosis hepática congénita?",
+      "alternativas": [
+        "Dilatación quística multifocal de conductos intrahepáticos",
+        "Conductos curvilíneos dilatados sin fibrosis, agrupados en hamartomas biliares",
+        "Escasez de conductos con dismorfia facial y vértebras en mariposa",
+        "Dilatación congénita del colédoco con riesgo de carcinoma",
+        "Bandas amplias de fibrosis con restos dilatados de la placa ductal"
+      ],
+      "respuesta": 4,
+      "pista": "Hay bandas de colágeno con restos de la placa ductal y parénquima intermedio sano.",
+      "argumento": "La fibrosis hepática congénita muestra amplias bandas de fibrosis con restos dilatados de la placa ductal y parénquima intermedio relativamente normal; puede producir hipertensión portal y varices. La dilatación quística multifocal es la enfermedad de Caroli; los conductos curvilíneos sin fibrosis son el complejo de von Meyenburg; la escasez de conductos con dismorfia es Alagille; y la dilatación del colédoco es el quiste de colédoco.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P3",
+      "fuente": "Robbins 10e, p. 860",
+      "diapo": "Clase 18, diapo 79"
+    },
+    {
+      "id": "ap-c2e-216",
+      "enunciado": "¿Por qué la trombosis de la arteria hepática infarta los conductos biliares tras un trasplante?",
+      "alternativas": [
+        "Porque los conductos dependen solo de ramas de la arteria hepática",
+        "Porque la vena porta drena directamente hacia los conductos",
+        "Porque las células de Kupffer liberan bilis hacia el epitelio",
+        "Porque los canalículos reciben sangre de las arterias frénicas a través de la cápsula de Glisson",
+        "Porque el plexo peribiliares se nutre de la vena hepática"
+      ],
+      "respuesta": 0,
+      "pista": "El árbol biliar tiene una irrigación distinta de la del parénquima.",
+      "argumento": "El parénquima recibe aporte portal y arterial, por lo que el infarto es raro, pero los conductos biliares se irrigan exclusivamente por ramas de la arteria hepática. Su trombosis en el trasplante infarta la vía biliar. La vena porta y la vena hepática no nutren los conductos; las células de Kupffer son macrófagos; y la cápsula de Glisson no aporta colaterales suficientes.",
+      "tipo": "suficiencia",
+      "tags": [
+        "c2e",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 861",
+      "diapo": "Clase 18, diapo 82"
+    },
+    {
+      "id": "ap-c2e-217",
+      "enunciado": "¿Qué manifestaciones separan la obstrucción de la entrada de sangre de la obstrucción de la salida?",
+      "alternativas": [
+        "Entrada: ascitis e ictericia; salida: varices y congestión intestinal",
+        "Entrada: hepatomegalia aislada; salida: esplenomegalia congestiva",
+        "Entrada: varices y esplenomegalia; salida: ascitis, dolor e ictericia",
+        "Entrada: encefalopatía; salida: hiperesplenismo con pancitopenia",
+        "Entrada: colestasis; salida: esteatosis macrovesicular"
+      ],
+      "respuesta": 2,
+      "pista": "La sangre que no entra se desvía por colaterales; la que no sale congestión el hígado.",
+      "argumento": "La alteración de la entrada, por obstrucción o trombosis de la vena porta, produce varices esofágicas, esplenomegalia y congestión intestinal. La obstrucción de la salida, por trombosis de la vena hepática o síndrome de Budd-Chiari, produce ascitis, hepatomegalia, dolor abdominal, elevación de aminotransferasas e ictericia. Las demás opciones intercambian o inventan manifestaciones.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 861",
+      "diapo": "Clase 18, diapo 81"
+    },
+    {
+      "id": "ap-c2e-218",
+      "enunciado": "¿Qué subtipo molecular del adenoma hepatocelular muestra esteatosis tumoral y ausencia de LFABP?",
+      "alternativas": [
+        "El inflamatorio, con mutaciones activadoras de gp130",
+        "El de β-catenina activado, con atipia y riesgo alto de carcinoma hepatocelular",
+        "El asociado a anticonceptivos orales de tipo mixto",
+        "El de HNF1α inactivado, con esteatosis tumoral",
+        "El de la vía Wnt con tinción nuclear de β-catenina"
+      ],
+      "respuesta": 3,
+      "pista": "El subtipo más frecuente en mujeres acumula grasa y pierde una proteína de unión a ácidos grasos.",
+      "argumento": "El adenoma con HNF1α inactivado representa 40-50% de los adenomas, predomina en mujeres, muestra esteatosis tumoral y pierde la expresión de LFABP en la inmunotinción; su riesgo de transformación es mínimo. El inflamatorio tiene mutaciones de gp130 y se asocia a obesidad; el de β-catenina activado tiene atipia y alto riesgo de carcinoma; los dos últimos describen el mismo subtipo de β-catenina.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 866",
+      "diapo": "Clase 18, diapo 95"
+    },
+    {
+      "id": "ap-c2e-219",
+      "enunciado": "¿Qué tejidos contiene el hepatoblastoma de tipo mixto?",
+      "alternativas": [
+        "Glándulas mucinosas con células caliciformes y estroma laxo mixoide",
+        "Mesénquima primitivo, osteoide, cartílago o músculo estriado",
+        "Nidos de células neuroendocrinas con gránulos argirófilos",
+        "Trabéculas de hepatocitos con laminillas de colágeno denso",
+        "Células escamosas queratinizantes con perlas córneas"
+      ],
+      "respuesta": 1,
+      "pista": "Al componente epitelial se le suman focos de diferenciación mesenquimatosa.",
+      "argumento": "El hepatoblastoma mixto combina el componente epitelial con focos de diferenciación mesenquimatosa: mesénquima primitivo, osteoide, cartílago o músculo estriado. El tipo epitelial puro está formado por células fetales y embrionarias en trabéculas, ácinos o papilas. Las glándulas mucinosas, los nidos neuroendocrinos, las laminillas de colágeno del fibrolaminar y las perlas escamosas no corresponden.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 867",
+      "diapo": "Clase 18, diapo 98"
+    },
+    {
+      "id": "ap-c2e-220",
+      "enunciado": "¿Qué distingue el cambio de células grandes del cambio de células pequeñas?",
+      "alternativas": [
+        "Las grandes tienen alta relación N/C e hipercromasia nuclear",
+        "Las pequeñas son grandes y poliploides, con nucléolos prominentes y citoplasma abundante",
+        "Las pequeñas muestran esteatosis y hialina de Mallory periportal",
+        "Las grandes forman nódulos displásicos y las pequeñas nunca lo hacen",
+        "Las grandes aumentan de tamaño con núcleos pleomorfos y relación N/C normal"
+      ],
+      "respuesta": 4,
+      "pista": "Una población crece sin perder la proporción núcleo-citoplasma; la otra la pierde.",
+      "argumento": "En el cambio de células grandes los hepatocitos son mayores, con núcleos pleomorfos a menudo múltiples y agrandados, sin aumento de la relación núcleo-citoplasma. En el cambio de células pequeñas los hepatocitos tienen relación núcleo-citoplasma alta, hipercromasia y pleomorfismo leve; es el cambio más ominoso. Las demás opciones intercambian los rasgos o agregan hallazgos que no corresponden.",
+      "tipo": "suficiencia",
+      "tags": [
+        "c2e",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 869",
+      "diapo": "Clase 18, diapo 102"
+    },
+    {
+      "id": "ap-c2e-221",
+      "enunciado": "¿Qué tríada histológica define la variante fibrolaminar del carcinoma hepatocelular?",
+      "alternativas": [
+        "Células oncocíticas, núcleos vesiculares y laminillas de colágeno",
+        "Glándulas en estroma desmoplásico con invasión perineural",
+        "Canales vasculares de pared delgada con endotelio aplanado",
+        "Nidos de células fetales con osteoide y cartílago",
+        "Trabéculas gruesas con tapones biliares y sábanas de células atípicas"
+      ],
+      "respuesta": 0,
+      "pista": "El citoplasma granular por mitocondrias se combina con haces densos de colágeno.",
+      "argumento": "La variante fibrolaminar muestra grandes células poligonales con citoplasma oncocítico granular por abundancia de mitocondrias, núcleos vesiculares con nucléolo prominente y laminillas paralelas de colágeno denso. Las glándulas desmoplásicas con invasión perineural son del colangiocarcinoma; los canales vasculares de pared delgada son del hemangioma; el osteoide y el cartílago son del hepatoblastoma; y las trabéculas con tapones biliares son del CHC habitual.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 870",
+      "diapo": "Clase 18, diapo 104"
+    },
+    {
+      "id": "ap-c2e-222",
+      "enunciado": "¿Qué caracteriza al colangiocarcinoma intrahepático?",
+      "alternativas": [
+        "Masa pálida y amarilla con trabéculas de hepatocitos y realce arterial con lavado venoso",
+        "Nódulo rojo azulado con canales vasculares de pared delgada",
+        "Masa firme gris blanquecina en hígado no cirrótico, con glándulas y desmoplasia",
+        "Lesión con cicatriz estrellada central y arterias de pared gruesa",
+        "Múltiples nódulos de carcinoma de colon con hepatomegalia"
+      ],
+      "respuesta": 2,
+      "pista": "Es un adenocarcinoma glandular con estroma fibroso, no un tumor hepatocitario.",
+      "argumento": "El colangiocarcinoma intrahepático suele aparecer en hígado no cirrótico como una masa firme gris blanquecina, formada por glándulas malignas en estroma desmoplásico con invasión linfovascular y perineural. La masa amarilla con trabéculas y lavado venoso es el CHC; el nódulo rojo azulado es el hemangioma; la cicatriz estrellada es la hiperplasia nodular focal; y los múltiples nódulos de colon son metástasis.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 871",
+      "diapo": "Clase 18, diapo 105"
+    },
+    {
+      "id": "ap-c2e-223",
+      "enunciado": "¿Qué patrón morfológico tienen las metástasis hepáticas?",
+      "alternativas": [
+        "Una masa única encapsulada con cicatriz central fibrosa",
+        "Trabéculas de hepatocitos atípicos con invasión de la vena porta y de la cava",
+        "Conductos dilatados con cálculos de bilirrubinato de calcio",
+        "Múltiples nódulos que reemplazan el parénquima y producen hepatomegalia",
+        "Nódulos regenerativos difusos sin fibrosis entre ellos"
+      ],
+      "respuesta": 3,
+      "pista": "Llegan por vía sanguínea y siembran varios puntos del parénquima.",
+      "argumento": "Las metástasis hepáticas suelen ser múltiples nódulos que reemplazan gran parte del parénquima y causan hepatomegalia llamativa, con origen frecuente en colon, mama, pulmón y páncreas. La masa única encapsulada con cicatriz central es la hiperplasia nodular focal; las trabéculas con invasión vascular son del CHC; los conductos con cálculos son la hepatolitiasis; y los nódulos sin fibrosis son la hiperplasia nodular regenerativa.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 872",
+      "diapo": "Clase 18, diapo 107"
+    },
+    {
+      "id": "ap-c2e-224",
+      "enunciado": "¿Qué distingue al cálculo pigmentario negro del marrón?",
+      "alternativas": [
+        "El negro se forma en conductos infectados; el marrón en la vesícula con hemólisis",
+        "El negro es duro y espiculado; el marrón es blando y laminado",
+        "El negro es de colesterol casi puro; el marrón de bilirrubinato cálcico",
+        "El negro es radiotransparente; el marrón es radiopaco en la mayoría",
+        "El negro aparece solo en la enfermedad de Crohn; el marrón en la fibrosis quística"
+      ],
+      "respuesta": 1,
+      "pista": "Uno se forma en bilis vesicular estéril y el otro en conductos con infección.",
+      "argumento": "El cálculo pigmentario negro se forma en la vesícula con bilis estéril, mide hasta 1,5 cm, es numeroso, duro y espiculado, y es radiopaco en 50-75%. El marrón se forma en conductos biliares infectados, es laminado, blando y radiotransparente. La primera opción invierte los sitios; el negro no es de colesterol; y las asociaciones con Crohn y fibrosis quística corresponden a cálculos pigmentarios sin distinguir el color.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 874",
+      "diapo": "Clase 18, diapo 108"
+    },
+    {
+      "id": "ap-c2e-225",
+      "enunciado": "¿Qué variantes de colecistitis crónica se asocian al carcinoma de vesícula biliar?",
+      "alternativas": [
+        "La xantogranulomatosa y la esclerosante por IgG4",
+        "La colecistitis aguda enfisematosa y la gangrenosa",
+        "La hidropesía vesicular y la colecistitis con senos de Rokitansky",
+        "La colesterolosis y la adenomiomatosis del fondo",
+        "La vesícula de porcelana y la colecistitis hialinizante"
+      ],
+      "respuesta": 4,
+      "pista": "La calcificación distrófica extensa y la fibrosis que reemplaza la pared son las sospechosas.",
+      "argumento": "La vesícula de porcelana, con calcificación distrófica extensa de la pared, y la colecistitis hialinizante, con reemplazo completo de la pared y la mucosa por fibrosis densa, se asocian a mayor incidencia de carcinoma de vesícula. La xantogranulomatosa y la esclerosante por IgG4 son variantes inflamatorias; las formas agudas no definen ese riesgo; la hidropesía y los senos de Rokitansky son hallazgos de colecistitis crónica; y la colesterolosis es un depósito de macrófagos espumosos.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 876",
+      "diapo": "Clase 18, diapo 110"
+    },
+    {
+      "id": "ap-c2e-226",
+      "enunciado": "¿Qué mecanismo produce la colecistitis xantogranulomatosa?",
+      "alternativas": [
+        "Rotura de los senos de Rokitansky-Aschoff con macrófagos cargados de lípidos",
+        "Obstrucción del conducto cístico por un cálculo con irritación química de la pared",
+        "Isquemia de la arteria cística en un paciente séptico",
+        "Calcificación distrófica extensa de la pared vesicular",
+        "Infiltración linfoplasmocitaria con fibrosis hialina difusa"
+      ],
+      "respuesta": 0,
+      "pista": "La bilis entra a la pared y los macrófagos digieren sus fosfolípidos.",
+      "argumento": "La colecistitis xantogranulomatosa se desencadena por la rotura de los senos de Rokitansky-Aschoff hacia la pared, seguida de acumulación de macrófagos que ingieren fosfolípidos biliares; esas células espumosas o xantomizadas dan el nombre. La pared queda muy engrosada, retraída y nodular, con inflamación crónica y focos de necrosis y hemorragia. La obstrucción del cístico es de la colecistitis aguda calculosa; la isquemia es de la acalculosa; la calcificación extensa es la vesícula de porcelana; y la fibrosis hialina es la colecistitis hialinizante.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P3",
+      "fuente": "Robbins 10e, p. 876",
+      "diapo": "Clase 18, diapo 110"
+    }
+  ]
+}

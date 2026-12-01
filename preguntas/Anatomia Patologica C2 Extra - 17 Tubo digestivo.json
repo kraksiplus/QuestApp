@@ -1,0 +1,726 @@
+{
+  "version": 1,
+  "titulo": "Anatomía Patológica C2 Extra: 17 Tubo digestivo",
+  "preguntas": [
+    {
+      "id": "ap-c2e-162",
+      "enunciado": "¿Qué triada define la acalasia desde el punto de vista motor?",
+      "alternativas": [
+        "Espasmo del esfínter esofágico superior con hipertrofia muscular y divertículo por pulsión",
+        "Relajación incompleta del esfínter esofágico inferior, aumento del tono y aperistaltismo",
+        "Contracción simultánea del cuerpo esofágico, hipotonía del esfínter inferior y reflujo gastroesofágico libre",
+        "Pérdida del peristaltismo faríngeo, cierre del cricofaríngeo y regurgitación nasal",
+        "Hipertonía del esfínter, ondas terciarias y hernia de hiato"
+      ],
+      "respuesta": 1,
+      "pista": "La tríada opone un esfínter que no se relaja a un cuerpo que no progresa.",
+      "argumento": "La acalasia combina relajación incompleta del esfínter esofágico inferior, aumento del tono y aperistaltismo. El espasmo del cricofaríngeo con divertículo por pulsión describe el divertículo de Zenker. La contracción simultánea con hipotonía del esfínter y reflujo libre invierte los hallazgos motores. La pérdida del peristaltismo faríngeo y el cierre del cricofaríngeo corresponden a la disfagia orofaríngea. La hipertonía con ondas terciarias y hernia de hiato mezcla un trastorno motor inespecífico con una hernia.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 757",
+      "diapo": "Clase 17, diapo 5"
+    },
+    {
+      "id": "ap-c2e-163",
+      "enunciado": "¿Cómo se clasifica el esófago de Barrett según la extensión del segmento metaplásico?",
+      "alternativas": [
+        "Largo si el segmento circunferencial mide 3 cm o más; corto si mide menos de 3 cm",
+        "Largo si supera los 5 cm; corto si mide entre 3 y 5 cm",
+        "Largo si es circunferencial; corto si adopta forma de lengüeta",
+        "Largo si hay síntomas de reflujo; corto si es asintomático",
+        "Largo si hay displasia; corto si solo hay metaplasia"
+      ],
+      "respuesta": 0,
+      "pista": "El corte está en 3 cm y el segmento corto no siempre da síntomas.",
+      "argumento": "El corte es anatómico: el segmento circunferencial de 3 cm o más define el Barrett largo y el menor de 3 cm define el corto. La forma en lengüeta describe la extensión no circunferencial, no la clasificación por longitud.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 761",
+      "diapo": "Clase 17, diapo 9"
+    },
+    {
+      "id": "ap-c2e-164",
+      "enunciado": "¿Dónde se asienta el adenocarcinoma esofágico y qué aspecto adopta la lesión?",
+      "alternativas": [
+        "Tercio distal, a menudo con compromiso del cardias, y forma masas que producen mucina y glándulas intestinales",
+        "Tercio medio, con placas blanco-grisáceas y nidos de células escamosas queratinizadas que invaden la aorta y el árbol respiratorio",
+        "Tercio proximal, con úlceras en sacabocados e inclusiones virales en células multinucleadas",
+        "Tercio distal, con células en anillo de sello dispersas y ausencia de formación glandular",
+        "Cualquier tercio, con hiperplasia basal y eosinófilos intraepiteliales en sábanas"
+      ],
+      "respuesta": 0,
+      "pista": "El adenocarcinoma crece donde el reflujo crónico dejó su huella.",
+      "argumento": "El adenocarcinoma se ubica en el tercio distal, invade con frecuencia el cardias gástrico, produce mucina y forma glándulas de tipo intestinal. Las placas blanco-grisáceas con nidos escamosos y queratina corresponden al carcinoma epidermoide del tercio medio. Las úlceras en sacabocados con inclusiones virales son una esofagitis por VHS. Las células en anillo de sello dispersas sin glándulas describen el adenocarcinoma gástrico difuso. La hiperplasia basal con eosinófilos en sábanas es de la esofagitis eosinófila.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 763",
+      "diapo": "Clase 17, diapo 12"
+    },
+    {
+      "id": "ap-c2e-165",
+      "enunciado": "¿Qué estructuras puede invadir el carcinoma epidermoide esofágico y qué complicación produce cada una?",
+      "alternativas": [
+        "Vasos linfáticos submucosos y ganglios cervicales; produce metástasis cutáneas y óseas a distancia",
+        "Plexo mientérico; produce acalasia secundaria por denervación",
+        "Peritoneo; produce ascitis quilosa y obstrucción duodenal",
+        "Cartílago cricoides; produce disfonía por parálisis de la cuerda vocal",
+        "Árbol respiratorio y aorta; produce neumonía por aspiración y hemorragia catastrófica"
+      ],
+      "respuesta": 4,
+      "pista": "Dos vecinos anatómicos del esófago explican las complicaciones más graves.",
+      "argumento": "El carcinoma epidermoide puede invadir el árbol respiratorio y originar neumonía por aspiración o fístula, y la aorta, con hemorragia catastrófica. La diseminación linfática existe, pero las metástasis cutáneas y óseas a distancia no son la consecuencia descrita de invadir linfáticos submucosos. El plexo mientérico se destruye en la acalasia y en la enfermedad de Chagas, no por invasión tumoral. El peritoneo y la ascitis quilosa no corresponden a este tumor. El cartílago cricoides pertenece a la laringe y no explica la disfonía por parálisis cordal.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 764",
+      "diapo": "Clase 17, diapo 13"
+    },
+    {
+      "id": "ap-c2e-166",
+      "enunciado": "¿Qué mecanismo desencadena el reflujo en la enfermedad por reflujo gastroesofágico?",
+      "alternativas": [
+        "Aumento permanente del tono del esfínter esofágico inferior, con vaciamiento gástrico acelerado y reflujo duodenogástrico",
+        "Relajación transitoria del esfínter esofágico inferior mediada por vías vagales, desencadenada por distensión gástrica",
+        "Debilidad congénita del diafragma con hernia paraesofágica y reflujo biliar directo",
+        "Aperistaltismo del cuerpo esofágico con pérdida de neuronas nitrérgicas",
+        "Hipersecreción ácida por gastrinoma con vaciamiento duodenal rápido"
+      ],
+      "respuesta": 1,
+      "pista": "El esfínter se abre a ratos por un reflejo vagal, no por debilidad permanente.",
+      "argumento": "La ERGE se explica por relajaciones transitorias del esfínter esofágico inferior mediadas por vías vagales y desencadenadas por la distensión gástrica. Un aumento permanente del tono no produce reflujo. La hernia paraesofágica es un defecto anatómico distinto y no el mecanismo principal. El aperistaltismo con pérdida de neuronas nitrérgicas define la acalasia. La hipersecreción por gastrinoma corresponde al síndrome de Zollinger-Ellison.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 759",
+      "diapo": "Clase 17, diapo 5"
+    },
+    {
+      "id": "ap-c2e-167",
+      "enunciado": "¿Qué rasgos morfológicos distinguen las úlceras de estrés de la úlcera péptica crónica?",
+      "alternativas": [
+        "Única, mayor de 2 cm, con base de tejido de granulación, vasos trombosados y pliegues irradiados",
+        "Única, en sacabocados, con márgenes sobreelevados y cicatriz fibrosa",
+        "Múltiples, de 1 a 2 cm, con bordes indurados y cicatriz colágena",
+        "Múltiples, menores de 1 cm, de base pardo-negra por digestión ácida y sin cicatriz",
+        "Múltiples, de base limpia, con vasos engrosados y pliegues irradiados"
+      ],
+      "respuesta": 3,
+      "pista": "Compare número, tamaño y si queda cicatriz.",
+      "argumento": "Las úlceras de estrés son múltiples, miden menos de 1 cm, tienen base pardo-negra por digestión ácida de sangre extravasada y no dejan cicatriz ni engrosamiento vascular. La úlcera péptica es única en más del 80%, mayor, en sacabocados, con tejido de granulación y vasos engrosados o trombosados. Describir una úlcera única grande con vasos trombosados corresponde a la péptica. Los bordes indurados y la cicatriz colágena también son de la péptica. La base limpia con vasos engrosados y pliegues irradiados repite ese patrón.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 766",
+      "diapo": "Clase 17, diapo 15"
+    },
+    {
+      "id": "ap-c2e-168",
+      "enunciado": "¿Dónde se concentra H. pylori en la biopsia gástrica y qué estructura linfoide induce en la lámina propia?",
+      "alternativas": [
+        "En las glándulas oxínticas del cuerpo y el fondo; induce hiperplasia de células endocrinas y carcinoides múltiples",
+        "Dentro de los capilares de la submucosa; induce trombosis y necrosis de la mucosa",
+        "En el citoplasma de las células parietales; induce apoptosis y aclorhidria",
+        "En la superficie serosa; induce granulomas no necrosantes",
+        "En el moco superficial que cubre superficie y cuello; induce agregados linfoides con centros germinales"
+      ],
+      "respuesta": 4,
+      "pista": "El germen nada en el moco y el tejido linfoide que induce puede transformarse.",
+      "argumento": "H. pylori se concentra en el moco superficial que recubre las células de superficie y cuello, y la inflamación crónica induce agregados linfoides con centros germinales, el MALT con riesgo de linfoma. La hiperplasia de células endocrinas y los carcinoides pertenecen a la gastritis atrófica autoinmunitaria. La trombosis capilar no es su patrón. El germen no vive en el citoplasma de la célula parietal ni produce aclorhidria por apoptosis directa. La serosa y los granulomas no necrosantes corresponden a otras enfermedades, como la sarcoidosis o la enfermedad de Crohn.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 767-768",
+      "diapo": "Clase 17, diapo 16"
+    },
+    {
+      "id": "ap-c2e-169",
+      "enunciado": "¿Qué patrón topográfico y de profundidad distingue la gastritis atrófica autoinmunitaria de la asociada a H. pylori?",
+      "alternativas": [
+        "Daño difuso de la mucosa oxíntica de cuerpo y fondo, con inflamación profunda centrada en las glándulas y antro respetado",
+        "Daño antral superficial con células plasmáticas en sábanas, neutrófilos intraepiteliales y abscesos cripticos, con cuerpo y fondo respetados",
+        "Daño del cardias con fibrosis transmural y metaplasia escamosa del antro",
+        "Daño difuso de todo el estómago con neutrófilos sobre la membrana basal y seudomembranas",
+        "Daño del antro y del cuerpo con atrofia leve y ausencia de metaplasia intestinal"
+      ],
+      "respuesta": 0,
+      "pista": "Una respeta el antro y ataca la mucosa oxíntica; la otra prefiere el antro.",
+      "argumento": "La autoinmunitaria daña de forma difusa la mucosa oxíntica de cuerpo y fondo, con inflamación profunda centrada en las glándulas y antro respetado. La de H. pylori es antral y superficial, con células plasmáticas en sábanas, neutrófilos y abscesos cripticos. El cardias con fibrosis transmural no describe ninguna de las dos. El daño difuso con seudomembranas corresponde a una gastritis aguda grave o infecciosa. La atrofia leve sin metaplasia no distingue los patrones.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 769",
+      "diapo": "Clase 17, diapo 18"
+    },
+    {
+      "id": "ap-c2e-170",
+      "enunciado": "¿Qué complicación de la úlcera péptica concentra dos tercios de las muertes y qué signo la delata?",
+      "alternativas": [
+        "Hemorragia; melena y descenso del hematocrito",
+        "Obstrucción del conducto pilórico; vómitos incoercibles, dilatación gástrica y dolor cólico incapacitante",
+        "Perforación; aire libre bajo el diafragma en la radiografía en posición vertical",
+        "Penetración al páncreas; dolor referido al hombro izquierdo",
+        "Fibrosis cicatricial; pliegues irradiados hacia la úlcera"
+      ],
+      "respuesta": 2,
+      "pista": "Dos tercios de las muertes no vienen de sangrar, sino de romperse a la cavidad.",
+      "argumento": "La perforación ocurre hasta en 5% de los pacientes y concentra dos tercios de las muertes por úlcera; el aire libre bajo el diafragma en la radiografía vertical la delata. La hemorragia es la complicación más frecuente y causa un cuarto de las muertes, no dos tercios. La obstrucción aparece en cerca del 2% y se debe a edema o cicatrización. La penetración al páncreas produce dolor referido, pero no es la complicación con esa mortalidad. La fibrosis con pliegues irradiados es un hallazgo de cicatrización.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 770-771",
+      "diapo": "Clase 17, diapo 24"
+    },
+    {
+      "id": "ap-c2e-171",
+      "enunciado": "¿Qué alteración glandular define la enfermedad de Ménétrier en la biopsia gástrica?",
+      "alternativas": [
+        "Atrofia de células parietales y principales con inflamación profunda centrada en las glándulas y antro respetado",
+        "Hiperplasia de células mucosas foveolares, con glándulas alargadas en sacacorchos y dilatación quística",
+        "Proliferación de células en anillo de sello con lagos de mucina extracelular",
+        "Glándulas dilatadas revestidas por células parietales y principales, sin inflamación",
+        "Hiperplasia de células endocrinas con carcinoides múltiples en el cuerpo"
+      ],
+      "respuesta": 1,
+      "pista": "El rasgo más característico es la hiperplasia del epitelio foveolar, con glándulas en sacacorchos.",
+      "argumento": "Ménétrier muestra hiperplasia de células mucosas foveolares, glándulas alargadas en sacacorchos, dilatación quística e hipoplasia de células parietales y principales. La atrofia con inflamación profunda y antro respetado corresponde a la gastritis autoinmunitaria. Las células en anillo de sello con lagos de mucina son del adenocarcinoma difuso. Las glándulas quísticas tapizadas por células parietales y principales sin inflamación definen el pólipo de glándulas fúndicas. La hiperplasia endocrina con carcinoides es de la gastritis atrófica autoinmunitaria.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 772",
+      "diapo": "Clase 17, diapo 27"
+    },
+    {
+      "id": "ap-c2e-172",
+      "enunciado": "¿Qué tipo de células tapiza las glándulas dilatadas de un pólipo de glándulas fúndicas?",
+      "alternativas": [
+        "Solo células caliciformes con vacuolas de mucina azul pálido",
+        "Células en anillo de sello con núcleo desplazado a la periferia",
+        "Células parietales, principales y foveolares, sin inflamación significativa",
+        "Células escamosas maduras con queratina superficial y gránulos de queratohialina",
+        "Células endocrinas con cromatina en sal y pimienta y gránulos argirófilos"
+      ],
+      "respuesta": 2,
+      "pista": "El pólipo conserva el revestimiento de la mucosa oxíntica y no inflama.",
+      "argumento": "El pólipo de glándulas fúndicas está compuesto por glándulas irregulares y quísticas revestidas por células mucosas parietales, principales y foveolares, con inflamación ausente o mínima. Las células caliciformes corresponden a metaplasia intestinal. Las células en anillo de sello son del adenocarcinoma difuso. El epitelio escamoso queratinizante pertenece a un papiloma o carcinoma escamoso. Las células endocrinas con cromatina en sal y pimienta definen una neoplasia neuroendocrina.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 773-774",
+      "diapo": "Clase 17, diapo 31"
+    },
+    {
+      "id": "ap-c2e-173",
+      "enunciado": "¿Qué perfil inmunohistoquímico caracteriza al MALToma gástrico?",
+      "alternativas": [
+        "CD19 y CD20 positivos, CD5 y CD10 negativos, CD43 positivo en un cuarto de los casos",
+        "CD19 y CD20 negativos, CD5 y CD10 positivos, con CD43 positivo en todos los casos y cadenas ligeras monoclonales",
+        "CD3 y CD7 positivos, CD20 negativo, con pérdida de CD43",
+        "KIT y DOG1 positivos, CD34 negativo y CD117 intensamente positivo",
+        "Sinaptofisina y cromogranina A positivos, con cromatina en sal y pimienta"
+      ],
+      "respuesta": 0,
+      "pista": "Es un linfoma B maduro, pero atípico por su CD43.",
+      "argumento": "El MALToma expresa marcadores de linfocitos B CD19 y CD20, no expresa CD5 ni CD10 y es positivo para CD43 en cerca del 25% de los casos. Invertir la positividad de CD19 y CD20 con CD5 y CD10 describe un linfoma de otro perfil. CD3 y CD7 son marcadores T. KIT, DOG1 y CD117 corresponden al GIST. Sinaptofisina y cromogranina A identifican una neoplasia neuroendocrina.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P3",
+      "fuente": "Robbins 10e, p. 777",
+      "diapo": "Clase 17, diapo 39"
+    },
+    {
+      "id": "ap-c2e-174",
+      "enunciado": "¿Qué consecuencia mecánica produce la desmoplasia intensa de una neoplasia neuroendocrina del intestino delgado?",
+      "alternativas": [
+        "Retracción fibrosa del mesenterio con acodamiento y obstrucción del asa intestinal",
+        "Invaginación del tumor hacia la luz del segmento distal, con obstrucción y compresión vascular",
+        "Vólvulo del asa comprometida sobre su inserción mesentérica, con obstrucción e infarto",
+        "Trombosis venosa mesentérica con infarto transmural y perforación del asa",
+        "Adherencias peritoneales que forman asas cerradas y comprimen el intestino"
+      ],
+      "respuesta": 0,
+      "pista": "El tumor es duro y retrae el mesenterio hasta acodar el asa.",
+      "argumento": "La desmoplasia intensa vuelve el tumor muy duro, retrae el mesenterio y puede acodar y obstruir el intestino delgado. La invaginación requiere un frente de avance que tracciona, no una retracción mesentérica. El vólvulo es una torsión sobre la inserción mesentérica. La trombosis venosa con infarto transmural es una causa isquémica independiente. Las adherencias peritoneales forman asas cerradas por bandas fibrosas, no por desmoplasia tumoral.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "media",
+      "prioridad": "P3",
+      "fuente": "Robbins 10e, p. 777-778",
+      "diapo": "Clase 17, diapo 42"
+    },
+    {
+      "id": "ap-c2e-175",
+      "enunciado": "¿Qué dos patrones histológicos adopta el GIST y cuál puede simular un adenocarcinoma metastásico?",
+      "alternativas": [
+        "Fusocelular y esclerosante; el esclerosante simula un carcinoma escamoso queratinizante",
+        "Tubular y papilar; el papilar simula un carcinoma de ovario",
+        "Linfoepitelial y plasmocítico; el plasmocítico simula un mieloma",
+        "Fusocelular y epitelioide; el epitelioide simula un adenocarcinoma metastásico",
+        "Serrado y velloso; el velloso simula un adenoma de colon"
+      ],
+      "respuesta": 3,
+      "pista": "Las células rechonchas de aspecto epitelial se confunden con un carcinoma.",
+      "argumento": "El GIST se compone de células fusiformes o de células epitelioides rechonchas, y el patrón epitelioide puede simular un adenocarcinoma metastásico. El patrón esclerosante no es una de sus formas y no imita un carcinoma escamoso. Los patrones tubular y papilar pertenecen a los adenocarcinomas. Linfoepitelial y plasmocítico describen el MALToma. Serrado y velloso son arquitecturas de pólipos y adenomas colorrectales.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 779",
+      "diapo": "Clase 17, diapo 45"
+    },
+    {
+      "id": "ap-c2e-176",
+      "enunciado": "¿Qué secuencia de cambios produce una hernia incarcerada hasta el infarto de la pared?",
+      "alternativas": [
+        "Torsión del asa sobre su inserción mesentérica, con oclusión arterial y necrosis coagulativa inmediata de la pared",
+        "Adherencia fibrosa entre asas, formación de un asa cerrada y estrangulamiento venoso",
+        "Obstrucción por masa intraluminal, invaginación proximal y compresión vascular",
+        "Presión en el cuello del saco, estasis venosa y edema, encarcelamiento y estrangulamiento con infarto",
+        "Prolapso de la mucosa a través de la muscular, isquemia focal y perforación"
+      ],
+      "respuesta": 3,
+      "pista": "El cuello del saco comprime primero el drenaje venoso.",
+      "argumento": "La hernia aumenta la presión en el cuello del saco, produce estasis venosa y edema, luego encarcelamiento y finalmente estrangulamiento con infarto. La torsión sobre la inserción mesentérica define el vólvulo. La adherencia fibrosa con asa cerrada corresponde a una obstrucción por adherencias. La masa intraluminal con invaginación es otro mecanismo. El prolapso de la mucosa a través de la muscular describe el seudodivertículo, no la hernia.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 780",
+      "diapo": "Clase 17, diapo 48"
+    },
+    {
+      "id": "ap-c2e-177",
+      "enunciado": "¿Qué actúa como frente de avance en la invaginación intestinal del adulto y qué la distingue de la del lactante?",
+      "alternativas": [
+        "Un fecalito impactado; en el lactante la causa es una adherencia fibrosa",
+        "Una masa intraluminal que tracciona la pared; en el lactante predomina la hiperplasia de placas de Peyer",
+        "Una banda fibrosa congénita; en el lactante el frente es un divertículo de Meckel",
+        "La válvula ileocecal redundante y hipertrófica; en el lactante la causa es la aganglionosis del colon distal",
+        "Un pólipo hamartomatoso; en el lactante el frente es un adenoma velloso"
+      ],
+      "respuesta": 1,
+      "pista": "En el adulto hay que buscar la masa que tira; en el niño, el tejido linfoide hiperplásico.",
+      "argumento": "En el adulto la invaginación suele tener una masa intraluminal que tracciona la pared, y en el lactante predomina la hiperplasia de placas de Peyer como frente de avance. El fecalito obstruye la luz apendicular, no encabeza la invaginación. La banda fibrosa es una adherencia. La aganglionosis distal produce Hirschsprung. El adenoma velloso puede ser masa en el adulto, no en el lactante.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 781",
+      "diapo": "Clase 17, diapo 48"
+    },
+    {
+      "id": "ap-c2e-178",
+      "enunciado": "¿Qué distingue la isquemia por trombosis venosa mesentérica de la producida por oclusión arterial aguda?",
+      "alternativas": [
+        "La transición entre intestino afectado y sano es menos brusca, porque el flujo arterial persiste un tiempo",
+        "El daño se limita a la mucosa superficial, sin compromiso de la muscular propia ni riesgo de perforación",
+        "Produce necrosis coagulativa de la muscular propia en las primeras horas, sin congestión mucosa",
+        "Respeta las zonas de penumbra y se distribuye de forma continua por todo el colon",
+        "Se acompaña de trombosis de la arteria mesentérica superior y de un límite neto"
+      ],
+      "respuesta": 0,
+      "pista": "La sangre arterial sigue llegando un rato después de ocluirse la vena.",
+      "argumento": "En la trombosis venosa mesentérica el flujo arterial continúa por un tiempo, de modo que la transición al intestino normal es menos brusca. El daño no se limita a la mucosa, porque puede llegar al infarto transparietal. La necrosis de la muscular propia tarda de 1 a 4 días y no aparece en las primeras horas. La isquemia compromete precisamente las zonas de penumbra. La trombosis de la arteria mesentérica superior define la oclusión arterial, no la venosa.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 782",
+      "diapo": "Clase 17, diapo 51"
+    },
+    {
+      "id": "ap-c2e-179",
+      "enunciado": "¿Qué función cumple la transglutaminasa tisular en la patogenia de la enfermedad celiaca?",
+      "alternativas": [
+        "Degrada la gliadina en péptidos no inmunogénicos que toleran los linfocitos T",
+        "Bloquea el receptor NKG2D de los linfocitos intraepiteliales y frena la apoptosis de los enterocitos dañados",
+        "Desamida la gliadina y genera péptidos que se presentan con HLA-DQ2 o DQ8 a linfocitos T CD4",
+        "Activa directamente los linfocitos T CD8 intraepiteliales mediante IL-15",
+        "Induce la expresión de MIC-A en los enterocitos y su lisis por células NK"
+      ],
+      "respuesta": 2,
+      "pista": "La enzima modifica el péptido para que encaje en HLA-DQ2 o DQ8.",
+      "argumento": "La transglutaminasa tisular desamida la gliadina y genera péptidos que se presentan con HLA-DQ2 o DQ8 a linfocitos T CD4. No degrada la gliadina en péptidos tolerados. Bloquear NKG2D frenaría la vía innata, pero la enzima no cumple esa función. La activación de linfocitos T CD8 intraepiteliales depende de IL-15. La expresión de MIC-A corresponde a la vía innata y no a la acción de la transglutaminasa.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 784-785",
+      "diapo": "Clase 17, diapo 53"
+    },
+    {
+      "id": "ap-c2e-180",
+      "enunciado": "¿Por qué produce malabsorción la enfermedad de Whipple?",
+      "alternativas": [
+        "Por destrucción autoinmunitaria de las vellosidades mediada por linfocitos T citotóxicos, con apoptosis extensa de los enterocitos",
+        "Por déficit de disacaridasas del borde en cepillo",
+        "Por obstrucción biliar y pancreatitis crónica asociada",
+        "Por infiltración de la mucosa por células en anillo de sello",
+        "Porque los macrófagos cargados de bacterias obstruyen los linfáticos de la lámina propia y los ganglios mesentéricos"
+      ],
+      "respuesta": 4,
+      "pista": "El macrófago lleno de bacterias tapona el drenaje linfático.",
+      "argumento": "En Whipple los macrófagos cargados de bacterias obstruyen los linfáticos de la lámina propia y los ganglios mesentéricos, y la malabsorción depende de ese drenaje alterado. La destrucción autoinmunitaria de vellosidades con apoptosis es el mecanismo de la enteropatía autoinmunitaria. El déficit de disacaridasas corresponde a la deficiencia de lactasa. La obstrucción biliar y la pancreatitis pertenecen a la malabsorción pancreática. Las células en anillo de sello son del adenocarcinoma difuso.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 794",
+      "diapo": "Clase 17, diapo 61"
+    },
+    {
+      "id": "ap-c2e-181",
+      "enunciado": "¿Qué hallazgo histológico caracteriza la infección por Giardia lamblia en la biopsia duodenal?",
+      "alternativas": [
+        "Trofozoítos que invaden la lámina propia y forman granulomas no necrosantes",
+        "Trofozoítos en forma de pera con dos núcleos iguales sobre vellosidades de aspecto casi normal",
+        "Ovoquistes esféricos azules que parecen adheridos al borde en cepillo, con una vacuola endocítica apical dentro de la célula huésped",
+        "Úlceras en matraz con trofozoítos que ingieren eritrocitos en el colon ascendente",
+        "Seudomembranas en volcán con hifas apelmazadas en el duodeno"
+      ],
+      "respuesta": 1,
+      "pista": "El trofozoíto se posa sobre la vellosidad sin invadirla y pasa desapercibido.",
+      "argumento": "Giardia se reconoce por trofozoítos en forma de pera con dos núcleos iguales, situados en la luz sobre vellosidades de aspecto casi normal, sin invasión. Los trofozoítos que invaden y forman granulomas no corresponden a Giardia. Los ovoquistes azules con vacuola endocítica apical son de Cryptosporidium. Las úlceras en matraz con trofozoítos que ingieren eritrocitos son de Entamoeba histolytica. Las seudomembranas en volcán con hifas corresponden a Candida o a colitis seudomembranosa.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 797",
+      "diapo": "Clase 17, diapo 65"
+    },
+    {
+      "id": "ap-c2e-182",
+      "enunciado": "¿Cuál es la lesión más temprana de la enfermedad de Crohn y en qué evoluciona?",
+      "alternativas": [
+        "Úlcera aftosa que se transforma en úlceras sinuosas longitudinales y mucosa empedrada",
+        "Seudopólipo de mucosa en regeneración que se transforma en puente mucoso y atrofia difusa del colon",
+        "Absceso críptico aislado que cicatriza sin dejar lesión residual",
+        "Estenosis fibrosa inicial que progresa a megacolon tóxico",
+        "Granuloma caseificante que se ulcera y perfora la serosa"
+      ],
+      "respuesta": 0,
+      "pista": "Empieza como una úlcera pequeña y termina dibujando el empedrado.",
+      "argumento": "La lesión más temprana del Crohn es la úlcera aftosa, que evoluciona a úlceras sinuosas alargadas orientadas en el eje del intestino y, con la mucosa intermedia conservada, produce el aspecto empedrado. Los seudopólipos y puentes mucosos son de la colitis ulcerosa. El absceso críptico aislado no resume la evolución. La estenosis puede aparecer, pero no es la lesión inicial ni progresa a megacolon tóxico. El granuloma del Crohn no es caseificante.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 800",
+      "diapo": "Clase 17, diapo 68"
+    },
+    {
+      "id": "ap-c2e-183",
+      "enunciado": "¿Qué cambio metaplásico del colon orienta a enfermedad de Crohn crónica y dónde aparece?",
+      "alternativas": [
+        "Metaplasia escamosa del recto con pérdida completa de células caliciformes, queratinización y formación de perlas córneas",
+        "Metaplasia intestinal del antro gástrico, con células caliciformes, absorción deficiente y displasia asociada",
+        "Metaplasia de células de Paneth en el íleon terminal, donde ya existen normalmente",
+        "Metaplasia seudopilórica y de células de Paneth en el colon descendente, donde normalmente no hay células de Paneth",
+        "Metaplasia foveolar del esófago distal, con lengüetas rojas aterciopeladas"
+      ],
+      "respuesta": 3,
+      "pista": "Busque células que no deberían estar en el colon descendente.",
+      "argumento": "La lesión crónica del Crohn induce metaplasia seudopilórica, con glándulas de aspecto antral, y metaplasia de células de Paneth en el colon descendente, donde normalmente no existen. La metaplasia escamosa rectal con perlas córneas no es el cambio descrito. La metaplasia intestinal del antro se asocia a gastritis crónica y adenocarcinoma gástrico. Las células de Paneth son normales en el íleon terminal, por lo que allí no son metaplasia. La metaplasia foveolar del esófago distal define el esófago de Barrett.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 801",
+      "diapo": "Clase 17, diapo 70"
+    },
+    {
+      "id": "ap-c2e-184",
+      "enunciado": "¿Cómo se forman los seudopólipos y los puentes mucosos de la colitis ulcerosa?",
+      "alternativas": [
+        "Por hiperplasia linfoide folicular que protruye la mucosa, se ulcera y se fusiona con la serosa vecina",
+        "Por islotes aislados de mucosa en regeneración que sobresalen hacia la luz y pueden fusionarse",
+        "Por invaginación de la mucosa a través de la muscular propia en los puntos de los vasos rectos",
+        "Por acúmulo de macrófagos espumosos PAS positivos en la lámina propia",
+        "Por proliferación de células en anillo de sello bajo un epitelio conservado"
+      ],
+      "respuesta": 1,
+      "pista": "Son islas de mucosa que sobreviven a la ulceración y se proyectan.",
+      "argumento": "Los seudopólipos son islotes aislados de mucosa en regeneración que sobresalen hacia la luz, y sus puntas pueden fusionarse formando puentes mucosos. La hiperplasia linfoide folicular con fusión a la serosa no es su mecanismo. La invaginación a través de la muscular propia describe el divertículo adquirido. Los macrófagos espumosos PAS positivos son de Whipple. Las células en anillo de sello pertenecen al adenocarcinoma difuso.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 802",
+      "diapo": "Clase 17, diapo 73"
+    },
+    {
+      "id": "ap-c2e-185",
+      "enunciado": "¿Por qué puntos de la pared colónica protruye un divertículo sigmoideo adquirido?",
+      "alternativas": [
+        "Por las tenias, donde la capa longitudinal se adelgaza, cede a la presión y permite la herniación de la mucosa",
+        "Por los folículos linfoides de la mucosa, que erosionan la muscular",
+        "Por las zonas de anastomosis quirúrgica previa",
+        "Por el borde antimesentérico, donde falta la muscular circular",
+        "Por discontinuidades de la muscular circular donde penetran los vasos rectos, entre las tenias"
+      ],
+      "respuesta": 4,
+      "pista": "El punto débil coincide con el trayecto de un vaso.",
+      "argumento": "El divertículo adquirido es un seudodivertículo que protruye por discontinuidades focales de la muscular circular, en los puntos donde penetran los vasos rectos, entre las tenias. Las tenias concentran la capa longitudinal y no son el punto de herniación. Los folículos linfoides no erosionan la muscular. Las anastomosis previas no son el mecanismo descrito. El borde antimesentérico no es la sede de estas discontinuidades.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 806",
+      "diapo": "Clase 17, diapo 79"
+    },
+    {
+      "id": "ap-c2e-186",
+      "enunciado": "¿Qué aspecto histológico define un pólipo juvenil?",
+      "alternativas": [
+        "Glándulas revestidas por células parietales y principales, sin quistes",
+        "Arquitectura serrada en toda la longitud de la cripta, incluida la base, con dilatación y crecimiento lateral",
+        "Glándulas dilatadas llenas de mucina y restos inflamatorios, con lámina propia expandida",
+        "Nidos de células escamosas con perlas córneas y queratinización",
+        "Sábanas de macrófagos espumosos con gránulos PAS positivos"
+      ],
+      "respuesta": 2,
+      "pista": "El pólipo juvenil se llena de quistes con moco y restos.",
+      "argumento": "El pólipo juvenil muestra glándulas dilatadas llenas de mucina y restos inflamatorios, con lámina propia expandida por infiltrado mixto. Las glándulas tapizadas por células parietales y principales corresponden al pólipo de glándulas fúndicas. La arquitectura serrada hasta la base define el adenoma serrado sésil. Los nidos escamosos con perlas córneas son de un carcinoma epidermoide. Los macrófagos espumosos PAS positivos son de Whipple.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 808",
+      "diapo": "Clase 17, diapo 84"
+    },
+    {
+      "id": "ap-c2e-187",
+      "enunciado": "¿Qué rasgo histológico distingue un pólipo de Peutz-Jeghers de un pólipo juvenil?",
+      "alternativas": [
+        "Red arborescente de tejido conjuntivo con haces de músculo liso entremezclados en la lámina propia",
+        "Quistes glandulares dilatados llenos de mucina y restos inflamatorios, con lámina propia expandida por infiltrado mixto",
+        "Arquitectura serrada limitada al tercio superior de la cripta",
+        "Displasia epitelial con hipercromatismo y estratificación nuclear",
+        "Granulomas no necrosantes en la lámina propia y la submucosa"
+      ],
+      "respuesta": 0,
+      "pista": "El músculo liso que atraviesa la lámina propia es la pista.",
+      "argumento": "El pólipo de Peutz-Jeghers muestra una red arborescente de tejido conjuntivo con haces de músculo liso entremezclados en la lámina propia, glándulas de epitelio normal. Los quistes con mucina y restos inflamatorios son del pólipo juvenil. La serración limitada al tercio superior define el pólipo hiperplásico. La displasia con hipercromatismo y estratificación es de los adenomas. Los granulomas no necrosantes son de la enfermedad de Crohn.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 809-810",
+      "diapo": "Clase 17, diapo 86"
+    },
+    {
+      "id": "ap-c2e-188",
+      "enunciado": "¿Qué rasgos morfológicos definen un adenoma colorrectal velloso?",
+      "alternativas": [
+        "Pedículo largo, superficie lisa y epitelio con displasia leve",
+        "Sésil, superficie aterciopelada con proyecciones digitiformes y displasia frecuente",
+        "Tubular, múltiple y de menos de 1 cm, con epitelio maduro",
+        "Serrado, con hendiduras en forma de dientes de sierra y sin displasia",
+        "Plano, con glándulas dilatadas rellenas de moco y sin atipia"
+      ],
+      "respuesta": 1,
+      "pista": "El tamaño pesa más que la forma o el número.",
+      "argumento": "El adenoma velloso es sésil, de superficie aterciopelada y con proyecciones digitiformes del epitelio, que suele mostrar displasia. El tubular es pediculado y glandular, y el serrado tiene arquitectura en dientes de sierra sin las proyecciones digitiformes.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 811",
+      "diapo": "Clase 17, diapo 89"
+    },
+    {
+      "id": "ap-c2e-189",
+      "enunciado": "¿Por qué un carcinoma intramucoso del colon tiene escaso potencial metastásico?",
+      "alternativas": [
+        "Porque la muscular de la mucosa impide toda diseminación linfática",
+        "Porque las células displásicas no atraviesan la membrana basal",
+        "Porque la submucosa contiene vasos linfáticos abundantes que drenan el tumor de forma precoz hacia los ganglios pericólicos",
+        "Porque la mucosa del colon carece de vasos linfáticos funcionales y la polipectomía completa suele ser curativa",
+        "Porque el carcinoma intramucoso ya invadió el tallo submucoso del pólipo"
+      ],
+      "respuesta": 3,
+      "pista": "La mucosa colónica no tiene linfáticos funcionales; el riesgo aparece al pasar la muscular de la mucosa.",
+      "argumento": "El carcinoma intramucoso invade la lámina propia, pero la mucosa del colon carece de vasos linfáticos funcionales, por lo que tiene poco o ningún potencial metastásico y la polipectomía completa suele ser curativa. La muscular de la mucosa no es la que impide la diseminación. Las células displásicas ya rompieron la membrana basal para invadir la lámina propia. La submucosa sí tiene linfáticos, pero eso define la invasión más allá de la muscular de la mucosa. Invadir el tallo submucoso lo convierte en adenocarcinoma invasivo.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 811",
+      "diapo": "Clase 17, diapo 90"
+    },
+    {
+      "id": "ap-c2e-190",
+      "enunciado": "¿Qué obstrucción luminal se reconoce en la apendicitis aguda y qué complicación sigue a la necrosis de la pared?",
+      "alternativas": [
+        "Un tumor carcinoide en la base del apéndice; sigue una fibrosis cicatricial con obliteración de la luz",
+        "Un fecalito en el 50 a 80 por ciento; sigue apendicitis gangrenosa, rotura y peritonitis",
+        "Una masa intraluminal polipoidea; sigue invaginación y obstrucción intestinal",
+        "Un cálculo biliar impactado; sigue perforación y absceso hepático",
+        "Una banda fibrosa congénita; sigue vólvulo del apéndice"
+      ],
+      "respuesta": 1,
+      "pista": "Un fecalito obstruye la luz y la pared necrótica termina en peritonitis.",
+      "argumento": "La apendicitis aguda muestra obstrucción luminal en 50 a 80% de los casos, habitualmente por un fecalito, y la necrosis de la pared lleva a apendicitis gangrenosa, rotura y peritonitis supurativa. El tumor carcinoide puede obstruir e imitar apendicitis, pero no es la causa habitual. Una masa polipoidea con invaginación es otra causa de obstrucción. El cálculo biliar impactado corresponde a la vesícula. La banda fibrosa congénita no es el mecanismo descrito.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 818-819",
+      "diapo": "Clase 17, diapo 98"
+    },
+    {
+      "id": "ap-c2e-191",
+      "enunciado": "¿Dónde se localiza el tumor neuroendocrino apendicular y qué aspecto tiene?",
+      "alternativas": [
+        "En la base, con infiltración transmural, invasión vascular y metástasis ganglionares frecuentes al diagnóstico",
+        "En el cuerpo, con múltiples nódulos serosos y síndrome carcinoide",
+        "En la punta distal, como tumefacción bulbosa de 2 a 3 cm",
+        "En la serosa, como implantes miliares y ascitis mucinosa",
+        "En el mesoapéndice, con invasión vascular y metástasis hepáticas"
+      ],
+      "respuesta": 2,
+      "pista": "Es un hallazgo incidental en la punta del apéndice resecado.",
+      "argumento": "Se ubica en la punta distal del apéndice como una tumefacción bulbosa pequeña, que oblitera la luz. La localización y el tamaño lo distinguen del carcinoide de intestino delgado.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "media",
+      "prioridad": "P3",
+      "fuente": "Robbins 10e, p. 819",
+      "diapo": "Clase 17, diapo 41"
+    }
+  ]
+}

@@ -1,0 +1,246 @@
+{
+  "version": 1,
+  "titulo": "Anatomía Patológica C2 Extra: 19 Páncreas",
+  "preguntas": [
+    {
+      "id": "ap-c2e-227",
+      "enunciado": "En la vía de obstrucción ductal de la pancreatitis aguda, ¿qué cadena de eventos lleva del cálculo al daño de la célula acinar?",
+      "alternativas": [
+        "Activación de células estrelladas por TGF-β y PDGF, con fibrosis perilobulillar, distorsión ductal y pérdida de ácinos",
+        "Aumento de la presión ductal, edema intersticial, alteración del flujo sanguíneo e isquemia acinar",
+        "Desvío de proenzimas al compartimento lisosómico, con activación por catepsinas",
+        "Reacción linfoplasmocitaria con IgG4, flebitis obliterante y fibrosis estoriforme",
+        "Metaplasia escamosa del epitelio ductal con tapones proteicos y calcificaciones"
+      ],
+      "respuesta": 1,
+      "pista": "La figura 19.2 ordena la vía mecánica en cuatro eslabones hasta la isquemia.",
+      "argumento": "La obstrucción ductal eleva la presión, produce edema intersticial, altera el flujo sanguíneo y termina en isquemia de la célula acinar; ese es el trayecto de la primera vía de la figura 19.2. Las otras opciones describen la pancreatitis crónica, la tercera vía, la pancreatitis autoinmunitaria y los cambios ductales de la pancreatitis crónica alcohólica.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap19",
+        "pancreas"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 883",
+      "diapo": "Clase 19, diapo 5"
+    },
+    {
+      "id": "ap-c2e-228",
+      "enunciado": "¿Qué describe la vía de transporte intracelular defectuoso en la patogenia de la pancreatitis aguda?",
+      "alternativas": [
+        "Proenzimas activadas por la enteropeptidasa dentro de la luz duodenal",
+        "Reflujo de bilis hacia el conducto pancreático con activación de proenzimas por sales biliares y presión ductal elevada",
+        "Autoactivación de la tripsina por hipercalcemia intracelular sostenida",
+        "Proenzimas derivadas al compartimento lisosómico, donde las catepsinas las activan",
+        "Fuga de lipasa hacia la grasa peripancreática con saponificación cálcica"
+      ],
+      "respuesta": 3,
+      "pista": "La tercera vía cruza el tráfico intracelular entre cimógenos y lisosomas.",
+      "argumento": "En la tercera vía las proenzimas se dirigen de forma anómala al compartimento lisosómico y son activadas por hidrolasas como la catepsina; su papel en la pancreatitis aguda humana todavía no está establecido. La enteropeptidasa duodenal es la activación fisiológica, el reflujo biliar y la hipercalcemia son otros mecanismos y la saponificación es el efecto de la lipasa sobre la grasa.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap19",
+        "pancreas"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 884",
+      "diapo": "Clase 19, diapo 5"
+    },
+    {
+      "id": "ap-c2e-229",
+      "enunciado": "¿Cuáles son las alteraciones básicas de la morfología de la pancreatitis aguda?",
+      "alternativas": [
+        "Fuga microvascular y edema, necrosis grasa, inflamación aguda, autodigestión parenquimatosa y hemorragia intersticial",
+        "Fibrosis estoriforme, flebitis obliterante e infiltrado de células plasmáticas IgG4",
+        "Dilatación ductal con tapones proteicos eosinófilos, calcificaciones intraluminales y fibrosis perilobulillar con atrofia acinar extensa",
+        "Atrofia acinar con islotes hipertróficos inmersos en esclerosis densa",
+        "Quistes microquísticos revestidos por epitelio cúbico rico en glucógeno"
+      ],
+      "respuesta": 0,
+      "pista": "Son cinco y combinan lesión vascular, digestión de la grasa y respuesta inflamatoria.",
+      "argumento": "La morfología de la pancreatitis aguda se compone de fuga microvascular y edema, necrosis grasa, inflamación aguda, afectación del parénquima con autodigestión y destrucción vascular con hemorragia intersticial; el alcance de cada una depende de la duración y la gravedad. Las otras opciones corresponden a pancreatitis autoinmunitaria, pancreatitis crónica alcohólica, pancreatitis crónica avanzada y neoplasia quística serosa.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap19",
+        "pancreas"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 885",
+      "diapo": "Clase 19, diapo 6"
+    },
+    {
+      "id": "ap-c2e-230",
+      "enunciado": "En la pancreatitis crónica avanzada, ¿qué explica que la función endocrina se pierda solo en fases tardías?",
+      "alternativas": [
+        "Los islotes se destruyen antes que los ácinos por la tripsina activada",
+        "La fibrosis respeta los conductos y destruye solo la grasa peripancreática, con necrosis grasa y saponificación focal",
+        "Los islotes se conservan relativamente inmersos en la esclerosis, aunque pueden fusionarse e hipertrofiarse",
+        "El infiltrado granulocítico oblitera de forma selectiva las células beta",
+        "La metaplasia escamosa ductal reemplaza los islotes desde el inicio"
+      ],
+      "respuesta": 2,
+      "pista": "La pérdida acinar es constante, pero un componente del parénquima queda sumergido en la fibrosis.",
+      "argumento": "La pérdida de tejido acinar es constante, mientras los islotes de Langerhans suelen estar relativamente conservados, inmersos en el tejido esclerótico, y pueden fusionarse y aparecer hipertróficos. Por eso la diabetes por destrucción endocrina aparece en fases avanzadas. Las demás opciones invierten la secuencia o describen lesiones que no corresponden a la pancreatitis crónica.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap19",
+        "pancreas"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 886",
+      "diapo": "Clase 19, diapo 10"
+    },
+    {
+      "id": "ap-c2e-231",
+      "enunciado": "¿Qué tríada histológica define la pancreatitis autoinmunitaria tipo 1?",
+      "alternativas": [
+        "Lesiones epiteliales granulocíticas con neutrófilos en el epitelio y la luz de conductos medianos, sin células IgG4 abundantes",
+        "Necrosis grasa focal con saponificación y hemorragia intersticial",
+        "Quistes mucinosos con estroma de tipo ovárico y epitelio cilíndrico",
+        "Atrofia acinar con concreciones calcificadas y dilatación ductal",
+        "Fibrosis estoriforme, flebitis obliterante e infiltrado linfoplasmocitario con células IgG4 positivas"
+      ],
+      "respuesta": 4,
+      "pista": "El tipo 1 es sistémico y relacionado con IgG4.",
+      "argumento": "El tipo 1 muestra fibrosis arremolinada o estoriforme, inflamación obliterante de las venas e infiltrado linfoplasmocitario denso con abundantes células plasmáticas secretoras de IgG4, que también pueden verse en otros órganos. Las lesiones granulocíticas son del tipo 2, y el resto de las opciones describe pancreatitis aguda, neoplasia mucinosa y pancreatitis crónica alcohólica.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap19",
+        "pancreas"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 886-887",
+      "diapo": "Clase 19, diapo 10"
+    },
+    {
+      "id": "ap-c2e-232",
+      "enunciado": "¿Qué caracteriza a los quistes congénitos del páncreas?",
+      "alternativas": [
+        "Multiloculados con mucina firme, epitelio cilíndrico mucinoso y estroma denso de tipo ovárico con receptores hormonales",
+        "Cavidades sin epitelio, tabicadas por fibrina y tejido de granulación",
+        "Uniloculares de pared delgada, con epitelio cúbico uniforme y cápsula fibrosa, por desarrollo anómalo de los conductos",
+        "Proliferaciones papilares mucinosas dentro del conducto principal",
+        "Quistes de 1 a 3 mm en panal de abejas con células ricas en glucógeno"
+      ],
+      "respuesta": 2,
+      "pista": "El defecto está en el desarrollo de los conductos, no en la inflamación previa.",
+      "argumento": "Los quistes congénitos son uniloculares, de pared delgada, formados por desarrollo anómalo de los conductos pancreáticos, revestidos por epitelio cúbico uniforme con cápsula fibrosa delgada y líquido seroso transparente; van de microscópicos a 5 cm. Las otras opciones describen neoplasia mucinosa, seudoquiste, neoplasia papilar intraductal y neoplasia serosa.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap19",
+        "pancreas"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 888",
+      "diapo": "Clase 19, diapo 12"
+    },
+    {
+      "id": "ap-c2e-233",
+      "enunciado": "¿Qué distingue la neoplasia quística mucinosa de la neoplasia quística serosa?",
+      "alternativas": [
+        "Quistes grandes con mucina firme, epitelio cilíndrico mucinoso y estroma denso de tipo ovárico",
+        "Quistes pequeños con líquido translúcido pajizo y epitelio cúbico sin atipia",
+        "Dilatación del conducto principal por proliferación papilar mucinosa",
+        "Sábanas de células escasamente cohesivas con seudopapilas, focos hemorrágicos y mutación de CTNNB1",
+        "Cavidad única sin revestimiento epitelial con pared de fibrina"
+      ],
+      "respuesta": 0,
+      "pista": "El estroma es el rasgo que la separa de todas las demás neoplasias quísticas.",
+      "argumento": "La neoplasia quística mucinosa forma quistes grandes llenos de mucina firme, tapizados por epitelio cilíndrico mucinoso sobre un estroma denso de tipo ovárico, y es precursora de carcinoma. Los quistes pequeños con líquido pajizo y epitelio cúbico son la serosa, la dilatación papilar del conducto principal es la neoplasia papilar intraductal, las seudopapilas corresponden a la neoplasia sólida seudopapilar y la cavidad sin epitelio es el seudoquiste.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap19",
+        "pancreas"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 889",
+      "diapo": "Clase 19, diapo 17"
+    },
+    {
+      "id": "ap-c2e-234",
+      "enunciado": "¿Qué define a la neoplasia mucinosa papilar intraductal?",
+      "alternativas": [
+        "Quistes microquísticos con cicatriz central estrellada y epitelio cúbico",
+        "Masa sólida y quística con hemorragia y células en sábanas",
+        "Quiste unilocular de pared delgada con líquido seroso transparente",
+        "Proliferación papilar mucinosa que dilata el conducto principal y se extiende a conductos menores, sin estroma ovárico",
+        "Glándulas infiltrantes poco definidas con desmoplasia intensa, células pleomorfas, crecimiento perineural y metástasis hepáticas"
+      ],
+      "respuesta": 3,
+      "pista": "Su nombre indica dónde crece: dentro de los conductos.",
+      "argumento": "La neoplasia papilar intraductal es una proliferación papilar mucinosa dentro de los conductos, que dilata el conducto principal y se extiende a conductos y conductillos menores; se distingue de la neoplasia quística mucinosa por la ausencia de estroma ovárico y por afectar un conducto pancreático. Las otras opciones son la neoplasia serosa, la sólida seudopapilar, el quiste congénito y el adenocarcinoma ductal.",
+      "tipo": "suficiencia",
+      "tags": [
+        "c2e",
+        "cap19",
+        "pancreas"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 889",
+      "diapo": "Clase 19, diapo 18"
+    },
+    {
+      "id": "ap-c2e-235",
+      "enunciado": "¿Qué es la neoplasia intraepitelial pancreática (PanIN)?",
+      "alternativas": [
+        "Un carcinoma in situ que ya atraviesa la membrana basal del conducto",
+        "La lesión precursora no infiltrante de los conductos pequeños, de la que derivan casi todos los cánceres pancreáticos",
+        "Una neoplasia quística mucinosa con estroma de tipo ovárico",
+        "Una metaplasia escamosa del conducto secundaria a pancreatitis crónica",
+        "Un infiltrado linfoplasmocitario denso con células plasmáticas IgG4 alrededor de los conductos y fibrosis estoriforme marcada"
+      ],
+      "respuesta": 1,
+      "pista": "El nombre intraepitelial indica que todavía no invade.",
+      "argumento": "La PanIN es la lesión precursora no infiltrante que afecta conductos pequeños, a menudo microscópicos, y de la que se originan más del 90% de los cánceres pancreáticos. El carcinoma in situ corresponde a la PanIN de alto grado y sigue siendo no infiltrante, la neoplasia quística mucinosa es otra precursora, la metaplasia escamosa es un cambio reactivo de la pancreatitis crónica y el infiltrado IgG4 es la pancreatitis autoinmunitaria.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap19",
+        "pancreas"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 890",
+      "diapo": "Clase 19, diapo 19"
+    },
+    {
+      "id": "ap-c2e-236",
+      "enunciado": "¿Qué consecuencia diagnóstica tiene la desmoplasia del adenocarcinoma ductal pancreático?",
+      "alternativas": [
+        "La masa queda blanda y bien delimitada, fácil de separar del parénquima",
+        "El estroma impide la formación de glándulas y borra toda atipia epitelial, dejando solo tejido fibroso acelular",
+        "Buena parte de la masa tumoral no es neoplásica, lo que dificulta interpretar biopsias con aguja",
+        "La fibrosis encapsula el tumor y bloquea el crecimiento perineural",
+        "El colágeno denso vuelve al tumor sensible a la digestión por lipasa"
+      ],
+      "respuesta": 2,
+      "pista": "El colágeno denso compite con las glándulas malignas dentro de la misma masa.",
+      "argumento": "La intensa desmoplasia hace que buena parte de la masa tumoral no sea neoplásica, de modo que la interpretación de las biopsias con aguja se dificulta con independencia de la diferenciación. Además, el carcinoma bien diferenciado puede confundirse con glándulas benignas atípicas de la pancreatitis crónica. Las otras opciones contradicen la morfología descrita.",
+      "tipo": "suficiencia",
+      "tags": [
+        "c2e",
+        "cap19",
+        "pancreas"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 893",
+      "diapo": "Clase 19, diapo 22"
+    }
+  ]
+}

@@ -1,0 +1,510 @@
+{
+  "version": 1,
+  "titulo": "Anatomía Patológica C2 Extra: 16 Cabeza y cuello",
+  "preguntas": [
+    {
+      "id": "ap-c2e-141",
+      "enunciado": "¿Cómo se describe la úlcera aftosa de la mucosa oral?",
+      "alternativas": [
+        "Una úlcera superficial y dolorosa, con halo eritematoso y membrana fibrinopurulenta",
+        "Una placa blanca engrosada que no se desprende y carece de halo inflamatorio",
+        "Una vesícula serosa transparente que se rompe y deja una costra hemorrágica sobre la mucosa",
+        "Un nódulo submucoso firme en la línea de mordida, sin ulceración de la superficie",
+        "Una masa vascular friable que sangra al contacto y protruye de la encía marginal"
+      ],
+      "respuesta": 0,
+      "pista": "La figura 16.1 muestra una sola ulceración con borde rojo y fondo amarillento.",
+      "argumento": "La úlcera aftosa es una ulceración única, superficial y dolorosa, rodeada por un halo eritematoso y cubierta por una membrana fibrinopurulenta amarillenta. La placa blanca que no se desprende corresponde a leucoplasia, la vesícula serosa al herpes simple, el nódulo firme al fibroma por irritación y la masa vascular friable al granuloma piógeno.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap16",
+        "cabeza_cuello"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 732",
+      "diapo": "Clase 16, diapo 4"
+    },
+    {
+      "id": "ap-c2e-142",
+      "enunciado": "¿Qué distingue al fibroma por irritación del granuloma piógeno?",
+      "alternativas": [
+        "El fibroma es un nódulo pálido y firme por trauma repetido; el granuloma piógeno es vascular y friable",
+        "El primero deriva del ligamento periodontal y el segundo del hueso alveolar, por lo que solo el segundo recidiva tras la extirpación",
+        "El primero es una neoplasia verdadera de fibroblastos y el segundo un hamartoma odontógeno congénito",
+        "El primero aparece en el paladar duro y el segundo solo en el piso de la boca, sobre la glándula sublingual",
+        "El primero se ulcera y sangra al contacto y el segundo es una placa blanca queratósica que no se desprende"
+      ],
+      "respuesta": 0,
+      "pista": "Ambas son lesiones reactivas; cambia el componente histológico dominante.",
+      "argumento": "El fibroma por irritación, también llamado fibroma traumático o hiperplasia fibrosa focal, es un nódulo submucoso pálido y firme que resulta del traumatismo repetido, típicamente en la línea de mordida. El granuloma piógeno es una proliferación vascular de tejido de granulación, rojo y friable, que sangra con facilidad. Ninguno deriva del ligamento periodontal ni del hueso alveolar, el fibroma no es una neoplasia verdadera y el granuloma piógeno no es un hamartoma odontógeno.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap16",
+        "cabeza_cuello"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 732",
+      "diapo": "Clase 16, diapo 3"
+    },
+    {
+      "id": "ap-c2e-143",
+      "enunciado": "¿Cuál de los siguientes hongos produce una infección fúngica profunda con predilección por la cavidad oral?",
+      "alternativas": [
+        "Malassezia furfur, levadura lipofílica asociada a la pitiriasis versicolor del tronco",
+        "Trichophyton rubrum, dermatofito que compromete la piel lampiña y las uñas de los pies",
+        "Histoplasma capsulatum, que da lesiones orales en el huésped inmunodeprimido",
+        "Piedraia hortae, hongo dematiáceo que produce la piedra negra del cabello",
+        "Epidermophyton floccosum, dermatofito que afecta la piel y las uñas sin invadir mucosas"
+      ],
+      "respuesta": 2,
+      "pista": "El grupo profundo incluye histoplasmosis, blastomicosis, coccidioidomicosis y criptococosis.",
+      "argumento": "Las infecciones fúngicas profundas con predilección oral son histoplasmosis, blastomicosis, coccidioidomicosis, criptococosis, cigomicosis y aspergilosis, y su incidencia crece en inmunodeprimidos. Malassezia, Trichophyton, Piedraia y Epidermophyton son agentes de micosis superficiales o cutáneas, no de infección profunda de la mucosa oral.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap16",
+        "cabeza_cuello"
+      ],
+      "dificultad": "media",
+      "prioridad": "P3",
+      "fuente": "Robbins 10e, p. 733",
+      "diapo": "Clase 16, diapo 7"
+    },
+    {
+      "id": "ap-c2e-144",
+      "enunciado": "¿Qué manifestación oral caracteriza a la leucemia monocítica?",
+      "alternativas": [
+        "Infiltración leucémica de la encía con hipertrofia gingival y periodontitis",
+        "Membrana blanco sucio resistente sobre las amígdalas y la retrofaringe",
+        "Lengua de color rojo fuego con papilas prominentes y cubierta blanca",
+        "Manchas de Koplik, que son ulceraciones alrededor del conducto de Stensen",
+        "Telangiectasias aneurismáticas congénitas de herencia autosómica dominante en labios y mucosa oral"
+      ],
+      "respuesta": 0,
+      "pista": "La tabla 16.1 separa las manifestaciones de cada enfermedad sistémica.",
+      "argumento": "La leucemia monocítica infiltra la encía y produce hipertrofia gingival, a menudo acompañada de periodontitis. La membrana blanco sucio en amígdalas corresponde a la difteria, la lengua de frambuesa a la escarlatina, las manchas de Koplik al sarampión y las telangiectasias al síndrome de Rendu-Osler-Weber. La leucemia en general, por agotamiento de neutrófilos, da lesiones similares a la pancitopenia.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap16",
+        "cabeza_cuello"
+      ],
+      "dificultad": "media",
+      "prioridad": "P3",
+      "fuente": "Robbins 10e, p. 734",
+      "diapo": "Clase 16, diapo 10"
+    },
+    {
+      "id": "ap-c2e-145",
+      "enunciado": "¿Cómo define la OMS la leucoplasia oral?",
+      "alternativas": [
+        "Un área roja aterciopelada y deprimida que corresponde a displasia grave",
+        "Una membrana grisblanca que se raspa y deja una base eritematosa",
+        "Una úlcera recidivante con halo eritematoso y exudado fibrinopurulento",
+        "Una mancha o placa blanca que no se desprende y no se puede caracterizar clínicamente como otra enfermedad",
+        "Una placa queratósica blanca, engrosada y adherida, que siempre corresponde a un carcinoma invasor confirmado"
+      ],
+      "respuesta": 3,
+      "pista": "Es un diagnóstico clínico de exclusión: blanca, adherida y sin otra causa identificable.",
+      "argumento": "La OMS define la leucoplasia como una mancha o placa blanca que no se puede desprender y que no puede caracterizarse clínica ni patológicamente como cualquier otra enfermedad. El área roja aterciopelada es la eritroplasia, la membrana que se raspa es la candidiasis seudomembranosa y la úlcera con halo es la afta. La leucoplasia no equivale a carcinoma: solo una fracción muestra displasia o transformación maligna.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap16",
+        "cabeza_cuello"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 734",
+      "diapo": "Clase 16, diapo 11"
+    },
+    {
+      "id": "ap-c2e-146",
+      "enunciado": "En el carcinoma epidermoide queratinizante de la cavidad oral, ¿qué relación tiene el carcinoma in situ con la invasión?",
+      "alternativas": [
+        "El carcinoma in situ siempre precede a la invasión, igual que en el cáncer de cérvix escamoso",
+        "La displasia de espesor total no siempre precede a la invasión, a diferencia del cérvix",
+        "El carcinoma in situ es la lesión inicial obligada y su ausencia descarta malignidad",
+        "La invasión ocurre solo tras una displasia leve prolongada durante décadas",
+        "El carcinoma in situ es un hallazgo exclusivo de las lesiones asociadas al VPH"
+      ],
+      "respuesta": 1,
+      "pista": "La diapo 18 contrasta de forma explícita la progresión oral con la cervical.",
+      "argumento": "En el carcinoma epidermoide queratinizante las lesiones displásicas pueden progresar o no a una displasia de espesor total, es decir, carcinoma in situ, antes de infiltrar el estroma. En el cérvix, en cambio, el carcinoma in situ suele aparecer antes de la invasión. El grado de diferenciación histológica no se correlaciona con el comportamiento, y el carcinoma in situ no es exclusivo de las lesiones VPH positivas.",
+      "tipo": "suficiencia",
+      "tags": [
+        "c2e",
+        "cap16",
+        "cabeza_cuello"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 737",
+      "diapo": "Clase 16, diapo 18"
+    },
+    {
+      "id": "ap-c2e-147",
+      "enunciado": "¿Cuáles son las vías de extensión del carcinoma epidermoide de cabeza y cuello?",
+      "alternativas": [
+        "Solo adenopatías cervicales, sin diseminación a distancia demostrable",
+        "Vía hematógena exclusiva hacia el sistema nervioso central",
+        "Diseminación peritoneal con ascitis y siembra ovárica bilateral",
+        "Ganglios cervicales como metástasis locorregional y mediastino, pulmón, hígado y hueso a distancia",
+        "Ganglios cervicales y después diseminación exclusiva por contigüidad al esófago y a la laringe"
+      ],
+      "respuesta": 3,
+      "pista": "El primer relevo es ganglionar cervical; la diseminación hematógena sigue después.",
+      "argumento": "El carcinoma epidermoide infiltra localmente antes de metastatizar. Los ganglios linfáticos cervicales son el sitio local más propicio y las metástasis a distancia más frecuentes van a ganglios mediastínicos, pulmones, hígado y huesos. No se limita a adenopatías, no es exclusivamente hematógeno al sistema nervioso central y no produce siembra peritoneal característica.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap16",
+        "cabeza_cuello"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 737",
+      "diapo": "Clase 16, diapo 18"
+    },
+    {
+      "id": "ap-c2e-148",
+      "enunciado": "¿Qué distingue al ameloblastoma del odontoma?",
+      "alternativas": [
+        "El ameloblastoma produce esmalte y dentina en forma abundante y el odontoma solo proliferación de epitelio odontógeno",
+        "El ameloblastoma es maligno y metastatiza a distancia y el odontoma es benigno",
+        "El ameloblastoma deriva del mesénquima y el odontoma del epitelio odontógeno",
+        "El ameloblastoma es localmente invasivo y el odontoma es un hamartoma con esmalte y dentina",
+        "El ameloblastoma rodea la corona de un diente impactado y el odontoma el ápice de un diente cariado"
+      ],
+      "respuesta": 3,
+      "pista": "Uno es una neoplasia de epitelio odontógeno; el otro es el tumor odontógeno más común y cura con extirpación.",
+      "argumento": "El ameloblastoma es una neoplasia de epitelio odontógeno sin diferenciación ectomesenquimatosa, quística, de crecimiento lento pero localmente invasivo. El odontoma es un hamartoma con extenso depósito de esmalte y dentina, el tumor odontógeno más común, que cura con extirpación local. El ameloblastoma no metastatiza a distancia de forma característica ni produce esmalte y dentina, y el quiste que rodea la corona de un diente impactado es el dentígero.",
+      "tipo": "suficiencia",
+      "tags": [
+        "c2e",
+        "cap16",
+        "cabeza_cuello"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 738-739",
+      "diapo": "Clase 16, diapo 22"
+    },
+    {
+      "id": "ap-c2e-149",
+      "enunciado": "¿Qué hallazgo histológico caracteriza a los pólipos nasales?",
+      "alternativas": [
+        "Nódulos de epitelio respiratorio que crecen hacia el estroma subyacente",
+        "Estroma edematoso con glándulas hiperplásicas e infiltrado rico en eosinófilos",
+        "Sábanas de células pequeñas redondas y azules con remolinos perivasculares",
+        "Grupos sincitiales de células epiteliales malignas con núcleos vesiculares infiltrados por linfocitos T",
+        "Células gigantes multinucleadas en un estroma fibroangiomatoso"
+      ],
+      "respuesta": 1,
+      "pista": "La figura 16.8 muestra edema del estroma y eosinófilos bajo el epitelio respiratorio.",
+      "argumento": "El pólipo nasal es una mucosa edematosa con glándulas hiperplásicas y un infiltrado inflamatorio rico en eosinófilos, revestida por epitelio respiratorio. El epitelio que crece hacia el estroma define al papiloma invertido, las células pequeñas azules al estesioneuroblastoma, los grupos sincitiales con linfocitos T al carcinoma nasofaríngeo y las células gigantes al granuloma periférico de células gigantes.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap16",
+        "cabeza_cuello"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 739",
+      "diapo": "Clase 16, diapo 25"
+    },
+    {
+      "id": "ap-c2e-150",
+      "enunciado": "¿Qué significa que un papiloma nasosinusal sea de tipo invertido?",
+      "alternativas": [
+        "El epitelio respiratorio se invagina en los senos paranasales sin atipia ni engrosamiento",
+        "Nódulos de epitelio neoplásico grueso que crecen hacia el estroma bajo un epitelio respiratorio delgado",
+        "El tumor crece hacia la luz nasal como una masa exofítica verrugosa revestida por epitelio escamoso queratinizado",
+        "El epitelio escamoso se queratiniza y forma perlas córneas dentro del estroma",
+        "El estroma mixoide rodea islotes de cartílago y glándulas seromucosas"
+      ],
+      "respuesta": 1,
+      "pista": "La figura 16.10 muestra el epitelio superficial delgado y los nódulos que se hunden.",
+      "argumento": "En el papiloma invertido la superficie está revestida por un epitelio respiratorio delgado, pero el estroma contiene múltiples nódulos de epitelio neoplásico grueso que crecen hacia adentro, de ahí el término. La masa exofítica verrugosa es la forma exofítica, las perlas córneas corresponden al carcinoma epidermoide queratinizante y el estroma con cartílago al adenoma pleomorfo.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap16",
+        "cabeza_cuello"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 741",
+      "diapo": "Clase 16, diapo 30"
+    },
+    {
+      "id": "ap-c2e-151",
+      "enunciado": "¿Qué perfil inmunohistoquímico corresponde al neuroblastoma olfativo?",
+      "alternativas": [
+        "Positivo para enolasa neuronal específica, sinaptofisina, CD56 y cromogranina",
+        "Positivo para p16 y negativo para todos los marcadores neuroendocrinos",
+        "Positivo para cromogranina en las células sustentaculares y negativo para enolasa neuronal específica",
+        "Positivo para citoqueratina y EBER-1 en las células tumorales",
+        "Positivo para CD45 y CD20 en la población neoplásica"
+      ],
+      "respuesta": 0,
+      "pista": "La diapo 31 enumera los marcadores neuroendocrinos del tumor.",
+      "argumento": "El neuroblastoma olfativo, o estesioneuroblastoma, deriva de células olfatorias neuroectodérmicas y expresa enolasa neuronal específica, sinaptofisina, CD56 y cromogranina. La proteína p16 y EBER-1 pertenecen a otros tumores, el patrón S-100 positivo con cromogranina negativa describe las células sustentaculares de los paragangliomas y CD45 y CD20 son marcadores linfoides.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap16",
+        "cabeza_cuello"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 741",
+      "diapo": "Clase 16, diapo 31"
+    },
+    {
+      "id": "ap-c2e-152",
+      "enunciado": "¿Qué rasgo define al carcinoma de la línea media NUT?",
+      "alternativas": [
+        "Deriva de células olfatorias neuroectodérmicas de la parte superior de la cavidad nasal",
+        "Se asocia a VEB y muestra células sincitiales con EBER-1 positivo",
+        "Es un tumor benigno muy vascularizado que aparece casi exclusivamente en varones adolescentes",
+        "Se asocia a translocaciones que fusionan NUT con BRD4 y se confunde con carcinoma escamoso",
+        "Surge de la mucosa respiratoria y forma papilomas invertidos de crecimiento endofítico"
+      ],
+      "respuesta": 3,
+      "pista": "La diapo 33 destaca las translocaciones y el parecido con el carcinoma escamoso.",
+      "argumento": "El carcinoma de la línea media NUT es un tumor infrecuente, muy infiltrante y resistente, que se asocia a translocaciones que fusionan NUT con BRD4 y que morfológicamente se confunde con un carcinoma escamoso. La célula olfatoria neuroectodérmica corresponde al estesioneuroblastoma, el VEB y EBER-1 al carcinoma nasofaríngeo, el tumor vascular de varones adolescentes al angiofibroma y el papiloma invertido al papiloma nasosinusal.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap16",
+        "cabeza_cuello"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 741",
+      "diapo": "Clase 16, diapo 33"
+    },
+    {
+      "id": "ap-c2e-153",
+      "enunciado": "¿Qué describe la histología de los nódulos y pólipos de cuerdas vocales?",
+      "alternativas": [
+        "Epitelio respiratorio con glándulas hiperplásicas e infiltrado rico en eosinófilos",
+        "Nidos de células basaloides no queratinizantes entre láminas de linfocitos",
+        "Proliferación exofítica papilar con ejes fibrovasculares y epitelio escamoso",
+        "Epitelio escamoso queratósico o hiperplásico sobre un núcleo conjuntivo mixoide laxo",
+        "Epitelio escamoso con queratinización y figuras mitóticas atípicas que infiltran el músculo vocal"
+      ],
+      "respuesta": 3,
+      "pista": "La diapo 38 describe un núcleo de tejido conjuntivo mixoide, a veces fibroso o vascularizado.",
+      "argumento": "Los nódulos y pólipos reactivos están revestidos por epitelio escamoso que puede volverse queratósico, hiperplásico o levemente displásico, y cubren un núcleo de tejido conjuntivo mixoide laxo, a veces fibroso, fibrinoide o muy vascularizado. El epitelio respiratorio con eosinófilos corresponde al pólipo nasal, los nidos basaloides al carcinoma epidermoide VPH positivo, la proliferación papilar al papiloma escamoso y la infiltración muscular al carcinoma.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap16",
+        "cabeza_cuello"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 743",
+      "diapo": "Clase 16, diapo 38"
+    },
+    {
+      "id": "ap-c2e-154",
+      "enunciado": "¿Cuál es la estirpe histológica del carcinoma de laringe y de dónde se origina típicamente?",
+      "alternativas": [
+        "Adenocarcinoma de las glándulas seromucosas de la epiglotis",
+        "Carcinoma epidermoide de las cuerdas vocales",
+        "Carcinoma de células pequeñas de los senos piriformes",
+        "Carcinoma adenoideo quístico del pliegue aritenoepiglótico",
+        "Linfoma NK de la región subglótica"
+      ],
+      "respuesta": 1,
+      "pista": "La diapo 42 señala que la mayoría nace en las cuerdas vocales y que el 95% son carcinoma epidermoide.",
+      "argumento": "El carcinoma de laringe es epidermoide y nace del epitelio escamoso de las cuerdas vocales, que es la zona de mayor exposición al humo. Las glándulas seromucosas y el adenoideo quístico son tumores de glándula salival, no del epitelio cordal.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap16",
+        "cabeza_cuello"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 744",
+      "diapo": "Clase 16, diapo 42"
+    },
+    {
+      "id": "ap-c2e-155",
+      "enunciado": "¿Qué distingue a los paragangliomas paravertebrales de los de la cabeza y el cuello?",
+      "alternativas": [
+        "Los paravertebrales tienen conexiones simpáticas y los de cabeza y cuello son parasimpáticos",
+        "Los paravertebrales son siempre benignos y los de cabeza y cuello siempre malignos",
+        "Los paravertebrales derivan del endodermo de los arcos branquiales y los de cabeza y cuello del neuroectodermo",
+        "Los paravertebrales se ubican en el bulbo carotídeo y los otros en el mediastino posterior",
+        "Los paravertebrales secretan insulina y los de cabeza y cuello secretan catecolaminas"
+      ],
+      "respuesta": 0,
+      "pista": "La diapo 48 separa los paraganglios simpáticos de los parasimpáticos de los grandes vasos.",
+      "argumento": "Los paragangliomas paravertebrales tienen conexiones simpáticas y suelen ser cromafines, mientras que los relacionados con los grandes vasos de cabeza y cuello están inervados por el parasimpático y rara vez sintetizan catecolaminas. Ninguno es siempre benigno o maligno por su ubicación, ambos derivan de células neuroendocrinas y no hay producción de insulina.",
+      "tipo": "suficiencia",
+      "tags": [
+        "c2e",
+        "cap16",
+        "cabeza_cuello"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 746",
+      "diapo": "Clase 16, diapo 48"
+    },
+    {
+      "id": "ap-c2e-156",
+      "enunciado": "¿Cuál es el origen del quiste del conducto tirogloso?",
+      "alternativas": [
+        "Restos del segundo arco branquial que quedan en la cara lateral del cuello, por delante del esternocleidomastoideo",
+        "El descenso incompleto del primordio tiroideo desde el orificio ciego de la lengua",
+        "La obstrucción de un conducto salival con fuga de mucina al tejido conjuntivo",
+        "Un quiste epitelizado del conducto sublingual que cruza el músculo milohioideo",
+        "Remanentes de la bolsa faríngea que forman tejido linfoide en el cuello anterior"
+      ],
+      "respuesta": 1,
+      "pista": "Sigue el trayecto del primordio tiroideo desde la base de la lengua hacia la línea media cervical.",
+      "argumento": "El quiste del conducto tirogloso deriva del descenso incompleto del primordio tiroideo desde el orificio ciego de la base de la lengua hacia la línea media cervical anterior. Los restos del segundo arco branquial originan el quiste branquial, lateral; la fuga de mucina corresponde al mucocele, el quiste del conducto sublingual a la ránula y los remanentes faríngeos con tejido linfoide no explican este quiste.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap16",
+        "cabeza_cuello"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 745",
+      "diapo": "Clase 16, diapo 47"
+    },
+    {
+      "id": "ap-c2e-157",
+      "enunciado": "¿Qué es un mucocele de la glándula salival?",
+      "alternativas": [
+        "Una neoplasia benigna encapsulada compuesta por células ductales, mioepiteliales y mesenquimatosas",
+        "Un quiste epitelizado del conducto sublingual que disecciona el músculo milohioideo",
+        "Un seudoquiste por fuga de saliva al estroma, tras obstrucción o rotura de un conducto",
+        "Un cálculo obstructivo del conducto submandibular con dilatación proximal de la glándula",
+        "Una colección purulenta por infección bacteriana del parénquima glandular"
+      ],
+      "respuesta": 2,
+      "pista": "La figura 16.16 muestra una cavidad quística tapizada por tejido de granulación, no por epitelio.",
+      "argumento": "El mucocele resulta de la obstrucción o rotura de un conducto salival, con filtración de saliva al tejido conjuntivo; es un seudoquiste de tejido de granulación lleno de mucina y macrófagos, típico del labio inferior. La neoplasia ductal y mioepitelial es el adenoma pleomorfo, el quiste epitelizado del conducto sublingual es la ránula, el cálculo es la sialolitiasis y la colección purulenta corresponde a una sialoadenitis bacteriana.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap16",
+        "cabeza_cuello"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 747",
+      "diapo": "Clase 16, diapo 53"
+    },
+    {
+      "id": "ap-c2e-158",
+      "enunciado": "¿Qué elementos celulares componen el adenoma pleomorfo?",
+      "alternativas": [
+        "Solo células escamosas y mucinosas con vacuolas de moco intracitoplasmáticas",
+        "Células ductales, mioepiteliales y mesenquimatosas en una matriz mixoide y condroide",
+        "Células basaloides dispuestas en nidos con empalizada periférica y estroma fibroso",
+        "Células acinares serosas con gránulos de cimógeno de color púrpura",
+        "Doble capa de oncocitos cilíndricos y cúbicos sobre un estroma linfoide con centros germinales prominentes"
+      ],
+      "respuesta": 1,
+      "pista": "La heterogeneidad morfológica es su rasgo dominante y le da el nombre de tumor mixto.",
+      "argumento": "El adenoma pleomorfo mezcla elementos epiteliales que imitan células ductales y mioepiteliales con una base mixoide e hialina que contiene islotes de cartílago y, rara vez, hueso. Las células escamosas y mucinosas corresponden al carcinoma mucoepidermoide, los nidos basaloides al ameloblastoma o al carcinoma basaloide, los gránulos de cimógeno al carcinoma de células acinares y la doble capa oncocítica al tumor de Warthin.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap16",
+        "cabeza_cuello"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 748",
+      "diapo": "Clase 16, diapo 56"
+    },
+    {
+      "id": "ap-c2e-159",
+      "enunciado": "¿Qué hallazgo histológico define al tumor de Warthin?",
+      "alternativas": [
+        "Patrón cribiforme con espacios quísticos llenos de material hialino que representa membrana basal",
+        "Sábanas de células mucosas, escamosas e intermedias con vacuolas de moco",
+        "Doble capa oncocítica, cilíndrica en la luz y cúbica por fuera, sobre estroma linfoide",
+        "Heterogeneidad de células ductales y mioepiteliales sobre matriz condroide",
+        "Nidos de células basaloides no queratinizantes entre láminas de linfocitos"
+      ],
+      "respuesta": 2,
+      "pista": "La figura 16.19 muestra un folículo linfoide con centro germinal bajo el epitelio.",
+      "argumento": "El tumor de Warthin está revestido por una doble capa de células oncocíticas, cilíndrica en la superficie luminal y cúbica en la capa externa, apoyada sobre un estroma linfoide con centros germinales. El patrón cribiforme con material hialino es el carcinoma adenoideo quístico, las células mucosas y escamosas el carcinoma mucoepidermoide, la matriz condroide el adenoma pleomorfo y los nidos basaloides entre linfocitos el carcinoma epidermoide VPH positivo.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap16",
+        "cabeza_cuello"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 749",
+      "diapo": "Clase 16, diapo 60"
+    },
+    {
+      "id": "ap-c2e-160",
+      "enunciado": "¿Qué tipos celulares definen al carcinoma mucoepidermoide?",
+      "alternativas": [
+        "Células escamosas, mucosas e intermedias, con vacuolas de moco y quistes",
+        "Pequeñas células de núcleos oscuros y compactos organizadas en un patrón cribiforme con material hialino",
+        "Células acinares serosas con gránulos de cimógeno de color púrpura",
+        "Doble capa de oncocitos cilíndricos y cúbicos sobre estroma linfoide",
+        "Nidos de células basaloides con empalizada periférica y estroma fibroso maduro"
+      ],
+      "respuesta": 0,
+      "pista": "Su nombre resume los dos componentes principales, a los que se suma la célula intermedia.",
+      "argumento": "El carcinoma mucoepidermoide muestra cordones, sábanas o quistes de células escamosas, mucosas e intermedias, estas últimas con características escamosas y vacuolas de moco de tamaño variable. El patrón cribiforme con material hialino es el carcinoma adenoideo quístico, los gránulos de cimógeno el carcinoma de células acinares, la doble capa oncocítica el tumor de Warthin y los nidos con empalizada el ameloblastoma.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap16",
+        "cabeza_cuello"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 750",
+      "diapo": "Clase 16, diapo 63"
+    },
+    {
+      "id": "ap-c2e-161",
+      "enunciado": "¿Qué rasgo histológico caracteriza al carcinoma de células acinares?",
+      "alternativas": [
+        "Células de núcleos oscuros organizadas en un patrón cribiforme con espacios llenos de material hialino",
+        "Células mucosas con vacuolas que desplazan el núcleo hacia la periferia",
+        "Doble capa oncocítica con estroma linfoide y centros germinales",
+        "Células basaloides con empalizada periférica y estroma fibroso",
+        "Células semejantes a acinos serosos con gránulos de cimógeno púrpura"
+      ],
+      "respuesta": 4,
+      "pista": "La figura 16.22 muestra gránulos citoplásmicos que recuerdan las enzimas digestivas.",
+      "argumento": "El carcinoma de células acinares está formado por células que imitan los acinos serosos normales, con núcleos pequeños y redondos y gránulos de cimógeno de color púrpura en el citoplasma. El patrón cribiforme con material hialino es el adenoideo quístico, las vacuolas mucosas el mucoepidermoide, la doble capa oncocítica el Warthin y los nidos basaloides el ameloblastoma o el carcinoma basaloide.",
+      "tipo": "directa",
+      "tags": [
+        "c2e",
+        "cap16",
+        "cabeza_cuello"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 751",
+      "diapo": "Clase 16, diapo 68"
+    }
+  ]
+}
