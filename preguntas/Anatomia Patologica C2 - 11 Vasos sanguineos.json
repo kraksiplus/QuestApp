@@ -50,17 +50,17 @@
     },
     {
       "id": "ap-c2-003",
-      "enunciado": "Mujer joven con hipertensión renovascular; la angiografía muestra estenosis con dilataciones alternadas en collar de cuentas. ¿Cuál es el diagnóstico?",
+      "enunciado": "¿Qué es la displasia fibromuscular y qué aspecto tiene en la angiografía?",
       "alternativas": [
-        "Ateroesclerosis de la arteria renal",
-        "Arteritis de Takayasu",
-        "Nefroesclerosis hipertensiva",
-        "Displasia fibromuscular",
-        "Trombosis de la vena renal"
+        "Calcificación de la media de arterias musculares que no ocluye la luz",
+        "Inflamación granulomatosa del cayado aórtico y sus grandes ramas, con estenosis luminal",
+        "Hiperplasia y fibrosis de la media y la íntima de arterias musculares, con collar de cuentas",
+        "Conexión arteriovenosa directa que salta el lecho capilar",
+        "Engrosamiento homogéneo y rosado de la arteriola por extravasación de proteínas plasmáticas y matriz"
       ],
-      "respuesta": 3,
-      "pista": "El patrón angiográfico alterna segmentos estrechos y dilatados en una arteria muscular.",
-      "argumento": "La displasia fibromuscular produce engrosamiento focal irregular de la media con el clásico collar de cuentas y puede causar hipertensión renovascular. La ateroesclerosis renal da una estenosis ostial calcificada, no ese patrón; Takayasu afecta el cayado en menores de 50 años; la nefroesclerosis es una lesión arteriolar difusa; la trombosis venosa no produce estenosis arterial.",
+      "respuesta": 2,
+      "pista": "El patrón alterna segmentos estrechos y dilatados en una arteria muscular, no en la aorta.",
+      "argumento": "La displasia fibromuscular es un engrosamiento focal irregular de la media y la íntima de arterias musculares (renales, carótidas, esplácnicas), que en la angiografía da segmentos atenuados alternados en collar de cuentas y puede causar hipertensión renovascular. La calcificación medial sin oclusión es Mönckeberg; la inflamación del cayado en menores de 50 años es Takayasu; la conexión directa arteriovenosa es una fístula; el engrosamiento homogéneo rosado es la arterioloesclerosis hialina.",
       "tipo": "directa",
       "tags": [
         "c2",
@@ -96,17 +96,17 @@
     },
     {
       "id": "ap-c2-005",
-      "enunciado": "Hombre de 40 años con presión 210/130 mmHg, insuficiencia renal y retinopatía; la biopsia renal muestra engrosamiento concéntrico en piel de cebolla y necrosis fibrinoide. ¿Qué lesión explica el cuadro?",
+      "enunciado": "¿Qué mecanismo produce el engrosamiento en piel de cebolla de la arteriola en la hipertensión maligna?",
       "alternativas": [
-        "Arterioloesclerosis hialina por extravasación proteica de la hipertensión crónica benigna",
-        "Esclerosis de la media de Mönckeberg por calcificación distrófica de la femoral",
-        "Hiperplasia fibromuscular de la íntima en una arteria muscular tras angioplastia",
-        "Arteritis de células gigantes con fragmentación de la lámina elástica interna",
-        "Arterioloesclerosis hiperplásica con arteriolitis necrosante de la hipertensión maligna"
+        "Extravasación de proteínas plasmáticas y mayor síntesis de matriz que homogeniza la pared del vaso",
+        "Calcificación distrófica de la media desde la lámina elástica interna",
+        "Infiltrado granulomatoso con células gigantes en torno a la elástica interna",
+        "Fibrosis colágena de las tres capas con hiperplasia difusa de la íntima",
+        "Proliferación de células musculares lisas con membrana basal duplicada en capas concéntricas"
       ],
       "respuesta": 4,
-      "pista": "Piel de cebolla más necrosis fibrinoide en una presión muy alta apuntan a una forma grave.",
-      "argumento": "La arterioloesclerosis hiperplásica con arteriolitis necrosante es la lesión de la hipertensión maligna, definida por >200/>120 mmHg, insuficiencia renal y retinopatía. La hialina es homogénea y propia de la hipertensión crónica leve o la diabetes; Mönckeberg calcifica la media sin ocluir; la hiperplasia fibromuscular es reparativa; la arteritis de células gigantes es granulomatosa y de mayores de 50 años.",
+      "pista": "La lesión no es un depósito: es una proliferación celular ordenada en capas.",
+      "argumento": "En la hipertensión maligna la arteriola muestra engrosamiento concéntrico laminado por proliferación de células musculares lisas con membrana basal duplicada, la imagen en piel de cebolla, sobre la que se suma necrosis fibrinoide (arteriolitis necrosante). La extravasación proteica con matriz homogénea corresponde a la hialina; la calcificación medial es Mönckeberg; los granulomas con células gigantes son la arteritis de células gigantes; la fibrosis de las tres capas es la fase avanzada de la Takayasu.",
       "tipo": "directa",
       "tags": [
         "c2",
@@ -115,7 +115,7 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 490, 492-493"
+      "fuente": "Robbins 10e, p. 493"
     },
     {
       "id": "ap-c2-006",
@@ -142,17 +142,17 @@
     },
     {
       "id": "ap-c2-007",
-      "enunciado": "Hombre de 65 años, asintomático; una radiografía de pelvis muestra calcificación lineal de la media de la femoral, con luz permeable. ¿Cuál es el diagnóstico?",
+      "enunciado": "¿Qué es la esclerosis de la media de Mönckeberg y qué efecto tiene sobre la luz arterial?",
       "alternativas": [
-        "Esclerosis de la media de Mönckeberg",
-        "Ateroesclerosis femoral obstructiva con placas calcificadas",
-        "Arterioloesclerosis hiperplásica",
-        "Tromboangitis obliterante de la femoral",
-        "Panarteritis nudosa"
+        "Calcificación de la media de arterias musculares que no ocluye la luz ni da síntomas",
+        "Calcificación de la íntima sobre una placa ateromatosa que estrecha la luz del vaso",
+        "Engrosamiento hialino de la arteriola por extravasación de proteínas plasmáticas",
+        "Proliferación de células musculares lisas y matriz en la íntima tras una angioplastia",
+        "Necrosis fibrinoide transmural de arterias musculares con aneurismas y trombosis"
       ],
       "respuesta": 0,
-      "pista": "La calcificación es de la media, en un adulto mayor, y no reduce la luz.",
-      "argumento": "La esclerosis de Mönckeberg calcifica la media de arterias musculares desde la lámina elástica interna, en mayores de 50 años, sin ocluir la luz ni dar clínica. La ateroesclerosis es intimal y obstructiva; la hiperplásica es arteriolar; la tromboangitis obliterante afecta a fumadores jóvenes y es trombosante; la panarteritis nudosa es una vasculitis necrosante de arterias musculares.",
+      "pista": "La calcificación es medial, en un adulto mayor, y la luz permanece permeable.",
+      "argumento": "La esclerosis de la media de Mönckeberg calcifica la media de arterias musculares desde la lámina elástica interna, en mayores de 50 años, sin ocluir la luz ni dar clínica. La calcificación intimal sobre placa es ateroesclerosis; el engrosamiento hialino es arterioloesclerosis; la proliferación intimal posangioplastia es hiperplasia fibromuscular; la necrosis fibrinoide transmural con aneurismas es panarteritis nudosa.",
       "tipo": "directa",
       "tags": [
         "c2",
@@ -303,17 +303,17 @@
     },
     {
       "id": "ap-c2-014",
-      "enunciado": "Un paciente infartado tenía una coronariografía tres meses antes sin estenosis significativa. ¿Cuál es la explicación más probable?",
+      "enunciado": "¿Por qué una placa que después causa infarto puede no verse en una angiografía previa?",
       "alternativas": [
-        "La placa que rompió era una estenosis crítica que pasó desapercibida",
-        "La mayoría de los infartos nace de placas no críticas que la angiografía no visualiza",
-        "El infarto se debió a vasoespasmo puro sin placa subyacente",
-        "Las placas coronarias nunca se ven en la angiografía antes de romperse",
-        "La estenosis crítica se define por el diámetro del vaso y no por el área, por eso no se midió"
+        "Porque la angiografía convencional solo detecta las placas calcificadas",
+        "Porque es excéntrica y no reduce la luz lo suficiente para detectarse",
+        "Porque la angiografía solo visualiza las arterias de gran calibre",
+        "Porque la estenosis crítica se mide en diámetro y no en área luminal",
+        "Porque toda placa que rompe mide menos de un milímetro"
       ],
       "respuesta": 1,
-      "pista": "La angiografía ve la luz, no la pared; una placa pequeña puede romperse.",
-      "argumento": "La mayoría de las placas que rompen y causan infarto eran estenosis leves o moderadas no críticas, que la angiografía convencional no visualiza antes del evento. Una estenosis crítica previa habría sido evidente; el vasoespasmo puro es menos frecuente; las placas sí se ven cuando ya son críticas; la definición no es el diámetro sino el área luminal.",
+      "pista": "La angiografía ve la columna de contraste, no la pared del vaso.",
+      "argumento": "La mayoría de las placas que rompen y causan infarto eran estenosis leves o moderadas no críticas; por ser excéntricas no estrechan la luz lo suficiente para verse en la angiografía previa. La angiografía sí visualiza arterias pequeñas y no exige calcificación; el diámetro no es el criterio, el crítico es el área luminal; una placa que rompe no tiene un tamaño mínimo fijo.",
       "tipo": "directa",
       "tags": [
         "c2",
@@ -395,17 +395,17 @@
     },
     {
       "id": "ap-c2-018",
-      "enunciado": "Una disección aórtica compromete la aorta ascendente. ¿Cómo se clasifica y cuál es la conducta?",
+      "enunciado": "¿Dónde se ubica el desgarro inicial de la disección aórtica y por qué plano progresa el hematoma?",
       "alternativas": [
-        "Tipo B de Stanford (DeBakey III); tratamiento conservador con antihipertensivos",
-        "Tipo A de Stanford (DeBakey I-II); tratamiento conservador con antihipertensivos",
-        "Tipo B de Stanford (DeBakey I-II); cirugía urgente",
-        "Tipo A de Stanford (DeBakey I-II); cirugía urgente",
-        "DeBakey III; cirugía urgente por riesgo de taponamiento"
+        "En la aorta descendente, distal a la subclavia, y progresa por la adventicia y el tejido periaórtico",
+        "En el cayado aórtico, en el origen de los troncos, y progresa por la íntima",
+        "En la aorta abdominal, sobre una placa ateromatosa, y progresa por la luz del vaso",
+        "En la aorta ascendente, a menos de 10 cm de la válvula, por el tercio externo de la media",
+        "En las arterias renales y mesentéricas, y progresa por la capa media"
       ],
       "respuesta": 3,
-      "pista": "La ascendente define el tipo A, y ese tipo se opera sin demora.",
-      "argumento": "El compromiso de la ascendente define el tipo A de Stanford (DeBakey I-II), el más frecuente y letal, de cirugía urgente. El tipo B (DeBakey III) queda distal a la subclavia y se maneja con antihipertensivos. La segunda opción acierta el tipo pero erra el tratamiento; las demás confunden tipo o extensión.",
+      "pista": "El desgarro se ubica cerca de la válvula y separa láminas de la media.",
+      "argumento": "El desgarro intimal inicial se sitúa en la aorta ascendente, a menos de 10 cm de la válvula aórtica, es transversal y el hematoma diseca los planos laminares del tercio externo de la media o la unión media-adventicia. La descendente distal a la subclavia corresponde a la extensión del tipo B, no al sitio inicial típico; el cayado, la abdominal y las renales no son el punto de partida habitual.",
       "tipo": "directa",
       "tags": [
         "c2",
@@ -414,21 +414,21 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 508"
+      "fuente": "Robbins 10e, p. 507"
     },
     {
       "id": "ap-c2-019",
-      "enunciado": "Mujer de 72 años con cefalea temporal, arteria temporal dolorosa a la palpación y pérdida visual brusca. La biopsia de la arteria temporal es negativa. ¿Cuál es la conducta correcta?",
+      "enunciado": "¿Qué hallazgos histológicos definen la arteritis de células gigantes?",
       "alternativas": [
-        "Descartar arteritis de células gigantes y buscar otra causa de la ceguera, porque la biopsia negativa excluye el diagnóstico",
-        "Iniciar corticoesteroides de inmediato; la biopsia negativa no descarta la enfermedad",
-        "Repetir la biopsia en seis meses antes de iniciar cualquier tratamiento",
-        "Iniciar antibióticos por sospecha de arteritis infecciosa de la temporal",
-        "Solicitar ANCA-PR3 y esperar el resultado antes de decidir el tratamiento"
+        "Necrosis fibrinoide transmural segmentaria con microaneurismas y lesiones de distintas edades en el mismo vaso",
+        "Granulomas necrosantes de la pared de vasos pequeños con ANCA-PR3 positivo",
+        "Inflamación granulomatosa centrada en la membrana elástica interna, con fragmentación elástica",
+        "Trombo luminal con microabscesos de neutrófilos e inflamación granulomatosa",
+        "Infiltrado eosinófilo con granulomas extravasculares y asma bronquial"
       ],
-      "respuesta": 1,
-      "pista": "Las lesiones son focales y saltadas; el riesgo de ceguera no permite esperar.",
-      "argumento": "El cuadro es arteritis de células gigantes y la biopsia negativa no la descarta porque las lesiones son focales, con segmentos normales intercalados; se trata de inmediato con corticoesteroides. Descartarla por la biopsia, repetirla a los seis meses o esperar ANCA retrasa el tratamiento y arriesga ceguera bilateral; no es una arteritis infecciosa.",
+      "respuesta": 2,
+      "pista": "La lesión se centra en la lámina elástica interna y respeta segmentos intercalados.",
+      "argumento": "La arteritis de células gigantes muestra inflamación granulomatosa con linfocitos T y macrófagos centrada en la membrana elástica interna, fragmentación elástica y células gigantes en cerca del 75% de las biopsias adecuadas; las lesiones son focales, con segmentos normales intercalados. La necrosis fibrinoide segmentaria con lesiones de distintas edades es la panarteritis nudosa; los granulomas con ANCA-PR3 son la granulomatosis con polivasculitis; el trombo con microabscesos es la tromboangitis obliterante; los eosinófilos con asma son el Churg-Strauss.",
       "tipo": "directa",
       "tags": [
         "c2",
@@ -484,6 +484,397 @@
       "dificultad": "media",
       "prioridad": "P3",
       "fuente": "Robbins 10e, p. 520"
+    },
+    {
+      "id": "ap-c2-382",
+      "enunciado": "¿Qué diferencia estructural distingue a las arterias elásticas de las musculares?",
+      "alternativas": [
+        "Las elásticas tienen solo endotelio y pericitos; las musculares tienen tres capas",
+        "Las elásticas tienen media en láminas de elastina; las musculares en CML",
+        "Las elásticas son arteriolas de 20 a 100 µm; las musculares, capilares",
+        "Las elásticas tienen pared más fina que la vena del mismo nivel; las musculares no",
+        "Las elásticas carecen de vasa vasorum; las musculares los tienen en la adventicia"
+      ],
+      "respuesta": 1,
+      "pista": "Mire la composición de la media y su función durante el ciclo cardíaco.",
+      "argumento": "Arterias elásticas (aorta, tronco braquiocefálico, subclavia, carótida, ilíaca): la media se organiza en unidades laminares de elastina y CML, se expande en sístole y se contrae en diástole. Musculares (coronarias, renales y ramas menores): CML circunferenciales que responden al sistema nervioso autónomo y a factores metabólicos locales. La opción del endotelio y pericitos describe capilares; la de 20 a 100 µm, arteriolas; la del grosor relativo invierte la relación con la vena; la de los vasa vasorum es falsa, ambos tipos los poseen.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap11",
+        "vasos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 486"
+    },
+    {
+      "id": "ap-c2-383",
+      "enunciado": "La angiotensina II eleva la presión arterial por tres acciones simultáneas. ¿Cuáles son?",
+      "alternativas": [
+        "Vasodilata la arteriola aferente e inhibe la secreción de renina",
+        "Estimula los péptidos natriuréticos y la excreción distal de sodio",
+        "Bloquea el canal ENaC y reduce la reabsorción tubular de sodio",
+        "Contrae el vaso, estimula la aldosterona y retiene sodio tubular",
+        "Inactiva la ECA endotelial y frena la conversión de angiotensina I"
+      ],
+      "respuesta": 3,
+      "pista": "Separe las acciones del SRAA de las de los péptidos natriuréticos.",
+      "argumento": "La angiotensina II, generada por la ECA endotelial a partir de la angiotensina I, contrae el músculo liso vascular, estimula la secreción de aldosterona y aumenta la reabsorción tubular de sodio. La primera opción describe el freno por retroalimentación de la renina; la segunda y la tercera son efectos de los péptidos natriuréticos, que producen natriuresis; la última invierte el sentido de la ECA.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap11",
+        "vasos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 491"
+    },
+    {
+      "id": "ap-c2-384",
+      "enunciado": "¿Qué es el síndrome de Liddle y qué defecto tubular lo produce?",
+      "alternativas": [
+        "Exceso de aldosterona por adenoma suprarrenal con supresión de la renina",
+        "Déficit de 11β-hidroxilasa con exceso de andrógenos e hipertensión",
+        "Estenosis de la arteria renal con liberación de renina y retención de sodio",
+        "Defecto de la aldosterona sintasa con déficit de aldosterona, pérdida de sodio e hipotensión",
+        "Mutación activante del canal epitelial de sodio, con reabsorción distal aumentada"
+      ],
+      "respuesta": 4,
+      "pista": "El defecto está en el canal distal de sodio, no en la glándula suprarrenal.",
+      "argumento": "El síndrome de Liddle es una hipertensión monogénica por mutaciones activantes del canal epitelial de sodio: la reabsorción distal aumenta y la presión depende de la sal. El hiperaldosteronismo se debe a exceso de aldosterona, los defectos de la aldosterona sintasa y de la 11β-hidroxilasa integran otras formas monogénicas, y la estenosis renal actúa por renina.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap11",
+        "vasos"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 492"
+    },
+    {
+      "id": "ap-c2-385",
+      "enunciado": "¿Qué cambio histológico caracteriza a la vasculopatía pulmonar de la hipertensión pulmonar?",
+      "alternativas": [
+        "Necrosis fibrinoide con piel de cebolla en las arteriolas",
+        "Calcificación de la media con luz permeable y sin estenosis",
+        "Engrosamiento intimal fibrótico e hiperplasia de la media",
+        "Núcleo lipídico con cubierta fibrosa en la arteria pulmonar",
+        "Trombo con microabscesos y granulomas en la pared"
+      ],
+      "respuesta": 2,
+      "pista": "El vaso pulmonar se estrecha por fibrosis de la íntima y proliferación de la media.",
+      "argumento": "En la hipertensión pulmonar la pared arterial muestra desde engrosamiento fibrótico de la íntima hasta hiperplasia de la media. Acompaña a insuficiencia cardíaca izquierda, cardiopatía congénita, valvulopatías, EPOC, enfermedad intersticial y tromboembolias repetidas. La piel de cebolla es arteriolar sistémica de la hipertensión maligna; la calcificación medial es Mönckeberg; el núcleo lipídico es ateroma; el trombo con microabscesos es Buerger.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap11",
+        "vasos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 493"
+    },
+    {
+      "id": "ap-c2-386",
+      "enunciado": "Una arteria muscular muestra engrosamiento de la íntima por CML y matriz en el sitio de una angioplastia previa. ¿Qué proceso es?",
+      "alternativas": [
+        "Calcificación de la media que comienza en la lámina elástica interna",
+        "Engrosamiento hialino por extravasación de proteínas plasmáticas",
+        "Inflamación granulomatosa con células gigantes y fragmentación elástica",
+        "Endoarteritis obliterante de los vasa vasorum por isquemia",
+        "Hiperplasia fibromuscular de la íntima como respuesta reparativa"
+      ],
+      "respuesta": 4,
+      "pista": "Es la cicatriz normal de la pared frente a una lesión mecánica.",
+      "argumento": "La hiperplasia fibromuscular de la íntima es la proliferación de CML y matriz en arterias musculares mayores que las arteriolas, como respuesta reparativa a inflamación o lesión mecánica (endoprótesis, angioplastia); explica la reestenosis de las endoprótesis. La calcificación medial es Mönckeberg; el engrosamiento hialino es arteriolar; la inflamación con células gigantes es la arteritis temporal; la endoarteritis de los vasa vasorum es la sífilis terciaria.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap11",
+        "vasos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 493"
+    },
+    {
+      "id": "ap-c2-387",
+      "enunciado": "¿Cómo influye el patrón de flujo sobre la susceptibilidad a la ateroesclerosis?",
+      "alternativas": [
+        "El flujo laminar induce VCAM-1 y atrae monocitos",
+        "El flujo laminar induce KLF2 y genes ateroprotectores",
+        "La turbulencia induce KLF2 y protege las bifurcaciones",
+        "El flujo laminar retiene LDL y facilita la formación de la placa",
+        "La turbulencia reduce las moléculas de adhesión en el endotelio"
+      ],
+      "respuesta": 1,
+      "pista": "El flujo ordenado protege; el flujo caótico predispone.",
+      "argumento": "El flujo laminar induce el factor de transcripción KLF2, que activa genes ateroprotectores; la turbulencia de orígenes y bifurcaciones hace al vaso susceptible y explica la localización preferente de las placas. Las estatinas protegen en parte por aumentar KLF2. Las otras opciones invierten el sentido protector del flujo laminar o atribuyen protección a la turbulencia.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap11",
+        "vasos"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 498"
+    },
+    {
+      "id": "ap-c2-388",
+      "enunciado": "¿Por qué el macrófago acumula lípidos sin límite en la íntima ateroesclerótica?",
+      "alternativas": [
+        "El receptor de LDL capta sobre todo las LDL oxidadas",
+        "Las LDL nativas entran por canales iónicos y no se degradan",
+        "La HDL entrega su colesterol al macrófago por endocitosis",
+        "Los receptores depuradores captan LDL oxidadas sin freno",
+        "La apoB-100 bloquea la salida de colesterol del macrófago"
+      ],
+      "respuesta": 3,
+      "pista": "El transporte no usa el receptor fisiológico de LDL ni se apaga por retroalimentación.",
+      "argumento": "Las LDL oxidadas se captan por receptores depuradores del macrófago, que no se regulan por el contenido celular de colesterol; el macrófago se llena y se transforma en célula espumosa. El receptor de LDL sí se regula a la baja y no es el que capta las formas oxidadas; las LDL no entran por canales iónicos; la HDL moviliza colesterol hacia el hígado; la apoB-100 es la proteína que reconoce el receptor de LDL.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap11",
+        "vasos"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 498"
+    },
+    {
+      "id": "ap-c2-389",
+      "enunciado": "¿Qué distingue la rotura de la erosión de una placa ateroesclerótica?",
+      "alternativas": [
+        "La rotura expone el núcleo trombógeno; la erosión, la membrana basal",
+        "La erosión ocluye siempre la luz; la rotura solo la estrecha",
+        "La rotura no produce trombo; la erosión sí lo produce",
+        "Ambas exponen el mismo material y solo difieren en el tamaño",
+        "La erosión aparece en placas calcificadas y la rotura en placas fibrosas"
+      ],
+      "respuesta": 0,
+      "pista": "Cambia el material que queda expuesto a la sangre.",
+      "argumento": "En la rotura se expone el núcleo lipídico y el material trombógeno, con trombosis a menudo oclusiva total. En la erosión o ulceración se expone la membrana basal subendotelial y la trombosis es menos a menudo totalmente oclusiva. Las otras opciones invierten el riesgo oclusivo, niegan el trombo de la rotura o inventan una asociación con el tipo de placa.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap11",
+        "vasos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 502"
+    },
+    {
+      "id": "ap-c2-390",
+      "enunciado": "¿Qué defecto del tejido conjuntivo explica el aneurisma del síndrome de Ehlers-Danlos vascular?",
+      "alternativas": [
+        "Fibrilina defectuosa que no secuestra TGF-β",
+        "Mutación de los receptores de TGF-β con evolución agresiva",
+        "Colágeno III defectuoso que debilita la pared arterial",
+        "Exceso de inhibidores de metaloproteinasas en la adventicia",
+        "Acumulación mucoide quística por isquemia de la media"
+      ],
+      "respuesta": 2,
+      "pista": "El defecto es de una proteína estructural, no de una citocina.",
+      "argumento": "En el Ehlers-Danlos vascular el colágeno III es defectuoso, lo que da una pared de mala calidad intrínseca y predispone a aneurisma y rotura. La fibrilina y los receptores de TGF-β corresponden a Marfan y Loeys-Dietz; el exceso de inhibidores de metaloproteinasas frenaría, no promovería, la degradación; la degeneración quística de la media es el resultado histológico común e inespecífico.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap11",
+        "vasos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 505"
+    },
+    {
+      "id": "ap-c2-391",
+      "enunciado": "¿Qué mecanismo produce el aneurisma de la aorta torácica en la sífilis terciaria?",
+      "alternativas": [
+        "Degeneración quística de la media por exceso de TGF-β",
+        "Émbolo séptico que infecta la pared y destruye la media",
+        "Inflamación granulomatosa de la adventicia con células gigantes",
+        "Dilatación posestenótica por ateroesclerosis del ostium",
+        "Endoarteritis de los vasa vasorum con isquemia de la media"
+      ],
+      "respuesta": 4,
+      "pista": "El daño llega desde fuera de la pared, por los vasos que la nutren.",
+      "argumento": "La sífilis terciaria produce endoarteritis obliterante de los vasa vasorum de la aorta torácica; la isquemia de la media debilita la pared y dilata. El aneurisma micótico, en cambio, nace de un émbolo séptico o de un foco contiguo que destruye la media. La degeneración quística es la vía del TGF-β; la inflamación granulomatosa corresponde a las aortitis por células gigantes; la dilatación posestenótica no es el mecanismo descrito.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap11",
+        "vasos"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 505"
+    },
+    {
+      "id": "ap-c2-392",
+      "enunciado": "¿Qué caracteriza a la arteritis de Takayasu y qué la separa de la arteritis de células gigantes?",
+      "alternativas": [
+        "Vasculitis necrosante de arterias musculares pequeñas y medianas que respeta la circulación pulmonar",
+        "Vasculitis granulomatosa del cayado aórtico en menores de 50 años, indistinguible histológicamente",
+        "Arteritis coronaria de lactantes con aneurismas que trombosan o rompen",
+        "Vasculitis de vasos pequeños con granulomas necrosantes de vías respiratorias",
+        "Inflamación segmentaria trombosante de arterias tibiales en fumadores jóvenes"
+      ],
+      "respuesta": 1,
+      "pista": "El territorio del cayado y la edad separan las dos arteritis granulomatosas.",
+      "argumento": "La arteritis de Takayasu es una vasculitis granulomatosa transmural fibrosante de la aorta, sobre todo el cayado, y sus grandes ramas, en menores de 50 años, con estenosis severa y pulsos débiles. Su histología es indistinguible de la de células gigantes y solo la edad y el territorio las separan. La necrosis de arterias musculares sin pulmón es la panarteritis nudosa; la arteritis coronaria del lactante es Kawasaki; los granulomas respiratorios son la GPV; la trombosis de tibiales del fumador es Buerger.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap11",
+        "vasos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 512"
+    },
+    {
+      "id": "ap-c2-393",
+      "enunciado": "¿Qué rasgo histológico caracteriza a la panarteritis nudosa?",
+      "alternativas": [
+        "Afecta capilares y vénulas, con lesiones de la misma antigüedad",
+        "Compromete la circulación pulmonar con granulomas cavitados",
+        "Es pauciinmunitaria y se asocia a ANCA-MPO",
+        "Necrosis fibrinoide transmural con lesiones de distintas edades",
+        "Produce aneurismas coronarios en lactantes febriles"
+      ],
+      "respuesta": 3,
+      "pista": "Mire la pared muscular y la coexistencia de fases evolutivas.",
+      "argumento": "La PAN es una vasculitis necrosante transmural segmentaria de arterias musculares pequeñas y medianas, con necrosis fibrinoide, aneurismas y trombosis; coexisten lesiones de todas las fases en distintos vasos, lo que indica lesión continuada. Respeta la circulación pulmonar y no se asocia a ANCA. La primera opción describe la polivasculitis microscópica; los granulomas cavitados son de la GPV; la última corresponde a Kawasaki.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap11",
+        "vasos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 513"
+    },
+    {
+      "id": "ap-c2-394",
+      "enunciado": "¿Qué es la enfermedad de Kawasaki y cuál es su complicación principal?",
+      "alternativas": [
+        "Vasculitis necrosante de vasos pequeños con glomerulonefritis y ANCA-MPO",
+        "Inflamación granulomatosa del cayado aórtico con pulso radial débil",
+        "Arteritis aguda de vasos grandes y medianos en lactantes, con aneurismas coronarios",
+        "Vasculitis segmentaria trombosante de arterias tibiales en fumadores",
+        "Vasculitis con granulomas necrosantes de vías respiratorias y nódulos pulmonares cavitados"
+      ],
+      "respuesta": 2,
+      "pista": "El síndrome mucocutáneo ganglionar del lactante compromete las coronarias.",
+      "argumento": "La enfermedad de Kawasaki es una arteritis aguda de vasos grandes y medianos en lactantes y niños, con compromiso mucocutáneo y adenopatía cervical; se llama síndrome de ganglios linfáticos mucocutáneos. Su complicación principal es la arteritis coronaria con aneurismas que trombosan o rompen. La polivasculitis microscópica afecta vasos pequeños con ANCA-MPO; la Takayasu compromete el cayado; la Buerger es trombosante de tibiales; la GPV da granulomas respiratorios cavitados.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap11",
+        "vasos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 513"
+    },
+    {
+      "id": "ap-c2-395",
+      "enunciado": "¿Qué triada define a la granulomatosis con polivasculitis?",
+      "alternativas": [
+        "Asma, eosinofilia periférica y granulomas extravasculares",
+        "Úlceras orogenitales y vasculitis de cualquier calibre",
+        "Aneurismas coronarios del lactante",
+        "Necrosis fibrinoide con lesiones de distintas edades y hepatitis B",
+        "Granulomas nasales, vasculitis y glomerulonefritis"
+      ],
+      "respuesta": 4,
+      "pista": "Une vía respiratoria, pared vascular y glomérulo.",
+      "argumento": "La triada de la GPV es granulomas necrosantes de vías respiratorias altas o bajas, vasculitis necrosante o granulomatosa de vasos pequeños y medianos, y glomerulonefritis focal necrosante con semilunas. El ANCA-PR3 está hasta en 95% y los nódulos pulmonares cavitan. El asma con eosinofilia es Churg-Strauss; las úlceras orogenitales son Behçet; los aneurismas coronarios del lactante son Kawasaki; las lesiones de distintas edades con hepatitis B son PAN.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap11",
+        "vasos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 514"
+    },
+    {
+      "id": "ap-c2-396",
+      "enunciado": "¿Qué hallazgo histológico define la tromboangitis obliterante?",
+      "alternativas": [
+        "Trombo luminal con microabscesos de neutrófilos rodeados de inflamación granulomatosa",
+        "Necrosis fibrinoide transmural segmentaria con aneurismas y lesiones de distintas edades",
+        "Granulomas necrosantes de vías respiratorias con glomerulonefritis en semilunas",
+        "Calcificación de la media desde la lámina elástica interna sin oclusión luminal",
+        "Engrosamiento homogéneo rosado de la arteriola por extravasación de proteínas"
+      ],
+      "respuesta": 0,
+      "pista": "El microabsceso dentro del trombo y la vecindad de venas y nervios son la clave.",
+      "argumento": "La tromboangitis obliterante (enfermedad de Buerger) es una inflamación segmentaria trombosante de arterias pequeñas y medianas, sobre todo tibiales y radiales, en fumadores jóvenes; el trombo luminal tiene microabscesos de neutrófilos rodeados de inflamación granulomatosa y el proceso envuelve venas y nervios contiguos. La necrosis segmentaria con lesiones de distintas edades es la panarteritis nudosa; los granulomas respiratorios con semilunas son la GPV; la calcificación medial es Mönckeberg; el engrosamiento hialino es la arterioloesclerosis.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap11",
+        "vasos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 515"
+    },
+    {
+      "id": "ap-c2-397",
+      "enunciado": "¿Qué distingue el fenómeno de Raynaud primario del secundario?",
+      "alternativas": [
+        "El primario es asimétrico y progresivo, y anuncia una vasculitis",
+        "El primario es simétrico y benigno, sin enfermedad de base",
+        "El secundario aparece en mujeres jóvenes y no progresa",
+        "El primario produce necrosis digital y el secundario nunca",
+        "Los dos se deben a oclusión arterial fija y no a vasoespasmo"
+      ],
+      "respuesta": 1,
+      "pista": "Compare simetría, progresión y enfermedad asociada.",
+      "argumento": "El Raynaud primario es bilateral, simétrico y benigno, por hiperreactividad intrínseca de las CML, en mujeres jóvenes, sin cambios estructurales salvo engrosamiento intimal tardío. El secundario es asimétrico y progresivo, acompaña a LES, esclerodermia, Buerger o ateroesclerosis y puede anunciar una vasculitis inmunomediada. Las opciones restantes invierten la simetría, la progresión o el mecanismo vasoespástico.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap11",
+        "vasos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 516"
+    },
+    {
+      "id": "ap-c2-398",
+      "enunciado": "¿Qué agente causa el sarcoma de Kaposi y qué hallazgo histológico lo caracteriza?",
+      "alternativas": [
+        "Virus de Epstein-Barr, con linfocitos atípicos y células de Reed-Sternberg en ganglio",
+        "Citomegalovirus, con inclusiones intranucleares en células endoteliales",
+        "Virus del papiloma humano, con coilocitos y atipia del epitelio",
+        "Herpesvirus humano 8, con células fusiformes y hendiduras llenas de eritrocitos",
+        "Herpes simple tipo 2, con vesículas intraepidérmicas y células multinucleadas"
+      ],
+      "respuesta": 3,
+      "pista": "Es un herpesvirus distinto del EBV, con hendiduras vasculares llenas de eritrocitos.",
+      "argumento": "El sarcoma de Kaposi es una neoplasia vascular causada por el herpesvirus humano 8 (VHH-8). Progresa en tres fases, mácula, placa y nódulo; en el nódulo hay láminas de células fusiformes, hendiduras con eritrocitos y glóbulos rosados de eritrocitos degenerados en fagolisosomas. El EBV se asocia a linfomas y al carcinoma nasofaríngeo; el citomegalovirus y el herpes simple dan inclusiones virales; el papilomavirus causa lesiones epiteliales.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap11",
+        "vasos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 521"
     }
   ]
 }

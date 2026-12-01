@@ -165,17 +165,17 @@
     },
     {
       "id": "ap-c2-131",
-      "enunciado": "Hombre de 55 años, asiático, con obstrucción nasal y lesión necrosante; ¿cuál es el diagnóstico más probable?",
+      "enunciado": "¿Qué distingue al linfoma NK/T nasal de la mucormicosis rinocerebral?",
       "alternativas": [
-        "Mucormicosis rinocerebral, propia de diabéticos descompensados",
-        "Linfoma NK/T nasal, asociado a VEB",
-        "Granulomatosis con poliangitis, con anticuerpos anti-MPO",
-        "Papiloma invertido nasosinusal, con mutación de EGFR",
-        "Neuroblastoma olfativo, con células redondas pequeñas azules"
+        "El linfoma no se asocia a virus; la mucormicosis es VEB positiva y aparece en jóvenes sanos",
+        "El linfoma es VEB positivo sin inmunodepresión; la mucormicosis aparece en diabéticos",
+        "Ambas son lesiones granulomatosas y solo se separan por la positividad de anti-MPO",
+        "El linfoma es una masa fibroepitelial con EGFR; la mucormicosis una lesión quística con queratina",
+        "El linfoma responde a antifúngicos y la mucormicosis a radioterapia"
       ],
       "respuesta": 1,
-      "pista": "El origen geográfico y el VEB orientan una lesión necrosante de la nariz.",
-      "argumento": "El linfoma NK/T nasal es una lesión necrosante VEB positiva, típica de hombres asiáticos o latinoamericanos en la quinta a sexta década, rápidamente mortal sin tratamiento. La mucormicosis exige diabetes o inmunodepresión; la granulomatosis con poliangitis da lesiones granulomatosas y vasculitis; el papiloma invertido es una masa no necrosante y el neuroblastoma olfativo se ubica en el techo nasal con células redondas pequeñas.",
+      "pista": "Una lesión necrosante de la línea media nasal en alguien sin inmunodepresión no es mucormicosis.",
+      "argumento": "El linfoma NK/T nasal es una lesión necrosante VEB positiva que aparece sin inmunodepresión de base, en asiáticos o latinoamericanos de quinta a sexta década, y es rápidamente mortal sin tratamiento. La mucormicosis es fúngica y exige diabetes o inmunodepresión; la granulomatosis con poliangitis es una vasculitis granulomatosa con anti-MPO; el papiloma invertido es una masa fibroepitelial no necrosante con EGFR; y el neuroblastoma olfativo da células redondas pequeñas azules en el techo nasal.",
       "tipo": "directa",
       "tags": [
         "c2",
@@ -277,6 +277,144 @@
       "dificultad": "media",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 751"
+    },
+    {
+      "id": "ap-c2-446",
+      "enunciado": "¿Qué permite separar el granuloma periférico de células gigantes de los tumores marrones del hiperparatiroidismo?",
+      "alternativas": [
+        "La pared quística con centros germinales y restos de tejido tiroideo",
+        "La doble capa de células oncocíticas eosinófilas sobre estroma linfoide",
+        "El patrón cribiforme con espacios en queso suizo y material hialino",
+        "La multiplicidad de las lesiones y el contexto de hiperparatiroidismo",
+        "Las células balonizadas con inclusiones intranucleares y Tzanck positivo"
+      ],
+      "respuesta": 3,
+      "pista": "Ambas lesiones comparten células gigantes; mira cuántas lesiones hay y qué enfermedad de fondo.",
+      "argumento": "El granuloma periférico de células gigantes muestra células gigantes multinucleadas en un estroma fibroangiomatoso y se separa de los tumores marrones porque estos son múltiples y acompañan al hiperparatiroidismo, no por su histología. La pared con centros germinales y restos tiroideos es del quiste tirogloso; la doble capa oncocítica sobre estroma linfoide es el tumor de Warthin; el patrón cribiforme con material hialino es el carcinoma adenoideo quístico; y las células balonizadas con Tzanck positivo son del VHS-1.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap16",
+        "cabeza_cuello"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 733"
+    },
+    {
+      "id": "ap-c2-447",
+      "enunciado": "¿Qué hallazgo citológico confirma una gingivoestomatitis por VHS-1 y dónde queda latente el virus?",
+      "alternativas": [
+        "Células balonizadas con hiperparaqueratosis difusa; latencia en las glándulas salivales mayores",
+        "Levaduras y seudohifas en el raspado; latencia en la mucosa yugal",
+        "Células en sincitio con núcleos vesiculares; latencia en los linfocitos T",
+        "Cuerpos de Koplik junto al conducto de Stensen; latencia en el ganglio cervical",
+        "Células gigantes multinucleadas e inclusiones intranucleares; latencia en el trigémino"
+      ],
+      "respuesta": 4,
+      "pista": "Busca células multinucleadas con inclusiones dentro del núcleo y el ganglio sensitivo de la cara.",
+      "argumento": "El VHS-1 produce vesículas con acantólisis, inclusiones intranucleares eosinófilas y células gigantes multinucleadas, demostrables con la prueba de Tzanck, y queda latente en ganglios locales como el trigémino; la reactivación da estomatitis herpética recidivante. Las células balonizadas con hiperparaqueratosis son la leucoplasia vellosa; las levaduras y seudohifas, la candidiasis; el sincitio con núcleos vesiculares, el carcinoma nasofaríngeo; y los cuerpos de Koplik, el sarampión.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap16",
+        "cabeza_cuello"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 733"
+    },
+    {
+      "id": "ap-c2-448",
+      "enunciado": "¿Qué histología y qué síndrome se asocian al tumor odontógeno queratoquístico?",
+      "alternativas": [
+        "Epitelio escamoso fino con células claras y sin queratina; síndrome de Gardner con poliposis",
+        "Epitelio queratinizado con células basales prominentes; PTCH y síndrome de Gorlin",
+        "Epitelio con extenso depósito de esmalte y dentina; síndrome de Gardner con poliposis",
+        "Células ductales, mioepiteliales y mesenquimatosas; síndrome de Li-Fraumeni",
+        "Nidos de epitelio odontógeno sin ectomesénquima; síndrome de Gorlin"
+      ],
+      "respuesta": 1,
+      "pista": "Piensa en un epitelio queratinizado con una capa basal prominente y en quistes múltiples.",
+      "argumento": "El tumor odontógeno queratoquístico tiene epitelio escamoso estratificado queratinizado con una capa prominente de células basales y superficie ondulada, es localmente invasivo y recidiva hasta 60% si la extirpación es incompleta. Los quistes múltiples obligan a buscar el síndrome de Gorlin, con mutación de PTCH en 9q22. El epitelio con esmalte y dentina es el odontoma; las células ductales, mioepiteliales y mesenquimatosas son el adenoma pleomorfo; y los nidos de epitelio odontógeno sin ectomesénquima son el ameloblastoma. Gardner no es el síndrome asociado.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap16",
+        "cabeza_cuello"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 737"
+    },
+    {
+      "id": "ap-c2-449",
+      "enunciado": "¿Qué es un colesteatoma del oído medio y qué estructuras erosiona?",
+      "alternativas": [
+        "Quiste no neoplásico con epitelio escamoso queratinizante y cristales de colesterol",
+        "Neoplasia benigna de restos notocordales que destruye la mastoides, el laberinto y el hueso",
+        "Depósito anómalo de hueso en la ventana oval con anquilosis del estribo",
+        "Inflamación crónica por Pseudomonas con osteólisis y tejido de granulación",
+        "Quiste epitelizado del conducto sublingual que disecciona el milohioideo"
+      ],
+      "respuesta": 0,
+      "pista": "No es un tumor: piensa en un quiste de la otitis media crónica lleno de queratina.",
+      "argumento": "El colesteatoma es una lesión quística no neoplásica asociada a otitis media crónica, revestida por epitelio escamoso queratinizante y llena de restos de queratina amorfa, con cristales de colesterol; crece y erosiona huesecillos, laberinto, hueso adyacente y tejido blando. Una neoplasia de restos notocordales no corresponde a esta lesión; el depósito óseo en la ventana oval es la otoesclerosis; la osteólisis por Pseudomonas en el diabético es la otitis media necrosante; y el quiste del conducto sublingual es la ránula.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap16",
+        "cabeza_cuello"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 744-745"
+    },
+    {
+      "id": "ap-c2-450",
+      "enunciado": "¿Qué par de rasgos separa los nódulos vocales de los pólipos vocales?",
+      "alternativas": [
+        "Nódulos bilaterales con atipia y riesgo alto de carcinoma; pólipos unilaterales sin riesgo",
+        "Nódulos unilaterales en fumadores; pólipos bilaterales por sobreesfuerzo vocal",
+        "Nódulos bilaterales por sobreesfuerzo vocal, sin riesgo de cáncer; pólipos unilaterales",
+        "Ambos bilaterales, en fumadores y con epitelio escamoso sobre núcleo mixoide",
+        "Nódulos por VPH 6 y 11; pólipos por reflujo gastroesofágico y tabaco"
+      ],
+      "respuesta": 2,
+      "pista": "La convención es de número y de causa mecánica, no de histología.",
+      "argumento": "Por convención los nódulos de las cuerdas vocales son bilaterales, propios de quienes sobrecargan la voz (nódulos del cantante), y los pólipos son unilaterales; ambos son lesiones reactivas de grandes fumadores, con epitelio escamoso sobre un núcleo mixoide laxo, y su riesgo de cáncer es casi inexistente. El VPH 6 y 11 corresponde a la papilomatosis laríngea juvenil, no a los pólipos.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap16",
+        "cabeza_cuello"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 743"
+    },
+    {
+      "id": "ap-c2-451",
+      "enunciado": "¿Qué alteración molecular define al angiofibroma nasofaríngeo y qué rasgo histológico lo caracteriza?",
+      "alternativas": [
+        "Fusión BRD4-NUT en una neoplasia infiltrante de la línea media",
+        "EBER-1 positivo con células en sincitio y linfocitos T intercalados",
+        "Células redondas pequeñas azules con sinaptofisina y cromogranina",
+        "Mutación de CTNNB1 con β-catenina alterada en un estroma fibrovascular",
+        "Mutaciones de EGFR o VPH 6 y 11 con epitelio respiratorio invaginado en el estroma"
+      ],
+      "respuesta": 3,
+      "pista": "Piensa en la vía de la β-catenina y en una masa fibrovascular del techo nasal.",
+      "argumento": "El angiofibroma nasofaríngeo es una masa fibrovascular de la pared posterolateral del techo nasal, casi exclusiva de varones adolescentes, y la mayoría alberga mutaciones de CTNNB1, que codifica la β-catenina; puede ser esporádico o asociarse a poliposis adenomatosa familiar. La fusión BRD4-NUT es del carcinoma de línea media NUT; el EBER-1 con células en sincitio es del carcinoma nasofaríngeo; las células redondas pequeñas azules con sinaptofisina son del neuroblastoma olfativo; y el epitelio respiratorio invaginado con EGFR o VPH 6 y 11 es el papiloma nasosinusal invertido.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap16",
+        "cabeza_cuello"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 740-741"
     }
   ]
 }

@@ -50,7 +50,7 @@
     },
     {
       "id": "ap-c2-308",
-      "enunciado": "Niño con masa supraselar quística y calcificada. ¿Qué hallazgo histológico y molecular corresponde al craneofaringioma adamantinomatoso?",
+      "enunciado": "¿Qué combinación histológica y molecular define al craneofaringioma adamantinomatoso frente al papilar?",
       "alternativas": [
         "Ausencia de calcificación, BRAF V600E y presentación en el adulto",
         "Células monomorfas en láminas con reticulina ausente y Ki-67 bajo",
@@ -441,7 +441,7 @@
     },
     {
       "id": "ap-c2-325",
-      "enunciado": "Paciente con tetania tras una tiroidectomía total. ¿Qué hallazgos espera?",
+      "enunciado": "¿Qué perfil bioquímico y qué signos definen al hipoparatiroidismo postquirúrgico?",
       "alternativas": [
         "Hipercalcemia con PTH baja y PTHrP elevada",
         "Hipercalcemia con PTH alta e hipofosfatemia",

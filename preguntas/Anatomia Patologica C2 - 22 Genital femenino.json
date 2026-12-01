@@ -142,17 +142,17 @@
     },
     {
       "id": "ap-c2-272",
-      "enunciado": "Lactante de 2 años con masa vaginal polipoidea en racimo de uvas. ¿Cuál es el diagnóstico y su célula característica?",
+      "enunciado": "¿Qué hallazgos histológicos definen el rabdomiosarcoma embrionario (sarcoma botrioideo) de la vagina?",
       "alternativas": [
-        "Carcinoma de células claras; células grandes de citoplasma transparente sobre adenosis",
-        "Teratoma inmaduro; neuroepitelio primitivo y cartílago inmaduro",
-        "Rabdomiosarcoma embrionario; células pequeñas con citoplasma en raqueta de tenis",
-        "Sarcoma del estroma endometrial; translocación JAZF1-SUZ12",
-        "Coriocarcinoma vaginal; sincitiotrofoblasto y citotrofoblasto sin vellosidades"
+        "Células grandes de citoplasma transparente sobre adenosis, con mucina apical y núcleos atípicos",
+        "Neuroepitelio primitivo y cartílago inmaduro en un quiste con pelo",
+        "Células pequeñas con citoplasma en raqueta de tenis y capa cambial subepitelial",
+        "Estroma endometrial con translocación JAZF1-SUZ12 infiltrando el miometrio",
+        "Sincitiotrofoblasto y citotrofoblasto neoplásicos sin vellosidades coriónicas"
       ],
       "respuesta": 2,
-      "pista": "El aspecto botrioideo y la edad orientan a un sarcoma de partes blandas.",
-      "argumento": "La masa vaginal en racimo de uvas en una menor de 5 años es un rabdomiosarcoma embrionario (sarcoma botrioideo), con células pequeñas de citoplasma en raqueta de tenis y capa cambial subepitelial. El carcinoma de células claros se relaciona con adenosis y DES, no con esta edad ni morfología; el teratoma inmaduro es ovárico; el sarcoma del estroma es uterino y de adultas; el coriocarcinoma vaginal es un tumor trofoblástico propio del embarazo.",
+      "pista": "La clave está en la forma del citoplasma y en una capa celular bajo el epitelio.",
+      "argumento": "El sarcoma botrioideo muestra células pequeñas con citoplasma en raqueta de tenis y una capa cambial subepitelial sobre un estroma fibromixoide profundo. El carcinoma de células claros se relaciona con adenosis y DES; el teratoma inmaduro es ovárico; el sarcoma del estroma endometrial es uterino; el coriocarcinoma vaginal es trofoblástico y carece de vellosidades.",
       "tipo": "directa",
       "tags": [
         "c2",
@@ -372,17 +372,17 @@
     },
     {
       "id": "ap-c2-282",
-      "enunciado": "¿Qué enzima permite a los implantes de endometriosis producir estrógenos localmente y qué implicancia terapéutica tiene?",
+      "enunciado": "¿Qué mecanismo explica la producción local de estrógenos en los implantes de endometriosis?",
       "alternativas": [
-        "5-alfa reductasa; sus inhibidores bloquean la conversión periférica de andrógenos",
-        "Ciclooxigenasa 2; sus inhibidores reducen la producción de PGE2 y la angiogenia",
-        "Aromatasa; sus inhibidores son útiles en el tratamiento de la endometriosis",
-        "Metaloproteinasa de matriz; sus inhibidores impiden la remodelación del estroma",
-        "Telomerasa; sus inhibidores revierten la inmortalidad de las células endometriales"
+        "5-alfa reductasa; activa andrógenos en el tejido periférico",
+        "Ciclooxigenasa 2; genera PGE2 y sostiene la angiogenia del implante",
+        "Aromatasa; convierte andrógenos en estrógenos dentro del implante",
+        "Metaloproteinasa de matriz; degrada y remodela el estroma del implante",
+        "Telomerasa; mantiene los telómeros y la inmortalidad celular"
       ],
       "respuesta": 2,
       "pista": "La enzima convierte andrógenos en estrógenos y no está en el estroma normal.",
-      "argumento": "Los implantes expresan aromatasa, ausente en el estroma endometrial normal, y producen estrógenos y ácido retinoico; por eso los inhibidores de la aromatasa son útiles. La 5-alfa reductasa y la ciclooxigenasa 2 participan en otras vías; las metaloproteinasas remodelan la matriz y la telomerasa se relaciona con inmortalidad, no con la síntesis de estrógenos.",
+      "argumento": "La aromatasa del estroma ectópico convierte andrógenos en estrógenos y ácido retinoico, y falta en el estroma endometrial normal, lo que mantiene el implante dependiente de estrógeno. La 5-alfa reductasa activa andrógenos, la ciclooxigenasa 2 genera PGE2 y angiogenia, las metaloproteinasas remodelan la matriz y la telomerasa sostiene la inmortalidad, sin sintetizar estrógenos.",
       "tipo": "directa",
       "tags": [
         "c2",
@@ -599,6 +599,397 @@
       "dificultad": "dificil",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 1031-1032"
+    },
+    {
+      "id": "ap-c2-494",
+      "enunciado": "¿Qué mecanismo y qué revestimiento corresponden al quiste del conducto de Bartholin?",
+      "alternativas": [
+        "Obstrucción inflamatoria del conducto, con revestimiento transicional o escamoso",
+        "Dilatación congénita de restos mesonéfricos, con revestimiento cilíndrico ciliado",
+        "Retención de queratina por hiperqueratosis vulvar, con revestimiento queratinizado",
+        "Metaplasia apocrina del epitelio de superficie, con células mioepiteliales",
+        "Proliferación de glándulas mucinosas por VPH de bajo riesgo, con coilocitos"
+      ],
+      "respuesta": 0,
+      "pista": "Piense en el conducto excretor de una glándula vestibular.",
+      "argumento": "El quiste de Bartholin se forma por obstrucción inflamatoria del conducto excretor y su pared se reviste de epitelio transicional o escamoso. Los restos mesonéfricos originan los quistes de Gartner vaginales; la retención de queratina corresponde a un quiste epidérmico; la metaplasia apocrina no define la lesión; y el VPH de bajo riesgo produce condilomas.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap22",
+        "genital_femenino"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 990"
+    },
+    {
+      "id": "ap-c2-495",
+      "enunciado": "¿Qué es la adenosis vaginal?",
+      "alternativas": [
+        "Quistes de restos mesonéfricos en las paredes laterales de la vagina, de 1 a 2 cm de diámetro",
+        "Lagunas de epitelio glandular cilíndrico mucinoso endocervical en la vagina adulta",
+        "Implantes de glándulas y estroma endometrial en la pared vaginal posterior",
+        "Islotes de epitelio escamoso maduro dentro del conducto endocervical",
+        "Glándulas mucinosas ectópicas en el vestíbulo vulvar, sin relación con el cérvix"
+      ],
+      "respuesta": 1,
+      "pista": "Piense en un epitelio que pertenece al cérvix pero aparece en la vagina.",
+      "argumento": "La adenosis vaginal son lagunas de epitelio glandular cilíndrico mucinoso de tipo endocervical que persisten en la vagina adulta. Los quistes de restos mesonéfricos son los del conducto de Gartner; los implantes de glándula y estroma endometrial corresponden a endometriosis; los islotes de epitelio escamoso en el endocérvix describen la metaplasia escamosa; y el vestíbulo vulvar no es su asiento.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap22",
+        "genital_femenino"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 994"
+    },
+    {
+      "id": "ap-c2-496",
+      "enunciado": "¿Cuál es la constitución histológica del pólipo endocervical?",
+      "alternativas": [
+        "Estroma fibroso con glándulas endocervicales mucosecretoras e inflamación",
+        "Nidos de epitelio transicional dentro de un estroma fibromuscular denso",
+        "Papilas ramificadas con doble capa de células secretoras y mioepiteliales",
+        "Glándulas atípicas adosadas con pérdida de polaridad y mitosis frecuentes",
+        "Vellosidades coriónicas hidrópicas con proliferación trofoblástica circunferencial"
+      ],
+      "respuesta": 0,
+      "pista": "Es una lesión exofítica formada por los mismos elementos del conducto.",
+      "argumento": "El pólipo endocervical es una excrecencia de estroma fibroso tapizada por glándulas endocervicales mucosecretoras con inflamación. Los nidos de epitelio transicional en estroma fibroso corresponden al tumor de Brenner ovárico; las papilas de doble capa son del hidroadenoma papilar vulvar; las glándulas atípicas adosadas sugieren adenocarcinoma; y las vellosidades hidrópicas pertenecen a la enfermedad trofoblástica.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap22",
+        "genital_femenino"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 996"
+    },
+    {
+      "id": "ap-c2-497",
+      "enunciado": "¿Qué precursor y qué morfología corresponden al adenocarcinoma de cérvix?",
+      "alternativas": [
+        "Carcinoma intraepitelial tubárico, con papilas y cuerpos de psamoma",
+        "Adenocarcinoma in situ, con glándulas de células pobres en mucina y núcleos oscuros",
+        "Neoplasia intraepitelial vulvar diferenciada, con atipia de la capa basal",
+        "Hiperplasia endometrial atípica, con glándulas adosadas y ramificadas",
+        "Carcinoma intraepitelial endometrial seroso, con células que se tiñen fuerte para p53"
+      ],
+      "respuesta": 1,
+      "pista": "El adenocarcinoma cervical no nace de la SIL escamosa.",
+      "argumento": "El adenocarcinoma de cérvix tiene como precursor el adenocarcinoma in situ y se compone de glándulas de células relativamente vacías de mucina con núcleos oscuros. El carcinoma intraepitelial tubárico pertenece a la trompa y al modelo seroso ovárico; la VIN diferenciada es vulvar; la hiperplasia atípica es endometrial; y el carcinoma intraepitelial seroso es el precursor del carcinoma seroso de endometrio.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap22",
+        "genital_femenino"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 998-999"
+    },
+    {
+      "id": "ap-c2-498",
+      "enunciado": "¿Qué patrón endometrial deja la anovulación crónica?",
+      "alternativas": [
+        "Glándulas tortuosas en hoja de sierra con vacuolas subnucleares y predecidualización estromal",
+        "Endometrio atrófico con glándulas escasas y estroma denso",
+        "Glándulas seudoestratificadas y dilatadas quísticamente, con mitosis pero sin secreción",
+        "Glándulas adosadas y ramificadas con núcleos redondeados y nucléolos prominentes",
+        "Decidua con vellosidades coriónicas y trofoblasto proliferativo"
+      ],
+      "respuesta": 2,
+      "pista": "Sin ovulación no hay cuerpo lúteo ni progesterona.",
+      "argumento": "La anovulación produce estimulación estrogénica sin oposición, con glándulas seudoestratificadas y dilatadas quísticamente, mitosis dispersas y ausencia de cambios secretores o predecidualización. Las glándulas en hoja de sierra con vacuolas y predecidualización definen la fase secretora normal; el endometrio atrófico corresponde a la posmenopausia sin estímulo; las glándulas adosadas con nucléolos prominentes corresponden a hiperplasia atípica; y la decidua con vellosidades indica gestación.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap22",
+        "genital_femenino"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 1003-1004"
+    },
+    {
+      "id": "ap-c2-499",
+      "enunciado": "¿Qué dato sostiene que el pólipo endometrial es una neoplasia?",
+      "alternativas": [
+        "La presencia de glándulas dilatadas quísticamente dentro de un estroma edematoso",
+        "La respuesta exagerada a progesterona con cambios secretores intensos",
+        "Los reordenamientos cromosómicos detectados en sus células estromales",
+        "La pérdida de PTEN compartida con la hiperplasia atípica",
+        "La inflamación crónica con células plasmáticas en el estroma"
+      ],
+      "respuesta": 2,
+      "pista": "El dato no es morfológico sino genético, y afecta a un solo componente.",
+      "argumento": "Los reordenamientos cromosómicos de las células estromales del pólipo indican que es una neoplasia. La dilatación quística y el edema son hallazgos inespecíficos; el pólipo responde poco o nada a la progesterona, no de forma exagerada; la pérdida de PTEN es propia de la hiperplasia y del carcinoma endometrioide; y las células plasmáticas definen endometritis crónica.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap22",
+        "genital_femenino"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 1006"
+    },
+    {
+      "id": "ap-c2-500",
+      "enunciado": "¿Qué combinación de componentes define al adenosarcoma uterino?",
+      "alternativas": [
+        "Estroma maligno con glándulas benignas de formas anómalas y base ancha",
+        "Epitelio maligno con estroma benigno y áreas de cartílago maduro",
+        "Componente epitelial y mesenquimatoso ambos malignos, con mutaciones compartidas",
+        "Glándulas y estroma endometrial fuera del útero, con sangrado cíclico",
+        "Haces de músculo liso bien delimitados con mitosis escasas"
+      ],
+      "respuesta": 0,
+      "pista": "Solo uno de los dos componentes es maligno.",
+      "argumento": "El adenosarcoma combina un estroma maligno con glándulas benignas de formas anómalas en una masa polipoidea de base ancha. El carcinosarcoma tiene ambos componentes malignos y mutaciones compartidas que prueban un origen común; la inversión con epitelio maligno y estroma benigno no corresponde; las glándulas y el estroma fuera del útero definen endometriosis; y los haces de músculo liso bien delimitados corresponden al leiomioma.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap22",
+        "genital_femenino"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 1013"
+    },
+    {
+      "id": "ap-c2-501",
+      "enunciado": "¿Qué distingue al sarcoma del estroma endometrial de bajo grado del nódulo estromal benigno?",
+      "alternativas": [
+        "La atipia marcada y el índice mitótico elevado en las células estromales",
+        "La infiltración del miometrio y la fusión JAZF1 con genes polycomb",
+        "La presencia de glándulas benignas de formas anómalas dentro del tumor",
+        "La proliferación de haces de músculo liso con necrosis tumoral",
+        "La positividad para inhibina y los cuerpos de Call-Exner"
+      ],
+      "respuesta": 1,
+      "pista": "El nódulo es benigno y está bien delimitado; busque el límite.",
+      "argumento": "El sarcoma del estroma de bajo grado se parece al nódulo benigno pero infiltra el miometrio y lleva una translocación que fusiona JAZF1 con genes polycomb, habitualmente SUZ12. La atipia marcada y la alta actividad mitótica no son criterios de esta variante; las glándulas benignas anómalas definen el adenosarcoma; el músculo liso con necrosis corresponde al leiomiosarcoma; y la inhibina con Call-Exner corresponde al tumor de células de la granulosa.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap22",
+        "genital_femenino"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 1013-1014"
+    },
+    {
+      "id": "ap-c2-502",
+      "enunciado": "¿Qué son las hidátides de Morgagni?",
+      "alternativas": [
+        "Quistes de restos mesonéfricos en las paredes laterales de la vagina, de 1 a 2 cm",
+        "Nódulos de epitelio transicional dentro de un estroma fibroso ovárico",
+        "Glándulas y estroma endometrial en la serosa de la trompa",
+        "Quistes translúcidos de 0,1 a 2 cm junto a las fimbrias, de restos müllerianos",
+        "Dilataciones tubáricas llenas de pus por salpingitis aguda"
+      ],
+      "respuesta": 3,
+      "pista": "El epónimo alude a apéndices vesiculosos del extremo fimbriado.",
+      "argumento": "Las hidátides de Morgagni son las variantes mayores de los quistes paratubáricos: formaciones translúcidas de 0,1 a 2 cm junto a las fimbrias, derivadas de restos müllerianos y sin importancia clínica. Los quistes de restos mesonéfricos son los del conducto de Gartner en la vagina; los nidos de epitelio transicional en estroma fibroso definen el tumor de Brenner; la glándula y el estroma endometrial en la serosa corresponden a endometriosis; y las dilataciones con pus son un piosalpinx.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap22",
+        "genital_femenino"
+      ],
+      "dificultad": "media",
+      "prioridad": "P3",
+      "fuente": "Robbins 10e, p. 1016"
+    },
+    {
+      "id": "ap-c2-503",
+      "enunciado": "¿Qué distingue un quiste lúteo de un quiste folicular ovárico?",
+      "alternativas": [
+        "El quiste folicular está revestido por tejido amarillo y siempre produce hemoperitoneo",
+        "El quiste lúteo deriva de un folículo de Graaf que nunca se rompió y mide hasta 2 cm",
+        "El quiste folicular contiene células de la granulosa luteinizadas y pelo",
+        "El quiste lúteo tiene revestimiento amarillo luteinizado y se rompe con facilidad",
+        "Ambos derivan de restos müllerianos y carecen de revestimiento celular"
+      ],
+      "respuesta": 3,
+      "pista": "El color del revestimiento y la tendencia a sangrar son la clave.",
+      "argumento": "El quiste lúteo está revestido por tejido amarillo luteinizado y es propenso a romperse con reacción peritoneal; la hemorragia antigua y la fibrosis pueden confundirlo con un endometrioma. El quiste folicular proviene de un folículo de Graaf que no se rompió o se reselló, mide hasta 2 cm y está revestido por células de la granulosa; ninguno deriva de restos müllerianos ni contiene pelo.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap22",
+        "genital_femenino"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 1016"
+    },
+    {
+      "id": "ap-c2-504",
+      "enunciado": "¿Cuál es la morfología característica del tumor de Brenner?",
+      "alternativas": [
+        "Papilas ramificadas con cuerpos de psamoma y atipia marcada",
+        "Cordones de células granulosas con cuerpos de Call-Exner",
+        "Células grandes de citoplasma claro que recuerdan al endometrio gestacional",
+        "Células en anillo de sello productoras de mucina, bilaterales",
+        "Nidos bien delimitados de epitelio transicional en un estroma fibroso"
+      ],
+      "respuesta": 4,
+      "pista": "El epitelio del tumor se parece al de la vía urinaria.",
+      "argumento": "El tumor de Brenner muestra nidos bien delimitados de epitelio transicional dentro de un estroma fibroso, a menudo con glándulas mucinosas centrales. Las papilas con psamoma pertenecen al carcinoma seroso; los cordones con Call-Exner al tumor de células de la granulosa; las células claras al carcinoma de células claras; y los anillos de sello bilaterales al tumor de Krukenberg.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap22",
+        "genital_femenino"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 1022"
+    },
+    {
+      "id": "ap-c2-505",
+      "enunciado": "¿Qué estructuras y qué inmunotinción confirman el tumor de células de la granulosa?",
+      "alternativas": [
+        "Cuerpos de Schiller-Duval con tinción para alfa-fetoproteína",
+        "Cristaloides de Reinke con tinción para testosterona",
+        "Cuerpos de Call-Exner con tinción positiva para inhibina",
+        "Cuerpos de psamoma con tinción intensa para p53",
+        "Perlas de queratina con tinción para citoqueratina 7"
+      ],
+      "respuesta": 2,
+      "pista": "El tumor es funcionante y segrega una hormona que se puede teñir.",
+      "argumento": "El tumor de células de la granulosa forma estructuras foliculares con material acidófilo llamadas cuerpos de Call-Exner, y la inhibina confirma el diagnóstico y sirve para el seguimiento. Los cuerpos de Schiller-Duval con alfa-fetoproteína son del tumor del saco vitelino; los cristaloides de Reinke con testosterona del tumor de células hiliares; los psamomas son inespecíficos y frecuentes en el carcinoma seroso; y las perlas de queratina corresponden al carcinoma epidermoide.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap22",
+        "genital_femenino"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 1026"
+    },
+    {
+      "id": "ap-c2-506",
+      "enunciado": "¿Qué define el síndrome de Meigs?",
+      "alternativas": [
+        "Fibroma ovárico con virilización y niveles altos de andrógenos",
+        "Tumor de células de la granulosa con ascitis y metástasis pulmonares",
+        "Teratoma maduro con derrame pleural y elevación de alfa-fetoproteína",
+        "Carcinoma seroso avanzado con ascitis y siembra peritoneal difusa",
+        "Fibroma ovárico con ascitis e hidrotórax, habitualmente derecho"
+      ],
+      "respuesta": 4,
+      "pista": "Es una tríada de tumor benigno y derrames en dos cavidades.",
+      "argumento": "El síndrome de Meigs es la tríada de fibroma ovárico, ascitis e hidrotórax, casi siempre derecho. La virilización corresponde a tumores de Sertoli-Leydig o de células hiliares; el tumor granuloso produce estrógenos y no este derrame; el teratoma maduro no eleva de forma característica la alfa-fetoproteína; y el carcinoma seroso con ascitis y siembra peritoneal es enfermedad diseminada, no el síndrome.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap22",
+        "genital_femenino"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 1026-1027"
+    },
+    {
+      "id": "ap-c2-507",
+      "enunciado": "¿Qué caracteriza al tumor de Krukenberg?",
+      "alternativas": [
+        "Metástasis ováricas unilaterales de células claras de origen renal",
+        "Tumor primario ovárico mucinoso, con células caliciformes y mutación activadora de KRAS",
+        "Metástasis tubárica de un carcinoma endometrial seroso",
+        "Metástasis ováricas bilaterales de células en anillo de sello de origen gástrico",
+        "Linfoma ovárico bilateral con células linfoides atípicas difusas"
+      ],
+      "respuesta": 3,
+      "pista": "El patrón celular es de almacenamiento de mucina y la lesión es secundaria.",
+      "argumento": "El tumor de Krukenberg es una metástasis ovárica bilateral de células en anillo de sello productoras de mucina, con más frecuencia de origen gástrico. Las metástasis de carcinoma renal no adoptan ese patrón; el mucinoso primario tiene células caliciformes y casi nunca es bilateral; la metástasis tubárica describe otra vía; y el linfoma no forma anillos de sello.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap22",
+        "genital_femenino"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 1028"
+    },
+    {
+      "id": "ap-c2-508",
+      "enunciado": "¿Qué defecto define la placenta accreta?",
+      "alternativas": [
+        "Implantación en el segmento uterino inferior, con hemorragia del tercer trimestre",
+        "Anastomosis vasculares entre dos gemelos monocigóticos",
+        "Vellositis crónica por infección hematógena del grupo TORCH",
+        "Infartos múltiples y aterosis aguda de las arterias espirales",
+        "Ausencia de decidua, con vellosidades adheridas directamente al miometrio"
+      ],
+      "respuesta": 4,
+      "pista": "El problema no es la ubicación sino la interfase entre vellosidad y miometrio.",
+      "argumento": "La placenta accreta se define por ausencia parcial o total de decidua, con vellosidades coriónicas adheridas directamente al miometrio; el desprendimiento es imposible y hay hemorragia posparto grave. La implantación baja corresponde a placenta previa; las anastomosis entre gemelos producen el síndrome de transfusión gemelo-gemelo; la vellositis crónica es una infección placentaria; y los infartos con aterosis aguda son lesiones de la preeclampsia.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap22",
+        "genital_femenino"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 1031"
+    },
+    {
+      "id": "ap-c2-509",
+      "enunciado": "¿Qué hallazgo histológico define al coriocarcinoma gestacional?",
+      "alternativas": [
+        "Vellosidades hidrópicas con cisternas y proliferación trofoblástica difusa",
+        "Trofoblasto intermedio extravelloso con lactógeno placentario humano",
+        "Citotrofoblasto y sincitiotrofoblasto malignos sin vellosidades coriónicas",
+        "Vellosidades con edema focal y trofoblasto con atipia leve",
+        "Decidua necrótica con infiltrado neutrofílico y vasculitis de la vena umbilical"
+      ],
+      "respuesta": 2,
+      "pista": "La ausencia de un elemento propio de la placenta vellosa es el sello.",
+      "argumento": "El coriocarcinoma gestacional está formado por citotrofoblasto y sincitiotrofoblasto neoplásicos sin vellosidades coriónicas, con necrosis y hemorragia extensas e invasión del miometrio y los vasos. Las vellosidades hidrópicas con cisternas corresponden a la mola; el trofoblasto intermedio con lactógeno placentario define el TTLP; el edema focal con atipia leve describe la mola parcial; y la decidua necrótica con vasculitis umbilical es una corioamnionitis.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap22",
+        "genital_femenino"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 1034-1035"
+    },
+    {
+      "id": "ap-c2-510",
+      "enunciado": "¿Qué caracteriza a la mola invasiva?",
+      "alternativas": [
+        "Cariotipo triploide con tejido fetal presente y proliferación trofoblástica focal",
+        "Ausencia de vellosidades con citotrofoblasto y sincitiotrofoblasto malignos",
+        "Diploide androgenética, sin tejido fetal y con vellosidades hidrópicas difusas en toda la placenta",
+        "Vellosidades hidrópicas y trofoblasto que invaden el miometrio y los vasos uterinos",
+        "Trofoblasto intermedio con lactógeno placentario y hCG moderadamente elevada"
+      ],
+      "respuesta": 3,
+      "pista": "Conserva las vellosidades de la mola, pero cambia dónde se ubican.",
+      "argumento": "La mola invasiva muestra vellosidades hidrópicas y proliferación trofoblástica que penetran la pared uterina; puede embolizar a pulmón o encéfalo sin comportarse como metástasis verdadera. El cariotipo triploide con feto y proliferación focal corresponde a la mola parcial; la ausencia de vellosidades con ambos trofoblastos malignos define el coriocarcinoma; el cariotipo diploide androgenético con vellosidades difusas es la mola completa no invasiva; y el trofoblasto intermedio con lactógeno placentario corresponde al TTLP.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap22",
+        "genital_femenino"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 1034"
     }
   ]
 }

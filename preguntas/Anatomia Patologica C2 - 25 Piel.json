@@ -349,17 +349,17 @@
     },
     {
       "id": "ap-c2-355",
-      "enunciado": "Un adulto mayor presenta ampollas tensas en la cara interna de los muslos que no se rompen. ¿Qué enfermedad y anticuerpo corresponden?",
+      "enunciado": "¿Qué nivel de ampolla, anticuerpo y patrón de inmunofluorescencia definen al penfigoide ampolloso?",
       "alternativas": [
-        "Penfigoide ampolloso, por IgG contra BPAG2 y BPAG1",
-        "Pénfigo vulgar, con IgG contra las desmogleínas 1 y 3.",
-        "Dermatitis herpetiforme, con IgA contra la reticulina.",
-        "Pénfigo foliáceo, con IgG contra la desmogleína 1.",
-        "Epidermólisis ampollosa simple, con mutación de queratina 14."
+        "Subepidérmica no acantolítica, IgG anti BPAG2 y depósito lineal en la unión dermoepidérmica",
+        "Suprabasal con acantólisis, IgG anti desmogleínas 1 y 3 y patrón reticular intercelular",
+        "Subcórnea con acantólisis, IgG anti desmogleína 1 y depósito granular en las papilas",
+        "Subepidérmica con acantólisis, IgA anti reticulina y depósito granular en las puntas papilares",
+        "Intraepidérmica con espongiosis, IgE anti BPAG1 y depósito lineal bajo la lámina densa"
       ],
       "respuesta": 0,
-      "pista": "La ampolla es subepidérmica y no acantolítica.",
-      "argumento": "Las ampollas tensas que no se rompen, en un adulto mayor y en superficies flexoras, corresponden al penfigoide ampolloso: IgG contra BPAG2, ampolla subepidérmica sin acantólisis y depósito lineal de complemento. El pénfigo vulgar da ampollas frágiles suprabasales; la dermatitis herpetiforme, vesículas agrupadas con IgA; el foliáceo, ampollas subcórneas; la epidermólisis ampollosa simple aparece desde el nacimiento por queratina 14.",
+      "pista": "La ampolla se separa por debajo de la epidermis y conserva los desmosomas de los queratinocitos.",
+      "argumento": "El penfigoide ampolloso es una ampolla subepidérmica no acantolítica, con IgG contra BPAG2 del hemidesmosoma y depósito lineal continuo de complemento en la unión dermoepidérmica. La opción suprabasal con patrón reticular corresponde al pénfigo vulgar, con acantólisis; la subcórnea al pénfigo foliáceo; la IgA granular en las puntas papilares a la dermatitis herpetiforme; y la falla de queratina de la capa basal a la epidermólisis ampollosa simple.",
       "tipo": "directa",
       "tags": [
         "c2",
@@ -438,6 +438,282 @@
       "dificultad": "media",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 1166"
+    },
+    {
+      "id": "ap-c2-520",
+      "enunciado": "¿Qué moléculas dirigen a los linfocitos T de memoria hacia la dermis y qué células presentan el antígeno capturado en la piel?",
+      "alternativas": [
+        "Integrina α6β4 con BPAG2; queratinocitos basales que presentan el antígeno en la unión dermoepidérmica.",
+        "Selectina P con CXCR4; fibroblastos dérmicos que presentan el antígeno a los linfocitos T.",
+        "CLA con CCR4 y CCR10; células de Langerhans y dendrocitos que migran al ganglio regional.",
+        "CD1a con el receptor de IL-17; mastocitos perivasculares que migran al ganglio linfático.",
+        "CLA con CCR2 y CCR7; melanocitos dendríticos que presentan el antígeno dentro de la epidermis."
+      ],
+      "respuesta": 2,
+      "pista": "El homing cutáneo usa un antígeno de linfocito y receptores de quimiocinas concretos.",
+      "argumento": "Los linfocitos T de memoria cutáneos expresan CLA y receptores CCR4 y CCR10, y las células de Langerhans y los dendrocitos capturan el antígeno y lo presentan en el ganglio regional. La integrina α6β4 con BPAG2 pertenece al hemidesmosoma; la selectina P con CXCR4 y los fibroblastos no cumplen esa migración; CD1a con mastocitos confunde la célula presentadora con la efectora; CCR2 y CCR7 con melanocitos no corresponden al homing cutáneo.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap25",
+        "piel"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 1134"
+    },
+    {
+      "id": "ap-c2-521",
+      "enunciado": "¿Qué hallazgo histológico de la queratosis seborreica la distingue de un melanoma y qué mutación la sostiene?",
+      "alternativas": [
+        "Quistes córneos con células basaloides y orificios porosos; mutaciones activadoras de FGFR3.",
+        "Nidos de melanocitos atípicos con fibrosis laminar; mutaciones en línea germinal de CDKN2A.",
+        "Acantólisis suprabasal con células redondeadas y base en fila de lápidas; IgG anti Dsg3.",
+        "Nidos basaloides con empalizada periférica y hendiduras de retracción; pérdida de PTCH.",
+        "Cuerpos coloides en la unión dermoepidérmica e interfase en dientes de sierra; linfocitos T CD8+ citotóxicos."
+      ],
+      "respuesta": 0,
+      "pista": "Es un tumor epidérmico exofítico con quistes llenos de queratina.",
+      "argumento": "La queratosis seborreica muestra células basaloides con quistes córneos y orificios porosos, y muchas lesiones esporádicas tienen mutaciones activadoras de FGFR3. Los nidos con fibrosis laminar y CDKN2A son del nevo displásico; la acantólisis suprabasal con anti Dsg3 es del pénfigo vulgar; la empalizada con hendiduras y PTCH es del basocelular; los cuerpos coloides con interfase en sierra son del liquen plano.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap25",
+        "piel"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 1142-1143"
+    },
+    {
+      "id": "ap-c2-522",
+      "enunciado": "¿Qué par de tumor de anejo y alteración molecular es correcto?",
+      "alternativas": [
+        "Tricoepitelioma con pérdida de PTEN; siringoma con activación de CTNNB1.",
+        "Adenoma sebáceo con pérdida de PTCH; poroma ecrino con mutaciones del promotor de TERT.",
+        "Pilomatrixoma con pérdida de CYLD; cilindroma con mutaciones inactivadoras de PTCH.",
+        "Cilindroma con mutaciones inactivadoras de CYLD; pilomatrixoma con CTNNB1 activado.",
+        "Siringoma con pérdida de PTEN; tricoepitelioma con mutaciones inactivadoras de CYLD."
+      ],
+      "respuesta": 3,
+      "pista": "El tumor en turbante y las células fantasma tienen genes distintos.",
+      "argumento": "El cilindroma familiar múltiple se debe a mutaciones inactivadoras de CYLD, y el pilomatrixoma a mutaciones activadoras de CTNNB1 (β-catenina). El tricoepitelioma no es lesión de PTEN ni el siringoma de CTNNB1; invertir CYLD y CTNNB1 entre pilomatrixoma y cilindroma es el error típico; PTCH corresponde al basocelular y al síndrome de Gorlin; el adenoma sebáceo apunta a Muir-Torre por defectos de reparación de errores de emparejamiento, no a PTEN.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap25",
+        "piel"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 1144"
+    },
+    {
+      "id": "ap-c2-523",
+      "enunciado": "¿Qué conjunto de rasgos separa al dermatofibrosarcoma protuberante del dermatofibroma benigno?",
+      "alternativas": [
+        "Células fusiformes que rodean haces de colágeno individuales, con hiperplasia seudoepiteliomatosa de la epidermis.",
+        "Patrón estoriforme con translocación COL1A1-PDGFβ e infiltración de la grasa en panal de abeja.",
+        "Nidos basaloides con empalizada periférica y hendiduras de retracción en un estroma mucinoso.",
+        "Ampolla subepidérmica no acantolítica con eosinófilos y depósito lineal de complemento.",
+        "Inclusiones citoplásmicas elipsoides eosinófilas en el estrato granuloso de la epidermis."
+      ],
+      "respuesta": 1,
+      "pista": "Uno adelgaza la epidermis y talla la grasa; el otro la engruesa de forma seudoepiteliomatosa.",
+      "argumento": "El dermatofibrosarcoma protuberante muestra patrón estoriforme, translocación COL1A1-PDGFβ e infiltración de la grasa en panal de abeja, con epidermis adelgazada. Las células fusiformes que rodean haces de colágeno con hiperplasia seudoepiteliomatosa son del dermatofibroma benigno; los nidos con empalizada y hendiduras son del basocelular; la ampolla subepidérmica con eosinófilos es del penfigoide; las inclusiones elipsoides son del molusco contagioso.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap25",
+        "piel"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 1150-1151"
+    },
+    {
+      "id": "ap-c2-524",
+      "enunciado": "¿Cuál es el mecanismo del habón urticariano y qué lo distingue del angioedema?",
+      "alternativas": [
+        "Degranulación de mastocitos con edema dérmico superficial; el angioedema compromete dermis profunda y grasa.",
+        "Linfocitos T CD8+ que destruyen la unión dermoepidérmica y forman lesiones en diana; el angioedema añade necrosis epidérmica.",
+        "Autoanticuerpos IgG contra desmogleínas; el angioedema es su variante exclusivamente mucosa.",
+        "Depósito de IgA en las papilas dérmicas; el angioedema corresponde a la forma sistémica.",
+        "Toxina bacteriana que escinde la desmogleína 1; el angioedema es la forma profunda de la misma."
+      ],
+      "respuesta": 0,
+      "pista": "El habón dura horas y depende del mastocito; el otro edema es más profundo.",
+      "argumento": "El habón nace de la degranulación de mastocitos, con edema de la dermis superficial, y el angioedema es el mismo proceso en dermis profunda y grasa subcutánea. Los CD8+ con diana y necrosis son del eritema multiforme; los IgG anti desmogleínas son del pénfigo; la IgA papilar es de la dermatitis herpetiforme; la toxina que escinde Dsg1 es del impétigo ampolloso.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap25",
+        "piel"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 1153-1154"
+    },
+    {
+      "id": "ap-c2-525",
+      "enunciado": "¿Qué célula media el eritema multiforme y qué patrón histológico lo define?",
+      "alternativas": [
+        "Linfocitos T CD4+ con espongiosis; vesículas intraepidérmicas y costras de color miel.",
+        "Mastocitos con IgE; edema dérmico y habones que desaparecen en menos de 24 horas.",
+        "Neutrófilos con inmunocomplejos; vasculitis leucocitoclástica de los pequeños vasos.",
+        "Eosinófilos con IgG anti BPAG2; ampolla subepidérmica tensa y depósito lineal.",
+        "Linfocitos T CD8+ citotóxicos; dermatitis de interfase con necrosis y lesión en diana."
+      ],
+      "respuesta": 4,
+      "pista": "La lesión característica tiene tres zonas concéntricas y el infiltrado ataca la unión.",
+      "argumento": "El eritema multiforme lo median linfocitos T CD8+ citotóxicos y muestra dermatitis de interfase con queratinocitos degenerados, necrosis confluente y lesiones en diana. Los CD4+ con espongiosis y costras melicéricas son del eccema impetiginizado; los mastocitos con IgE son de la urticaria; los neutrófilos con inmunocomplejos son de la vasculitis; los eosinófilos con anti BPAG2 son del penfigoide.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap25",
+        "piel"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 1156-1157"
+    },
+    {
+      "id": "ap-c2-526",
+      "enunciado": "¿Qué cambio citológico define la infección por VPH en una verruga y cómo actúa el VPH de alto riesgo?",
+      "alternativas": [
+        "Cuerpos del molusco eosinófilos; el virus bloquea la apoptosis mediante CTNNB1.",
+        "Acantólisis con células redondeadas; los anticuerpos IgG destruyen las desmogleínas.",
+        "Coilocitosis con vacuolización citoplásmica; la E6 viral de alto riesgo anula p53.",
+        "Disqueratosis con perlas córneas; una toxina bacteriana escinde la desmogleína 1.",
+        "Espongiosis con vesículas intraepidérmicas; linfocitos T CD4+ de memoria en la epidermis."
+      ],
+      "respuesta": 2,
+      "pista": "Busca células vacuoladas en las capas altas y una proteína viral que apaga el guardián del genoma.",
+      "argumento": "La verruga muestra coilocitosis, es decir vacuolización citoplásmica de las capas superficiales, y el VPH de alto riesgo usa E6 para anular p53. Los cuerpos del molusco son del poxvirus; la acantólisis con IgG anti desmogleína es del pénfigo; la disqueratosis con perlas córneas corresponde al carcinoma epidermoide; la espongiosis con CD4+ es del eccema.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap25",
+        "piel"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 1167-1168"
+    },
+    {
+      "id": "ap-c2-527",
+      "enunciado": "¿Qué agente causa el molusco contagioso y qué inclusión lo identifica en la histología?",
+      "alternativas": [
+        "Un papilomavirus; coilocitos vacuolados en las capas superficiales de la epidermis.",
+        "Un dermatofito; hifas que se tiñen con ácido peryódico de Schiff en el estrato córneo.",
+        "Staphylococcus aureus; pústula subcórnea con neutrófilos y costra de color miel.",
+        "Un poxvirus; cuerpos del molusco homogéneos y elipsoides en el estrato granuloso.",
+        "Malassezia furfur; máculas con descamación fina y esporas en el tronco superior."
+      ],
+      "respuesta": 3,
+      "pista": "Es uno de los virus patógenos más grandes y deja inclusiones citoplásmicas.",
+      "argumento": "El molusco contagioso es un poxvirus y se reconoce por los cuerpos del molusco, inclusiones homogéneas y elipsoides en el estrato granuloso. Los coilocitos son del VPH; las hifas con PAS son de los dermatofitos; la pústula subcórnea con costra melicérica es del impétigo; las máculas con descamación fina por Malassezia son la tiña versicolor.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap25",
+        "piel"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 1168"
+    },
+    {
+      "id": "ap-c2-528",
+      "enunciado": "¿Qué tinción permite ver las hifas de los dermatofitos y en qué capa de la piel se ubican?",
+      "alternativas": [
+        "Hematoxilina y eosina, que las tiñe de azul en la dermis papilar.",
+        "Ácido peryódico de Schiff, que las tiñe de rojo brillante dentro del estrato córneo.",
+        "Inmunofluorescencia directa con depósitos granulares de IgA en las puntas de las papilas dérmicas.",
+        "Giemsa, que muestra inclusiones citoplásmicas elipsoides de hasta 35 µm.",
+        "Tinción de Perls, que revela hemosiderina en los macrófagos de la dermis."
+      ],
+      "respuesta": 1,
+      "pista": "La infección se limita a la capa más externa y la tinción es un PAS.",
+      "argumento": "Las hifas de los dermatofitos se tiñen de rojo brillante con ácido peryódico de Schiff dentro del estrato córneo, donde la infección está limitada. La hematoxilina y eosina no las destaca en la dermis; la IgA granular papilar es de la dermatitis herpetiforme; el Giemsa con inclusiones elipsoides corresponde al molusco; el Perls revela hierro, no hongos.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap25",
+        "piel"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 1169"
+    },
+    {
+      "id": "ap-c2-529",
+      "enunciado": "¿Qué cuatro factores sostienen la patogenia del acné vulgar?",
+      "alternativas": [
+        "Tapón de queratina, hipertrofia sebácea por andrógenos, P. acnés y rotura folicular con inflamación.",
+        "Coilocitosis por VPH, hiperqueratosis, paraqueratosis y disqueratosis en las crestas interpapilares.",
+        "Degranulación de mastocitos, IgE, edema dérmico y reclutamiento de eosinófilos perivasculares.",
+        "Autoanticuerpos contra desmogleínas, acantólisis y separación suprabasal con células redondeadas.",
+        "Vasculitis de vasos profundos con necrosis caseosa y paniculitis lobulillar del tejido adiposo."
+      ],
+      "respuesta": 0,
+      "pista": "El comedón es el punto de partida y el sebo el combustible.",
+      "argumento": "El acné combina el tapón de queratina del infundíbulo, la hipertrofia sebácea por andrógenos, la colonización por P. acnés y la rotura folicular con inflamación. La coilocitosis es viral; la degranulación de mastocitos con IgE es urticaria; los autoanticuerpos con acantólisis son pénfigo; la vasculitis lobulillar con necrosis caseosa es eritema indurado.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap25",
+        "piel"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 1165-1166"
+    },
+    {
+      "id": "ap-c2-530",
+      "enunciado": "¿Qué péptido y qué enzima se implican en la rosácea, y qué lesión crónica define su estadio final?",
+      "alternativas": [
+        "β-defensina procesada por tripsina; la úlcera rodora por invasión de los senos faciales y del hueso.",
+        "IgE producida por mastocitos; el habón gigante y transitorio de la cara.",
+        "Catelicidina procesada por calicreína 5; el rinofima por engrosamiento permanente de la nariz.",
+        "Desmogleína 3 escindida por toxina; la pústula subcórnea con costra de color miel.",
+        "Colágeno VII alterado por mutación; la ampolla bajo la lámina densa de la unión."
+      ],
+      "respuesta": 2,
+      "pista": "El péptido antimicrobiano cutáneo se corta de forma distinta y la nariz se engruesa.",
+      "argumento": "La rosácea se explica por catelicidina cutánea procesada por calicreína 5, con péptidos que dilatan vasos e inflaman, y su estadio final es el rinofima. La β-defensina con úlcera rodora mezcla rosácea con basocelular; la IgE con habón es urticaria; la Dsg3 con pústula subcórnea es impétigo; el colágeno VII con ampolla profunda es epidermólisis distrófica.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap25",
+        "piel"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 1165"
+    },
+    {
+      "id": "ap-c2-531",
+      "enunciado": "¿Qué proteína falla en la epidermólisis ampollosa distrófica y en qué nivel se forma la ampolla?",
+      "alternativas": [
+        "Queratina 5 o 14; la ampolla queda en la capa basal por rotura de la fibra de queratina.",
+        "Laminina; la ampolla se forma en la lámina lúcida sobre piel de aspecto normal.",
+        "BPAG2; la ampolla se forma bajo la lámina densa con fibrosis y cicatriz.",
+        "Plectina; la ampolla se forma dentro del estrato granuloso con acantólisis.",
+        "Colágeno VII; la ampolla queda bajo la lámina densa con fibrillas defectuosas."
+      ],
+      "respuesta": 4,
+      "pista": "La forma cicatricial compromete las fibrillas que fijan la membrana basal a la dermis.",
+      "argumento": "En la epidermólisis ampollosa distrófica falla el colágeno VII y la ampolla queda bajo la lámina densa por fibrillas de anclaje defectuosas. La queratina 5 o 14 define el tipo simple; la laminina y BPAG2, el tipo de la unión; la plectina con acantólisis en el estrato granuloso no corresponde a este grupo.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap25",
+        "piel"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 1163-1164"
     }
   ]
 }

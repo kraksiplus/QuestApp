@@ -211,17 +211,17 @@
     },
     {
       "id": "ap-c2-259",
-      "enunciado": "Hombre de 25 años con masa testicular heterogénea y hemorrágica, células anaplásicas, citoqueratina positiva y KIT negativa. ¿Cuál es el diagnóstico?",
+      "enunciado": "¿Qué hallazgos histológicos e inmunohistoquímicos definen al carcinoma embrionario del testículo?",
       "alternativas": [
-        "Seminoma clásico, con masa carnosa pálida y tabiques linfocíticos",
-        "Tumor del saco vitelino, con cuerpos de Schiller-Duval",
-        "Coriocarcinoma puro, con hCG muy elevada",
-        "Carcinoma embrionario, más agresivo que el seminoma",
-        "Teratoma pospuberal, siempre maligno"
+        "Masa carnosa pálida y lobulada, sin hemorragia, con células claras de citoplasma amplio y tabiques linfocíticos, KIT y OCT3/4 positivos",
+        "Masa quística con áreas cartilaginosas y epitelio respiratorio, sin marcadores de trofoblasto ni de células germinales",
+        "Masa pequeña y muy hemorrágica, con sincitiotrofoblasto y hCG sérica muy elevada, sin células germinales reconocibles",
+        "Masa heterogénea hemorrágica, con células anaplásicas en sábanas y glándulas mal formadas, citoqueratina positiva y KIT negativo",
+        "Masa reticular mixoide con cuerpos de Schiller-Duval y AFP sérica elevada, sin componente trofoblástico"
       ],
       "respuesta": 3,
       "pista": "Sume la hemorragia, la citoqueratina positiva y el KIT negativo.",
-      "argumento": "El carcinoma embrionario da una masa heterogénea y hemorrágica, con células anaplásicas en sábanas y glándulas mal formadas, OCT3/4 positivo, citoqueratina positiva, KIT y podoplanina negativos; es más agresivo que el seminoma. El seminoma es pálido, lobulado, sin hemorragia ni necrosis, KIT positivo y citoqueratina negativa. El tumor del saco vitelino muestra una red reticular con cuerpos de Schiller-Duval y AFP; el coriocarcinoma es pequeño, hemorrágico y con hCG muy elevada; el teratoma tiene componentes de varias capas germinales.",
+      "argumento": "El carcinoma embrionario da una masa heterogénea y hemorrágica, con células anaplásicas en sábanas y glándulas mal formadas, OCT3/4 positivo, citoqueratina positiva, KIT y podoplanina negativos; es más agresivo que el seminoma. El seminoma es pálido, lobulado, sin hemorragia ni necrosis, KIT positivo y citoqueratina negativa. El teratoma combina componentes de varias capas germinales; el coriocarcinoma es pequeño, hemorrágico y con hCG muy elevada; el tumor del saco vitelino muestra una red reticular con cuerpos de Schiller-Duval y AFP.",
       "tipo": "directa",
       "tags": [
         "c2",
@@ -369,6 +369,305 @@
       "dificultad": "facil",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 981"
+    },
+    {
+      "id": "ap-c2-481",
+      "enunciado": "¿Qué mecanismo origina un divertículo vesical congénito y cuál uno adquirido?",
+      "alternativas": [
+        "Falta focal de musculatura u obstrucción fetal en el congénito; hiperpresión prostática en el adquirido",
+        "Hiperpresión intravesical por hiperplasia prostática en el congénito; falta focal de la musculatura en el adquirido",
+        "Reflujo vesicoureteral en el congénito; extrofia de la pared abdominal en el adquirido",
+        "Metaplasia escamosa del trígono en el congénito; metaplasia intestinal extensa en el adquirido",
+        "Esquistosomiasis crónica en el congénito; instrumentación urológica repetida en el adquirido"
+      ],
+      "respuesta": 0,
+      "pista": "El congénito nace con la pared; el adquirido se empuja desde la orina retenida.",
+      "argumento": "El divertículo congénito se debe a una falta focal de musculatura o a obstrucción fetal; el adquirido resulta de la hiperpresión intravesical que genera la hiperplasia prostática. Invertir ambos orígenes es el error clásico. El reflujo vesicoureteral, la extrofia, las metaplasias y la esquistosomiasis son lesiones vesicales distintas y no explican la pared diverticular.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap21",
+        "vias_urinarias"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 955"
+    },
+    {
+      "id": "ap-c2-482",
+      "enunciado": "¿Qué mecanismo explica el adenocarcinoma que puede aparecer en una vejiga extrófica?",
+      "alternativas": [
+        "La mucosa expuesta sufre metaplasia escamosa queratinizante por irritación urinaria",
+        "La mucosa expuesta sufre metaplasia glandular de tipo cólico con infección crónica",
+        "Los restos del uraco permeable conservan epitelio intestinal desde la vida fetal",
+        "El reflujo vesicoureteral crónico induce displasia del urotelio del trígono",
+        "La infección crónica por Schistosoma haematobium vuelve columnar el urotelio"
+      ],
+      "respuesta": 1,
+      "pista": "La mucosa expuesta al aire cambia hacia un epitelio de tipo intestinal.",
+      "argumento": "En la extrofia vesical la mucosa queda expuesta y sufre metaplasia glandular de tipo cólico con infección crónica, lo que explica el mayor riesgo de adenocarcinoma del remanente. La metaplasia escamosa queratinizante es la vía del carcinoma epidermoide; los restos del uraco son otra anomalía y su adenocarcinoma es de la cúpula; el reflujo y la esquistosomiasis no producen metaplasia intestinal.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap21",
+        "vias_urinarias"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 955"
+    },
+    {
+      "id": "ap-c2-483",
+      "enunciado": "¿Qué estructuras produce el uraco permeable y qué tipo de cáncer origina su remanente?",
+      "alternativas": [
+        "Fístula vesicorrectal o quiste vesical; carcinomas uroteliales de la cúpula",
+        "Seno urogenital persistente o quiste umbilical; carcinomas epidermoides por irritación",
+        "Fístula vesicoumbilical o quiste del uraco; adenocarcinomas de tipo glandular",
+        "Divertículo de la cúpula o quiste umbilical; leiomiosarcomas de la pared",
+        "Fístula umbilical o quiste del conducto onfalomesentérico; adenocarcinomas intestinales"
+      ],
+      "respuesta": 2,
+      "pista": "El uraco va de la vejiga al ombligo y su epitelio es glandular.",
+      "argumento": "El uraco permeable da fístula vesicoumbilical o quiste del uraco, y su remanente origina adenocarcinomas, que concentran una fracción desproporcionada de los adenocarcinomas vesicales pese a ser tumores raros. La fístula vesicorrectal, el seno urogenital y el conducto onfalomesentérico son estructuras distintas; los carcinomas uroteliales y los leiomiosarcomas no son la estirpe del tumor uracal.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap21",
+        "vias_urinarias"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P3",
+      "fuente": "Robbins 10e, p. 955"
+    },
+    {
+      "id": "ap-c2-484",
+      "enunciado": "¿Qué hallazgo histológico define la malacoplaquia y cuál es su mecanismo?",
+      "alternativas": [
+        "Mastocitos submucosos con fisuras mucosas y glomerulaciones, propios de la cistitis intersticial",
+        "Folículos linfoides en la mucosa y la pared, por inflamación crónica inespecífica",
+        "Granulomas caseosos con necrosis central por micobacterias",
+        "Macrófagos espumosos PAS positivos con cuerpos de Michaelis-Gutmann por falla fagocitaria",
+        "Infiltración submucosa por eosinófilos, que puede reflejar un trastorno alérgico"
+      ],
+      "respuesta": 3,
+      "pista": "Busque un macrófago cargado y una concreción cálcica lisosomal.",
+      "argumento": "La malacoplaquia muestra placas amarillas con macrófagos espumosos PAS positivos que contienen cuerpos de Michaelis-Gutmann, concreciones cálcicas lisosomales, sobre un defecto adquirido de los fagocitos en el contexto de infección por E. coli. Los mastocitos y las fisuras son de la cistitis intersticial; los folículos linfoides de la cistitis folicular; los granulomas caseosos de la tuberculosis; los eosinófilos de la cistitis eosinófila.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap21",
+        "vias_urinarias"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 956"
+    },
+    {
+      "id": "ap-c2-485",
+      "enunciado": "¿Qué lesión benigna de la vejiga se confunde clínica e histológicamente con el carcinoma urotelial papilar?",
+      "alternativas": [
+        "La malacoplaquia, con placas amarillas de 3 a 4 cm y macrófagos espumosos PAS positivos",
+        "La cistitis folicular, con folículos linfoides en la mucosa",
+        "La cistitis eosinófila, con infiltración submucosa por eosinófilos",
+        "La cistitis quística y glandular, con nidos de von Brunn dilatados",
+        "La cistitis polipoidea, con edema e inflamación submucosa marcada"
+      ],
+      "respuesta": 4,
+      "pista": "Una inflamación edematosa levanta la mucosa en proyecciones que parecen papilas.",
+      "argumento": "La cistitis polipoidea produce edema e inflamación submucosa marcada con proyecciones polipoideas, y puede confundirse clínica e histológicamente con el carcinoma urotelial papilar. La malacoplaquia se reconoce por sus placas y macrófagos espumosos; la cistitis folicular por los folículos linfoides; la eosinófila por los eosinófilos; la quística y glandular por los nidos de von Brunn dilatados. Ninguna de ellas imita una neoplasia papilar.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap21",
+        "vias_urinarias"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 957"
+    },
+    {
+      "id": "ap-c2-486",
+      "enunciado": "¿Qué lesión vesical papilar de menos de 1 cm se atribuye a la implantación de células tubulares renales?",
+      "alternativas": [
+        "El adenoma nefrógeno, lesión de epitelio cúbico focal con patrón papilar",
+        "El papiloma invertido, con cordones de urotelio inocuo en la lámina propia",
+        "La nefropatía por reflujo, con fibrosis intersticial y atrofia tubular",
+        "El papiloma exofítico, con frondas de eje fibrovascular y urotelio normal",
+        "La cistitis quística, con espacios revestidos por urotelio aplanado"
+      ],
+      "respuesta": 0,
+      "pista": "El nombre delata el origen: células del túbulo renal implantadas en la vejiga.",
+      "argumento": "El adenoma nefrógeno es una lesión focal de epitelio cúbico con patrón papilar, menor de 1 cm, en la que se ha demostrado implantación de células tubulares renales en trasplantados renales; puede infiltrar la lámina propia y el detrusor superficial imitando malignidad. El papiloma invertido y el exofítico son lesiones uroteliales; la nefropatía por reflujo es renal; la cistitis quística forma espacios quísticos y no papilas.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap21",
+        "vias_urinarias"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P3",
+      "fuente": "Robbins 10e, p. 957"
+    },
+    {
+      "id": "ap-c2-487",
+      "enunciado": "¿Qué caracteriza arquitecturalmente al papiloma invertido de la vejiga?",
+      "alternativas": [
+        "Frondas exofíticas con eje fibrovascular revestidas por urotelio normal",
+        "Cordones interanastomosados de urotelio inocuo que ocupan la lámina propia",
+        "Urotelio engrosado y denso con citología casi normal y arquitectura papilar",
+        "Nidos de von Brunn dilatados que forman espacios quísticos en la pared",
+        "Glándulas fusionadas con cribas y células no cohesionadas de núcleos grandes"
+      ],
+      "respuesta": 1,
+      "pista": "Las papilas se hunden hacia la pared en vez de crecer hacia la luz.",
+      "argumento": "El papiloma invertido forma cordones interanastomosados de urotelio inocuo que se extienden hacia la lámina propia; es completamente benigno aunque su patrón simula invasión. Las frondas exofíticas con eje fibrovascular corresponden al papiloma exofítico; el urotelio engrosado y denso con citología casi normal es la NUPBPM; los espacios quísticos son de la cistitis quística; las glándulas fusionadas con cribas y células no cohesionadas son de un carcinoma de alto grado.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap21",
+        "vias_urinarias"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 959"
+    },
+    {
+      "id": "ap-c2-488",
+      "enunciado": "¿Qué describe al carcinoma in situ vesical?",
+      "alternativas": [
+        "Una excrecencia papilar rojiza de 1 a 5 cm con eje fibrovascular",
+        "Un urotelio engrosado y denso con citología casi normal y papilas",
+        "Una lesión plana de alto grado con urotelio desorganizado y núcleos agrandados",
+        "Cordones de urotelio inocuo que se extienden hacia la lámina propia",
+        "Glándulas malignas pequeñas y aglomeradas entre glándulas benignas, sin capa basal"
+      ],
+      "respuesta": 2,
+      "pista": "No forma papila ni masa: crece dentro del espesor del urotelio.",
+      "argumento": "El carcinoma in situ es una lesión plana de alto grado, con urotelio desorganizado y células de núcleos pleomorfos y muy agrandados. La excrecencia papilar con eje fibrovascular corresponde al carcinoma papilar; el urotelio engrosado con citología casi normal es la NUPBPM; los cordones de urotelio inocuo son el papiloma invertido; las glándulas aglomeradas sin capa basal describen el adenocarcinoma de próstata en la biopsia.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap21",
+        "vias_urinarias"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 960"
+    },
+    {
+      "id": "ap-c2-489",
+      "enunciado": "¿Qué tumor mesenquimatoso de la vejiga aparece en niños como una masa en racimo de uvas?",
+      "alternativas": [
+        "El leiomioma, tumor benigno más común de la vejiga en el adulto, de estirpe muscular lisa",
+        "El leiomiosarcoma, sarcoma de la pared vesical en el adulto",
+        "El tumor adenomatoide, de estirpe mesotelial y benigno",
+        "El rabdomiosarcoma embrionario, llamado sarcoma botrioideo, de estirpe muscular",
+        "El carcinoma urotelial papilar, que puede ser multifocal al debut"
+      ],
+      "respuesta": 3,
+      "pista": "El aspecto botrioideo, como un racimo de uvas, da el nombre al subtipo.",
+      "argumento": "El rabdomiosarcoma embrionario de la vejiga, o sarcoma botrioideo, se presenta en niños como una masa polipoidea en racimo de uvas. El leiomioma es el tumor mesenquimatoso benigno más común en el adulto; el leiomiosarcoma es el sarcoma del adulto; el tumor adenomatoide es del cordón espermático; el carcinoma urotelial es epitelial, no mesenquimatoso.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap21",
+        "vias_urinarias"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 962"
+    },
+    {
+      "id": "ap-c2-490",
+      "enunciado": "¿Qué diferencia a los tumores de la uretra proximal de los de la uretra distal?",
+      "alternativas": [
+        "Proximal: carcinomas epidermoides por VPH; distal: diferenciación urotelial",
+        "Proximal: adenocarcinomas mucinosos; distal: carcinomas de células claras",
+        "Proximal: carcinomas escamosos queratinizantes; distal: carcinomas uroteliales",
+        "Proximal: carcinomas de células pequeñas; distal: linfomas de la uretra",
+        "Proximal: diferenciación urotelial; distal: carcinomas epidermoides por VPH"
+      ],
+      "respuesta": 4,
+      "pista": "La uretra proximal es la que continúa el revestimiento de la vejiga.",
+      "argumento": "Los tumores de la uretra proximal muestran diferenciación urotelial y son análogos a los vesicales; los de la uretra distal son carcinomas epidermoides relacionados con el VPH. La opción que invierte ambos extremos es el error clásico. Los adenocarcinomas mucinosos, las células claras, las células pequeñas y los linfomas no definen esta topografía.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap21",
+        "vias_urinarias"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 963"
+    },
+    {
+      "id": "ap-c2-491",
+      "enunciado": "¿Qué VPH causa el condiloma acuminado y qué hallazgo histológico lo caracteriza?",
+      "alternativas": [
+        "VPH 6, menos a menudo 11; papilomatosis con coilocitosis perinuclear",
+        "VPH 16; papilomatosis con anaplasia, mitosis y pérdida de la polaridad",
+        "VPH 18; acantosis con queratinización extensa y displasia",
+        "VPH 6; glándulas fusionadas con cribas y células no cohesionadas",
+        "VPH 11; epitelio escamoso con cuerpos de Michaelis-Gutmann"
+      ],
+      "respuesta": 0,
+      "pista": "Es un VPH de bajo riesgo y la célula clave tiene un halo perinuclear.",
+      "argumento": "El condiloma acuminado se debe a VPH de bajo riesgo, sobre todo el 6 y menos a menudo el 11, y muestra papilomatosis con acantosis, maduración conservada y coilocitosis, la vacuolización perinuclear. El VPH 16 y el 18 son de alto riesgo y se asocian a la enfermedad de Bowen y al carcinoma; las glándulas fusionadas con cribas son de un carcinoma; los cuerpos de Michaelis-Gutmann pertenecen a la malacoplaquia.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap21",
+        "vias_urinarias"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 964"
+    },
+    {
+      "id": "ap-c2-492",
+      "enunciado": "¿Qué mecanismo produce el infarto hemorrágico del testículo en la torsión?",
+      "alternativas": [
+        "Oclusión arterial completa con isquemia coagulativa y necrosis sin hemorragia",
+        "Trombosis venosa séptica con émbolos infectados y abscesos",
+        "Vasculitis necrosante de los vasos del cordón espermático",
+        "Interrupción del drenaje venoso con arterias aún permeables y congestión",
+        "Émbolo tumoral en la arteria testicular con infarto pálido"
+      ],
+      "respuesta": 3,
+      "pista": "El flujo entra pero no sale: piense en congestión antes que en isquemia.",
+      "argumento": "La torsión interrumpe primero el drenaje venoso mientras las arterias siguen permeables, de modo que el testículo se congestiona y sufre un infarto hemorrágico. La oclusión arterial completa daría un infarto pálido sin hemorragia; la trombosis venosa séptica, la vasculitis y el émbolo tumoral son mecanismos distintos y no propios de la torsión.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap21",
+        "vias_urinarias"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 968"
+    },
+    {
+      "id": "ap-c2-493",
+      "enunciado": "¿Qué distingue a la prostatitis bacteriana crónica de la crónica abacteriana?",
+      "alternativas": [
+        "La bacteriana muestra granulomas y la abacteriana, mastocitos en el estroma",
+        "La bacteriana es autoinmunitaria IgG4 y la abacteriana, por adenovirus",
+        "La bacteriana carece de leucocitos y la abacteriana muestra neutrófilos",
+        "Ambas tienen cultivos positivos y solo difieren por el dolor perineal",
+        "La bacteriana tiene cultivos positivos y la abacteriana, cultivos negativos"
+      ],
+      "respuesta": 4,
+      "pista": "La diferencia está en el cultivo de la secreción prostática.",
+      "argumento": "La prostatitis bacteriana crónica da cultivos positivos de la secreción prostática con leucocitosis y siembra recurrente de las vías urinarias; la crónica abacteriana, o síndrome de dolor pélvico crónico, tiene la misma clínica pero sin infecciones recidivantes y con cultivos negativos. Los granulomas corresponden a la forma granulomatosa; la IgG4 y los adenovirus son formas raras; ambas formas cursan con leucocitos, no una sin ellos.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap21",
+        "vias_urinarias"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 976"
     }
   ]
 }

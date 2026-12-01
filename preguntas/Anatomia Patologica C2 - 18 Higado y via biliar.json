@@ -165,7 +165,7 @@
     },
     {
       "id": "ap-c2-177",
-      "enunciado": "Un paciente cirrótico tiene ascitis. ¿Qué combinación apoya el origen cirrótico y no otro?",
+      "enunciado": "¿Qué características del líquido ascítico definen la ascitis por hipertensión portal y la separan de otras causas?",
       "alternativas": [
         "Proteínas totales altas y gradiente de albúmina bajo",
         "Neutrófilos sobre 250 por mm3 y glucosa baja en el líquido",
@@ -234,7 +234,7 @@
     },
     {
       "id": "ap-c2-180",
-      "enunciado": "Un paciente tiene HBsAg negativo, anti-HBs negativo e IgM anti-HBc positiva. ¿Qué explica el perfil?",
+      "enunciado": "¿Qué perfil serológico define la ventana inmunológica de la hepatitis B y qué marcador confirma la infección aguda en ese intervalo?",
       "alternativas": [
         "Vacunación reciente contra la hepatitis B",
         "Infección crónica con replicación suprimida",
@@ -303,7 +303,7 @@
     },
     {
       "id": "ap-c2-183",
-      "enunciado": "Mujer de 35 años con hepatitis de interfase, muchas células plasmáticas, emperipolesis y rosetas. ¿Qué entidad y marcador espera?",
+      "enunciado": "¿Qué entidad se define por hepatitis de interfase con células plasmáticas, emperipolesis y rosetas, y qué autoanticuerpos marcan su tipo del adulto?",
       "alternativas": [
         "Hepatitis autoinmunitaria tipo 1, con ANA y anti-actina",
         "Hepatitis autoinmunitaria tipo 2, con anti-LKM-1 contra CYP2D6",
@@ -668,6 +668,190 @@
       "dificultad": "media",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 877"
+    },
+    {
+      "id": "ap-c2-465",
+      "enunciado": "En la fibrosis hepática, ¿qué célula se activa a miofibroblasto y qué cambio vascular acompaña al depósito de colágeno?",
+      "alternativas": [
+        "Las células de Kupffer, con proliferación de sinusoides fenestrados",
+        "Las células estrelladas del espacio de Disse, con capilarización",
+        "Los hepatocitos de la zona 1, con pérdida de microvellosidades",
+        "Las células endoteliales, con aumento de fenestraciones sinusoidales",
+        "Los linfocitos T citotóxicos, con obliteración de los canalículos biliares"
+      ],
+      "respuesta": 1,
+      "pista": "La célula que almacena vitamina A es la misma que produce colágeno cuando se activa.",
+      "argumento": "La fibrosis hepática depende de la activación de las células estrelladas del espacio de Disse a miofibroblastos, con depósito de colágeno y capilarización sinusoidal, es decir, pérdida de fenestraciones. Las células de Kupffer son macrófagos; los hepatocitos de zona 1 no se transforman en miofibroblastos; el endotelio pierde fenestraciones en vez de ganarlas; y los linfocitos no obliteran los canalículos.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 825"
+    },
+    {
+      "id": "ap-c2-466",
+      "enunciado": "¿Qué mecanismo explica la encefalopatía hepática y qué signo clínico la acompaña?",
+      "alternativas": [
+        "Exceso de urea cerebral por fallo renal, con rigidez de descerebración",
+        "Acumulación de bilirrubina no conjugada, con kernicterus del adulto",
+        "Déficit de glucosa por hiperinsulinismo, con convulsiones focales",
+        "Déficit de factores de coagulación con hemorragia",
+        "Acumulación de amoníaco con glutamina astrocitaria y asterixis"
+      ],
+      "respuesta": 4,
+      "pista": "El amoníaco intestinal llega al cerebro cuando el hígado no lo convierte en urea.",
+      "argumento": "La encefalopatía hepática se atribuye al amoníaco de origen intestinal que el hígado no metaboliza en el ciclo de la urea; en el astrocito se convierte en glutamina, osmolito que genera edema cerebral, y clínicamente da asterixis. La urea no se acumula por fallo renal; la hipoglucemia no es el mecanismo; la bilirrubina no conjugada produce kernicterus en lactantes, no encefalopatía del adulto; y la coagulopatía no explica el cuadro neurológico.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 827"
+    },
+    {
+      "id": "ap-c2-467",
+      "enunciado": "¿Qué tríada histológica caracteriza la colestasis neonatal no obstructiva?",
+      "alternativas": [
+        "Fibrosis obliterativa de conductos mayores con capas de cebolla",
+        "Escasez de conductos interlobulillares con vértebras en mariposa",
+        "Hepatocitos gigantes multinucleados y hematopoyesis extramedular",
+        "Dilatación quística multifocal de conductos intrahepáticos",
+        "Conductos dilatados curvilíneos con fibrosis portal congénita"
+      ],
+      "respuesta": 2,
+      "pista": "El cambio sincitial del hepatocito y la hematopoyesis extramedular son propios del hígado neonatal.",
+      "argumento": "La colestasis neonatal no obstructiva muestra hepatocitos gigantes multinucleados por cambio sincitial, colestasis hepatocanalicular y hematopoyesis extramedular. Las capas de cebolla son de la CEP; la escasez de conductos con vértebras en mariposa es el síndrome de Alagille, causa y no histología; la dilatación quística multifocal es la enfermedad de Caroli; y los conductos dilatados curvilíneos son el hamartoma biliar.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 857"
+    },
+    {
+      "id": "ap-c2-468",
+      "enunciado": "¿Qué entidad corresponde a la dilatación quística multifocal de los conductos intrahepáticos?",
+      "alternativas": [
+        "Complejo de von Meyenburg",
+        "Enfermedad de Caroli",
+        "Quiste de colédoco",
+        "Fibrosis hepática congénita",
+        "Síndrome de Alagille"
+      ],
+      "respuesta": 1,
+      "pista": "El epónimo nombra la dilatación de los conductos intrahepáticos, no la de los extrahepáticos.",
+      "argumento": "La enfermedad de Caroli es la dilatación quística multifocal de los conductos intrahepáticos; el síndrome de Caroli agrega fibrosis hepática congénita. El complejo de von Meyenburg son hamartomas biliares con conductos dilatados curvilíneos; el quiste de colédoco es una dilatación congénita extrahepática; la fibrosis hepática congénita muestra bandas de colágeno y restos ductales en los espacios porta; y el síndrome de Alagille es una escasez de conductos con dismorfia.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 860"
+    },
+    {
+      "id": "ap-c2-469",
+      "enunciado": "¿Qué lesión explica el aspecto en nuez moscada del hígado?",
+      "alternativas": [
+        "Necrosis coagulativa periportal por hipoperfusión arterial",
+        "Esteatosis macrovesicular centrolobulillar por toxicidad alcohólica",
+        "Fibrosis portal en puentes por obstrucción biliar crónica",
+        "Necrosis hemorrágica centrolobulillar por congestión retrógrada",
+        "Depósito de hemosiderina periportal por sobrecarga de hierro"
+      ],
+      "respuesta": 3,
+      "pista": "El patrón alterna áreas congestivas oscuras con áreas pálidas alrededor de las venas centrales.",
+      "argumento": "El hígado de nuez moscada combina congestión retrógrada y necrosis hemorrágica centrolobulillar por hipoperfusión, típica de la insuficiencia cardiaca derecha o del shock. La necrosis periportal es de la preeclampsia y del HELLP; la esteatosis centrolobulillar es alcohólica; la fibrosis portal en puentes es de la obstrucción biliar crónica; y la hemosiderina periportal es de la hemocromatosis.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 863"
+    },
+    {
+      "id": "ap-c2-470",
+      "enunciado": "En el embarazo, ¿qué distingue la esteatosis hepática aguda del síndrome HELLP?",
+      "alternativas": [
+        "La esteatosis es microvesicular difusa; el HELLP muestra fibrina periportal",
+        "La esteatosis produce hematoma subcapsular; el HELLP da hígado graso",
+        "Ambos dependen de la deficiencia materna de deshidrogenasa de cadena larga",
+        "La esteatosis se debe a preeclampsia; el HELLP a una mutación de JAG1",
+        "La esteatosis da necrosis periportal; el HELLP da esteatosis macrovesicular"
+      ],
+      "respuesta": 0,
+      "pista": "Una llena el hepatocito de gotas pequeñas; la otra deposita fibrina y necrosa la periferia del lobulillo.",
+      "argumento": "La esteatosis hepática aguda del embarazo es una esteatosis microvesicular difusa por disfunción mitocondrial; el HELLP muestra depósitos de fibrina en sinusoides periportales y necrosis coagulativa periportal, con riesgo de hematoma subcapsular. La opción que invierte los hallazgos falla; ambas no comparten el defecto de deshidrogenasa; el HELLP no es una mutación de JAG1; y la esteatosis aguda no da necrosis periportal.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 864"
+    },
+    {
+      "id": "ap-c2-471",
+      "enunciado": "¿Qué distingue la colecistitis aguda acalculosa de la calculosa?",
+      "alternativas": [
+        "La acalculosa se debe a obstrucción del cístico y la calculosa a isquemia",
+        "La acalculosa siempre es infecciosa y la calculosa es química",
+        "La acalculosa es isquémica y grave; la calculosa obstruye el cístico",
+        "La acalculosa produce senos de Rokitansky-Aschoff y la calculosa no",
+        "La acalculosa se asocia a cálculos pigmentarios y la calculosa a colesterol"
+      ],
+      "respuesta": 2,
+      "pista": "Una tiene un cálculo que obstruye la salida; la otra aparece en enfermos críticos por bajo flujo.",
+      "argumento": "La colecistitis aguda acalculosa (10%) es isquémica, por la arteria cística terminal sin colateral, y aparece en sepsis con hipotensión, inmunodepresión, traumatismos y quemaduras, con más gangrena y perforación. La calculosa (90%) obstruye el cuello o el cístico y suma irritación química por fosfolipasas. La primera opción invierte los mecanismos; la infección bacteriana es secundaria en ambas; los senos de Rokitansky-Aschoff son de la colecistitis crónica; y el tipo de cálculo no define la forma aguda.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 875"
+    },
+    {
+      "id": "ap-c2-472",
+      "enunciado": "¿Qué tipo histológico y qué localización definen el tumor de Klatskin?",
+      "alternativas": [
+        "Carcinoma epidermoide en el fondo de la vesícula biliar",
+        "Adenoma tubular en la pared del conducto cístico",
+        "Carcinoma hepatocelular con invasión de las venas hepáticas mayores",
+        "Tumor neuroendocrino en el conducto colédoco distal",
+        "Adenocarcinoma en la unión de los conductos hepáticos"
+      ],
+      "respuesta": 4,
+      "pista": "El epónimo señala la confluencia alta de la vía biliar, no la vesícula ni el colédoco distal.",
+      "argumento": "El tumor de Klatskin es un adenocarcinoma que asienta en la unión de los conductos hepáticos derecho e izquierdo; corresponde a 60-70% de los colangiocarcinomas extrahepáticos. El epidermoide del fondo vesicular es el carcinoma de vesícula; el adenoma tubular es benigno; el hepatocelular invade venas hepáticas en el CHC; y el neuroendocrino es una variante minoritaria.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 872"
     }
   ]
 }

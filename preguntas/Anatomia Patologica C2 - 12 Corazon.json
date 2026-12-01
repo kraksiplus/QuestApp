@@ -645,6 +645,167 @@
       "dificultad": "dificil",
       "prioridad": "P2",
       "fuente": "Robbins 10e, p. 576"
+    },
+    {
+      "id": "ap-c2-399",
+      "enunciado": "¿Qué hallazgo histológico define la degeneración mixomatosa del prolapso de la válvula mitral?",
+      "alternativas": [
+        "Fibrosis densa de la capa fibrosa con neovascularización y fusión de las comisuras",
+        "Infiltrado linfocítico con necrosis fibrinoide en la base de la valva",
+        "Depósito de material eosinófilo hialino con birrefringencia verde manzana",
+        "Matriz hidrófila en la capa esponjosa, con la capa fibrosa colágena atenuada",
+        "Calcificación nodular del anillo con invasión del sistema de conducción"
+      ],
+      "respuesta": 3,
+      "pista": "El cambio se ubica en la capa central laxa de la valva, no en la fibrosa.",
+      "argumento": "La degeneración mixomatosa acumula matriz hidrófila en la capa esponjosa y adelgaza la capa fibrosa. La fibrosis con neovascularización y fusión de comisuras describe la cicatriz reumática. El infiltrado con necrosis fibrinoide corresponde a Libman-Sacks. El material con birrefringencia verde manzana es amiloide. La calcificación anular con daño de la conducción es la calcificación del anillo mitral, que no define el prolapso.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap12",
+        "corazon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 560"
+    },
+    {
+      "id": "ap-c2-400",
+      "enunciado": "¿Por qué 200 a 300 ml de líquido pericárdico pueden causar taponamiento mientras un derrame crónico de 500 ml no?",
+      "alternativas": [
+        "Porque el líquido de instalación rápida es hemático y el crónico es siempre seroso",
+        "Porque la acumulación rápida no deja remodelar el saco y comprime las cavidades",
+        "Porque el derrame crónico eleva la presión intrapericárdica de forma lenta y sostenida",
+        "Porque el taponamiento depende de la concentración de proteínas y no del volumen",
+        "Porque el pericardio crónico pierde elasticidad y transmite mejor la presión"
+      ],
+      "respuesta": 1,
+      "pista": "Compare la velocidad de acumulación con la capacidad del saco para adaptarse.",
+      "argumento": "El taponamiento depende de la velocidad: la acumulación rápida no permite que el saco se distienda y 200 a 300 ml bastan para comprimir aurículas, cavas y ventrículos. La acumulación crónica remodela el saco y tolera volúmenes mayores con solo un contorno globular. El contenido hemático no define el taponamiento, porque también hay derrames serosos a tensión. La presión sostenida y lenta es la que permite la adaptación. El taponamiento no se decide por las proteínas del líquido. Un pericardio menos elástico no explica el efecto del volumen.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap12",
+        "corazon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 577"
+    },
+    {
+      "id": "ap-c2-401",
+      "enunciado": "¿Qué distingue al síndrome de Brugada de las formas de QT largo?",
+      "alternativas": [
+        "QT acortado, palpitaciones con el esfuerzo y segmento ST normal en el electrocardiograma",
+        "Mutaciones de RYR2, liberación diastólica de calcio y arritmias desencadenadas por el estrés",
+        "Síncope durante la natación, QT prolongado y cardiopatía estructural leve en la mayoría",
+        "Elevación del ST y bloqueo de rama derecha, sin cardiopatía estructural, en reposo o sueño",
+        "Ganancia de función de un canal de potasio, QT corto, palpitaciones y muerte súbita"
+      ],
+      "respuesta": 3,
+      "pista": "Uno se manifiesta en reposo o durante el sueño y el otro con el estrés.",
+      "argumento": "El Brugada muestra elevación del ST y bloqueo de rama derecha sin cardiopatía estructural, con eventos en reposo, durante el sueño o tras comidas copiosas. El QT acortado con palpitaciones de esfuerzo es otra canalopatía por ganancia de función. RYR2 corresponde a la taquicardia ventricular polimórfica catecolaminérgica. El síncope en natación es propio de algunas formas de QT largo. El QT largo se debe a pérdida de función del canal y no define al Brugada.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap12",
+        "corazon"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 554"
+    },
+    {
+      "id": "ap-c2-402",
+      "enunciado": "¿Qué criterios morfológicos sustentan el diagnóstico de cardiopatía hipertensiva?",
+      "alternativas": [
+        "Hipertrofia concéntrica sin otra causa, con peso sobre 500 g y pared sobre 2,0 cm",
+        "Hipertrofia septal asimétrica con desorganización de miofibrillas y fibrosis",
+        "Dilatación de las cuatro cavidades con paredes adelgazadas y trombos apicales",
+        "Hipertrofia excéntrica por sobrecarga de volumen, con sarcómeros en serie",
+        "Pared ventricular normal con dilatación biauricular y fibrosis intersticial parcheada"
+      ],
+      "respuesta": 0,
+      "pista": "Piense en el peso, el grosor de la pared y la ausencia de otra cardiopatía que lo explique.",
+      "argumento": "La cardiopatía hipertensiva exige hipertrofia concéntrica del VI no explicada por otra cardiopatía, con peso sobre 500 g y pared sobre 2,0 cm. La hipertrofia septal asimétrica con desorganización es la miocardiopatía hipertrófica. La dilatación de cuatro cavidades con paredes delgadas es la miocardiopatía dilatada. La hipertrofia excéntrica con sarcómeros en serie corresponde a sobrecarga de volumen. Los ventrículos de tamaño normal con dilatación biauricular y fibrosis parcheada describen la miocardiopatía restrictiva.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap12",
+        "corazon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 555"
+    },
+    {
+      "id": "ap-c2-403",
+      "enunciado": "¿Por qué el infarto de miocardio del injerto cardiaco suele pasar inadvertido?",
+      "alternativas": [
+        "Porque la inmunodepresión amortigua la respuesta inflamatoria y borra el dolor",
+        "Porque la biopsia endomiocárdica rutinaria detecta la necrosis antes de que dé síntomas",
+        "Porque el corazón denervado no produce angina y la vasculopatía difusa da infartos silentes",
+        "Porque la vasculopatía del injerto respeta las coronarias epicárdicas y solo produce arritmias",
+        "Porque el injerto carece de circulación colateral y la isquemia nunca alcanza a doler"
+      ],
+      "respuesta": 2,
+      "pista": "Piense en qué le ocurre a la inervación del corazón trasplantado.",
+      "argumento": "El injerto está denervado y la vasculopatía difusa del aloinjerto produce infartos sin angina, que debutan como insuficiencia cardiaca o muerte súbita. La inmunodepresión no elimina el dolor de origen isquémico. La biopsia vigila el rechazo y no detecta necrosis isquémica. La vasculopatía afecta las coronarias de forma difusa, no respeta los troncos epicárdicos. La falta de colateral no explica la ausencia de dolor.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap12",
+        "corazon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 581"
+    },
+    {
+      "id": "ap-c2-404",
+      "enunciado": "Además de elevar la demanda, ¿por qué la taquicardia agrava la isquemia miocárdica?",
+      "alternativas": [
+        "Porque comprime las arterias intramiocárdicas durante la sístole",
+        "Porque reduce la presión de perfusión por caída del gasto cardiaco",
+        "Porque abre cortocircuitos arteriovenosos en el lecho subendocárdico durante la isquemia",
+        "Porque aumenta la viscosidad sanguínea y la resistencia coronaria",
+        "Porque acorta la diástole, fase en que ocurre la mayor parte de la perfusión"
+      ],
+      "respuesta": 4,
+      "pista": "Revise en qué fase del ciclo cardiaco se perfunde el miocardio.",
+      "argumento": "La perfusión miocárdica ocurre sobre todo en diástole, cerca de dos tercios del ciclo en reposo, y la taquicardia acorta esa fase justo cuando la demanda sube. La compresión sistólica de las intramiocárdicas existe, pero no es el mecanismo que la taquicardia agrava. La caída del gasto reduce la presión de perfusión en la falla avanzada, no en la taquicardia simple. No se abren cortocircuitos arteriovenosos subendocárdicos. La viscosidad no cambia de forma aguda con la frecuencia.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap12",
+        "corazon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 529"
+    },
+    {
+      "id": "ap-c2-405",
+      "enunciado": "¿Qué estructuras puebla la segunda oleada de precursores cardiacos del mesodermo lateral?",
+      "alternativas": [
+        "El ventrículo izquierdo y la porción membranosa del tabique interventricular",
+        "El tracto de salida, el ventrículo derecho y la mayor parte de las aurículas",
+        "Las aurículas y el seno coronario, sin aporte al tracto de salida",
+        "El ventrículo derecho y el tabique auriculoventricular, sin aporte auricular",
+        "Los cojinetes endocárdicos y las células de la cresta neural del cayado"
+      ],
+      "respuesta": 1,
+      "pista": "El primer campo se queda con el ventrículo sistémico y el segundo aporta el resto.",
+      "argumento": "La segunda oleada puebla el tracto de salida, el ventrículo derecho y la mayor parte de las aurículas. El ventrículo izquierdo corresponde a la primera oleada. Negar el aporte al tracto de salida o a las aurículas contradice el reparto de los dos campos. Los cojinetes endocárdicos y la cresta neural son poblaciones distintas, no la segunda oleada del mesodermo lateral.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap12",
+        "corazon"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 534"
     }
   ]
 }

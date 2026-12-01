@@ -50,17 +50,17 @@
     },
     {
       "id": "ap-c2-138",
-      "enunciado": "Paciente con disentería y úlceras de cuello estrecho y base ancha en el ciego. ¿Qué agente las produce y qué hallazgo lo confirma?",
+      "enunciado": "¿Qué lesión de la mucosa intestinal define la amebiasis invasora y qué elemento celular la produce?",
       "alternativas": [
-        "Shigella; úlceras aftosas con seudomembranas en el colon descendente que imitan Crohn",
-        "Entamoeba histolytica; granulomas no necrosantes en la submucosa",
-        "Yersinia; hiperplasia de placas de Peyer con granulomas",
-        "Entamoeba histolytica; trofozoítos que invaden la mucosa y dejan úlcera en matraz",
-        "Cryptosporidium; ovoquistes adheridos al borde en cepillo del enterocito"
+        "Úlcera aftosa con seudomembranas en el colon descendente, por bacilos que invaden la lámina propia",
+        "Granulomas no necrosantes en la submucosa del íleon, por trofozoítos enquistados",
+        "Úlcera en matraz de cuello estrecho y base ancha en ciego y colon ascendente, por trofozoítos",
+        "Ovoquistes adheridos al borde en cepillo del enterocito, sin invasión ni ulceración",
+        "Úlceras ovaladas sobre las placas de Peyer del íleon terminal, por invasión bacteriana"
       ],
-      "respuesta": 3,
-      "pista": "El trofozoíto invade la mucosa y deja un cuello estrecho con base ancha.",
-      "argumento": "La úlcera en matraz es de Entamoeba histolytica, con trofozoítos que invaden la mucosa del ciego y colon ascendente y pueden confundirse con macrófagos. Shigella produce úlceras aftosas y seudomembranas en el colon descendente. Yersinia da hiperplasia de placas de Peyer y granulomas que imitan Crohn. Cryptosporidium se adhiere al borde en cepillo y causa diarrea acuosa, sin úlceras en matraz.",
+      "respuesta": 2,
+      "pista": "El cuello estrecho con base ancha separa la ameba de la úlcera aftosa.",
+      "argumento": "La amebiasis invasora produce úlceras en matraz, de cuello estrecho y base ancha, en ciego y colon ascendente, por trofozoítos que invaden la mucosa y pueden confundirse con macrófagos. La úlcera aftosa con seudomembranas en el colon descendente corresponde a Shigella. Los granulomas no necrosantes de íleon y la hiperplasia de placas de Peyer imitan Crohn y son de Yersinia. Cryptosporidium se adhiere al borde en cepillo sin ulcerar. Las úlceras ovaladas sobre placas de Peyer son de la fiebre tifoidea.",
       "tipo": "directa",
       "tags": [
         "c2",
@@ -188,17 +188,17 @@
     },
     {
       "id": "ap-c2-144",
-      "enunciado": "Niño con atopia, disfagia e impactación alimentaria; la endoscopia muestra anillos circulares apilados. ¿Cuál es el diagnóstico y qué espera en la histología?",
+      "enunciado": "¿Qué hallazgos endoscópicos e histológicos caracterizan la esofagitis eosinófila?",
       "alternativas": [
-        "ERGE; neutrófilos intraepiteliales y abscesos crípticos",
-        "Esofagitis eosinófila; eosinófilos intraepiteliales en sábanas",
-        "Esofagitis por VHS; inclusiones nucleares en células multinucleadas",
-        "Esofagitis de Barrett; células caliciformes con vacuolas de mucina",
-        "Esofagitis eosinófila; granulomas no necrosantes en la lámina propia y ausencia de eosinófilos"
+        "Anillos apilados y surcos; eosinófilos intraepiteliales en sábanas",
+        "Seudomembranas blanco-grisáceas; hifas apelmazadas sobre la mucosa",
+        "Úlceras en sacabocados; inclusiones nucleares en células multinucleadas",
+        "Lengüetas de mucosa roja aterciopelada; células caliciformes con vacuolas de mucina",
+        "Erosiones con neutrófilos intraepiteliales; abscesos crípticos en la lámina propia"
       ],
-      "respuesta": 1,
+      "respuesta": 0,
       "pista": "Esófago felino y atopia van juntos.",
-      "argumento": "El diagnóstico es esofagitis eosinófila, con eosinófilos intraepiteliales superficiales en cúmulos y sábanas. Granulomas y ausencia de eosinófilos no corresponden. La ERGE muestra neutrófilos y abscesos crípticos solo si hay otra causa. El VHS da inclusiones en células multinucleadas. Barrett exige células caliciformes y no es el diagnóstico de este cuadro.",
+      "argumento": "La esofagitis eosinófila muestra esófago felino, con anillos circulares apilados y surcos lineales, y eosinófilos intraepiteliales superficiales en cúmulos y sábanas. Las seudomembranas con hifas corresponden a candidiasis. Las úlceras en sacabocados con inclusiones en células multinucleadas son de virus herpes simple. Las lengüetas rojas con células caliciformes definen el esófago de Barrett. Los neutrófilos con abscesos crípticos sugieren reflujo con otra causa o infección.",
       "tipo": "directa",
       "tags": [
         "c2",
@@ -372,17 +372,17 @@
     },
     {
       "id": "ap-c2-152",
-      "enunciado": "Mujer de 60 años con anemia megaloblástica, glositis y aclorhidria; la biopsia muestra atrofia del cuerpo y fondo gástrico con antro respetado. ¿Qué anticuerpos espera y qué célula atacan?",
+      "enunciado": "¿Qué anticuerpos y qué célula diana definen la gastritis atrófica autoinmunitaria?",
       "alternativas": [
-        "Anticélulas parietales y antifactor intrínseco; la célula parietal",
+        "Anticélulas parietales y antifactor intrínseco; célula parietal del cuerpo",
         "Anticélulas principales y antipepsina; la célula mucosa del antro",
-        "Anticélulas G y antigastrina; la célula productora de gastrina",
+        "Anticélulas G y antigastrina; la célula productora de gastrina antral",
         "Anticélulas caliciformes y antitransglutaminasa; el enterocito duodenal",
         "Anticélulas parietales y antifactor intrínseco; la célula caliciforme del cuerpo"
       ],
       "respuesta": 0,
       "pista": "El antro se respeta y la B12 no se absorbe por falta de factor intrínseco.",
-      "argumento": "Los anticuerpos son anticélulas parietales y antifactor intrínseco, y la célula atacada es la parietal, sede de la H+/K+-ATPasa. Anticélulas principales y antipepsina no son los descritos. Anticélulas G y antigastrina corresponden a otra población. Anticélulas caliciformes y antitransglutaminasa apuntan a enfermedad celiaca. La célula caliciforme del cuerpo no es la diana.",
+      "argumento": "La gastritis atrófica autoinmunitaria da anticuerpos anticélulas parietales y antifactor intrínseco contra la célula parietal de la mucosa oxíntica de cuerpo y fondo, con anemia perniciosa por déficit de B12. Las células principales y la pepsina no son la diana descrita. Las células G y la gastrina pertenecen a otra población antral. Los anticuerpos anticaliciformes y antitransglutaminasa apuntan a enfermedad celiaca. La célula caliciforme del cuerpo no expresa la bomba de protones.",
       "tipo": "directa",
       "tags": [
         "c2",
@@ -783,6 +783,305 @@
       "dificultad": "media",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 819"
+    },
+    {
+      "id": "ap-c2-452",
+      "enunciado": "¿Qué cambio de la pared pilórica define la estenosis hipertrófica congénita y cómo se distingue de la del adulto?",
+      "alternativas": [
+        "Aganglionosis del plexo mientérico; en el adulto la causa es una neoplasia del antro",
+        "Espasmo del esfínter sin cambio anatómico; en el adulto nace del reflujo biliar",
+        "Hiperplasia de la muscular propia; en el adulto es fibrosa por úlcera o carcinoma",
+        "Fibrosis congénita de la submucosa; en el adulto aparece tras cirugía gástrica",
+        "Hiperplasia de células G antrales; en el adulto proviene de gastritis autoinmunitaria"
+      ],
+      "respuesta": 2,
+      "pista": "El píloro del lactante engruesa su músculo; el del adulto se estrecha por cicatriz o tumor.",
+      "argumento": "La estenosis hipertrófica congénita se debe a hiperplasia de la muscular propia del píloro, que ocluye la luz y da vómitos no biliosos entre la tercera y sexta semana, con masa ovoide palpable. La aganglionosis describe Hirschsprung, que compromete el colon distal. Un espasmo sin cambio anatómico no produce masa ni hipertrofia. La fibrosis submucosa no es el rasgo congénito. La hiperplasia de células G pertenece a Zollinger-Ellison, y la estenosis del adulto es fibrosa por úlcera péptica o carcinoma distal.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 755"
+    },
+    {
+      "id": "ap-c2-453",
+      "enunciado": "¿Qué hallazgo de la pared abdominal separa al onfalocele de la gastrosquisis?",
+      "alternativas": [
+        "Onfalocele: vísceras cubiertas por amnios y peritoneo; gastrosquisis: defecto de todas las capas y solo intestino",
+        "Onfalocele: defecto de todas las capas de la pared abdominal sin membrana; gastrosquisis: intestino cubierto por amnios",
+        "Onfalocele: intestino herniado al tórax; gastrosquisis: herniación umbilical con gelatina de Wharton",
+        "Onfalocele: fallo de involución del conducto vitelino; gastrosquisis: persistencia del uraco",
+        "Onfalocele: lesión aislada sin cromosomopatías; gastrosquisis: asociada a trisomías y a otros defectos"
+      ],
+      "respuesta": 0,
+      "pista": "Una lesión conserva la cubierta embrionaria y la otra expone el intestino desnudo.",
+      "argumento": "El onfalocele mantiene la cubierta de amnios y peritoneo separados por gelatina de Wharton, admite hígado y se asocia a otras anomalías y cromosomopatías. La gastrosquisis afecta todas las capas de la pared, expone solo intestino y suele ser aislada. Invertir la cubierta es el error clásico. La herniación al tórax corresponde a la hernia diafragmática. El conducto vitelino persistente forma el divertículo de Meckel, no estos defectos.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 754"
+    },
+    {
+      "id": "ap-c2-454",
+      "enunciado": "¿Qué mecanismo produce el divertículo de Zenker y qué síntomas lo acompañan?",
+      "alternativas": [
+        "Reflujo gastroesofágico crónico con fibrosis y tracción del esófago distal",
+        "Espasmo del cricofaríngeo con herniación de la mucosa sobre el esfínter esofágico superior",
+        "Aganglionosis del esófago distal con dilatación proximal y retención de alimento",
+        "Hipertrofia de la muscular propia del esófago medio con seudodivertículo por pulsión",
+        "Fístula congénita entre esófago y tráquea con acúmulo de secreciones y aspiración neonatal"
+      ],
+      "respuesta": 1,
+      "pista": "El músculo que cierra la entrada del esófago se contrae de más y empuja la mucosa hacia fuera.",
+      "argumento": "Zenker es un divertículo por pulsión sobre el esfínter esofágico superior, atribuido a espasmo del cricofaríngeo, con regurgitación y halitosis tras los 50 años. El reflujo crónico produce esofagitis y Barrett, no esta herniación. La aganglionosis con dilatación proximal corresponde a la acalasia. La hipertrofia del esófago medio no define el divertículo. La fístula traqueoesofágica es una anomalía congénita con aspiración neonatal.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 757"
+    },
+    {
+      "id": "ap-c2-455",
+      "enunciado": "¿Cómo se distinguen el anillo A y el anillo B de Schatzki en el esófago distal?",
+      "alternativas": [
+        "El A se ubica en la unión escamocolumnar; el B está sobre la unión gastroesofágica",
+        "El A es una membrana de la EICH; el B es congénito y aparece en el recién nacido",
+        "El A contiene muscular propia; el B es solo epitelio escamoso sin submucosa",
+        "El A está sobre la unión gastroesofágica con mucosa escamosa; el B en la unión escamocolumnar",
+        "El A aparece en el síndrome de Plummer-Vinson; el B es una membrana congénita del esófago superior"
+      ],
+      "respuesta": 3,
+      "pista": "La mucosa escamosa marca uno de los anillos y la unión escamocolumnar el otro.",
+      "argumento": "Los anillos A se sitúan sobre la unión gastroesofágica y están revestidos por mucosa escamosa; los B se ubican en la unión escamocolumnar. Invertir los niveles es el error típico. La membrana de la EICH y la de Plummer-Vinson son membranas, no anillos. La muscular propia no distingue A de B. El anillo congénito del recién nacido no es la clasificación descrita.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P3",
+      "fuente": "Robbins 10e, p. 757"
+    },
+    {
+      "id": "ap-c2-456",
+      "enunciado": "En un esófago de Barrett con displasia grave, ¿qué hallazgo define el carcinoma intramucoso?",
+      "alternativas": [
+        "Glándulas adosadas o cribiformes que respetan la membrana basal",
+        "Infiltración de la lámina propia por las glándulas displásicas",
+        "Pérdida de células caliciformes con metaplasia escamosa",
+        "Papilas alargadas con eosinófilos intraepiteliales",
+        "Trombosis de vasos submucosos con necrosis de la mucosa"
+      ],
+      "respuesta": 1,
+      "pista": "La displasia grave aún respeta la membrana basal; el carcinoma la cruza.",
+      "argumento": "La infiltración de la lámina propia define el carcinoma intramucoso. Las glándulas adosadas y cribiformes pertenecen a la displasia grave sin invasión. La pérdida de caliciformes no es el criterio de carcinoma. Las papilas alargadas con eosinófilos corresponden al reflujo. La trombosis submucosa con necrosis no forma parte de esta secuencia.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 762"
+    },
+    {
+      "id": "ap-c2-457",
+      "enunciado": "¿Qué rasgo del adenoma gástrico se asocia a mayor riesgo de carcinoma en su interior?",
+      "alternativas": [
+        "Ser múltiple y asentarse en el antro sobre gastritis atrófica",
+        "Mostrar displasia leve",
+        "Tener un tallo pediculado y superficie de frambuesa",
+        "Cubrirse de epitelio foveolar sin inflamación",
+        "Superar los 2 cm de diámetro"
+      ],
+      "respuesta": 4,
+      "pista": "El tamaño pesa más que el número o la forma.",
+      "argumento": "El riesgo de cáncer dentro del adenoma gástrico se correlaciona con el tamaño, sobre todo por encima de 2 cm, donde llega hasta 30%. La multiplicidad y la ubicación antral son frecuentes pero no el eje del riesgo. La displasia leve no equivale al corte de tamaño. El tallo pediculado no define el riesgo. El epitelio foveolar sin inflamación describe un pólipo de glándulas fúndicas.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 774"
+    },
+    {
+      "id": "ap-c2-458",
+      "enunciado": "¿Qué marcadores y qué rasgo nuclear identifican a un tumor neuroendocrino bien diferenciado del tubo digestivo?",
+      "alternativas": [
+        "KIT y DOG1; núcleos alargados en empalizada",
+        "CD20 y CD43; cromatina vesicular con nucléolos grandes",
+        "Sinaptofisina y cromogranina A; cromatina en sal y pimienta",
+        "Desmina y actina de músculo liso; núcleos en cigarro",
+        "Citoqueratina 20 y CDX2; nucléolos prominentes y citoplasma amplio"
+      ],
+      "respuesta": 2,
+      "pista": "El tumor guarda gránulos secretores y un patrón de cromatina característico.",
+      "argumento": "Los tumores neuroendocrinos bien diferenciados expresan sinaptofisina y cromogranina A y muestran cromatina en sal y pimienta. KIT y DOG1 corresponden al GIST. CD20 y CD43 pertenecen a los linfomas B. Desmina y actina identifican músculo liso. Citoqueratina 20 y CDX2 orientan a adenocarcinoma de origen intestinal.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "media",
+      "prioridad": "P3",
+      "fuente": "Robbins 10e, p. 778"
+    },
+    {
+      "id": "ap-c2-459",
+      "enunciado": "¿Qué define el vólvulo intestinal y qué segmento se compromete con mayor frecuencia?",
+      "alternativas": [
+        "Un segmento se invagina en el distal; el íleon terminal",
+        "Una banda fibrosa comprime el asa; el ángulo esplénico",
+        "El asa se hernia por un defecto de la pared; el anillo femoral",
+        "Un asa se retuerce sobre su inserción mesentérica; el sigmoide",
+        "La luz se ocluye por una masa intraluminal; el ciego"
+      ],
+      "respuesta": 3,
+      "pista": "Hay torsión, no telescopaje ni compresión externa.",
+      "argumento": "El vólvulo es la retorsión de un asa sobre su inserción mesentérica, con obstrucción e infarto, y predomina en el sigmoide redundante. La invaginación telescopa un segmento en el distal. La banda fibrosa es una adherencia. La herniación por un defecto de pared es una hernia. La oclusión por masa intraluminal es otra causa de obstrucción.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 781"
+    },
+    {
+      "id": "ap-c2-460",
+      "enunciado": "¿Qué tipo de diarrea produce la deficiencia de lactasa y qué la distingue en el laboratorio?",
+      "alternativas": [
+        "Secretora; persiste en ayuno, es isotónica respecto del plasma y no depende de la dieta",
+        "Osmótica; el líquido supera en más de 50 mOsm al plasma y cede con el ayuno",
+        "Exudativa; heces purulentas que persisten pese al ayuno",
+        "Por malabsorción; esteatorrea que se alivia con el ayuno",
+        "Inflamatoria; disentería de pequeño volumen con tenesmo"
+      ],
+      "respuesta": 1,
+      "pista": "El azúcar no absorbido arrastra agua y la diarrea desaparece si se suspende la leche.",
+      "argumento": "La lactasa deficiente deja lactosa en la luz, que fermenta y arrastra agua: diarrea osmótica, con líquido más concentrado que el plasma y cese con el ayuno. La secretora persiste en ayuno y es isotónica. La exudativa acompaña inflamación y también persiste. La de malabsorción cursa con esteatorrea. La inflamatoria con disentería no es el patrón de la lactosa.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 784"
+    },
+    {
+      "id": "ap-c2-461",
+      "enunciado": "¿Qué lesión es característica de la colitis seudomembranosa y qué mecanismo la genera?",
+      "alternativas": [
+        "Lesiones en volcán desde criptas dañadas; toxinas que ribosilan GTPasas Rho",
+        "Úlceras en matraz de cuello estrecho; invasión por trofozoítos",
+        "Úlceras aftosas en colon descendente; toxina Shiga que frena la síntesis proteica",
+        "Necrosis de la muscular propia; oclusión de la arteria mesentérica inferior",
+        "Apoptosis de criptas sin inflamación; linfocitos T del donante"
+      ],
+      "respuesta": 0,
+      "pista": "El exudado sale de las criptas dañadas y se fusiona en placas.",
+      "argumento": "C. difficile produce lesiones en volcán que se fusionan en seudomembranas, por toxinas que ribosilan GTPasas Rho y alteran el citoesqueleto. La úlcera en matraz es amebiana. Las úlceras aftosas con toxina Shiga corresponden a Shigella. La necrosis de la muscular propia es isquémica. La apoptosis de criptas sin inflamación corresponde a la EICH.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 793"
+    },
+    {
+      "id": "ap-c2-462",
+      "enunciado": "¿Qué lesión del íleon terminal caracteriza a la fiebre tifoidea y qué complicación puede seguir?",
+      "alternativas": [
+        "Úlceras lineales transversales que respetan la muscular propia",
+        "Granulomas no necrosantes con fisuras y fístulas",
+        "Hiperplasia de folículos linfoides sin ulceración ni perforación de la pared",
+        "Pólipos inflamatorios pediculados en la válvula ileocecal",
+        "Placas de Peyer en meseta con úlceras ovaladas que pueden perforarse"
+      ],
+      "respuesta": 4,
+      "pista": "Mire las placas de Peyer del íleon terminal y el eje de sus úlceras.",
+      "argumento": "La fiebre tifoidea produce elevaciones en meseta de las placas de Peyer y úlceras ovaladas alineadas con el eje del íleon, que pueden perforarse. Las úlceras transversales no son el patrón. Los granulomas con fisuras son de Crohn. La hiperplasia folicular sin ulceración no explica la perforación. Los pólipos inflamatorios pertenecen a otras colitis.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P3",
+      "fuente": "Robbins 10e, p. 792"
+    },
+    {
+      "id": "ap-c2-463",
+      "enunciado": "¿Qué distingue al cáncer colorrectal hereditario no poliposo del esporádico por vía APC?",
+      "alternativas": [
+        "Mutaciones de APC con adenomas múltiples y predominio en el colon izquierdo esporádico",
+        "Mutaciones bialélicas de MUTYH con menos de 100 adenomas serrados",
+        "Mutaciones de MSH2 o MLH1 con inestabilidad de microsatélites y colon derecho",
+        "Hipermetilación de MLH1 con BRAF mutado y ausencia de inestabilidad",
+        "Mutaciones de STK11 con pólipos arborizantes y pigmentación mucocutánea"
+      ],
+      "respuesta": 2,
+      "pista": "El defecto está en la reparación de errores de emparejamiento, no en APC.",
+      "argumento": "Lynch se debe a mutaciones heredadas de MSH2 o MLH1, con inestabilidad de microsatélites, tasa de mutación hasta 1.000 veces mayor y predominio en colon ascendente. APC con adenomas múltiples corresponde a la PAF. MUTYH bialélico define la MAP. La hipermetilación de MLH1 con BRAF integra el fenotipo metilador esporádico, no Lynch. STK11 pertenece a Peutz-Jeghers.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 813"
+    },
+    {
+      "id": "ap-c2-464",
+      "enunciado": "¿Qué hallazgo separa a la colitis colágena de la colitis linfocítica?",
+      "alternativas": [
+        "Banda de colágeno subepitelial frente a más de un linfocito cada cinco colonocitos",
+        "Granulomas no necrosantes en cualquier capa frente a criptas ramificadas con abscesos cripticos",
+        "Seudomembranas en volcán frente a úlceras aftosas del colon derecho",
+        "Metaplasia seudopilórica frente a hiperplasia de células de Paneth",
+        "Fibrosis transmural frente a inflamación limitada a la mucosa"
+      ],
+      "respuesta": 0,
+      "pista": "Una engrosa el colágeno bajo el epitelio; la otra aumenta linfocitos sin banda.",
+      "argumento": "La colitis colágena muestra una banda densa de colágeno subepitelial; la linfocítica tiene colágeno normal y más de un linfocito por cada cinco colonocitos, con asociación a enfermedad celiaca. Granulomas y criptas ramificadas sugieren Crohn. Las seudomembranas son de C. difficile. La metaplasia seudopilórica aparece en la EII crónica. La fibrosis transmural es del Crohn.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "media",
+      "prioridad": "P3",
+      "fuente": "Robbins 10e, p. 805"
     }
   ]
 }

@@ -668,6 +668,351 @@
       "dificultad": "media",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 726"
+    },
+    {
+      "id": "ap-c2-431",
+      "enunciado": "¿Qué pared caracteriza a un quiste broncógeno?",
+      "alternativas": [
+        "Epitelio cilíndrico ciliado seudoestratificado con cartílago y glándulas",
+        "Epitelio escamoso queratinizado con glándulas esofágicas y capa muscular",
+        "Epitelio cilíndrico con células caliciformes y una capa de músculo entérico",
+        "Epitelio plano simple mesotelial, sin cartílago ni glándulas",
+        "Epitelio alveolar tapizado por neumocitos de tipo I y II con poros de Kohn"
+      ],
+      "respuesta": 0,
+      "pista": "La pared reproduce la de un bronquio.",
+      "argumento": "El quiste broncógeno tiene pared de epitelio cilíndrico ciliado seudoestratificado con glándulas bronquiales, cartílago y músculo liso, porque deriva de un brote del intestino embrionario anterior. El epitelio escamoso con glándulas esofágicas corresponde al quiste esofágico; el cilíndrico con células caliciformes y músculo entérico al quiste entérico; el plano mesotelial a un quiste pericárdico; y el alveolar con poros de Kohn no forma quiste.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap15",
+        "pulmon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 674"
+    },
+    {
+      "id": "ap-c2-432",
+      "enunciado": "¿Qué función cumple el neumocito de tipo II en el alvéolo normal?",
+      "alternativas": [
+        "Cubre el 95% de la superficie alveolar y realiza el intercambio gaseoso",
+        "Fagocita partículas y se transforma en célula de la insuficiencia cardiaca",
+        "Sintetiza surfactante y regenera neumocitos de tipo I tras la lesión",
+        "Reviste los poros de Kohn y regula el paso de exudado entre alvéolos",
+        "Deposita colágeno en el tabique y organiza las membranas hialinas"
+      ],
+      "respuesta": 2,
+      "pista": "Es la célula que se hiperplasia cuando el epitelio alveolar se repara.",
+      "argumento": "El neumocito de tipo II sintetiza surfactante y actúa como progenitor al dividirse y regenerar neumocitos de tipo I. El tipo I cubre el 95% de la superficie y hace el intercambio gaseoso; la célula de la insuficiencia cardiaca es un macrófago con hemosiderina; los poros de Kohn son comunicaciones entre alvéolos; y el depósito de colágeno con membranas hialinas corresponde a fibrosis y a daño alveolar difuso, no a la función normal del tipo II.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap15",
+        "pulmon"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 674"
+    },
+    {
+      "id": "ap-c2-433",
+      "enunciado": "¿Qué distribución tiene la bronconeumonía en el pulmón?",
+      "alternativas": [
+        "Consolidación de un lóbulo completo con adenopatía hiliar",
+        "Focos parcheados, bilaterales y basales por gravedad",
+        "Nódulos subpleurales aislados de distribución apical",
+        "Cavidades únicas del lóbulo superior con pared fibrosa",
+        "Engrosamiento intersticial difuso con panal subpleural"
+      ],
+      "respuesta": 1,
+      "pista": "El patrón sigue el descenso de las secreciones.",
+      "argumento": "La bronconeumonía produce focos de consolidación parcheados, multilobulares, bilaterales y de predominio basal, porque las secreciones descienden por gravedad. La consolidación de un lóbulo entero es la neumonía lobular; los nódulos apicales subpleurales no son su patrón; la cavidad única superior describe un absceso o una tuberculosis; y el panal subpleural es una neumopatía intersticial crónica.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap15",
+        "pulmon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 708"
+    },
+    {
+      "id": "ap-c2-434",
+      "enunciado": "¿Qué hallazgo histológico define la neumonía en organización criptógena?",
+      "alternativas": [
+        "Membranas hialinas tapizando los alvéolos",
+        "Granulomas no necrosantes peribronquiales",
+        "Panal de abeja subpleural con focos fibroblásticos",
+        "Tapones polipoideos de tejido laxo en conductos alveolares",
+        "Nódulos de colágeno arremolinado con macrófagos cargados de polvo"
+      ],
+      "respuesta": 3,
+      "pista": "El exudado se organiza dentro de la vía aérea, no en el tabique.",
+      "argumento": "La neumonía en organización criptógena muestra tapones polipoideos de tejido conjuntivo laxo, los cuerpos de Masson, en conductos alveolares, alvéolos y bronquiolos, con arquitectura conservada. Las membranas hialinas son del daño alveolar difuso; los granulomas no necrosantes de sarcoidosis o hipersensibilidad; el panal con focos fibroblásticos de la neumonía intersticial habitual; y los nódulos de colágeno arremolinado de la silicosis.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap15",
+        "pulmon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 690"
+    },
+    {
+      "id": "ap-c2-435",
+      "enunciado": "¿Qué rasgo separa la neumonía intersticial inespecífica de la neumonía intersticial habitual?",
+      "alternativas": [
+        "Lesiones uniformes, sin focos fibroblásticos ni panal de abeja",
+        "Predominio en lóbulos superiores con granulomas mal formados",
+        "Focos fibroblásticos junto a cicatrices antiguas y panal subpleural",
+        "Consolidaciones parcheadas con tapones de tejido laxo",
+        "Quistes de pared fina con células de Langerhans y eosinófilos"
+      ],
+      "respuesta": 0,
+      "pista": "La clave es la uniformidad temporal de las lesiones.",
+      "argumento": "La neumonía intersticial inespecífica tiene lesiones de un mismo estadio, sin focos fibroblásticos, panal de abeja, membranas hialinas ni granulomas. Los focos junto a cicatrices antiguas y el panal subpleural pertenecen a la neumonía intersticial habitual; el predominio superior con granulomas mal formados sugiere poliangitis; las consolidaciones con tapones de tejido laxo son la neumonía en organización; y los quistes con células de Langerhans son histiocitosis.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap15",
+        "pulmon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 690"
+    },
+    {
+      "id": "ap-c2-436",
+      "enunciado": "¿Qué ocupa los espacios aéreos en la neumonía intersticial descamativa?",
+      "alternativas": [
+        "Neutrófilos con fibrina organizada en membranas hialinas",
+        "Eosinófilos con cristales de Charcot-Leyden",
+        "Células de Langerhans con núcleos hendidos y CD1a positivo",
+        "Linfocitos T CD4+ con relación CD4/CD8 elevada",
+        "Macrófagos pigmentados con cuerpos laminares fagocitados"
+      ],
+      "respuesta": 4,
+      "pista": "El material intraalveolar proviene del humo, no del epitelio.",
+      "argumento": "La neumonía intersticial descamativa acumula grandes colecciones de macrófagos del fumador, con pigmento marrón pulverulento y cuerpos laminares de surfactante fagocitado, sobre tabiques con fibrosis leve. Los neutrófilos con membranas hialinas son daño alveolar difuso; los eosinófilos con cristales, asma; las células de Langerhans, histiocitosis; y los linfocitos T CD4+, sarcoidosis.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap15",
+        "pulmon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 699"
+    },
+    {
+      "id": "ap-c2-437",
+      "enunciado": "¿Qué material llena los alvéolos en la proteinosis alveolar pulmonar?",
+      "alternativas": [
+        "Fibrina y detritos epiteliales en membranas hialinas",
+        "Precipitados rosados de surfactante, PAS positivos",
+        "Exudado purulento con neutrófilos y restos necróticos",
+        "Moco espeso con espirales de Curschmann",
+        "Colágeno denso con fibroblastos en panal subpleural"
+      ],
+      "respuesta": 1,
+      "pista": "El material retenido es el propio surfactante.",
+      "argumento": "La proteinosis alveolar acumula surfactante en forma de precipitados intraalveolares rosados y homogéneos, positivos con PAS, con hendiduras de colesterol y laminillas normales en la ultraestructura. Las membranas hialinas son fibrina con detritos del daño alveolar difuso; el exudado purulento es neumonía; el moco con espirales es asma; y el colágeno con panal es fibrosis avanzada.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap15",
+        "pulmon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 700"
+    },
+    {
+      "id": "ap-c2-438",
+      "enunciado": "¿Qué hallazgo de inmunofluorescencia define el síndrome de Goodpasture?",
+      "alternativas": [
+        "Depósitos granulares de IgA en el mesangio glomerular",
+        "Depósitos en hielo raspado de C3 en la pared capilar",
+        "Granulomas con necrosis fibrinoide y capilaritis en el pulmón",
+        "Anticuerpos contra el citoplasma de los neutrófilos",
+        "Depósitos lineales de inmunoglobulinas en la membrana basal"
+      ],
+      "respuesta": 4,
+      "pista": "El anticuerpo se une a un antígeno fijo de la membrana basal.",
+      "argumento": "El síndrome de Goodpasture muestra depósitos lineales de inmunoglobulinas a lo largo de las membranas basales alveolares y glomerulares, por autoanticuerpos contra el dominio no colágeno de la cadena α3 del colágeno IV. Los depósitos granulares de IgA son nefropatía por IgA; los de C3 en hielo raspado, glomerulonefritis posinfecciosa; los granulomas con capilaritis, poliangitis con granulomatosis; y los anticuerpos anticitoplasma, vasculitis de pequeño vaso.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap15",
+        "pulmon"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 705"
+    },
+    {
+      "id": "ap-c2-439",
+      "enunciado": "¿Qué hallazgo histológico sostiene el diagnóstico de poliangitis con granulomatosis?",
+      "alternativas": [
+        "Granulomas redondeados y bien definidos, sin necrosis",
+        "Membranas hialinas con neumocitos hiperplásicos",
+        "Capilaritis y granulomas mal formados y dispersos",
+        "Nódulos de colágeno arremolinado con macrófagos cargados de polvo",
+        "Cuerpos de Schaumann e inclusiones asteroides"
+      ],
+      "respuesta": 2,
+      "pista": "El granuloma aquí es desordenado y acompaña a inflamación vascular.",
+      "argumento": "La poliangitis con granulomatosis se reconoce por capilaritis y granulomas mal formados y dispersos, distintos de los granulomas sarcoides redondeados. Los granulomas bien definidos sin necrosis son sarcoidosis; las membranas hialinas con neumocitos hiperplásicos, daño alveolar difuso; los nódulos de colágeno arremolinado, silicosis; y los cuerpos de Schaumann, sarcoidosis.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap15",
+        "pulmon"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 705"
+    },
+    {
+      "id": "ap-c2-440",
+      "enunciado": "¿Qué cambio viral explica una pandemia de gripe?",
+      "alternativas": [
+        "Reemplazo completo de hemaglutinina y neuraminidasa",
+        "Mutaciones puntuales en la hemaglutinina, sin cambio de subtipo",
+        "Pérdida de la neuraminidasa con mayor liberación de viriones",
+        "Reordenamiento del genoma de ocho cadenas sin cambio antigénico",
+        "Mutación del receptor ACE2 del epitelio alveolar"
+      ],
+      "respuesta": 0,
+      "pista": "El virus adquiere genes de una cepa animal.",
+      "argumento": "Las pandemias se deben al desplazamiento antigénico, es decir, al reemplazo completo de la hemaglutinina y la neuraminidasa por recombinación con virus animales. Las mutaciones puntuales sin cambio de subtipo son la desviación antigénica y explican las epidemias; la pérdida de neuraminidasa no define la pandemia; el reordenamiento sin cambio antigénico no basta; y ACE2 es el receptor de los coronavirus, no de la gripe.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap15",
+        "pulmon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 710"
+    },
+    {
+      "id": "ap-c2-441",
+      "enunciado": "¿Qué criterio separa un tumor carcinoide típico de uno atípico?",
+      "alternativas": [
+        "El tamaño tumoral y su localización central o periférica",
+        "La expresión de cromogranina y sinaptofisina",
+        "El nivel de serotonina sérica y la producción de calcitonina",
+        "Las mitosis por 10 campos y la presencia de necrosis",
+        "El amoldamiento nuclear y el efecto de Azzopardi"
+      ],
+      "respuesta": 3,
+      "pista": "El corte es cuantitativo y morfológico.",
+      "argumento": "El carcinoide típico tiene menos de 2 mitosis por 10 campos de gran aumento y carece de necrosis; el atípico suma 2 a 10 mitosis o focos de necrosis, con más pleomorfismo e invasión linfática. El tamaño y la localización no separan los tipos; la cromogranina y la sinaptofisina se expresan en ambos; la serotonina y la calcitonina no definen el grado; y el amoldamiento nuclear con efecto de Azzopardi es del carcinoma de células pequeñas.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap15",
+        "pulmon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 723"
+    },
+    {
+      "id": "ap-c2-442",
+      "enunciado": "¿Qué alteración genética subyace a la linfangioleiomiomatosis?",
+      "alternativas": [
+        "Fusión NAB2-STAT6 por inversión del cromosoma 12",
+        "Mutación del gen supresor TSC2 con activación de mTOR",
+        "Deleción homocigótica de CDKN2A en el brazo 9p",
+        "Inactivación de TP53 y RB con amplificación de MYC",
+        "Mutaciones germinales de BMPR2 con penetrancia incompleta"
+      ],
+      "respuesta": 1,
+      "pista": "El gen mutado frena una vía que los inhibidores pueden bloquear.",
+      "argumento": "La linfangioleiomiomatosis se debe a mutaciones del gen supresor TSC2, regulador negativo de mTOR, con proliferación de células epitelioides perivasculares y quistes que pueden dar neumotórax. La fusión NAB2-STAT6 es del tumor fibroso solitario; la deleción de CDKN2A, del mesotelioma; TP53 y RB, del carcinoma de células pequeñas; y BMPR2, de la hipertensión arterial pulmonar.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap15",
+        "pulmon"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 724"
+    },
+    {
+      "id": "ap-c2-443",
+      "enunciado": "¿Qué perfil inmunohistoquímico corresponde al tumor fibroso solitario pleural?",
+      "alternativas": [
+        "Queratina, calretinina y WT-1 positivos, claudina 4 negativa",
+        "TTF-1 y napsina A positivos, p40 negativo",
+        "CD1a, S100 y CD207 positivos, CD68 negativo",
+        "Cromogranina, sinaptofisina y CD56 positivos",
+        "CD34 y STAT6 positivos, queratina negativa"
+      ],
+      "respuesta": 4,
+      "pista": "La fusión génica deja un marcador nuclear positivo.",
+      "argumento": "El tumor fibroso solitario expresa CD34 y STAT6 y es negativo para queratina, por la fusión NAB2-STAT6. El perfil con queratina, calretinina y WT-1 es del mesotelioma; TTF-1 con napsina A, del adenocarcinoma; CD1a, S100 y CD207, de la histiocitosis de células de Langerhans; y los marcadores neuroendocrinos, de los tumores carcinoides.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap15",
+        "pulmon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 726"
+    },
+    {
+      "id": "ap-c2-444",
+      "enunciado": "¿Qué patrón morfológico caracteriza a las metástasis pulmonares?",
+      "alternativas": [
+        "Consolidación de un lóbulo con broncograma aéreo",
+        "Masa central única con obstrucción bronquial y atelectasia",
+        "Lesión pleural difusa que envuelve todo el pulmón",
+        "Nódulos múltiples delimitados, periféricos y bilaterales",
+        "Cavidad única de pared gruesa en el lóbulo superior"
+      ],
+      "respuesta": 3,
+      "pista": "Llegan por vía hematógena y suelen ser múltiples.",
+      "argumento": "Las metástasis pulmonares dan nódulos delimitados múltiples, periféricos y distribuidos por todos los lóbulos, el patrón en bola de cañón; también pueden ser un nódulo solitario, una lesión endobronquial o pleural, o una consolidación neumónica. La consolidación lobar con broncograma es neumonía; la masa central única con atelectasia, un carcinoma primario; la lesión pleural difusa, mesotelioma; y la cavidad única superior, absceso o tuberculosis.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap15",
+        "pulmon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 724"
+    },
+    {
+      "id": "ap-c2-445",
+      "enunciado": "¿Qué define el neumotórax a tensión?",
+      "alternativas": [
+        "Aire pleural que se reabsorbe solo, sin cambios de presión",
+        "Rotura de bullas apicales con colapso parcial y recidivas",
+        "Válvula antirretorno pleural con presión creciente",
+        "Derrame purulento tabicado con adherencias",
+        "Aire que disecciona el estroma pulmonar y alcanza el mediastino o el cuello"
+      ],
+      "respuesta": 2,
+      "pista": "El aire entra en la inspiración y no sale.",
+      "argumento": "En el neumotórax a tensión el defecto pleural funciona como válvula antirretorno: el aire entra con cada inspiración y no sale, la presión pleural crece y comprime el mediastino y el pulmón contralateral. El aire que se reabsorbe solo es el neumotórax espontáneo simple; la rotura de bullas apicales con recidivas es el espontáneo idiopático; el derrame purulento tabicado es un empiema; y el aire que disecciona el estroma es el enfisema intersticial.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap15",
+        "pulmon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 726"
     }
   ]
 }

@@ -96,17 +96,17 @@
     },
     {
       "id": "ap-c2-363",
-      "enunciado": "Varón de 16 años con dolor y masa en la rodilla; la imagen muestra lesión destructiva mixta en la metáfisis femoral distal y la biopsia, células malignas productoras de osteoide. ¿Diagnóstico?",
+      "enunciado": "¿Qué criterio histológico define al osteosarcoma y qué región del hueso afecta de preferencia?",
       "alternativas": [
-        "Osteosarcoma, el tumor óseo maligno primario más frecuente fuera del mieloma",
-        "Condrosarcoma convencional, propio de la metáfisis femoral en adolescentes",
-        "Sarcoma de Ewing, el sarcoma óseo más frecuente de la diáfisis en niños",
-        "Tumor de células gigantes, la lesión epifisaria más común de la rodilla",
-        "Metástasis ósea, el tumor maligno más frecuente del esqueleto en todas las edades y con lesiones múltiples"
+        "Sábanas de células pequeñas redondas con glucógeno y rosetas de Homer-Wright diafisarias",
+        "Células malignas productoras de osteoide, en la metáfisis de los huesos largos",
+        "Nódulos de cartílago translúcido con matriz mixoide que infiltran la médula",
+        "Células mononucleares ovales con osteoclastos reactivos de cien o más núcleos",
+        "Trabéculas de hueso trenzado con osteoblastos prominentes en un nido menor de 2 cm"
       ],
-      "respuesta": 0,
-      "pista": "La clave histológica es la matriz que producen las células malignas.",
-      "argumento": "Células malignas que producen osteoide definen osteosarcoma, el primario maligno más frecuente del hueso excluidos los mielomas, con 75% antes de los 20 años y predilección metafisaria cerca de la rodilla. El condrosarcoma aparece en adultos y produce cartílago; el Ewing es diafisario, de células pequeñas redondas y sin osteoide; el tumor de células gigantes es epifisario y benigno; la metástasis puede ser el maligno más frecuente del esqueleto, pero no produce osteoide en un adolescente.",
+      "respuesta": 1,
+      "pista": "La matriz que produce la célula maligna define el diagnóstico.",
+      "argumento": "El criterio es la producción de osteoide por células malignas, en la metáfisis de huesos largos, con casi la mitad en fémur distal o tibia proximal. Las sábanas de células redondas con glucógeno y rosetas de Homer-Wright son del Ewing; los nódulos de cartílago que infiltran la médula son del condrosarcoma; las células mononucleares con osteoclastos gigantes son del tumor de células gigantes; y el nido cortical menor de 2 cm es un osteoma osteoide.",
       "tipo": "directa",
       "tags": [
         "c2",
@@ -188,17 +188,17 @@
     },
     {
       "id": "ap-c2-367",
-      "enunciado": "Niño de 12 años con dolor, fiebre y leucocitosis; radiografía lítica diafisaria con reacción perióstica en piel de cebolla. ¿Diagnóstico y base molecular?",
+      "enunciado": "¿Qué tríada de localización, histología y genética define al sarcoma de Ewing?",
       "alternativas": [
-        "Sarcoma de Ewing; fusión EWSR1-FLI1 por t(11;22)",
-        "Osteosarcoma; fusión EWSR1-FLI1, células productoras de osteoide y localización metafisaria",
-        "Osteomielitis aguda; cultivo positivo y ausencia de translocación",
-        "Condrosarcoma mesenquimatoso; fusión SS18-SSX por t(X;18)",
-        "Tumor de células gigantes; mutación de la histona 3.3 y RANKL"
+        "Metáfisis con células productoras de osteoide y fusión EWSR1-FLI1 por t(11;22)",
+        "Epífisis con células mononucleares y osteoclastos reactivos, sin translocación",
+        "Diáfisis con células pequeñas redondas y glucógeno, y fusión EWSR1-FLI1 por t(11;22)",
+        "Diáfisis con células pequeñas redondas y fusión SS18-SSX por t(X;18)",
+        "Metáfisis con células fusiformes y reacción perióstica en piel de cebolla, sin fusión"
       ],
-      "respuesta": 0,
-      "pista": "El cuadro simula infección, pero la translocación define el tumor.",
-      "argumento": "El sarcoma de Ewing es diafisario, de células pequeñas redondas, con fiebre y leucocitosis que simulan osteomielitis, reacción en piel de cebolla y fusión EWSR1-FLI1. El osteosarcoma es metafisario y productor de osteoide; la osteomielitis no tiene translocación; el condrosarcoma mesenquimatoso produce cartílago y el tumor de células gigantes es epifisario y benigno.",
+      "respuesta": 2,
+      "pista": "Sitio diafisario, glucógeno citoplasmático y una fusión del cromosoma 22.",
+      "argumento": "El sarcoma de Ewing se define por células pequeñas redondas con glucógeno en la diáfisis, más la fusión EWSR1-FLI1 por t(11;22). Las opciones metafisarias con osteoide describen el osteosarcoma; la epifisaria con osteoclastos reactivos corresponde al tumor de células gigantes; SS18-SSX por t(X;18) es del sarcoma sinovial; y la piel de cebolla sin fusión no identifica la entidad.",
       "tipo": "directa",
       "tags": [
         "c2",
@@ -211,17 +211,17 @@
     },
     {
       "id": "ap-c2-368",
-      "enunciado": "Mujer de 32 años con lesión lítica expansiva en la epífisis femoral distal. ¿Qué tumor es y cuál es su mecanismo?",
+      "enunciado": "¿Qué mecanismo explica la osteólisis del tumor de células gigantes y en qué región asienta?",
       "alternativas": [
-        "Osteosarcoma metafisario con osteoide maligno, células gigantes atípicas reactivas y mutación de RB hasta en 70%",
-        "Sarcoma de Ewing diafisario con células pequeñas redondas y EWSR1-FLI1",
-        "Condrosarcoma de células claras epifisario con matriz cartilaginosa e IDH",
-        "Metástasis ósea lítica de un carcinoma, sin células gigantes neoplásicas",
-        "Tumor de células gigantes: precursores osteoblásticos con RANKL y osteoclastos reactivos"
+        "Precursores osteoblásticos con RANKL que reclutan osteoclastos reactivos, en la epífisis",
+        "Células malignas productoras de osteoide con mutación de RB, en la metáfisis femoral distal",
+        "Sábanas de células pequeñas redondas con EWSR1-FLI1 que destruyen la cortical diafisaria",
+        "Cartílago neoplásico con IDH1 mutado que infiltra la epífisis y la metáfisis",
+        "Metástasis de carcinoma con células gigantes neoplásicas y sin expresión de RANKL"
       ],
-      "respuesta": 4,
-      "pista": "La localización epifisaria en adulto joven y el RANKL apuntan al osteoclastoma.",
-      "argumento": "El tumor de células gigantes nace en la epífisis, entre la tercera y quinta décadas, con precursores osteoblásticos que expresan RANKL y reclutan osteoclastos no neoplásicos; es benigno pero localmente agresivo. El osteosarcoma es metafisario, el Ewing diafisario, el condrosarcoma de células claras también es epifisario pero produce cartílago, y la metástasis no muestra este patrón de células gigantes.",
+      "respuesta": 0,
+      "pista": "La célula neoplásica no es el osteoclasto: es el precursor que lo recluta.",
+      "argumento": "Las células neoplásicas son precursores de osteoblastos que expresan RANKL y reclutan osteoclastos maduros no neoplásicos, en la epífisis. El osteosarcoma produce osteoide en la metáfisis; las células pequeñas redondas con EWSR1-FLI1 son del Ewing diafisario; el cartílago con IDH1 es del condrosarcoma de células claras; y la metástasis no muestra este patrón de RANKL con osteoclastos reactivos.",
       "tipo": "directa",
       "tags": [
         "c2",
@@ -372,17 +372,17 @@
     },
     {
       "id": "ap-c2-375",
-      "enunciado": "Hombre de 50 años con artritis aguda de la primera metatarsofalángica; el líquido muestra cristales finos en aguja dentro de neutrófilos. ¿Diagnóstico y mecanismo?",
+      "enunciado": "¿Qué cristal define a la gota y qué mecanismo desencadena el ataque agudo?",
       "alternativas": [
-        "Seudogota; cristales de pirofosfato que activan el complemento",
-        "Artritis séptica; bacterias que atraen neutrófilos por endotoxina y destruyen el cartílago en días",
-        "Artritis reumatoide; ACPA que activa el inflamasoma en macrófagos",
-        "Artrosis; cristales de hidroxiapatita que irritan la sinovial",
-        "Gota; urato monosódico que activa el inflamasoma y libera IL-1"
+        "Pirofosfato cálcico dihidrato en cristales romboides que activan el inflamasoma",
+        "Hidroxiapatita que irrita la sinovial y produce degeneración mecánica del cartílago",
+        "Complejos inmunes con ACPA que fijan complemento y erosionan la sinovial",
+        "Bacterias que llegan por vía hematógena y destruyen el cartílago de forma permanente",
+        "Urato monosódico en aguja fagocitado por neutrófilos, con inflamasoma e IL-1"
       ],
       "respuesta": 4,
-      "pista": "Cristales en aguja dentro de neutrófilos y un metabolito del ácido úrico.",
-      "argumento": "La gota se debe a cristales de urato monosódico, con hiperuricemia sobre 6,8 mg/dl por excreción renal reducida; los macrófagos y neutrófilos los fagocitan, activan el inflamasoma y liberan IL-1. La seudogota tiene cristales romboides de pirofosfato, la artritis séptica es bacteriana, la artritis reumatoide no se diagnostica por cristales y la artrosis no cursa con artritis aguda por urato.",
+      "pista": "Cristales finos en aguja y un metabolito del ácido úrico.",
+      "argumento": "La gota se debe a cristales de urato monosódico en aguja, con hiperuricemia por excreción renal reducida; macrófagos y neutrófilos los fagocitan, activan el inflamasoma y liberan IL-1. El pirofosfato forma cristales romboides en la seudogota; la hidroxiapatita irrita la sinovial sin este cuadro; los complejos con ACPA son de la artritis reumatoide; y las bacterias corresponden a la artritis séptica.",
       "tipo": "directa",
       "tags": [
         "c2",
@@ -530,6 +530,52 @@
       "dificultad": "media",
       "prioridad": "P2",
       "fuente": "Robbins 10e, p. 1211-1212"
+    },
+    {
+      "id": "ap-c2-532",
+      "enunciado": "¿Qué define histológicamente a la displasia fibrosa y qué mecanismo la produce?",
+      "alternativas": [
+        "Trabéculas rectilíneas con osteoblastos en empalizada sobre estroma mixoide y APC mutado",
+        "Nódulos circunscritos de cartílago hialino intramedular con calcificaciones centrales en anillo e IDH1 mutado",
+        "Trabéculas curvilíneas de hueso inmaduro sin reborde osteoblástico en estroma fibroso y GNAS1 activado",
+        "Fascículos de colágeno denso paralelos con CTNNB1 mutado que infiltran músculo sin metastatizar",
+        "Espacios hemorrágicos tabicados por células fusiformes con USP6 reordenado y hueso azul metaplásico reactivo"
+      ],
+      "respuesta": 2,
+      "pista": "Observe el borde de las trabéculas y el gen que codifica la subunidad estimuladora de Gs.",
+      "argumento": "Trabéculas curvilíneas de hueso inmaduro, sin reborde osteoblástico, en un estroma fibroblástico, con mutación somática con ganancia de función de GNAS1 que activa Gs de forma constitutiva y altera la diferenciación osteoblástica. Las trabéculas rectilíneas con osteoblastos en empalizada y APC no corresponden a ninguna lesión del capítulo; el nódulo de cartílago hialino con IDH1 es un encondroma; los fascículos de colágeno con CTNNB1 son del tumor desmoide; y los espacios hemorrágicos con USP6 son del quiste óseo aneurismático.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap26",
+        "huesos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 1195-1196"
+    },
+    {
+      "id": "ap-c2-533",
+      "enunciado": "¿Qué morfología y qué alteración molecular definen al quiste óseo aneurismático?",
+      "alternativas": [
+        "Nódulo de cartílago hialino intramedular con calcificaciones centrales e IDH1 o IDH2 mutado",
+        "Proliferación de fibroblastos en patrón estoriforme con macrófagos espumosos y sin translocación",
+        "Fascículos de células fusiformes uniformes con estructuras seudoglandulares y SS18-SSX",
+        "Sábanas de células pequeñas redondas con glucógeno abundante y fusión EWSR1-FLI1 t(11;22)",
+        "Espacios hemorrágicos multiloculados con tabiques de células fusiformes y reordenamiento de USP6"
+      ],
+      "respuesta": 4,
+      "pista": "Una lesión lítica expansiva con niveles hidroaéreos y una translocación del cromosoma 17p13.",
+      "argumento": "Espacios hemorrágicos multiloculados separados por tabiques de células fusiformes, con células gigantes tipo osteoclasto y hueso azul metaplásico en un tercio de los casos; cerca del 70% tiene reordenamiento de 17p13 que fusiona USP6 a promotores activos en osteoblastos. El nódulo de cartílago hialino con IDH es un encondroma; el patrón estoriforme con macrófagos espumosos es el defecto cortical fibroso; los fascículos con estructuras seudoglandulares y SS18-SSX son del sarcoma sinovial; y las sábanas de células redondas con EWSR1-FLI1 del sarcoma de Ewing.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap26",
+        "huesos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 1194-1195"
     }
   ]
 }

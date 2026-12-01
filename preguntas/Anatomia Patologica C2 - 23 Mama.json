@@ -27,15 +27,15 @@
     },
     {
       "id": "ap-c2-293",
-      "enunciado": "Mujer de 60 años con masa mamaria palpable. ¿Qué conjunto de rasgos orienta a malignidad?",
+      "enunciado": "¿Qué rasgos clínicos de una masa mamaria orientan a malignidad?",
       "alternativas": [
-        "Redondeada, elástica, móvil y de bordes netos, sin infiltrar los planos",
-        "Blanda y fluctuante, que se colapsa por completo con la punción con aguja fina",
-        "Múltiple y bilateral, con crecimiento cíclico que sigue al ciclo menstrual",
-        "Subareolar, con secreción lechosa bilateral y sin masa definida",
-        "Dura, irregular, fija a planos y con retracción cutánea"
+        "Dura, irregular, fija a los planos y con retracción de piel",
+        "Redondeada, elástica, móvil y sin infiltrar los planos",
+        "Blanda y fluctuante, que se colapsa por completo con la punción",
+        "Múltiple y bilateral, con crecimiento que sigue al ciclo menstrual",
+        "Subareolar, con secreción lechosa bilateral y sin masa palpable"
       ],
-      "respuesta": 4,
+      "respuesta": 0,
       "pista": "Compare consistencia, movilidad y bordes, no el tamaño.",
       "argumento": "La masa maligna es dura y escirrosa por reacción desmoplásica, de bordes irregulares, fija a los planos y con retracción de piel o pezón. La redondeada, elástica y móvil de bordes netos es el patrón benigno del fibroadenoma y del quiste; la que se colapsa con la punción es un quiste simple; la múltiple, bilateral y cíclica corresponde a cambios fibroquísticos; y la subareolar con secreción lechosa es galactorrea.",
       "tipo": "directa",
@@ -119,17 +119,17 @@
     },
     {
       "id": "ap-c2-297",
-      "enunciado": "Mamografía con calcificaciones pequeñas, irregulares, numerosas y agrupadas. ¿Cuál es el diagnóstico más probable?",
+      "enunciado": "¿Qué tipo de calcificaciones mamográficas son sospechosas de malignidad y qué lesión producen de forma típica?",
       "alternativas": [
-        "Fibroadenoma hialinizado",
-        "Quistes apocrinos",
-        "Carcinoma ductal in situ",
-        "Lesión esclerosante compleja",
-        "Papiloma de grandes conductos"
+        "Gruesas y dispersas, asociadas a quistes apocrinos y adenosis esclerosante",
+        "Uniformes y bilaterales, habituales en el carcinoma lobulillar in situ",
+        "Aisladas y amorfas, propias del papiloma de grandes conductos",
+        "Pequeñas, irregulares, numerosas y agrupadas, típicas del CDIS",
+        "Densas y estrelladas, características de la esteatonecrosis"
       ],
-      "respuesta": 2,
-      "pista": "Las calcificaciones sospechosas son pequeñas, irregulares, numerosas y agrupadas.",
-      "argumento": "Calcificaciones pequeñas, irregulares, numerosas y agrupadas son el rasgo mamográfico típico del CDIS. El fibroadenoma hialinizado, los quistes apocrinos y la adenosis esclerosante producen calcificaciones benignas, habitualmente gruesas y dispersas; la lesión esclerosante compleja y el papiloma de grandes conductos se presentan como masa o secreción, sin este patrón agrupado.",
+      "respuesta": 3,
+      "pista": "Piense en el patrón agrupado que obliga a biopsiar.",
+      "argumento": "Calcificaciones pequeñas, irregulares, numerosas y agrupadas son el rasgo mamográfico típico del CDIS, por secreción o necrosis, y su forma habitual de detección. Las gruesas y dispersas acompañan quistes apocrinos, fibroadenomas hialinizados o adenosis esclerosante; el CLIS no calcifica ni forma densidades; el papiloma de grandes conductos se manifiesta por secreción y no por un patrón agrupado difuso; y la esteatonecrosis calcifica tras necrosis grasa, no con esta morfología.",
       "tipo": "directa",
       "tags": [
         "c2",
@@ -211,17 +211,17 @@
     },
     {
       "id": "ap-c2-301",
-      "enunciado": "Mamografía negativa en una mujer con masa palpable y mama densa. ¿Cuál es el siguiente paso y por qué?",
+      "enunciado": "¿Qué son los restos de la línea de leche y qué producen?",
       "alternativas": [
-        "Repetir la mamografía en 6 meses",
-        "Biopsia quirúrgica a ciegas del cuadrante",
-        "Tomografía de tórax y abdomen",
-        "Ecografía y RM de la mama",
-        "Solo control clínico anual"
+        "Restos de conductos embrionarios que forman quistes de inclusión en la dermis del pezón",
+        "Extensión del sistema ductal al tejido subcutáneo de la axila",
+        "Inversión congénita del pezón con hipoplasia del músculo areolar",
+        "Lobulillos ectópicos en la grasa axilar sin conexión con el pezón",
+        "Pezones o mamas supernumerarios con tumefacción premenstrual ocasional"
       ],
-      "respuesta": 3,
-      "pista": "La mamografía no lo ve todo: complete con otro método de imagen.",
-      "argumento": "La mamografía bidimensional deja sin ver hasta 10% de los carcinomas invasivos (tejido denso, tumor pequeño, crecimiento difuso, cercanía a la pared torácica); se complementa con ecografía, que separa sólido de quístico, y RM por el realce de la hipervascularización. Repetir la mamografía retrasa el diagnóstico; la biopsia a ciegas no se indica sin guía; la tomografía busca metástasis, no caracteriza la masa; y el control clínico anual es insuficiente ante una masa palpable.",
+      "respuesta": 4,
+      "pista": "Piense en la migración embrionaria del epitelio desde la axila al periné.",
+      "argumento": "Los restos de la línea de leche son pezones o mamas supernumerarios por persistencia de los engrosamientos epidérmicos que se forman desde la axila hasta el periné; rara vez originan patología y suelen dar tumefacción dolorosa premenstrual. La extensión del sistema ductal a la axila es la cola axilar de Spence; la inversión congénita del pezón es una anomalía benigna aparte; los lobulillos ectópicos sin conexión con el pezón no definen la línea; y los quistes de inclusión de la dermis del pezón no son restos mamarios.",
       "tipo": "directa",
       "tags": [
         "c2",
@@ -230,7 +230,7 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 1040"
+      "fuente": "Robbins 10e, p. 1038"
     },
     {
       "id": "ap-c2-302",
@@ -323,6 +323,213 @@
       "dificultad": "facil",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 1061"
+    },
+    {
+      "id": "ap-c2-511",
+      "enunciado": "¿Cuál es el mecanismo del absceso subareolar recurrente o enfermedad de Zuska?",
+      "alternativas": [
+        "Dilatación de los conductos con secreción espesa y macrófagos espumosos",
+        "Infección por Staphylococcus aureus en el primer mes de lactancia",
+        "Metaplasia escamosa queratinizante del conducto con obstrucción y rotura",
+        "Granulomas centrados en lobulillos con vacuolas lipídicas y corinebacterias",
+        "Infiltrado linfocítico periductal con membranas basales engrosadas"
+      ],
+      "respuesta": 2,
+      "pista": "El epitelio del conducto cambia y un tapón lo obstruye desde dentro.",
+      "argumento": "La metaplasia escamosa queratinizante de la porción profunda del conducto obstruye la luz con queratina, el conducto se rompe y la queratina libre desencadena inflamación granulomatosa. La dilatación con secreción espesa y macrófagos espumosos es la ectasia ductal; la infección por S. aureus del primer mes de lactancia es la mastitis aguda; los granulomas lobulillares con vacuolas lipídicas y corinebacterias corresponden a la mastitis granulomatosa neutrofílica quística; y el infiltrado linfocítico periductal es la mastopatía linfocítica.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap23",
+        "mama"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 1040-1041"
+    },
+    {
+      "id": "ap-c2-512",
+      "enunciado": "¿Qué hallazgo histológico define la ectasia ductal?",
+      "alternativas": [
+        "Ácinos comprimidos que giran en remolino, con margen bien delimitado",
+        "Necrosis licuefactiva con células gigantes y calcificaciones",
+        "Granulomas centrados en lobulillos con vacuolas lipídicas",
+        "Ejes fibrovasculares ramificados dentro de un conducto dilatado",
+        "Conductos dilatados con secreción espesa y macrófagos espumosos"
+      ],
+      "respuesta": 4,
+      "pista": "El conducto está dilatado y lleno de material, sin necrosis grasa.",
+      "argumento": "La ectasia ductal muestra conductos dilatados con secreción espesa y macrófagos espumosos, y la inflamación crónica periductal con fibrosis retrae después piel y pezón. Los ácinos en remolino con margen delimitado son la adenosis esclerosante; la necrosis licuefactiva con células gigantes es la esteatonecrosis; los granulomas lobulillares con vacuolas lipídicas son la mastitis granulomatosa; y los ejes fibrovasculares intraluminales corresponden al papiloma.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap23",
+        "mama"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 1041"
+    },
+    {
+      "id": "ap-c2-513",
+      "enunciado": "¿Qué caracteriza a los quistes de los cambios fibroquísticos?",
+      "alternativas": [
+        "Revestimiento apocrino eosinófilo granular y contenido marrón azulado",
+        "Revestimiento escamoso queratinizado con queratina laminada y detritus",
+        "Epitelio columnar mucinoso con células caliciformes y moco",
+        "Atipia citológica marcada con pérdida de la capa mioepitelial",
+        "Pared fibrosa hialinizada sin revestimiento epitelial"
+      ],
+      "respuesta": 0,
+      "pista": "El revestimiento cambia de tipo y el líquido es marrón azulado.",
+      "argumento": "Los quistes fibroquísticos nacen de la dilatación y fusión de lobulillos y muestran metaplasia apocrina de citoplasma eosinófilo granular, contenido marrón azulado (quistes de cúpula azul) y calcificaciones frecuentes. El revestimiento escamoso queratinizado pertenece a la metaplasia de los conductos galactóforos; el epitelio columnar con células caliciformes no es mamario; la atipia con pérdida del mioepitelio corresponde a carcinoma; y la pared fibrosa sin epitelio es una cicatriz.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap23",
+        "mama"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 1042"
+    },
+    {
+      "id": "ap-c2-514",
+      "enunciado": "¿Qué rasgo separa la adenosis esclerosante del carcinoma infiltrante?",
+      "alternativas": [
+        "Cordones sólidos de células que atraviesan el estroma",
+        "Ácinos comprimidos en remolino y margen lesional bien delimitado",
+        "Atipia nuclear marcada con mitosis frecuentes",
+        "Reacción desmoplásica intensa con retracción de la piel y del pezón",
+        "Nidos epiteliales que infiltran la grasa perilesional"
+      ],
+      "respuesta": 1,
+      "pista": "Mire la arquitectura: los ácinos giran y el borde no invade.",
+      "argumento": "En la adenosis esclerosante los ácinos quedan comprimidos y distorsionados por fibrosis, giran en remolino y el margen es bien delimitado, y aun así puede presentarse como masa, densidad o calcificaciones. Los cordones sólidos que atraviesan el estroma y los nidos que infiltran la grasa describen al carcinoma; la atipia nuclear con mitosis frecuentes es del carcinoma; y la desmoplasia con retracción cutánea acompaña al carcinoma infiltrante. La lesión esclerosante compleja suma papiloma e hiperplasia, y la cicatriz radial imita al carcinoma con un nido central de túbulos en estroma hialinizado y proyecciones radiadas.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap23",
+        "mama"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 1043-1044"
+    },
+    {
+      "id": "ap-c2-515",
+      "enunciado": "¿Qué distingue el patrón papilar del micropapilar en el carcinoma ductal in situ?",
+      "alternativas": [
+        "El papilar presenta necrosis central con calcificaciones lineales y ramificadas",
+        "El papilar tiene ejes fibrovasculares verdaderos y el micropapilar no",
+        "El micropapilar llena los conductos con células en anillo de sello",
+        "El micropapilar forma espacios cribiformes en molde",
+        "El micropapilar forma papilas verdaderas con eje conectivo central"
+      ],
+      "respuesta": 1,
+      "pista": "Uno de los dos patrones no tiene eje conectivo en sus proyecciones.",
+      "argumento": "La papila verdadera tiene eje fibrovascular revestido de células tumorales y sin capa mioepitelial, mientras la proyección micropapilar es un bulbo sin eje. La necrosis central con calcificaciones lineales y ramificadas define el patrón comedoniano; las células en anillo de sello pertenecen al carcinoma lobulillar; los espacios cribiformes en molde definen el patrón cribiforme; y atribuir ejes verdaderos al micropapilar invierte los dos patrones.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap23",
+        "mama"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 1053-1054"
+    },
+    {
+      "id": "ap-c2-516",
+      "enunciado": "¿Qué define al carcinoma de mama con patrón medular?",
+      "alternativas": [
+        "Túbulos bien formados en un estroma fibroso abundante",
+        "Grupos celulares flotando en lagos de mucina extracelular",
+        "Células no cohesivas en anillo de sello que infiltran el estroma en una sola hilera",
+        "Papilas verdaderas con eje fibrovascular revestido de tumor",
+        "Láminas sólidas de células grandes, infiltrado linfoplasmocítico y borde compresivo"
+      ],
+      "respuesta": 4,
+      "pista": "Busque el infiltrado inflamatorio en el borde de una masa sólida.",
+      "argumento": "El patrón medular son láminas sólidas de células grandes con infiltrado linfoplasmocítico, borde compresivo y CDIS mínimo, propio del triple negativo y de más de la mitad de los cánceres de portadoras de BRCA1. Los túbulos en estroma fibroso definen el carcinoma tubular; los lagos de mucina, el mucinoso; las células en anillo de sello en una sola hilera, el lobulillar infiltrante; y las papilas verdaderas, el papilar.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap23",
+        "mama"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 1058"
+    },
+    {
+      "id": "ap-c2-517",
+      "enunciado": "¿Qué distingue a BRCA1 de BRCA2 en el cáncer de mama hereditario?",
+      "alternativas": [
+        "BRCA1 se hereda de forma recesiva y BRCA2 de forma dominante",
+        "BRCA1 amplifica HER2 y BRCA2 pierde cadherina E",
+        "BRCA1 predomina en triple negativo y BRCA2 en tumores RE positivos y cáncer masculino",
+        "BRCA1 repara por unión de extremos no homólogos y BRCA2 por recombinación homóloga del ADN",
+        "BRCA1 se asocia a carcinoma gástrico difuso y BRCA2 a Li-Fraumeni"
+      ],
+      "respuesta": 2,
+      "pista": "Uno de los dos explica el cáncer de mama en el hombre.",
+      "argumento": "Ambos se heredan de forma autosómica dominante y reparan roturas de doble cadena por recombinación homóloga, pero BRCA1 produce sobre todo triple negativo y BRCA2 sobre todo tumores RE positivos, además del cáncer de mama masculino. La herencia recesiva es falsa para los dos; la amplificación de HER2 y la pérdida de cadherina E son mecanismos de otros tumores; la unión de extremos no homólogos no es su vía; y el carcinoma gástrico difuso corresponde a CDH1 y Li-Fraumeni a TP53.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap23",
+        "mama"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 1047-1049"
+    },
+    {
+      "id": "ap-c2-518",
+      "enunciado": "¿Cuál es la secuencia de la vía luminal de carcinogénesis mamaria?",
+      "alternativas": [
+        "Atipia epitelial plana e hiperplasia atípica, con ganancia de 1q y pérdida de 16q",
+        "Amplificación de HER2 sin lesión precursora reconocida",
+        "Precursor lobulillar RE negativo con TP53 mutado desde el inicio y genoma inestable",
+        "Pérdida bialélica de CDH1 en células en anillo de sello",
+        "Mutación germinal de BRCA1 con inestabilidad genómica"
+      ],
+      "respuesta": 0,
+      "pista": "Es la vía más frecuente y tiene precursoras reconocibles en la biopsia.",
+      "argumento": "La vía luminal avanza desde la atipia epitelial plana y las hiperplasias ductal y lobulillar atípicas, con ganancia de 1q, pérdida de 16q y PIK3CA activado, y la mayoría de esas lesiones no progresa. La amplificación de HER2 sin precursor define la vía HER2; el precursor lobulillar RE negativo con TP53 es la vía triple negativa; la pérdida de CDH1 con anillo de sello corresponde al carcinoma lobulillar; y BRCA1 germinal es la vía hereditaria, no la luminal esporádica.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap23",
+        "mama"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 1051"
+    },
+    {
+      "id": "ap-c2-519",
+      "enunciado": "¿Qué tres parámetros integra el grado histológico de Nottingham?",
+      "alternativas": [
+        "Tamaño tumoral, ganglios afectados y metástasis a distancia",
+        "Receptores de estrógeno, progesterona y HER2",
+        "Extensión ductal, estado de márgenes y necrosis central",
+        "Invasión linfovascular, grado nuclear y tipo histológico",
+        "Formación de túbulos, pleomorfismo nuclear y tasa mitótica"
+      ],
+      "respuesta": 4,
+      "pista": "Son tres rasgos que se cuentan al microscopio.",
+      "argumento": "Nottingham suma formación de túbulos, pleomorfismo nuclear y tasa mitótica; el grado 3 muestra sábanas sólidas irregulares, núcleos pleomórficos grandes, alta proliferación y necrosis. Tamaño, ganglios y metástasis forman el TNM; RE, RP y HER2 son factores predictivos; la extensión ductal y los márgenes pertenecen al CDIS; y la invasión linfovascular es un factor pronóstico aparte.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap23",
+        "mama"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 1056"
     }
   ]
 }

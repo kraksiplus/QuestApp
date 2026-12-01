@@ -277,6 +277,144 @@
       "dificultad": "media",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 893"
+    },
+    {
+      "id": "ap-c2-473",
+      "enunciado": "En la pancreatitis hereditaria, ¿qué distingue la mutación de PRSS1 de la de SPINK1?",
+      "alternativas": [
+        "PRSS1 pierde función del inhibidor de tripsina y se hereda de forma recesiva; SPINK1 gana función y es dominante",
+        "PRSS1 altera el canal aniónico CFTR y SPINK1 el sensor de calcio CASR de la célula acinar",
+        "PRSS1 gana función en la tripsina catiónica y es dominante; SPINK1 pierde el inhibidor y es recesiva",
+        "Ambas son mutaciones de pérdida de función del mismo inhibidor y se heredan de forma recesiva",
+        "PRSS1 corresponde al gen CFTR y SPINK1 a la quimotripsina C que degrada la tripsina en el duodeno"
+      ],
+      "respuesta": 2,
+      "pista": "Una proteína es la enzima y la otra su inhibidor.",
+      "argumento": "PRSS1 (7q34) codifica la tripsina catiónica: su mutación es ganancia de función que impide la autoinactivación y se hereda de forma autosómica dominante; SPINK1 (5q32) es el inhibidor de tripsina, su pérdida de función aumenta la actividad enzimática y es recesiva. Invertir función o herencia es el error. CFTR es el canal aniónico, CASR el sensor de calcio y CTRC la quimotripsina C que degrada tripsina, genes distintos de PRSS1 y SPINK1. El denominador común de las formas hereditarias es una actividad de tripsina aumentada o mantenida.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap19",
+        "pancreas"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 884"
+    },
+    {
+      "id": "ap-c2-474",
+      "enunciado": "¿Qué hallazgos histológicos caracterizan la pancreatitis crónica alcohólica?",
+      "alternativas": [
+        "Fibrosis perilobulillar con dilatación ductal, tapones proteicos y calcificaciones intraluminales",
+        "Necrosis de ácinos y conductos con hemorragia intersticial y saponificación de la grasa",
+        "Fibrosis estoriforme con flebitis obliterante e infiltrado denso de células plasmáticas IgG4",
+        "Quistes revestidos por epitelio cúbico rico en glucógeno y cápsula fibrosa delgada",
+        "Proliferación papilar mucinosa intraductal con atipia epitelial y dilatación del conducto principal"
+      ],
+      "respuesta": 0,
+      "pista": "Mire los conductos: están dilatados y llenos de material.",
+      "argumento": "La forma alcohólica muestra fibrosis perilobulillar, dilatación ductal con tapones de proteínas y calcificaciones intraluminales, atrofia y pérdida acinar, con islotes relativamente conservados dentro de la esclerosis. La necrosis con hemorragia y saponificación es de la pancreatitis aguda. La fibrosis estoriforme con flebitis e IgG4 define la autoinmunitaria tipo 1. Los quistes con epitelio cúbico glucogénico son congénitos y la proliferación papilar intraductal es una NMPI.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap19",
+        "pancreas"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 886-887"
+    },
+    {
+      "id": "ap-c2-475",
+      "enunciado": "¿Qué define al cistoadenoma seroso del páncreas?",
+      "alternativas": [
+        "Quistes grandes de mucina densa con epitelio cilíndrico mucinoso y estroma denso de tipo ovárico",
+        "Proliferación papilar mucinosa intraductal con GNAS mutado y dilatación del conducto principal",
+        "Masa bien circunscrita, sólida y quística con focos hemorrágicos, células en sábanas y CTNNB1 mutado",
+        "Cavidad tabicada por fibrina y tejido de granulación, sin revestimiento epitelial, tras pancreatitis aguda",
+        "Quistes de 1 a 3 mm en panal de abejas, epitelio cúbico rico en glucógeno e inactivación de VHL"
+      ],
+      "respuesta": 4,
+      "pista": "Es la neoplasia quística casi siempre benigna.",
+      "argumento": "El cistoadenoma seroso es microquístico: quistes de 1 a 3 mm que forman un panal de abejas, tapizados por epitelio cúbico rico en glucógeno, con líquido acuoso amarillo pajizo, y su gen es VHL inactivado en 3p. La mucina densa con estroma ovárico es la neoplasia quística mucinosa. GNAS y el conducto principal corresponden a la NMPI. La masa sólida y quística con CTNNB1 es la sólida-seudopapilar. La cavidad de fibrina sin epitelio es el seudoquiste.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap19",
+        "pancreas"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 889"
+    },
+    {
+      "id": "ap-c2-476",
+      "enunciado": "¿Qué rasgos macroscópicos e histológicos definen el adenocarcinoma ductal infiltrante?",
+      "alternativas": [
+        "Masa blanda y bien capsulada, formada por glándulas maduras con escaso estroma y sin atipia",
+        "Masa quística multilocular llena de mucina densa, con epitelio cilíndrico mucinoso y estroma de tipo ovárico",
+        "Quistes microquísticos en panal de abejas con epitelio cúbico rico en glucógeno y líquido seroso",
+        "Masa dura, estrellada y gris-blanquecina, con glándulas infiltrantes y respuesta desmoplásica intensa",
+        "Nódulo pardo rojizo con hemorragia difusa y necrosis grasa peripancreática extensa de tipo tiza"
+      ],
+      "respuesta": 3,
+      "pista": "El tumor es duro y poco definido por el colágeno que induce.",
+      "argumento": "El adenocarcinoma ductal forma masas duras, estrelladas, gris-blanquecinas y poco definidas por una respuesta desmoplásica intensa; las glándulas infiltrantes son tubulares abortivas, revestidas por células pleomorfas cúbicas a cilíndricas, con crecimiento perineural y vascular. Una masa blanda y capsulada con glándulas maduras no es un carcinoma. La masa quística con mucina y estroma ovárico es la neoplasia mucinosa, los microquistes en panal son la serosa y el nódulo con necrosis grasa corresponde a la pancreatitis aguda.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap19",
+        "pancreas"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 892"
+    },
+    {
+      "id": "ap-c2-477",
+      "enunciado": "¿Qué explica el síndrome de necrosis grasa metastásico del carcinoma de células acinares?",
+      "alternativas": [
+        "La obstrucción del colédoco distal con reflujo biliar y saponificación extensa del tejido peripancreático",
+        "La lipasa que el tumor vierte a la circulación y que hidroliza la grasa subcutánea y la médula ósea",
+        "La producción de mucina densa que infiltra el tejido celular subcutáneo y forma nódulos quísticos",
+        "La tromboflebitis migratoria por factores procoagulantes y activadores de plaquetas del tumor",
+        "La insuficiencia exocrina con malabsorción, esteatorrea y déficit de vitaminas liposolubles"
+      ],
+      "respuesta": 1,
+      "pista": "El tumor produce una enzima digestiva que viaja por la sangre.",
+      "argumento": "El carcinoma de células acinares conserva gránulos de cimógeno y produce enzimas exocrinas, entre ellas lipasa; la lipasa circulante hidroliza la grasa subcutánea y medular y produce necrosis grasa metastásica en hasta 15% de los casos. La obstrucción biliar con reflujo no es el mecanismo, la mucina es propia de otros adenocarcinomas, la tromboflebitis migratoria es el signo de Trousseau del ductal y la insuficiencia exocrina da malabsorción, no necrosis grasa. La vía Wnt por pérdida de un supresor o mutación de CTNNB1 es el evento molecular de este tumor.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap19",
+        "pancreas"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 894"
+    },
+    {
+      "id": "ap-c2-478",
+      "enunciado": "¿Qué hallazgo histológico define al pancreatoblastoma?",
+      "alternativas": [
+        "Glándulas ductales infiltrantes con desmoplasia intensa y células pleomorfas cuboideas a cilíndricas",
+        "Sábanas de células escasamente cohesivas con seudopapilas y focos de hemorragia",
+        "Islotes escamosos mezclados con células acinares y mutaciones frecuentes de la vía Wnt",
+        "Quistes revestidos por epitelio cúbico rico en glucógeno y cápsula fibrosa delgada",
+        "Nidos de células en anillo de sello con mucina intracelular y estroma fibroso denso"
+      ],
+      "respuesta": 2,
+      "pista": "Es un tumor pediátrico con un componente epitelial peculiar.",
+      "argumento": "El pancreatoblastoma muestra islotes escamosos mezclados con células acinares, en niños de 1 a 15 años, y comparte con el carcinoma de células acinares las mutaciones activadoras de la vía Wnt. Las glándulas con desmoplasia son del adenocarcinoma ductal, las sábanas con seudopapilas de la sólida-seudopapilar, los quistes con epitelio cúbico glucogénico de la neoplasia serosa y las células en anillo de sello son una variante del ductal.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap19",
+        "pancreas"
+      ],
+      "dificultad": "media",
+      "prioridad": "P3",
+      "fuente": "Robbins 10e, p. 894"
     }
   ]
 }

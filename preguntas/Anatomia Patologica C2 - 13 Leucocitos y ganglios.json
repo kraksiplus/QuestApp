@@ -73,7 +73,7 @@
     },
     {
       "id": "ap-c2-053",
-      "enunciado": "Un adulto presenta basofilia aislada en el hemograma. ¿Qué diagnóstico debe sospecharse?",
+      "enunciado": "¿Qué entidad explica una basofilia aislada en sangre periférica y por qué no es un hallazgo alérgico?",
       "alternativas": [
         "Una alergia medicamentosa reciente",
         "Una infección parasitaria intestinal",
@@ -82,8 +82,8 @@
         "Una neoplasia mieloproliferativa, como la LMC"
       ],
       "respuesta": 4,
-      "pista": "La basofilia no es un hallazgo alérgico.",
-      "argumento": "Basofilia aislada en un adulto: sospechar neoplasia mieloproliferativa, típicamente LMC. La alergia medicamentosa produce eosinofilia, no basofilia. Las parasitosis intestinales también dan eosinofilia. El linfoma de Hodgkin se asocia a eosinofilia. La neutropenia autoinmunitaria reduce neutrófilos y no genera basofilia.",
+      "pista": "La basofilia es rara y no acompaña a la alergia.",
+      "argumento": "La basofilia aislada obliga a sospechar una neoplasia mieloproliferativa, típicamente LMC. La alergia medicamentosa produce eosinofilia, no basofilia. Las parasitosis intestinales también dan eosinofilia. El linfoma de Hodgkin se asocia a eosinofilia. La neutropenia autoinmunitaria reduce neutrófilos y no genera basofilia.",
       "tipo": "directa",
       "tags": [
         "c2",
@@ -119,17 +119,17 @@
     },
     {
       "id": "ap-c2-055",
-      "enunciado": "Un niño con EBV presenta fiebre, esplenomegalia, citopenias y ferritina muy alta. ¿Qué cuadro sugieren estos hallazgos?",
+      "enunciado": "¿Qué mecanismo define la linfohistiocitosis hemofagocítica y qué parámetros la confirman?",
       "alternativas": [
-        "Linfohistiocitosis hemofagocítica",
-        "Linfoma de Hodgkin con síntomas B",
-        "Leucemia linfoblástica aguda",
-        "Mononucleosis infecciosa no complicada",
-        "Histiocitosis de células de Langerhans"
+        "Síndrome de activación macrofágica con ferritina y receptor de IL-2 soluble altos",
+        "Proliferación clonal de células de Langerhans con gránulos de Birbeck y CD1a positivo",
+        "Invasión medular por linfoblastos TdT positivos con falla de tres estirpes",
+        "Destrucción de linfocitos T CD4+ por el virus con linfopenia profunda",
+        "Supresión medular por interferón gamma sin fagocitosis de elementos formes"
       ],
       "respuesta": 0,
-      "pista": "Hay fagocitosis de elementos formes y una tormenta de citocinas.",
-      "argumento": "Linfohistiocitosis hemofagocítica: síndrome de activación macrofágica con ferritina y receptor de IL-2 soluble muy altos. El linfoma de Hodgkin con síntomas B da fiebre y adenopatías, pero no ferritina alta ni fagocitosis de elementos formes. La LLA da blastos y falla medular, sin ferritina alta. La mononucleosis no complicada no produce citopenias graves ni ferritina alta. La histiocitosis de Langerhans da lesiones óseas y cutáneas, no este perfil.",
+      "pista": "El macrófago fagocita elementos formes y la ferritina delata la tormenta de citocinas.",
+      "argumento": "Linfohistiocitosis hemofagocítica: activación de macrófagos y linfocitos T citotóxicos CD8+ que fagocitan progenitores y elementos formes, con ferritina y receptor de IL-2 soluble muy altos. Las células de Langerhans con gránulos de Birbeck definen la histiocitosis de Langerhans. La invasión por linfoblastos TdT positivos corresponde a una LLA. La destrucción de linfocitos T no es el mecanismo descrito. La supresión por interferón gamma ocurre dentro del mismo síndrome, pero sin fagocitosis no lo define.",
       "tipo": "directa",
       "tags": [
         "c2",
@@ -234,7 +234,7 @@
     },
     {
       "id": "ap-c2-060",
-      "enunciado": "Un paciente con LLC desarrolla una masa ganglionar de crecimiento rápido. ¿Cuál es la transformación más probable?",
+      "enunciado": "¿En qué neoplasia se transforma la LLC en el síndrome de Richter y qué genes se alteran?",
       "alternativas": [
         "Transformación a linfoma B difuso de células grandes",
         "Transformación a leucemia prolinfocítica con linfocitos grandes",
@@ -243,8 +243,8 @@
         "Transformación a mieloma múltiple"
       ],
       "respuesta": 0,
-      "pista": "Tiene epónimo y ocurre en 5-10% de las LLC.",
-      "argumento": "Síndrome de Richter: transformación a LBDCG en 5-10%, con nuevas mutaciones de TP53 o MYC. La transformación a prolinfocítica no es el Richter. El linfoma de Hodgkin puede aparecer, pero no es la transformación que define el síndrome. El Burkitt no es la transformación típica. El mieloma es otra neoplasia de células plasmáticas.",
+      "pista": "El epónimo describe una LLC que se vuelve una masa de células grandes.",
+      "argumento": "Síndrome de Richter: transformación de la LLC a LBDCG en 5-10%, con nuevas mutaciones de TP53 o MYC. La transformación a prolinfocítica no es el Richter. El linfoma de Hodgkin puede aparecer, pero no es la transformación que define el síndrome. El Burkitt no es la transformación típica. El mieloma es otra neoplasia de células plasmáticas.",
       "tipo": "directa",
       "tags": [
         "c2",
@@ -280,17 +280,17 @@
     },
     {
       "id": "ap-c2-062",
-      "enunciado": "Un niño con masa mandibular de crecimiento rápido y células de tamaño intermedio con patrón en cielo estrellado. ¿Cuál es el diagnóstico?",
+      "enunciado": "¿Qué hallazgos morfológicos e inmunofenotípicos definen el linfoma de Burkitt?",
       "alternativas": [
-        "Linfoma folicular pediátrico",
-        "Linfoma de Burkitt endémico",
-        "Linfoma de células del manto",
-        "Linfoma linfoplasmocítico",
-        "Leucemia linfoblástica aguda de pre-B"
+        "Centrocitos de núcleos hendidos que superan a los centroblastos",
+        "Células de tamaño intermedio con cielo estrellado y BCL2 negativas",
+        "Linfocitos pequeños con núcleos irregulares y ciclina D1 positiva",
+        "Células plasmáticas con cuerpos de Russell y CD138 positivas",
+        "Linfoblastos TdT positivos con cromatina condensada y PAS positiva"
       ],
       "respuesta": 1,
-      "pista": "El patrón de cielo estrellado son macrófagos con apoptosis fagocitada.",
-      "argumento": "Burkitt endémico: masa mandibular, VEB en casi el 100%, t(8;14) con MYC y células BCL2 negativas. El folicular pediátrico es raro y no da este cuadro. El manto afecta adultos y no tiene cielo estrellado. El linfoplasmocítico secreta IgM y no da masa mandibular. La LLA de pre-B da blastos medulares, no una masa mandibular con cielo estrellado.",
+      "pista": "El cielo estrellado son macrófagos con apoptosis fagocitada y el clon pierde BCL2.",
+      "argumento": "Burkitt: infiltrado difuso de células de tamaño intermedio con índice mitótico alto y macrófagos que fagocitan la apoptosis, lo que crea el patrón de cielo estrellado; es CD10 y BCL6 positivo y casi nunca expresa BCL2. Los centrocitos hendidos que superan a los centroblastos son del linfoma folicular. Los linfocitos pequeños con ciclina D1 son del manto. Las células plasmáticas con cuerpos de Russell y CD138 son del mieloma. Los linfoblastos TdT positivos son de la LLA.",
       "tipo": "directa",
       "tags": [
         "c2",
@@ -303,7 +303,7 @@
     },
     {
       "id": "ap-c2-063",
-      "enunciado": "Un adulto con esplenomegalia masiva y pancitopenia tiene un aspirado medular seco. ¿Qué marcadores confirman el diagnóstico?",
+      "enunciado": "¿Qué inmunofenotipo define la tricoleucemia y qué hallazgo medular explica el aspirado seco?",
       "alternativas": [
         "CD34, CD33 y mieloperoxidasa",
         "CD5, CD23 y CD20 con Ig de superficie tenue",
@@ -313,7 +313,7 @@
       ],
       "respuesta": 4,
       "pista": "El aspirado seco obliga a biopsia; la matriz de reticulina atrapa las células.",
-      "argumento": "Tricoleucemia: el aspirado seco por reticulina, la esplenomegalia masiva y la pancitopenia se confirman con CD11c, CD25, CD103 y anexina A1. CD5, CD23 y CD20 tenue es el perfil de la LLC. CD10, BCL6 y BCL2 con CD5 negativo corresponde al linfoma folicular. CD138, CD56 y CD19 negativo es el perfil de la célula plasmática del mieloma. CD34, CD33 y mieloperoxidasa son marcadores de progenitores mieloides y de LMA.",
+      "argumento": "Tricoleucemia: el infiltrado intersticial medular en una matriz de reticulina impide aspirar y se confirma con CD11c, CD25, CD103 y anexina A1. CD5, CD23 y CD20 tenue es el perfil de la LLC. CD10, BCL6 y BCL2 con CD5 negativo corresponde al linfoma folicular. CD138, CD56 y CD19 negativo es el perfil de la célula plasmática del mieloma. CD34, CD33 y mieloperoxidasa son marcadores de progenitores mieloides y de LMA.",
       "tipo": "directa",
       "tags": [
         "c2",
@@ -579,7 +579,7 @@
     },
     {
       "id": "ap-c2-075",
-      "enunciado": "Un adulto de 45 años con miastenia grave tiene una masa en el mediastino anterosuperior. ¿Cuál es el diagnóstico más probable?",
+      "enunciado": "¿Qué es el timoma y con qué trastorno autoinmunitario se asocia?",
       "alternativas": [
         "Timoma de células epiteliales",
         "Linfoma de Hodgkin",
@@ -588,8 +588,8 @@
         "Hiperplasia tímica folicular"
       ],
       "respuesta": 0,
-      "pista": "La miastenia grave aparece en 30-45% de estos casos.",
-      "argumento": "Timoma: tumor de células epiteliales del timo, en adultos sobre 40 años, mediastino anterosuperior, y 30-45% se detecta al estudiar una miastenia grave. El Hodgkin puede afectar el mediastino, pero no es el tumor tímico asociado a miastenia. El teratoma es un tumor germinal. El carcinoma tímico es solo 5% de los timomas y no el más asociado a miastenia. La hiperplasia tímica da centros germinales, no una masa tumoral capsulada.",
+      "pista": "Es un tumor epitelial del mediastino anterosuperior y la miastenia lo delata.",
+      "argumento": "Timoma: tumor de células epiteliales del timo en adultos sobre 40 años, en el mediastino anterosuperior, y 30-45% se detecta al estudiar una miastenia grave; también se asocia a hipogammaglobulinemia y aplasia eritrocítica pura. El Hodgkin puede afectar el mediastino, pero no es un tumor tímico. El teratoma es un tumor germinal. El carcinoma tímico es solo 5% de los timomas y el linfoepitelioma lleva VEB monoclonal en el 50%. La hiperplasia tímica agrega centros germinales de linfocitos B y no es un tumor epitelial.",
       "tipo": "directa",
       "tags": [
         "c2",
@@ -599,6 +599,259 @@
       "dificultad": "media",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 633"
+    },
+    {
+      "id": "ap-c2-406",
+      "enunciado": "¿Qué descripción citológica corresponde al linfoma B difuso de células grandes?",
+      "alternativas": [
+        "Centrocitos de núcleos hendidos que predominan sobre los centroblastos en el folículo",
+        "Células de tamaño intermedio con patrón de cielo estrellado",
+        "Linfocitos pequeños monótonos con centros de proliferación",
+        "Células 4 a 5 veces un linfocito, núcleo vesicular y cromatina marginada",
+        "Células en palomita de maíz dentro de nódulos de linfocitos B"
+      ],
+      "respuesta": 3,
+      "pista": "Compare el tamaño celular con un linfocito pequeño y mire dónde está la cromatina.",
+      "argumento": "Sábanas difusas de células grandes, 4 a 5 veces un linfocito pequeño, con núcleo vesicular y cromatina marginada contra la membrana, más 2 o 3 nucléolos. Los centrocitos hendidos que superan a los centroblastos son del linfoma folicular. Las células intermedias con cielo estrellado son del Burkitt. Los linfocitos pequeños con centros de proliferación son de la LLC. Las células en palomita de maíz en nódulos B son del predominio linfocítico nodular.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap13",
+        "leucocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 601"
+    },
+    {
+      "id": "ap-c2-407",
+      "enunciado": "Un linfoma gástrico de la zona marginal crece sobre una gastritis crónica por Helicobacter pylori. ¿Qué vía molecular lo caracteriza?",
+      "alternativas": [
+        "t(11;14) con sobreexpresión de ciclina D1 y avance G1-S",
+        "t(8;14) con sobreexpresión de MYC y metabolismo de Warburg",
+        "t(14;18) con sobreexpresión de BCL2 y bloqueo de la apoptosis",
+        "t(15;17) con el gen de fusión PML-RARA y bloqueo de la maduración",
+        "t(11;18) y t(1;14) que activan BCL10 y MALT1 sobre NF-κB"
+      ],
+      "respuesta": 4,
+      "pista": "El clon deja de depender del antígeno cuando activa NF-κB por una vía propia.",
+      "argumento": "El MALToma avanza de reacción policlonal a clon dependiente de linfocitos T y luego a clones independientes del antígeno, con t(11;18), t(14;18) y t(1;14) que activan BCL10 o MALT1 y NF-κB; puede regresar al erradicar H. pylori mientras dependa del antígeno. t(11;14) con ciclina D1 es del manto. t(8;14) con MYC es del Burkitt. t(14;18) con BCL2 es del folicular. t(15;17) con PML-RARA es de la leucemia promielocítica.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap13",
+        "leucocitos"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 603"
+    },
+    {
+      "id": "ap-c2-408",
+      "enunciado": "Un ganglio muestra una población homogénea de linfocitos pequeños con núcleos irregulares, sin centroblastos ni centros de proliferación, que rodea centros germinales reactivos. ¿Cuál es el diagnóstico?",
+      "alternativas": [
+        "Linfoma folicular, con centrocitos y centroblastos en folículos",
+        "Leucemia linfocítica crónica, con centros de proliferación",
+        "Linfoma de células del manto, con ciclina D1 positiva",
+        "Linfoma linfoplasmocítico, con IgM monoclonal secretora",
+        "Linfoma de la zona marginal, con t(11;18) y MALT1"
+      ],
+      "respuesta": 2,
+      "pista": "Fíjese en lo que falta: ni centroblastos ni centros de proliferación.",
+      "argumento": "Población homogénea de linfocitos pequeños con núcleos irregulares o hendidos, sin centroblastos ni centros de proliferación, que puede rodear centros germinales reactivos: linfoma de células del manto, con ciclina D1 por t(11;14). El folicular mezcla centrocitos y centroblastos dentro de folículos neoplásicos. La LLC muestra centros de proliferación con prolinfocitos y parainmunoblastos. El linfoplasmocítico agrega células plasmáticas que secretan IgM. La zona marginal tiene t(11;18) y MALT1 y suele quedar localizado.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap13",
+        "leucocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 602"
+    },
+    {
+      "id": "ap-c2-409",
+      "enunciado": "¿Qué mecanismo produce la fibrosis medular de la mielofibrosis primaria?",
+      "alternativas": [
+        "Proliferación clonal de fibroblastos que desplaza la hematopoyesis normal",
+        "PDGF y TGF-β de megacariocitos neoplásicos sobre fibroblastos",
+        "Depósito de amiloide derivado de cadenas ligeras libres",
+        "Esclerosis ósea por hiperparatiroidismo con osteítis fibrosa quística",
+        "Fibrosis residual por radioterapia externa previa"
+      ],
+      "respuesta": 1,
+      "pista": "El fibroblasto que fabrica el colágeno no pertenece al clon.",
+      "argumento": "La fibrosis es de colágeno producido por fibroblastos no neoplásicos, estimulados por PDGF y TGF-β que liberan los megacariocitos neoplásicos. La fibrosis expulsa las CMH a bazo, hígado y ganglios, donde la hematopoyesis extramedular es ineficaz y agrava la anemia. El fibroblasto no es clonal. El amiloide es de las neoplasias de células plasmáticas. La osteítis fibrosa es del hiperparatiroidismo. La fibrosis por radiación no define la mielofibrosis primaria.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap13",
+        "leucocitos"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 626"
+    },
+    {
+      "id": "ap-c2-410",
+      "enunciado": "¿Qué hallazgo separa la policitemia vera de una policitemia secundaria?",
+      "alternativas": [
+        "Eritropoyetina baja por activación constitutiva de JAK2",
+        "Eritropoyetina alta por hipoxia tisular crónica",
+        "Hemoglobina alta con volumen plasmático aumentado",
+        "Médula hipocelular con fibrosis difusa y dacriocitos",
+        "Trombocitopenia con megacariocitos ausentes y plaquetas gigantes"
+      ],
+      "respuesta": 0,
+      "pista": "Piense en el eje de la eritropoyetina y en la mutación de la vía JAK/STAT.",
+      "argumento": "En la policitemia vera la vía JAK/STAT está activada de forma constitutiva, la eritropoyetina es baja y la médula es panmielósica con grasa residual. La eritropoyetina alta corresponde a las policitemias secundarias por hipoxia. La hemoglobina alta con volumen plasmático aumentado describe una policitemia relativa, no absoluta. La médula hipocelular con fibrosis y dacriocitos es de la mielofibrosis. La trombocitopenia con megacariocitos ausentes no es un rasgo de la vera, que suele tener plaquetas altas.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap13",
+        "leucocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 624"
+    },
+    {
+      "id": "ap-c2-411",
+      "enunciado": "¿Qué hallazgo morfológico y clínico define la trombocitosis esencial frente a la mielofibrosis primaria?",
+      "alternativas": [
+        "Mielofibrosis primaria, con fibrosis medular y dacriocitos",
+        "Policitemia vera, con hemoglobina sobre 16 g/dl",
+        "Trombocitosis esencial con plaquetas gigantes en frotis",
+        "Leucemia mieloide crónica, con BCR-ABL y leucocitosis",
+        "Síndrome mielodisplásico, con displasia de cuatro estirpes"
+      ],
+      "respuesta": 2,
+      "pista": "Megacariocitos grandes sin fibrosis y eritromelalgia por oclusión arteriolar.",
+      "argumento": "La trombocitosis esencial cursa con plaquetas gigantes, megacariocitos grandes y numerosos sin fibrosis de reticulina, y da eritromelalgia por oclusión arteriolar con agregados plaquetarios. La mielofibrosis agrega fibrosis y dacriocitos. La policitemia vera eleva la hemoglobina. La LMC tiene BCR-ABL y leucocitosis. El SMD muestra displasia y citopenias, no plaquetas gigantes aisladas.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap13",
+        "leucocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 625"
+    },
+    {
+      "id": "ap-c2-412",
+      "enunciado": "¿Qué define la leucemia linfocítica de gránulos grandes y con qué síndrome se asocia?",
+      "alternativas": [
+        "Tricoleucemia con monocitopenia",
+        "Leucemia linfocítica de gránulos grandes",
+        "Leucemia linfocítica crónica con células de frotis",
+        "Linfoma de células del manto en fase leucémica",
+        "Síndrome mielodisplásico con seudocélulas Pelger-Hüet"
+      ],
+      "respuesta": 1,
+      "pista": "Los gránulos azurófilos y la neutropenia provienen del mismo clon.",
+      "argumento": "Leucemia linfocítica de gránulos grandes: proliferación de linfocitos T citotóxicos CD8+ o NK con gránulos azurófilos groseros que suprime la maduración mieloide. La forma T da neutropenia y anemia, se asocia a artritis reumatoide y esplenomegalia (síndrome de Felty) y a mutaciones de STAT3. La tricoleucemia da pancitopenia y aspirado seco, no gránulos. La LLC tiene células de frotis y CD5 y CD23 positivos. El manto no se define por gránulos. El SMD muestra displasia y Pelger-Hüet.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap13",
+        "leucocitos"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 606"
+    },
+    {
+      "id": "ap-c2-413",
+      "enunciado": "Una masa nasofaríngea destructiva con necrosis y angioinvasión corresponde a un linfoma NK/T extraganglionar. ¿Qué perfil lo confirma?",
+      "alternativas": [
+        "CD3 positivo de superficie, CD56 negativo y HTLV-1 integrado",
+        "CD20 positivo, VEB negativo y BCL2 sobreexpresado en el centro germinal",
+        "CD30 positivo, ALK positivo y células anaplásicas en herradura",
+        "CD56 positivo, CD3 negativo y VEB positivo en el infiltrado tumoral",
+        "CD4 positivo, HTLV-1 positivo y núcleos multilobulados en hoja de trébol"
+      ],
+      "respuesta": 3,
+      "pista": "Busque un marcador NK, la pérdida del CD3 y el virus que acompaña al tumor.",
+      "argumento": "El linfoma NK/T extraganglionar expresa CD56, suele ser CD3 negativo, no reordena el receptor T y está asociado a VEB, con episomas idénticos en todas las células. Da masa nasofaríngea destructiva con angioinvasión y necrosis isquémica. CD3 positivo con HTLV-1 es la leucemia/linfoma T del adulto, cuyas células tienen núcleos en hoja de trébol. CD20 positivo es un linfoma B. CD30 y ALK positivos con células en herradura es el linfoma anaplásico de células grandes.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap13",
+        "leucocitos"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P3",
+      "fuente": "Robbins 10e, p. 607"
+    },
+    {
+      "id": "ap-c2-414",
+      "enunciado": "¿Qué hallazgo cutáneo y hematológico define al síndrome de Sézary frente a la micosis fungoide en placas?",
+      "alternativas": [
+        "Eritrodermia exfoliativa con células de Sézary en sangre",
+        "Placas infiltradas con linfocitos cerebriformes en la epidermis",
+        "Nódulos tumorales con células de Reed-Sternberg",
+        "Pápulas pruriginosas con eosinofilia y anticuerpos anti-membrana basal",
+        "Úlceras mucocutáneas con VEB y angioinvasión"
+      ],
+      "respuesta": 0,
+      "pista": "Además de la piel, mire el hemograma.",
+      "argumento": "El síndrome de Sézary es la variante de la micosis fungoide con eritrodermia exfoliativa generalizada y leucemia de células de Sézary. Las placas con linfocitos cerebriformes en epidermis y dermis superior corresponden a la fase de placas de la micosis fungoide. Las células de Reed-Sternberg son del Hodgkin. La eosinofilia con anticuerpos anti-membrana basal es del penfigoide. Las úlceras con VEB y angioinvasión son del linfoma NK/T.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap13",
+        "leucocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 606"
+    },
+    {
+      "id": "ap-c2-415",
+      "enunciado": "¿Qué hallazgo histológico define la hiperplasia tímica y con qué cuadro se asocia?",
+      "alternativas": [
+        "Centros germinales de linfocitos B en el timo con miastenia",
+        "Corpúsculos de Hassall calcificados en la médula tímica",
+        "Células mioides que sustituyen la corteza y producen miastenia",
+        "Aplasia de la corteza con deleción 22q11 y anomalías paratiroideas",
+        "Carcinoma epidermoide con VEB monoclonal en el 50%"
+      ],
+      "respuesta": 0,
+      "pista": "El timo no suele tener folículos B; cuando aparecen, algo lo estimula.",
+      "argumento": "La hiperplasia tímica es la aparición de centros germinales de linfocitos B en el timo, presente en la mayoría de las miastenia grave y también en enfermedad de Graves, lupus, esclerodermia y artritis reumatoide. Puede confundirse radiológicamente con un timoma. Los corpúsculos de Hassall son normales en la médula tímica. Las células mioides son un componente normal y se implican en la miastenia, pero no sustituyen la corteza. La aplasia con deleción 22q11 es el síndrome de DiGeorge. El carcinoma epidermoide es una neoplasia epitelial.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap13",
+        "leucocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 632"
+    },
+    {
+      "id": "ap-c2-416",
+      "enunciado": "¿Qué forma clínica de la histiocitosis de células de Langerhans cursa con defecto de bóveda craneal, diabetes insípida y exoftalmos?",
+      "alternativas": [
+        "Enfermedad de Letterer-Siwe con lesiones seborreicas del tronco y hepatoesplenomegalia",
+        "Granuloma eosinófilo unifocal de costilla, indolente y curable con escisión local",
+        "Forma multifocal unisistémica con tríada de Hand-Schüller-Christian",
+        "Histiocitosis pulmonar de células de Langerhans en un adulto fumador",
+        "Linfoma de Burkitt endémico con masa mandibular y VEB positivo"
+      ],
+      "respuesta": 2,
+      "pista": "La diabetes insípida aparece por lesión del tallo hipofisario posterior.",
+      "argumento": "La tríada de defecto de bóveda craneal, diabetes insípida y exoftalmos define la histiocitosis de células de Langerhans multifocal unisistémica (Hand-Schüller-Christian); la diabetes insípida aparece por afectación del tallo hipofisario posterior y la regresión espontánea es frecuente. La enfermedad de Letterer-Siwe es multisistémica, antes de los 2 años y con lesiones seborreicas. El granuloma eosinófilo unifocal no da la tríada. La histiocitosis pulmonar aparece en fumadores adultos. El Burkitt endémico da masa mandibular por células B con MYC.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap13",
+        "leucocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 628"
     }
   ]
 }

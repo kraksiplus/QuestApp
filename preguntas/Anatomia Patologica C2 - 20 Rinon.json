@@ -579,17 +579,17 @@
     },
     {
       "id": "ap-c2-236",
-      "enunciado": "Hipertenso de 45 años con PA 210/130 mmHg, insuficiencia renal, hemorragias y exudados retinianos y anemia hemolítica microangiopática. ¿Cuál es el diagnóstico más probable?",
+      "enunciado": "¿Qué define la nefroesclerosis maligna y qué rasgo comparte con las microangiopatías trombóticas?",
       "alternativas": [
-        "Nefroesclerosis benigna por hipertensión esencial",
-        "Estenosis ateromatosa de la arteria renal",
-        "Púrpura trombocitopénica trombótica",
-        "Síndrome hemolítico urémico típico por toxina Shiga",
-        "Nefroesclerosis maligna"
+        "Hialinización arteriolar con superficie granular fina y correosa, sin retinopatía, anemia hemolítica ni insuficiencia renal",
+        "Placa ateromatosa en el ostium de la arteria renal, con renina alta y soplo abdominal",
+        "Presión >200/120 mmHg con insuficiencia renal y retinopatía; comparte la lesión endotelial con las microangiopatías",
+        "Necrosis cortical difusa bilateral con trombos de fibrina en capilares glomerulares",
+        "Trombos arteriolares por deficiencia de ADAMTS13 con predominio neurológico"
       ],
-      "respuesta": 4,
-      "pista": "Fije el corte de presión y busque el daño retiniano.",
-      "argumento": "La nefroesclerosis maligna aparece en cerca del 5% de los hipertensos, con presión sistólica sobre 200 y diastólica sobre 120 mmHg, insuficiencia renal, hemorragias y exudados retinianos; el 30% tiene anemia hemolítica microangiopática por lesión endotelial. La benigna no alcanza esas cifras ni da retinopatía; la estenosis renal da soplo y renina alta; la PTT tiene ADAMTS13 bajo 10% y dominio neurológico; el SHU típico sigue a una diarrea por toxina Shiga.",
+      "respuesta": 2,
+      "pista": "Fije el corte de presión y el daño retiniano; el endotelio es el nexo.",
+      "argumento": "Presión sistólica sobre 200 y diastólica sobre 120 mmHg con insuficiencia renal, hemorragias y exudados retinianos; cerca del 30% suma anemia hemolítica microangiopática porque la lesión endotelial es el factor patógeno común con las microangiopatías trombóticas. La hialinización sin retinopatía es la forma benigna; la placa en el ostium es la estenosis ateromatosa; la necrosis cortical con trombos es una microangiopatía; la deficiencia de ADAMTS13 corresponde a la PTT.",
       "tipo": "directa",
       "tags": [
         "c2",
@@ -671,17 +671,17 @@
     },
     {
       "id": "ap-c2-240",
-      "enunciado": "Anciano con insuficiencia renal aguda tras una aortografía. La biopsia muestra hendiduras romboidales en arterias interlobulillares. ¿Diagnóstico?",
+      "enunciado": "¿Qué es la nefropatía ateroembólica y qué hallazgo histológico la define?",
       "alternativas": [
-        "Nefroesclerosis maligna",
-        "Nefropatía ateroembólica",
-        "Infarto renal por émbolo cardíaco",
-        "Glomerulonefritis postinfecciosa",
-        "Poliarteritis nudosa"
+        "Necrosis fibrinoide de arteriolas con retinopatía hipertensiva, anemia hemolítica microangiopática e insuficiencia renal aguda",
+        "Émbolos de cristales de colesterol desde la aorta hacia arterias arciformes e interlobulillares, con hendiduras romboidales",
+        "Infarto renal anémico en cuña por émbolo de un trombo mural cardíaco",
+        "Glomerulonefritis postinfecciosa con jorobas subepiteliales y C3 descendido",
+        "Poliarteritis nudosa con arteritis necrosante de vasos medianos y aneurismas"
       ],
       "respuesta": 1,
-      "pista": "El antecedente es un procedimiento endovascular y la lesión es intraarterial.",
-      "argumento": "La nefropatía ateroembólica se produce por fragmentos de placa ateromatosa que embolizan a las arterias arciformes e interlobulillares tras aortografía, cirugía aórtica o canulación; las hendiduras de colesterol son el hallazgo típico. La nefroesclerosis maligna da retinopatía y trombos arteriolares; el infarto renal es un área en cuña; la postinfecciosa es glomerular; la poliarteritis nudosa produce arteritis necrosante con aneurismas.",
+      "pista": "El material embolizado no es un trombo: son cristales que dejan huella en la íntima.",
+      "argumento": "Embolia de cristales de colesterol desde la aorta o la arteria renal hacia arterias arciformes e interlobulillares, tras aortografía, cirugía aórtica o canulación en ancianos ateroscleróticos. El hallazgo típico son las hendiduras romboidales de colesterol en la íntima. La necrosis fibrinoide con retinopatía es la nefroesclerosis maligna; el infarto en cuña es un émbolo grande; las jorobas subepiteliales son la postinfecciosa; la arteritis necrosante con aneurismas es la poliarteritis nudosa.",
       "tipo": "directa",
       "tags": [
         "c2",
@@ -898,6 +898,52 @@
       "dificultad": "dificil",
       "prioridad": "P3",
       "fuente": "Robbins 10e, p. 950"
+    },
+    {
+      "id": "ap-c2-479",
+      "enunciado": "En la glomerulonefritis membranoproliferativa, ¿qué distingue la enfermedad por depósitos densos del tipo I?",
+      "alternativas": [
+        "Inmunocomplejos subendoteliales y mesangiales con IgG y C3 granulares y consumo de la vía clásica",
+        "Material electrodenso en cinta dentro de la lámina densa, con C3 aislado y C4 normal",
+        "Semilunas en más de la mitad de los glomérulos con necrosis de las asas capilares",
+        "Espículas subepiteliales con IgG y antígeno PLA2R positivo en el suero",
+        "Depósitos mesangiales de IgA con properdina y hematuria macroscópica de repetición"
+      ],
+      "respuesta": 1,
+      "pista": "Piense en dónde se ubica el depósito y en qué rama del complemento queda comprometida.",
+      "argumento": "El tipo I deposita inmunocomplejos subendoteliales y mesangiales con IgG y C3, y consume la vía clásica (C1q y C4 bajos). La enfermedad por depósitos densos muestra material homogéneo en cinta dentro de la lámina densa, inmunofluorescencia solo con C3 y C1q y C4 normales por activación de la vía alternativa (C3NeF). Las semilunas corresponden a una GNRP sobreagregada, las espículas subepiteliales a la nefropatía membranosa y los depósitos de IgA a la nefropatía IgA.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap20",
+        "rinon"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 918-920"
+    },
+    {
+      "id": "ap-c2-480",
+      "enunciado": "¿Qué hallazgo de microscopía electrónica caracteriza la membrana basal glomerular en el síndrome de Alport?",
+      "alternativas": [
+        "Adelgazamiento difuso de la membrana basal glomerular a 150-225 nm, sin laminación",
+        "Depósitos electrodensos mesangiales con proliferación de células mesangiales",
+        "Borramiento difuso de los pedicelos de los podocitos, sin depósitos electrodensos",
+        "Espículas subepiteliales cubiertas por material de membrana basal recién formado",
+        "Engrosamiento irregular con laminación de la lámina densa, en red de mimbre"
+      ],
+      "respuesta": 4,
+      "pista": "El defecto es del colágeno IV: la lámina densa no se ensambla como una red continua.",
+      "argumento": "El Alport es una mutación del colágeno IV que impide ensamblar la red de cadenas alfa3, alfa4 y alfa5; la microscopía electrónica muestra engrosamiento irregular de la MBG que alterna con atenuación, con escisión y laminación de la lámina densa en red de mimbre. El adelgazamiento difuso a 150-225 nm define la nefropatía de la membrana basal delgada, el borramiento de pedicelos a la enfermedad con cambios mínimos, los depósitos mesangiales a la nefropatía IgA y las espículas subepiteliales a la nefropatía membranosa.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap20",
+        "rinon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 922"
     }
   ]
 }

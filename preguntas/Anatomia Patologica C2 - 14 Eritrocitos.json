@@ -96,7 +96,7 @@
     },
     {
       "id": "ap-c2-080",
-      "enunciado": "Un paciente presenta hemólisis aguda 2-3 días después de primaquina, con cuerpos de Heinz y células mordidas. ¿Cuál es el defecto?",
+      "enunciado": "¿Qué defecto produce hemólisis aguda con cuerpos de Heinz y células mordidas 2 a 3 días después de un oxidante?",
       "alternativas": [
         "Déficit de espectrina con esferocitos rígidos atrapados en los cordones esplénicos",
         "Mutación de β-globina con polimerización de HbS desoxigenada",
@@ -142,7 +142,7 @@
     },
     {
       "id": "ap-c2-082",
-      "enunciado": "Niño con drepanocitosis, palidez brusca, hipovolemia y shock, con bazo muy aumentado. ¿Qué mecanismo explica el cuadro?",
+      "enunciado": "¿Qué mecanismo explica la caída brusca de hemoglobina con hipovolemia, shock y bazo muy aumentado en la drepanocitosis?",
       "alternativas": [
         "Aplasia eritroide por parvovirus B19",
         "Atrapamiento masivo de sangre en el bazo",
@@ -152,7 +152,7 @@
       ],
       "respuesta": 1,
       "pista": "Distinga el secuestro de sangre de la falla de producción medular.",
-      "argumento": "El cuadro es una crisis de secuestro: atrapamiento masivo de sangre en el bazo de un niño, con hipovolemia y shock, que exige transfusión de intercambio. La aplasia por parvovirus B19 da reticulocitopenia y empeoramiento brusco sin shock hipovolémico; el infarto óseo produce dolor, con dactilitis en niños; la falciformación pulmonar da la crisis torácica con fiebre e infiltrados; y la hemólisis por complemento no cursa con esplenomegalia masiva.",
+      "argumento": "El mecanismo es el atrapamiento masivo de sangre en el bazo, que vacía el compartimiento vascular y produce hipovolemia y shock. La aplasia por parvovirus B19 da reticulocitopenia y empeoramiento brusco sin shock hipovolémico; el infarto óseo produce dolor, con dactilitis en niños; la falciformación pulmonar da la crisis torácica con fiebre e infiltrados; y la hemólisis por complemento no cursa con esplenomegalia masiva.",
       "tipo": "directa",
       "tags": [
         "c2",
@@ -303,17 +303,17 @@
     },
     {
       "id": "ap-c2-089",
-      "enunciado": "Hombre de 55 años con anemia microcítica hipocrómica y ferritina de 8 µg/l. ¿Cuál es la conducta inicial?",
+      "enunciado": "¿En qué orden se alteran las reservas de hierro y los parámetros de laboratorio en la ferropenia?",
       "alternativas": [
-        "Suponer anemia de la inflamación crónica y tratar la enfermedad de base",
-        "Estudiar hemorragia digestiva oculta hasta demostrar lo contrario",
-        "Indicar hierro oral y repetir el hemograma en 12 meses sin más estudio",
-        "Solicitar electroforesis de hemoglobina para descartar β-talasemia menor",
-        "Transfundir y observar, dado que la ferropenia es un hallazgo benigno"
+        "Cae primero la hemoglobina y la ferritina desciende solo cuando la anemia ya es grave",
+        "Se agotan las reservas, luego cae el hierro sérico y la anemia aparece al final",
+        "Sube la hepcidina y se bloquea la ferroportina antes de que caiga la ferritina",
+        "Aumenta la saturación de transferrina antes de que se agoten los depósitos",
+        "Cae primero la eritropoyetina y la médula reduce la producción antes de la ferropenia"
       ],
       "respuesta": 1,
-      "pista": "En un hombre adulto la ferropenia no se considera fisiológica.",
-      "argumento": "En hombres adultos y mujeres posmenopáusicas la ferropenia debe atribuirse a hemorragia digestiva oculta hasta demostrar lo contrario, por el riesgo de cáncer colorrectal o gástrico. La anemia de la inflamación da ferritina alta, no 8 µg/l; el hierro oral sin estudio retrasa el diagnóstico; la electroforesis no explica la ferritina baja; y transfundir sin investigar la causa es un error.",
+      "pista": "La anemia es el último eslabón: antes se vacían los depósitos y el transporte del hierro.",
+      "argumento": "La secuencia es: se agotan las reservas (ferritina baja), cae el hierro sérico y la saturación de transferrina, y la anemia aparece solo cuando los depósitos están completamente agotados. La hemoglobina no cae antes que la ferritina; la hepcidina alta con bloqueo de ferroportina es de la anemia de la inflamación crónica; la saturación de transferrina baja, no sube; y la eritropoyetina no es el primer eslabón alterado.",
       "tipo": "directa",
       "tags": [
         "c2",
@@ -322,7 +322,7 @@
       ],
       "dificultad": "facil",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 657-658"
+      "fuente": "Robbins 10e, p. 658"
     },
     {
       "id": "ap-c2-090",
@@ -372,17 +372,17 @@
     },
     {
       "id": "ap-c2-092",
-      "enunciado": "Mujer de 28 años con petequias, plaquetas de 40.000/µl, TP y TTPa normales, sin esplenomegalia. ¿Cuál es el diagnóstico más probable?",
+      "enunciado": "Trombocitopenia aislada con petequias, TP y TTPa normales y sin esplenomegalia: ¿qué mecanismo la produce?",
       "alternativas": [
-        "Púrpura trombocitopénica trombótica por déficit de ADAMTS13",
-        "Coagulación intravascular diseminada crónica",
-        "Púrpura trombocitopénica inmunitaria crónica",
-        "Enfermedad de von Willebrand tipo 3",
-        "Hemofilia A leve con hematomas"
+        "Déficit de ADAMTS13 con multímeros de vWF que activan las plaquetas de forma espontánea",
+        "Consumo de plaquetas y fibrinógeno por trombos diseminados, con TP y TTPa prolongados",
+        "Autoanticuerpos IgG contra GpIIb-IIIa o Ib-IX que opsonizan la plaqueta para el bazo",
+        "Ausencia de factor von Willebrand que impide la adhesión plaquetaria al subendotelio",
+        "Déficit de factor VIII que deja hemartrosis con recuento de plaquetas normal"
       ],
       "respuesta": 2,
-      "pista": "Trombocitopenia aislada con coagulación normal y bazo normal.",
-      "argumento": "La PTI crónica es una trombocitopenia autoinmunitaria por IgG contra GpIIb-IIIa o Ib-IX, típica de mujeres menores de 40 años; cursa con petequias, TP y TTPa normales, sin esplenomegalia ni adenopatías. La PTT agrega anemia hemolítica microangiopática y déficit de ADAMTS13; la CID prolonga TP y TTPa con dímeros D altos; la vWD tipo 3 y la hemofilia no dan trombocitopenia aislada.",
+      "pista": "La coagulación es normal y el bazo no está aumentado: el defecto está en la plaqueta y su destrucción.",
+      "argumento": "La PTI crónica se debe a IgG contra GpIIb-IIIa o Ib-IX que opsonizan la plaqueta para los fagocitos del bazo; hay megatrombocitos y megacariocitos aumentados, con TP y TTPa normales y sin esplenomegalia. La PTT agrega esquistocitos por déficit de ADAMTS13; la CID consume fibrinógeno y prolonga TP y TTPa; la vWD tipo 3 y la hemofilia A no dan trombocitopenia aislada.",
       "tipo": "directa",
       "tags": [
         "c2",
@@ -438,6 +438,328 @@
       "dificultad": "media",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 669-671"
+    },
+    {
+      "id": "ap-c2-417",
+      "enunciado": "¿Qué anticuerpo y qué mecanismo definen la anemia hemolítica inmunitaria por anticuerpos calientes?",
+      "alternativas": [
+        "IgM que aglutina eritrocitos a 0-4 °C y fija complemento en los dedos",
+        "IgG anti-P que lisa eritrocitos al recircular a la temperatura central",
+        "IgG anti-Rh que opsoniza el eritrocito para fagocitosis esplénica a 37 °C",
+        "IgA que activa la vía alterna del complemento sobre el endotelio",
+        "IgM contra el complejo heparina-factor plaquetario 4 que activa y consume plaquetas"
+      ],
+      "respuesta": 2,
+      "pista": "El anticuerpo actúa a temperatura corporal y no fija complemento de forma eficiente.",
+      "argumento": "La forma por anticuerpos calientes se debe a IgG que, a 37 °C, se une a antígenos Rh y opsoniza el eritrocito para los fagocitos esplénicos, con hemólisis extravascular, esplenomegalia e ictericia; el Coombs directo es positivo. La IgM que aglutina en frío es la variante por crioaglutininas; la IgG anti-P es la hemolisina fría, que da hemoglobinuria paroxística a frigore; la IgA no media esta hemólisis; y el anticuerpo anti-heparina-PF4 es de la TIH.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap14",
+        "eritrocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 649"
+    },
+    {
+      "id": "ap-c2-418",
+      "enunciado": "¿Qué distingue a la hemolisina fría de las crioaglutininas?",
+      "alternativas": [
+        "Es IgG anti-P y produce hemólisis intravascular con hemoglobinuria al recalentar",
+        "Es IgM anti-I y produce hemólisis extravascular por C3b sublítico, con acrocianosis y Raynaud",
+        "Es IgA anti-Rh y produce hemólisis extravascular con esferocitos en el bazo y la médula",
+        "Es IgG anti-I y aglutina eritrocitos a 37 °C sin fijar complemento ni causar hemoglobinuria",
+        "Es IgM anti-P y da hemoglobinuria solo al enfriarse la sangre"
+      ],
+      "respuesta": 0,
+      "pista": "Una de las dos variantes frías lisa dentro del vaso y la otra opsoniza en el bazo.",
+      "argumento": "La hemolisina fría es una IgG que se une al antígeno P en la periferia fría y fija complemento cuando la sangre recircula al centro, con hemólisis intravascular y hemoglobinuria paroxística a frigore, típica de niños tras virosis. Las crioaglutininas son IgM que aglutinan a 0-4 °C, sueltan C3b sublítico y producen hemólisis extravascular con acrocianosis y Raynaud. La IgA y la IgG anti-I a 37 °C no corresponden.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap14",
+        "eritrocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 649-650"
+    },
+    {
+      "id": "ap-c2-419",
+      "enunciado": "¿Qué hallazgo del frotis y qué mecanismo definen la anemia hemolítica por traumatismo eritrocitario?",
+      "alternativas": [
+        "Esferocitos por pérdida de espectrina y atrapamiento en los cordones esplénicos",
+        "Cuerpos de Heinz por oxidación de la globina y déficit de glutatión reducido",
+        "Dacriocitos por ocupación medular con leucoeritroblastosis y fibrosis en sangre periférica",
+        "Células en diana por exceso de cadenas α y eritropoyesis ineficaz",
+        "Esquistocitos por cizallamiento y gradientes de presión del flujo turbulento valvular"
+      ],
+      "respuesta": 4,
+      "pista": "El componente mecánico rompe el eritrocito contra un gradiente de presión.",
+      "argumento": "El flujo turbulento y los gradientes de presión de una prótesis mecánica cizallan el eritrocito y producen hemólisis intravascular con esquistocitos, equinocitos y fragmentos triangulares. Los esferocitos son de la esferocitosis o de la hemólisis inmunitaria; los cuerpos de Heinz, del déficit de G6PD; los dacriocitos con leucoeritroblastosis, de la mieloptisis; y las células en diana, de la talasemia.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap14",
+        "eritrocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 650"
+    },
+    {
+      "id": "ap-c2-420",
+      "enunciado": "¿Qué mecanismo explica que la anemia de la inflamación crónica tenga ferritina alta y hierro sérico bajo?",
+      "alternativas": [
+        "El TNF degrada la transferrina y reduce el transporte de hierro hacia los precursores eritroides medulares",
+        "La IL-6 aumenta la hepcidina, que bloquea la ferroportina y atrapa el hierro en macrófagos",
+        "La eritroferrona suprime la hepcidina y aumenta la absorción intestinal de hierro",
+        "La haptoglobina secuestra el hierro liberado por la hemólisis y lo deposita en el bazo",
+        "La falta de eritropoyetina impide la movilización del hierro desde los depósitos hepáticos"
+      ],
+      "respuesta": 1,
+      "pista": "Una citocina de la inflamación actúa sobre una hormona hepática y un exportador de hierro.",
+      "argumento": "La IL-6 eleva la hepcidina hepática, que degrada la ferroportina de los macrófagos y bloquea la salida de hierro: queda atrapado en los depósitos, con ferritina alta y hierro sérico bajo. Además hay eritropoyetina inadecuadamente baja. La eritroferrona suprime la hepcidina en la eritropoyesis ineficaz de la talasemia; el TNF no degrada la transferrina; la haptoglobina se une a la hemoglobina libre, no al hierro de depósito; y la falta de eritropoyetina no explica el atrapamiento macrofágico.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap14",
+        "eritrocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 658-659"
+    },
+    {
+      "id": "ap-c2-421",
+      "enunciado": "¿Qué hallazgo de médula ósea y de examen físico orienta a anemia aplásica?",
+      "alternativas": [
+        "Médula hipercelular con megaloblastos y neutrófilos hipersegmentados, con esplenomegalia",
+        "Médula infiltrada por células metastásicas y dacriocitos en sangre periférica",
+        "Médula hipercelular con blastos y hepatomegalia por infiltración leucémica",
+        "Médula hipocelular con adipocitos y estroma, pancitopenia y ausencia de esplenomegalia",
+        "Médula con depósitos de hierro abundantes y ferritina sérica alta"
+      ],
+      "respuesta": 3,
+      "pista": "El fallo es de las células madre: la médula queda vacía y el bazo no crece.",
+      "argumento": "La anemia aplásica es un fracaso hematopoyético primario con pancitopenia; la médula está intensamente hipocelular, casi solo adipocitos y estroma, y la biopsia medular es el estudio diagnóstico. La ausencia de esplenomegalia es un dato de apoyo: su presencia hace dudar del diagnóstico. La médula hipercelular con megaloblastos es la megaloblastosis; con blastos, la leucemia; la infiltración metastásica con dacriocitos es la mieloptisis; y el hierro medular abundante con ferritina alta no define aplasia.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap14",
+        "eritrocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 660-661"
+    },
+    {
+      "id": "ap-c2-422",
+      "enunciado": "¿Qué combinación de frotis y médula corresponde a una anemia mieloptísica?",
+      "alternativas": [
+        "Leucoeritroblastosis con dacriocitos y médula ocupada por células neoplásicas",
+        "Esquistocitos con trombocitopenia y microtrombos de fibrina en la microvasculatura",
+        "Esferocitos con CHCM elevada y médula con hiperplasia eritroide",
+        "Macroovalocitos con neutrófilos hipersegmentados y médula hipercelular",
+        "Células en diana con HbA2 elevada y médula con eritropoyesis ineficaz"
+      ],
+      "respuesta": 0,
+      "pista": "La médula ocupada libera precursores y deforma el eritrocito al atravesar la barrera rota.",
+      "argumento": "La mieloptisis es la ocupación de la médula por cáncer metastásico o un proceso infiltrante; rompe la barrera medular y libera precursores, con leucoeritroblastosis y eritrocitos en forma de lágrima o dacriocitos. Los esquistocitos son de la hemólisis mecánica; los esferocitos con CHCM alta, de la esferocitosis; los macroovalocitos con neutrófilos hipersegmentados, de la megaloblastosis; y las células en diana con HbA2 alta, de la β-talasemia menor.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap14",
+        "eritrocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 661"
+    },
+    {
+      "id": "ap-c2-423",
+      "enunciado": "¿Qué distingue una policitemia relativa de una absoluta primaria?",
+      "alternativas": [
+        "La relativa aumenta la masa eritrocitaria con eritropoyetina alta; la primaria cursa con eritropoyetina baja y trombosis",
+        "La relativa se debe a hipoxia crónica; la primaria, a un tumor secretor de eritropoyetina",
+        "La relativa es hemoconcentración con masa eritrocitaria normal; la primaria, una neoplasia mieloproliferativa",
+        "La relativa tiene eritropoyetina baja; la primaria, eritropoyetina alta por hipoxia",
+        "La relativa es hereditaria por mutación de VHL; la primaria, por mutación del receptor de eritropoyetina"
+      ],
+      "respuesta": 2,
+      "pista": "Una es un problema de volumen plasmático y la otra, de progenitores eritroides.",
+      "argumento": "La policitemia relativa es hemoconcentración por caída del volumen plasmático (deshidratación, diuréticos), con masa eritrocitaria normal; la absoluta primaria es una neoplasia mieloproliferativa, la policitemia vera, con proliferación independiente de eritropoyetina y eritropoyetina baja. Las secundarias, en cambio, cursan con eritropoyetina alta por hipoxia o por tumores secretores. La mutación de VHL produce la policitemia de Chuvash, que es secundaria.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap14",
+        "eritrocitos"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 662"
+    },
+    {
+      "id": "ap-c2-424",
+      "enunciado": "¿Qué trastorno hemorrágico de la pared vascular cursa con epistaxis, telangiectasias mucocutáneas y hemorragias digestivas, con plaquetas y coagulación normales?",
+      "alternativas": [
+        "Enfermedad de von Willebrand tipo 1, por déficit cuantitativo de vWF",
+        "Púrpura trombocitopénica inmunitaria crónica, por anticuerpos contra GpIIb-IIIa o Ib-IX",
+        "Hemofilia A leve, por actividad del factor VIII entre 6% y 50%",
+        "Escorbuto, por defecto del colágeno por déficit de vitamina C",
+        "Telangiectasia hemorrágica hereditaria, autosómica dominante de genes del TGF-β"
+      ],
+      "respuesta": 4,
+      "pista": "Las pruebas de coagulación y las plaquetas son normales: el defecto está en la pared del vaso.",
+      "argumento": "La telangiectasia hemorrágica hereditaria (Rendu-Weber-Osler) es autosómica dominante, por mutaciones de genes del TGF-β; da epistaxis y hemorragias digestivas por telangiectasias, con plaquetas y coagulación normales. La vWD tipo 1 alarga el TTPa y no da telangiectasias; la PTI baja las plaquetas; la hemofilia A deja hemartrosis y TTPa prolongado; y el escorbuto se debe a déficit de vitamina C, sin telangiectasias ni el patrón familiar.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap14",
+        "eritrocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 663"
+    },
+    {
+      "id": "ap-c2-425",
+      "enunciado": "¿Qué mecanismo de trombocitopenia no implica destrucción ni falla de producción?",
+      "alternativas": [
+        "Destrucción inmunitaria por anticuerpos anti-GpIIb-IIIa que opsonizan la plaqueta en el bazo",
+        "Secuestro esplénico en la esplenomegalia y dilución por transfusión masiva",
+        "Falla de producción por infiltración medular en la leucemia",
+        "Consumo por microtrombos en la coagulación intravascular diseminada",
+        "Falla de producción por déficit de vitamina B12 o de folato"
+      ],
+      "respuesta": 1,
+      "pista": "Hay plaquetas, pero están en otro compartimento o muy diluidas.",
+      "argumento": "El bazo secuestra normalmente 30-35% de las plaquetas y hasta 80-90% cuando está aumentado, sin destruirlas; la transfusión masiva las diluye. La destrucción inmunitaria es la PTI; el consumo por microtrombos es la CID y las microangiopatías; la infiltración medular y el déficit de B12 o folato reducen la producción. Todas son mecanismos distintos del secuestro y la dilución.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap14",
+        "eritrocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 663-664"
+    },
+    {
+      "id": "ap-c2-426",
+      "enunciado": "¿Cuál es el mecanismo de la trombocitopenia inducida por heparina tipo II?",
+      "alternativas": [
+        "Efecto agregante directo de la heparina sobre la plaqueta, de inicio inmediato y leve",
+        "Anticuerpos contra GpIIb-IIIa que opsonizan la plaqueta para el bazo",
+        "Déficit de ADAMTS13 que acumula multímeros de vWF y activa plaquetas",
+        "Anticuerpos contra el complejo heparina-factor plaquetario 4 que activan la plaqueta",
+        "Inhibición de la trombopoyetina que reduce la producción de plaquetas"
+      ],
+      "respuesta": 3,
+      "pista": "Un fármaco se une a una proteína plaquetaria y crea un epítopo inmunógeno.",
+      "argumento": "La TIH tipo II aparece a los 5-14 días por anticuerpos contra el complejo heparina-factor plaquetario 4; el complejo activa las plaquetas y produce trombosis paradójica con trombocitopenia. La tipo I es el efecto agregante directo, inmediato y leve. Los anticuerpos anti-GpIIb-IIIa son de la PTI; el déficit de ADAMTS13 es la PTT; y la TIH no se debe a inhibición de la trombopoyetina.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap14",
+        "eritrocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 665"
+    },
+    {
+      "id": "ap-c2-427",
+      "enunciado": "¿Qué par de defectos plaquetarios hereditarios se distingue por adhesión frente a agregación?",
+      "alternativas": [
+        "Bernard-Soulier por déficit de GpIIb-IIIa y Glanzmann por déficit de GpIb-IX",
+        "Bernard-Soulier por déficit de GpIb-IX y Glanzmann por déficit de GpIIb-IIIa",
+        "Bernard-Soulier por déficit de vWF y Glanzmann por déficit de fibrinógeno",
+        "Bernard-Soulier por déficit de calcio plaquetario y Glanzmann por déficit de tromboxano A2",
+        "Bernard-Soulier por déficit de espectrina y Glanzmann por déficit de anquirina"
+      ],
+      "respuesta": 1,
+      "pista": "Una glucoproteína ancla al vWF y la otra une el fibrinógeno entre plaquetas.",
+      "argumento": "Bernard-Soulier es autosómico recesivo por déficit del complejo GpIb-IX, que une el vWF al colágeno: falla la adhesión. Glanzmann es autosómico recesivo por déficit de GpIIb-IIIa, receptor del fibrinógeno: falla la agregación. Ambos tienen recuento plaquetario normal. Las otras combinaciones invierten las glucoproteínas o atribuyen el defecto a vWF, calcio, tromboxano o al citoesqueleto.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap14",
+        "eritrocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 666"
+    },
+    {
+      "id": "ap-c2-428",
+      "enunciado": "Durante una transfusión el paciente presenta fiebre, escalofríos y dolor lumbar. ¿Qué mecanismo y qué prueba lo confirman?",
+      "alternativas": [
+        "Anticuerpos anti-IgA del receptor con urticaria y broncoespasmo; dosificación de IgA",
+        "Anticuerpos del donante contra antígenos CPH del receptor con infiltrados pulmonares bilaterales",
+        "Contaminación bacteriana del hemoderivado; hemocultivo del concentrado",
+        "Anticuerpos IgG anti-Rh tardíos con hemólisis extravascular; Coombs directa",
+        "Incompatibilidad ABO por IgM preformadas con hemólisis intravascular; Coombs directa"
+      ],
+      "respuesta": 4,
+      "pista": "El error está en la identificación de la unidad y las IgM ya estaban en el receptor.",
+      "argumento": "La reacción hemolítica aguda se debe a un error de identificación con incompatibilidad ABO: las IgM preformadas activan el complemento y producen hemólisis intravascular, con fiebre, escalofríos y dolor lumbar a poco de iniciar; la Coombs directa es positiva. La anafilaxia por anti-IgA da urticaria y broncoespasmo; el TRALI se debe a anticuerpos del donante contra CPH y da infiltrados pulmonares; la contaminación bacteriana da fiebre y shock séptico; y la reacción tardía por IgG anti-Rh es extravascular y aparece días después.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap14",
+        "eritrocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Robbins 10e, p. 671"
+    },
+    {
+      "id": "ap-c2-429",
+      "enunciado": "¿Qué caracteriza a la lesión pulmonar aguda asociada a la transfusión?",
+      "alternativas": [
+        "Edema pulmonar por sobrecarga de volumen que responde rápido a diuréticos",
+        "Infiltrados bilaterales por neumonía bacteriana del hemoderivado, con fiebre alta",
+        "Insuficiencia respiratoria por activación de neutrófilos pulmonares en dos golpes",
+        "Broncoespasmo por IgE contra proteínas del plasma, con urticaria y eosinofilia",
+        "Hemólisis intravascular por incompatibilidad ABO con dolor lumbar y hemoglobinuria"
+      ],
+      "respuesta": 2,
+      "pista": "El pulmón ya tenía neutrófilos secuestrados y el hemoderivado aporta el segundo estímulo.",
+      "argumento": "La LPAAT se explica por un doble golpe: secuestro e iniciación de neutrófilos en la microvasculatura pulmonar y activación por anticuerpos del donante, con frecuencia anti-CPH de mujeres multíparas. Da insuficiencia respiratoria súbita con infiltrados bilaterales que no responden a diuréticos. El edema por sobrecarga sí responde a diuréticos; la neumonía no es el mecanismo; el broncoespasmo por IgE es la reacción alérgica; y la hemólisis ABO no da infiltrados pulmonares.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap14",
+        "eritrocitos"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 672"
+    },
+    {
+      "id": "ap-c2-430",
+      "enunciado": "¿Qué hallazgos de frotis y de mucosas acompañan a la ferropenia de larga evolución?",
+      "alternativas": [
+        "Microcitosis con células en lápiz, coiloniquia y glositis atrófica",
+        "Macroovalocitos, neutrófilos hipersegmentados y lengua lisa con glositis",
+        "Esferocitos hipercrómicos, ictericia y esplenomegalia",
+        "Células en diana, HbA2 elevada y microcitosis leve",
+        "Esquistocitos, hemoglobinuria y hemosiderinuria"
+      ],
+      "respuesta": 0,
+      "pista": "La falta de hierro deforma el eritrocito y altera los epitelios que más recambian.",
+      "argumento": "La ferropenia produce microcitosis con hipocromia y células en lápiz; la médula muestra ausencia de hierro teñible con azul de Prusia. La ferropenia crónica grave agrega coiloniquia, alopecia, glositis atrófica, pica y el síndrome de Plummer-Vinson. Los macroovalocitos con neutrófilos hipersegmentados son de la megaloblastosis; los esferocitos con ictericia y esplenomegalia, de la esferocitosis; las células en diana con HbA2 alta, de la β-talasemia menor; y los esquistocitos con hemoglobinuria, de la hemólisis intravascular.",
+      "tipo": "directa",
+      "tags": [
+        "c2",
+        "cap14",
+        "eritrocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Robbins 10e, p. 658"
     }
   ]
 }
