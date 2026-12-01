@@ -24,7 +24,11 @@
       "dificultad": "media",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 757",
-      "diapo": "Clase 17, diapo 5"
+      "diapo": "Clase 17, diapo 5",
+      "respuesta_modelo": "La acalasia se define por relajación incompleta del esfínter esofágico inferior, aumento del tono de ese esfínter y aperistaltismo del cuerpo esofágico.",
+      "palabra_clave": "aperistaltismo",
+      "trampa": "quedarse con la disfagia y olvidar el aperistaltismo: sin él no se cumple la tríada.",
+      "subtema": "Acalasia"
     },
     {
       "id": "ap-c2e-163",
@@ -48,7 +52,11 @@
       "dificultad": "media",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 761",
-      "diapo": "Clase 17, diapo 9"
+      "diapo": "Clase 17, diapo 9",
+      "respuesta_modelo": "Largo si el segmento circunferencial mide 3 cm o más; corto si mide menos de 3 cm",
+      "palabra_clave": "3 cm",
+      "trampa": "creer que todo Barrett sintomático es de segmento largo: el corto puede ser asintomático.",
+      "subtema": "Esófago de Barrett"
     },
     {
       "id": "ap-c2e-164",
@@ -72,7 +80,11 @@
       "dificultad": "media",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 763",
-      "diapo": "Clase 17, diapo 12"
+      "diapo": "Clase 17, diapo 12",
+      "respuesta_modelo": "El adenocarcinoma esofágico se asienta en el tercio distal, suele comprometer el cardias y forma masas con mucina y glándulas de tipo intestinal.",
+      "palabra_clave": "tercio distal",
+      "trampa": "asignarle el tercio medio: ese es el territorio del carcinoma epidermoide.",
+      "subtema": "Tumores esofágicos"
     },
     {
       "id": "ap-c2e-165",
@@ -96,7 +108,11 @@
       "dificultad": "media",
       "prioridad": "P2",
       "fuente": "Robbins 10e, p. 764",
-      "diapo": "Clase 17, diapo 13"
+      "diapo": "Clase 17, diapo 13",
+      "respuesta_modelo": "El carcinoma epidermoide esofágico puede invadir el árbol respiratorio, con neumonía por aspiración, y la aorta, con hemorragia catastrófica.",
+      "palabra_clave": "aorta",
+      "trampa": "olvidar la aorta: la invasión vascular es una causa de muerte súbita en este tumor.",
+      "subtema": "Tumores esofágicos"
     },
     {
       "id": "ap-c2e-166",
@@ -120,7 +136,11 @@
       "dificultad": "media",
       "prioridad": "P2",
       "fuente": "Robbins 10e, p. 759",
-      "diapo": "Clase 17, diapo 5"
+      "diapo": "Clase 17, diapo 5",
+      "respuesta_modelo": "El reflujo de la ERGE se debe a relajaciones transitorias del esfínter esofágico inferior mediadas por vías vagales, desencadenadas por distensión gástrica.",
+      "palabra_clave": "relajación transitoria",
+      "trampa": "responsabilizar a una hernia de hiato: es un factor asociado, no el mecanismo principal.",
+      "subtema": "Esofagitis por reflujo (ERGE)"
     },
     {
       "id": "ap-c2e-167",
@@ -144,7 +164,11 @@
       "dificultad": "media",
       "prioridad": "P2",
       "fuente": "Robbins 10e, p. 766",
-      "diapo": "Clase 17, diapo 15"
+      "diapo": "Clase 17, diapo 15",
+      "respuesta_modelo": "Las úlceras de estrés son múltiples, menores de 1 cm, con base pardo-negra por digestión ácida y sin cicatriz. La úlcera péptica es solitaria, mayor y con vasos engrosados o trombosados.",
+      "palabra_clave": "múltiples y menores de 1 cm",
+      "trampa": "pedir cicatriz en la úlcera de estrés: cura por reepitelización y no deja fibrosis.",
+      "subtema": "Enfermedad de la mucosa relacionada con el estrés"
     },
     {
       "id": "ap-c2e-168",
@@ -168,7 +192,11 @@
       "dificultad": "media",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 767-768",
-      "diapo": "Clase 17, diapo 16"
+      "diapo": "Clase 17, diapo 16",
+      "respuesta_modelo": "H. pylori se concentra en el moco superficial de superficie y cuello, y la gastritis crónica induce agregados linfoides con centros germinales, el MALT gástrico.",
+      "palabra_clave": "moco superficial, MALT",
+      "trampa": "ubicarlo dentro de las glándulas oxínticas: en la colonización intensa puede haberlos, pero el hábitat es el moco superficial.",
+      "subtema": "Gastritis por Helicobacter pylori"
     },
     {
       "id": "ap-c2e-169",
@@ -192,7 +220,11 @@
       "dificultad": "media",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 769",
-      "diapo": "Clase 17, diapo 18"
+      "diapo": "Clase 17, diapo 18",
+      "respuesta_modelo": "La gastritis autoinmunitaria daña la mucosa oxíntica de cuerpo y fondo con inflamación profunda periglandular y respeta el antro. La de H. pylori es antral y superficial.",
+      "palabra_clave": "cuerpo y fondo, antro respetado",
+      "trampa": "poner el antro como sede de la autoinmunitaria: justamente lo respeta.",
+      "subtema": "Gastritis atrófica autoinmunitaria"
     },
     {
       "id": "ap-c2e-170",
@@ -216,7 +248,11 @@
       "dificultad": "media",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 770-771",
-      "diapo": "Clase 17, diapo 24"
+      "diapo": "Clase 17, diapo 24",
+      "respuesta_modelo": "La perforación concentra dos tercios de las muertes por úlcera péptica y se delata por aire libre bajo el diafragma en la radiografía en posición vertical.",
+      "palabra_clave": "perforación, aire libre",
+      "trampa": "elegir hemorragia por ser la más frecuente: la que más mata es la perforación.",
+      "subtema": "Enfermedad ulcerosa péptica (EUP)"
     },
     {
       "id": "ap-c2e-171",
@@ -240,7 +276,11 @@
       "dificultad": "media",
       "prioridad": "P2",
       "fuente": "Robbins 10e, p. 772",
-      "diapo": "Clase 17, diapo 27"
+      "diapo": "Clase 17, diapo 27",
+      "respuesta_modelo": "La enfermedad de Ménétrier se define por hiperplasia de células mucosas foveolares, con glándulas alargadas en sacacorchos y dilatación quística, junto con hipoplasia de células parietales y principales.",
+      "palabra_clave": "hiperplasia foveolar",
+      "trampa": "confundirla con el pólipo de glándulas fúndicas: Ménétrier es difuso y con hipoplasia de células parietales.",
+      "subtema": "Gastropatías hipertróficas"
     },
     {
       "id": "ap-c2e-172",
@@ -264,7 +304,11 @@
       "dificultad": "media",
       "prioridad": "P2",
       "fuente": "Robbins 10e, p. 773-774",
-      "diapo": "Clase 17, diapo 31"
+      "diapo": "Clase 17, diapo 31",
+      "respuesta_modelo": "Las glándulas dilatadas del pólipo de glándulas fúndicas están revestidas por células parietales, principales y foveolares, sin inflamación significativa.",
+      "palabra_clave": "parietales y principales",
+      "trampa": "llamarlo pólipo hiperplásico: el hiperplásico tiene glándulas foveolares con edema e inflamación.",
+      "subtema": "Pólipos gástricos"
     },
     {
       "id": "ap-c2e-173",
@@ -288,7 +332,11 @@
       "dificultad": "dificil",
       "prioridad": "P3",
       "fuente": "Robbins 10e, p. 777",
-      "diapo": "Clase 17, diapo 39"
+      "diapo": "Clase 17, diapo 39",
+      "respuesta_modelo": "El MALToma gástrico es CD19 y CD20 positivo, CD5 y CD10 negativo, y CD43 positivo en alrededor de 25% de los casos.",
+      "palabra_clave": "CD19 y CD20",
+      "trampa": "esperar CD5 positivo: el MALToma es CD5 negativo.",
+      "subtema": "Linfoma (MALToma)"
     },
     {
       "id": "ap-c2e-174",
@@ -312,7 +360,11 @@
       "dificultad": "media",
       "prioridad": "P3",
       "fuente": "Robbins 10e, p. 777-778",
-      "diapo": "Clase 17, diapo 42"
+      "diapo": "Clase 17, diapo 42",
+      "respuesta_modelo": "La desmoplasia de la neoplasia neuroendocrina retrae el mesenterio y acoda el asa, lo que obstruye el intestino delgado.",
+      "palabra_clave": "acodamiento",
+      "trampa": "atribuirle invaginación: el tumor no telescopa el asa, la retrae.",
+      "subtema": "Neoplasias neuroendocrinas"
     },
     {
       "id": "ap-c2e-175",
@@ -336,7 +388,11 @@
       "dificultad": "media",
       "prioridad": "P2",
       "fuente": "Robbins 10e, p. 779",
-      "diapo": "Clase 17, diapo 45"
+      "diapo": "Clase 17, diapo 45",
+      "respuesta_modelo": "El GIST adopta un patrón fusocelular o epitelioide, y el epitelioide puede simular un adenocarcinoma metastásico.",
+      "palabra_clave": "epitelioide",
+      "trampa": "creer que el GIST siempre es fusocelular: el patrón epitelioide es el que confunde con carcinoma.",
+      "subtema": "Tumor del estroma gastrointestinal (GIST)"
     },
     {
       "id": "ap-c2e-176",
@@ -360,7 +416,11 @@
       "dificultad": "media",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 780",
-      "diapo": "Clase 17, diapo 48"
+      "diapo": "Clase 17, diapo 48",
+      "respuesta_modelo": "En la hernia incarcerada la presión del cuello del saco produce estasis venosa y edema, luego encarcelamiento y por último estrangulamiento con infarto de la pared.",
+      "palabra_clave": "cuello del saco",
+      "trampa": "pensar que primero se ocluye la arteria: el compromiso comienza por el drenaje venoso.",
+      "subtema": "Obstrucción intestinal"
     },
     {
       "id": "ap-c2e-177",
@@ -384,7 +444,11 @@
       "dificultad": "media",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 781",
-      "diapo": "Clase 17, diapo 48"
+      "diapo": "Clase 17, diapo 48",
+      "respuesta_modelo": "En el adulto la invaginación se debe a una masa intraluminal que tracciona la pared, mientras que en el lactante el frente de avance habitual es la hiperplasia de placas de Peyer.",
+      "palabra_clave": "masa intraluminal",
+      "trampa": "trasladar las placas de Peyer al adulto: en el adulto hay que buscar una masa.",
+      "subtema": "Obstrucción intestinal"
     },
     {
       "id": "ap-c2e-178",
@@ -408,7 +472,11 @@
       "dificultad": "dificil",
       "prioridad": "P2",
       "fuente": "Robbins 10e, p. 782",
-      "diapo": "Clase 17, diapo 51"
+      "diapo": "Clase 17, diapo 51",
+      "respuesta_modelo": "En la trombosis venosa mesentérica el flujo arterial persiste un tiempo y la transición entre intestino isquémico y sano es menos brusca que en la oclusión arterial aguda.",
+      "palabra_clave": "transición menos brusca",
+      "trampa": "buscar un límite neto: ese es el sello de la oclusión arterial.",
+      "subtema": "Enfermedad isquémica intestinal"
     },
     {
       "id": "ap-c2e-179",
@@ -432,7 +500,11 @@
       "dificultad": "dificil",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 784-785",
-      "diapo": "Clase 17, diapo 53"
+      "diapo": "Clase 17, diapo 53",
+      "respuesta_modelo": "La transglutaminasa tisular desamida la gliadina y genera péptidos que se presentan con HLA-DQ2 o DQ8 a linfocitos T CD4, lo que activa la respuesta adaptativa.",
+      "palabra_clave": "desamida la gliadina",
+      "trampa": "darle a la enzima el papel de la IL-15: la transglutaminasa trabaja en la vía adaptativa.",
+      "subtema": "Enfermedad celiaca"
     },
     {
       "id": "ap-c2e-180",
@@ -456,7 +528,11 @@
       "dificultad": "media",
       "prioridad": "P2",
       "fuente": "Robbins 10e, p. 794",
-      "diapo": "Clase 17, diapo 61"
+      "diapo": "Clase 17, diapo 61",
+      "respuesta_modelo": "En la enfermedad de Whipple los macrófagos cargados de bacterias obstruyen los linfáticos de la lámina propia y los ganglios mesentéricos, y la malabsorción se debe a ese drenaje linfático alterado.",
+      "palabra_clave": "obstrucción linfática",
+      "trampa": "atribuirla a atrofia vellosa: la vellosidad está expandida por macrófagos, no destruida.",
+      "subtema": "Enfermedad de Whipple"
     },
     {
       "id": "ap-c2e-181",
@@ -480,7 +556,11 @@
       "dificultad": "media",
       "prioridad": "P2",
       "fuente": "Robbins 10e, p. 797",
-      "diapo": "Clase 17, diapo 65"
+      "diapo": "Clase 17, diapo 65",
+      "respuesta_modelo": "Giardia lamblia se ve como trofozoítos en forma de pera con dos núcleos iguales sobre vellosidades de aspecto casi normal, sin invasión de la mucosa.",
+      "palabra_clave": "trofozoíto en pera",
+      "trampa": "buscar invasión: Giardia permanece en la luz y la biopsia puede parecer normal.",
+      "subtema": "Enterocolitis parasitaria"
     },
     {
       "id": "ap-c2e-182",
@@ -504,7 +584,11 @@
       "dificultad": "media",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 800",
-      "diapo": "Clase 17, diapo 68"
+      "diapo": "Clase 17, diapo 68",
+      "respuesta_modelo": "La lesión más temprana del Crohn es la úlcera aftosa, que evoluciona a úlceras sinuosas longitudinales y da el aspecto empedrado de la mucosa.",
+      "palabra_clave": "úlcera aftosa",
+      "trampa": "ubicar el megacolon tóxico en Crohn: es complicación de la colitis ulcerosa.",
+      "subtema": "Enfermedad inflamatoria intestinal (EII)"
     },
     {
       "id": "ap-c2e-183",
@@ -528,7 +612,11 @@
       "dificultad": "dificil",
       "prioridad": "P2",
       "fuente": "Robbins 10e, p. 801",
-      "diapo": "Clase 17, diapo 70"
+      "diapo": "Clase 17, diapo 70",
+      "respuesta_modelo": "En el Crohn crónico aparece metaplasia seudopilórica y metaplasia de células de Paneth en el colon descendente, donde normalmente no hay células de Paneth.",
+      "palabra_clave": "células de Paneth",
+      "trampa": "buscar células de Paneth en el íleon: ahí son normales y no indican metaplasia.",
+      "subtema": "Enfermedad inflamatoria intestinal (EII)"
     },
     {
       "id": "ap-c2e-184",
@@ -552,7 +640,11 @@
       "dificultad": "media",
       "prioridad": "P2",
       "fuente": "Robbins 10e, p. 802",
-      "diapo": "Clase 17, diapo 73"
+      "diapo": "Clase 17, diapo 73",
+      "respuesta_modelo": "Los seudopólipos de la colitis ulcerosa son islotes de mucosa en regeneración que sobresalen hacia la luz, y sus puntas pueden fusionarse en puentes mucosos.",
+      "palabra_clave": "mucosa en regeneración",
+      "trampa": "llamarlos pólipos adenomatosos: no son neoplasias, son mucosa regenerativa.",
+      "subtema": "Enfermedad inflamatoria intestinal (EII)"
     },
     {
       "id": "ap-c2e-185",
@@ -576,7 +668,11 @@
       "dificultad": "media",
       "prioridad": "P2",
       "fuente": "Robbins 10e, p. 806",
-      "diapo": "Clase 17, diapo 79"
+      "diapo": "Clase 17, diapo 79",
+      "respuesta_modelo": "El divertículo sigmoideo adquirido protruye por discontinuidades de la muscular circular donde penetran los vasos rectos, entre las tenias.",
+      "palabra_clave": "vasos rectos",
+      "trampa": "llamarlo divertículo verdadero: es un seudodivertículo sin las tres capas.",
+      "subtema": "Enfermedad diverticular"
     },
     {
       "id": "ap-c2e-186",
@@ -600,7 +696,11 @@
       "dificultad": "media",
       "prioridad": "P2",
       "fuente": "Robbins 10e, p. 808",
-      "diapo": "Clase 17, diapo 84"
+      "diapo": "Clase 17, diapo 84",
+      "respuesta_modelo": "El pólipo juvenil se define por glándulas dilatadas llenas de mucina y restos inflamatorios, con lámina propia expandida y espacios quísticos.",
+      "palabra_clave": "quistes de mucina",
+      "trampa": "confundirlo con el adenoma serrado sésil: el juvenil tiene quistes, no serración hasta la base.",
+      "subtema": "Pólipos hamartomatosos"
     },
     {
       "id": "ap-c2e-187",
@@ -624,7 +724,11 @@
       "dificultad": "media",
       "prioridad": "P2",
       "fuente": "Robbins 10e, p. 809-810",
-      "diapo": "Clase 17, diapo 86"
+      "diapo": "Clase 17, diapo 86",
+      "respuesta_modelo": "El pólipo de Peutz-Jeghers se distingue por una red arborescente con haces de músculo liso entremezclados en la lámina propia, mientras el juvenil tiene quistes de mucina.",
+      "palabra_clave": "músculo liso arborizante",
+      "trampa": "quedarse con la lobulación macroscópica: el criterio es el músculo liso en la red arborescente.",
+      "subtema": "Pólipos hamartomatosos"
     },
     {
       "id": "ap-c2e-188",
@@ -648,7 +752,11 @@
       "dificultad": "media",
       "prioridad": "P2",
       "fuente": "Robbins 10e, p. 811",
-      "diapo": "Clase 17, diapo 89"
+      "diapo": "Clase 17, diapo 89",
+      "respuesta_modelo": "Sésil, superficie aterciopelada con proyecciones digitiformes y displasia frecuente",
+      "palabra_clave": "más de 4 cm",
+      "trampa": "guiarse por la displasia leve: el corte práctico es el tamaño.",
+      "subtema": "Adenomas colorrectales"
     },
     {
       "id": "ap-c2e-189",
@@ -672,7 +780,11 @@
       "dificultad": "dificil",
       "prioridad": "P2",
       "fuente": "Robbins 10e, p. 811",
-      "diapo": "Clase 17, diapo 90"
+      "diapo": "Clase 17, diapo 90",
+      "respuesta_modelo": "El carcinoma intramucoso del colon tiene escaso potencial metastásico porque la mucosa carece de vasos linfáticos funcionales; al pasar la muscular de la mucosa se vuelve adenocarcinoma invasivo.",
+      "palabra_clave": "sin linfáticos funcionales",
+      "trampa": "llamarlo invasivo por estar en la lámina propia: la invasión de la lámina propia es intramucosa.",
+      "subtema": "Adenomas colorrectales"
     },
     {
       "id": "ap-c2e-190",
@@ -696,7 +808,11 @@
       "dificultad": "facil",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 818-819",
-      "diapo": "Clase 17, diapo 98"
+      "diapo": "Clase 17, diapo 98",
+      "respuesta_modelo": "La apendicitis aguda se debe en 50 a 80% a obstrucción luminal, habitualmente por un fecalito, y la necrosis de la pared progresa a apendicitis gangrenosa, rotura y peritonitis.",
+      "palabra_clave": "fecalito",
+      "trampa": "atribuirla siempre a un tumor: el fecalito es la causa habitual.",
+      "subtema": "Apendicitis aguda"
     },
     {
       "id": "ap-c2e-191",
@@ -720,7 +836,11 @@
       "dificultad": "media",
       "prioridad": "P3",
       "fuente": "Robbins 10e, p. 819",
-      "diapo": "Clase 17, diapo 41"
+      "diapo": "Clase 17, diapo 41",
+      "respuesta_modelo": "En la punta distal, como tumefacción bulbosa de 2 a 3 cm",
+      "palabra_clave": "punta distal",
+      "trampa": "esperar metástasis: el carcinoide apendicular casi siempre es benigno.",
+      "subtema": "Tumores del apéndice"
     }
   ]
 }

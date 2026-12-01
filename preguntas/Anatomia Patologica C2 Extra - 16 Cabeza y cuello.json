@@ -24,7 +24,11 @@
       "dificultad": "facil",
       "prioridad": "P2",
       "fuente": "Robbins 10e, p. 732",
-      "diapo": "Clase 16, diapo 4"
+      "diapo": "Clase 16, diapo 4",
+      "respuesta_modelo": "Ulceración única, superficial y dolorosa, con halo eritematoso que rodea una membrana fibrinopurulenta amarillenta; es recidivante y de etiología desconocida.",
+      "palabra_clave": "úlcera aftosa, halo eritematoso",
+      "trampa": "Confundirla con la leucoplasia, que es una placa blanca que no se desprende y no ulcera de este modo.",
+      "subtema": "Lesiones inflamatorias y reactivas"
     },
     {
       "id": "ap-c2e-142",
@@ -48,7 +52,11 @@
       "dificultad": "media",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 732",
-      "diapo": "Clase 16, diapo 3"
+      "diapo": "Clase 16, diapo 3",
+      "respuesta_modelo": "El fibroma por irritación es un nódulo submucoso pálido y firme, reactivo al trauma repetido en la línea de mordida; el granuloma piógeno es una proliferación vascular roja y friable de tejido de granulación.",
+      "palabra_clave": "fibroma por irritación, granuloma piógeno",
+      "trampa": "Atribuir al fibroma un origen periodontal; ambas son lesiones reactivas de la mucosa, no del aparato de inserción.",
+      "subtema": "Lesiones inflamatorias y reactivas"
     },
     {
       "id": "ap-c2e-143",
@@ -72,7 +80,11 @@
       "dificultad": "media",
       "prioridad": "P3",
       "fuente": "Robbins 10e, p. 733",
-      "diapo": "Clase 16, diapo 7"
+      "diapo": "Clase 16, diapo 7",
+      "respuesta_modelo": "Histoplasma capsulatum, junto con Blastomyces, Coccidioides, Cryptococcus, cigomicetos y Aspergillus, produce micosis profundas que comprometen la cavidad oral, sobre todo en inmunodeprimidos.",
+      "palabra_clave": "histoplasmosis, micosis profunda oral",
+      "trampa": "Elegir un dermatofito por asociarlo a la boca; las micosis profundas orales son las sistémicas, no las cutáneas.",
+      "subtema": "Infecciones"
     },
     {
       "id": "ap-c2e-144",
@@ -96,7 +108,11 @@
       "dificultad": "media",
       "prioridad": "P3",
       "fuente": "Robbins 10e, p. 734",
-      "diapo": "Clase 16, diapo 10"
+      "diapo": "Clase 16, diapo 10",
+      "respuesta_modelo": "Infiltración leucémica e hipertrofia de las encías, con frecuencia acompañada de periodontitis; se distingue de las lesiones por neutropenia de otras leucemias.",
+      "palabra_clave": "leucemia monocítica, hipertrofia gingival",
+      "trampa": "Atribuir la hipertrofia gingival a la difenilhidantoína o al embarazo sin considerar la infiltración leucémica.",
+      "subtema": "Manifestaciones orales de enfermedades sistémicas"
     },
     {
       "id": "ap-c2e-145",
@@ -120,7 +136,11 @@
       "dificultad": "facil",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 734",
-      "diapo": "Clase 16, diapo 11"
+      "diapo": "Clase 16, diapo 11",
+      "respuesta_modelo": "Mancha o placa blanca de la mucosa oral que no se desprende y que no puede clasificarse clínica ni histológicamente como otra entidad; por definición se considera precancerosa hasta descartarlo.",
+      "palabra_clave": "leucoplasia, diagnóstico de exclusión",
+      "trampa": "Confundirla con la candidiasis, que sí se raspa, o con la eritroplasia, que es roja.",
+      "subtema": "Lesiones precancerosas"
     },
     {
       "id": "ap-c2e-146",
@@ -144,7 +164,11 @@
       "dificultad": "dificil",
       "prioridad": "P2",
       "fuente": "Robbins 10e, p. 737",
-      "diapo": "Clase 16, diapo 18"
+      "diapo": "Clase 16, diapo 18",
+      "respuesta_modelo": "La displasia oral puede progresar o no a carcinoma in situ antes de infiltrar; no existe la secuencia obligada del cérvix, donde el carcinoma in situ suele preceder a la invasión.",
+      "palabra_clave": "carcinoma in situ oral, progresión",
+      "trampa": "Trasladar al epitelio oral la regla cervical de que el carcinoma in situ siempre antecede a la invasión.",
+      "subtema": "Carcinoma epidermoide"
     },
     {
       "id": "ap-c2e-147",
@@ -168,7 +192,11 @@
       "dificultad": "media",
       "prioridad": "P2",
       "fuente": "Robbins 10e, p. 737",
-      "diapo": "Clase 16, diapo 18"
+      "diapo": "Clase 16, diapo 18",
+      "respuesta_modelo": "Infiltración local primero, luego metástasis a ganglios cervicales y, a distancia, a ganglios mediastínicos, pulmones, hígado y huesos, a menudo ya presentes al diagnóstico.",
+      "palabra_clave": "carcinoma epidermoide, metástasis cervical",
+      "trampa": "Creer que el carcinoma epidermoide de cabeza y cuello no da metástasis a distancia; sí las da, y con frecuencia ya están al descubrir el primario.",
+      "subtema": "Carcinoma epidermoide"
     },
     {
       "id": "ap-c2e-148",
@@ -192,7 +220,11 @@
       "dificultad": "media",
       "prioridad": "P2",
       "fuente": "Robbins 10e, p. 738-739",
-      "diapo": "Clase 16, diapo 22"
+      "diapo": "Clase 16, diapo 22",
+      "respuesta_modelo": "El ameloblastoma es una neoplasia de epitelio odontógeno, localmente invasiva y con alta recidiva si no se reseca ampliamente; el odontoma es un hamartoma con esmalte y dentina que cura con extirpación local.",
+      "palabra_clave": "ameloblastoma, odontoma, hamartoma",
+      "trampa": "Llamar maligno al ameloblastoma; es benigno pero localmente invasivo, y el odontoma no es una neoplasia verdadera.",
+      "subtema": "Quistes y tumores odontógenos"
     },
     {
       "id": "ap-c2e-149",
@@ -216,7 +248,11 @@
       "dificultad": "media",
       "prioridad": "P2",
       "fuente": "Robbins 10e, p. 739",
-      "diapo": "Clase 16, diapo 25"
+      "diapo": "Clase 16, diapo 25",
+      "respuesta_modelo": "Mucosa edematosa con glándulas hiperplásicas e infiltrado rico en eosinófilos, tapizada por epitelio respiratorio; pese al aspecto alérgico, la mayoría de los pacientes no es atópico.",
+      "palabra_clave": "pólipo nasal, estroma edematoso",
+      "trampa": "Suponer que el pólipo nasal siempre implica atopia; la mayoría de los portadores no es atópico.",
+      "subtema": "Nariz, senos y nasofaringe"
     },
     {
       "id": "ap-c2e-150",
@@ -240,7 +276,11 @@
       "dificultad": "media",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 741",
-      "diapo": "Clase 16, diapo 30"
+      "diapo": "Clase 16, diapo 30",
+      "respuesta_modelo": "Crecimiento endofítico de nódulos de epitelio neoplásico hacia el estroma, bajo un epitelio respiratorio superficial delgado; es localmente invasivo y puede transformarse en maligno.",
+      "palabra_clave": "papiloma invertido, crecimiento endofítico",
+      "trampa": "Interpretar invertido como una simple invaginación no neoplásica; los nódulos son epitelio neoplásico que crece hacia el estroma.",
+      "subtema": "Nariz, senos y nasofaringe"
     },
     {
       "id": "ap-c2e-151",
@@ -264,7 +304,11 @@
       "dificultad": "dificil",
       "prioridad": "P2",
       "fuente": "Robbins 10e, p. 741",
-      "diapo": "Clase 16, diapo 31"
+      "diapo": "Clase 16, diapo 31",
+      "respuesta_modelo": "Neoplasia de células pequeñas redondas y azules, positiva para enolasa neuronal específica, sinaptofisina, CD56 y cromogranina, originada en células olfatorias neuroectodérmicas.",
+      "palabra_clave": "estesioneuroblastoma, marcadores neuroendocrinos",
+      "trampa": "Confundir su inmunohistoquímica con la del paraganglioma, donde la cromogranina marca las células principales y la S-100 las sustentaculares.",
+      "subtema": "Nariz, senos y nasofaringe"
     },
     {
       "id": "ap-c2e-152",
@@ -288,7 +332,11 @@
       "dificultad": "dificil",
       "prioridad": "P2",
       "fuente": "Robbins 10e, p. 741",
-      "diapo": "Clase 16, diapo 33"
+      "diapo": "Clase 16, diapo 33",
+      "respuesta_modelo": "Carcinoma infrecuente de la línea media, extremadamente infiltrante, con translocación NUT-BRD4 y morfología que simula un carcinoma escamoso; la supervivencia suele ser menor de un año.",
+      "palabra_clave": "carcinoma NUT, translocación NUT-BRD4",
+      "trampa": "Diagnosticarlo como carcinoma escamoso indiferenciado; la translocación NUT-BRD4 es la que lo define.",
+      "subtema": "Nariz, senos y nasofaringe"
     },
     {
       "id": "ap-c2e-153",
@@ -312,7 +360,11 @@
       "dificultad": "media",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 743",
-      "diapo": "Clase 16, diapo 38"
+      "diapo": "Clase 16, diapo 38",
+      "respuesta_modelo": "Epitelio escamoso queratósico o hiperplásico, a veces con displasia leve, sobre un núcleo de tejido conjuntivo mixoide laxo que puede ser fibroso, fibrinoide o vascularizado.",
+      "palabra_clave": "nódulo vocal, núcleo mixoide",
+      "trampa": "Confundirlos con el papiloma, que es una neoplasia exofítica con ejes fibrovasculares.",
+      "subtema": "Laringe"
     },
     {
       "id": "ap-c2e-154",
@@ -336,7 +388,11 @@
       "dificultad": "facil",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 744",
-      "diapo": "Clase 16, diapo 42"
+      "diapo": "Clase 16, diapo 42",
+      "respuesta_modelo": "Carcinoma epidermoide de las cuerdas vocales",
+      "palabra_clave": "carcinoma de laringe, carcinoma epidermoide",
+      "trampa": "Asignarle origen glandular por la presencia de glándulas seromucosas en la laringe; la estirpe dominante es escamosa.",
+      "subtema": "Laringe"
     },
     {
       "id": "ap-c2e-155",
@@ -360,7 +416,11 @@
       "dificultad": "dificil",
       "prioridad": "P2",
       "fuente": "Robbins 10e, p. 746",
-      "diapo": "Clase 16, diapo 48"
+      "diapo": "Clase 16, diapo 48",
+      "respuesta_modelo": "Los paravertebrales son simpáticos, cromafines y pueden secretar catecolaminas; los de cabeza y cuello son parasimpáticos, asociados a los cuerpos carotídeos y aortopulmonares, y rara vez son funcionantes.",
+      "palabra_clave": "paraganglioma, simpático y parasimpático",
+      "trampa": "Creer que la ubicación determina benignidad; el pronóstico no se predice por la histología ni por el sitio.",
+      "subtema": "Cuello"
     },
     {
       "id": "ap-c2e-156",
@@ -384,7 +444,11 @@
       "dificultad": "facil",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 745",
-      "diapo": "Clase 16, diapo 47"
+      "diapo": "Clase 16, diapo 47",
+      "respuesta_modelo": "Resto del trayecto de descenso del primordio tiroideo desde el orificio ciego de la lengua; es un quiste de línea media cuya pared puede contener agregados linfoides o restos tiroideos.",
+      "palabra_clave": "quiste tirogloso, orificio ciego",
+      "trampa": "Confundirlo con el quiste branquial, que es lateral y deriva del segundo arco.",
+      "subtema": "Cuello"
     },
     {
       "id": "ap-c2e-157",
@@ -408,7 +472,11 @@
       "dificultad": "media",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 747",
-      "diapo": "Clase 16, diapo 53"
+      "diapo": "Clase 16, diapo 53",
+      "respuesta_modelo": "Seudoquiste por extravasación de saliva al estroma luego de la obstrucción o rotura de un conducto; su pared es tejido de granulación, no epitelio, y predomina en el labio inferior.",
+      "palabra_clave": "mucocele, seudoquiste por extravasación",
+      "trampa": "Llamarlo quiste verdadero: el mucocele carece de revestimiento epitelial, a diferencia de la ránula.",
+      "subtema": "Glándulas salivales"
     },
     {
       "id": "ap-c2e-158",
@@ -432,7 +500,11 @@
       "dificultad": "media",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 748",
-      "diapo": "Clase 16, diapo 56"
+      "diapo": "Clase 16, diapo 56",
+      "respuesta_modelo": "Mezcla heterogénea de células ductales, mioepiteliales y elementos mesenquimatosos sobre una matriz mixoide, hialina y condroide, con islotes de cartílago ocasionales.",
+      "palabra_clave": "adenoma pleomorfo, tumor mixto",
+      "trampa": "Confundirlo con el carcinoma mucoepidermoide por la presencia de células escamosas; el adenoma pleomorfo tiene matriz condromixoide.",
+      "subtema": "Glándulas salivales"
     },
     {
       "id": "ap-c2e-159",
@@ -456,7 +528,11 @@
       "dificultad": "media",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 749",
-      "diapo": "Clase 16, diapo 60"
+      "diapo": "Clase 16, diapo 60",
+      "respuesta_modelo": "Doble capa de oncocitos, cilíndricos hacia la luz y cúbicos por fuera, sobre un estroma linfoide con centros germinales y espacios quísticos con secreciones.",
+      "palabra_clave": "tumor de Warthin, oncocitos",
+      "trampa": "Describirlo como una sola capa epitelial; la doble capa oncocítica sobre estroma linfoide es el criterio morfológico.",
+      "subtema": "Glándulas salivales"
     },
     {
       "id": "ap-c2e-160",
@@ -480,7 +556,11 @@
       "dificultad": "media",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 750",
-      "diapo": "Clase 16, diapo 63"
+      "diapo": "Clase 16, diapo 63",
+      "respuesta_modelo": "Mezcla de células escamosas, mucosas e intermedias que forman cordones, sábanas y quistes con mucina; la proporción de cada tipo y la atipia definen el grado bajo, intermedio o alto.",
+      "palabra_clave": "carcinoma mucoepidermoide, células intermedias",
+      "trampa": "Confundirlo con el carcinoma adenoideo quístico por la presencia de quistes; el mucoepidermoide tiene células mucosas y escamosas.",
+      "subtema": "Glándulas salivales"
     },
     {
       "id": "ap-c2e-161",
@@ -504,7 +584,11 @@
       "dificultad": "dificil",
       "prioridad": "P2",
       "fuente": "Robbins 10e, p. 751",
-      "diapo": "Clase 16, diapo 68"
+      "diapo": "Clase 16, diapo 68",
+      "respuesta_modelo": "Células que replican los acinos serosos, con núcleos pequeños y redondos y gránulos de cimógeno púrpura; se disponen en sábanas, microquistes, glándulas o papilas.",
+      "palabra_clave": "carcinoma de células acinares, gránulos de cimógeno",
+      "trampa": "Confundir los gránulos de cimógeno con mucina; la mucina pertenece al carcinoma mucoepidermoide.",
+      "subtema": "Glándulas salivales"
     }
   ]
 }

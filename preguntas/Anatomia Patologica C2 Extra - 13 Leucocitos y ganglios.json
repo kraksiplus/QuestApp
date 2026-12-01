@@ -24,7 +24,11 @@
       "dificultad": "media",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 586",
-      "diapo": "Clase 13, diapo 3"
+      "diapo": "Clase 13, diapo 3",
+      "respuesta_modelo": "Las neutropenias se agrupan en granulocitopoyesis inadecuada o ineficaz y en aumento de la destrucción o del confinamiento periférico de los neutrófilos.",
+      "palabra_clave": "granulocitopoyesis ineficaz",
+      "trampa": "Mezclar los mecanismos de leucocitosis con los de neutropenia.",
+      "subtema": "Trastornos de los leucocitos: leucopenia"
     },
     {
       "id": "ap-c2e-057",
@@ -48,7 +52,11 @@
       "dificultad": "media",
       "prioridad": "P2",
       "fuente": "Robbins 10e, p. 587",
-      "diapo": "Clase 13, diapo 5"
+      "diapo": "Clase 13, diapo 5",
+      "respuesta_modelo": "El ejercicio y las catecolaminas producen leucocitosis por descenso de la migración; los glucocorticoides lo hacen por descenso de la extravasación hacia los tejidos.",
+      "palabra_clave": "descenso de la migración",
+      "trampa": "Atribuir al ejercicio el mecanismo que corresponde a los glucocorticoides.",
+      "subtema": "Leucocitosis"
     },
     {
       "id": "ap-c2e-058",
@@ -72,7 +80,11 @@
       "dificultad": "media",
       "prioridad": "P2",
       "fuente": "Robbins 10e, p. 588",
-      "diapo": "Clase 13, diapo 8"
+      "diapo": "Clase 13, diapo 8",
+      "respuesta_modelo": "La linfoadenitis aguda piógena muestra neutrófilos prominentes con necrosis de los centros foliculares y puede llevar a la formación de pus dentro del ganglio.",
+      "palabra_clave": "necrosis y neutrófilos",
+      "trampa": "Confundir la necrosis folicular reactiva con la necrosis caseosa de la tuberculosis.",
+      "subtema": "Linfoadenitis"
     },
     {
       "id": "ap-c2e-059",
@@ -96,7 +108,11 @@
       "dificultad": "media",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 589",
-      "diapo": "Clase 13, diapo 12"
+      "diapo": "Clase 13, diapo 12",
+      "respuesta_modelo": "La hiperplasia paracortical es una respuesta de linfocitos T con inmunoblastos de 3 a 4 veces el tamaño de un linfocito en reposo, propia de las infecciones víricas agudas, y puede borrar los folículos.",
+      "palabra_clave": "inmunoblastos",
+      "trampa": "Llamarla folicular por el aumento de tamaño del ganglio.",
+      "subtema": "Linfoadenitis"
     },
     {
       "id": "ap-c2e-060",
@@ -120,7 +136,11 @@
       "dificultad": "dificil",
       "prioridad": "P2",
       "fuente": "Robbins 10e, p. 593",
-      "diapo": "Clase 13, diapo 18"
+      "diapo": "Clase 13, diapo 18",
+      "respuesta_modelo": "CD21 es el receptor del virus de Epstein-Barr y se distribuye en linfocitos B maduros y células dendríticas foliculares.",
+      "palabra_clave": "CD21",
+      "trampa": "Asignar el receptor del VEB a CD23 por ser un marcador de linfocito B activado.",
+      "subtema": "Clasificación OMS y marcadores CD"
     },
     {
       "id": "ap-c2e-061",
@@ -144,7 +164,11 @@
       "dificultad": "media",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 596",
-      "diapo": "Clase 13, diapo 23"
+      "diapo": "Clase 13, diapo 23",
+      "respuesta_modelo": "Los linfoblastos tienen cromatina más condensada, nucléolos menos prominentes y menos citoplasma sin gránulos que los mieloblastos, aunque la morfología sola no basta y el diagnóstico se confirma con marcadores.",
+      "palabra_clave": "cromatina condensada",
+      "trampa": "Confiar solo en la morfología para separar LLA de LMA.",
+      "subtema": "Leucemia/linfoma linfoblástico agudo (LLA)"
     },
     {
       "id": "ap-c2e-062",
@@ -168,7 +192,11 @@
       "dificultad": "media",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 598",
-      "diapo": "Clase 13, diapo 27"
+      "diapo": "Clase 13, diapo 27",
+      "respuesta_modelo": "Los centros de proliferación, agregados de prolinfocitos y parainmunoblastos, son patognomónicos de la LLC y del LLP. En sangre periférica se agregan las células de frotis.",
+      "palabra_clave": "centros de proliferación",
+      "trampa": "Leer los centros de proliferación como folículos reactivos.",
+      "subtema": "Leucemia linfocítica crónica (LLC) / linfoma linfocítico pequeño (LLP)"
     },
     {
       "id": "ap-c2e-063",
@@ -192,7 +220,11 @@
       "dificultad": "dificil",
       "prioridad": "P2",
       "fuente": "Robbins 10e, p. 599",
-      "diapo": "Clase 13, diapo 32"
+      "diapo": "Clase 13, diapo 32",
+      "respuesta_modelo": "El linfoma folicular infiltra la médula con agregados paratrabeculares en el 85% de los casos y también afecta la pulpa blanca esplénica y las triadas portales hepáticas.",
+      "palabra_clave": "paratrabecular",
+      "trampa": "Describir la médula como intersticial difusa, patrón de la tricoleucemia.",
+      "subtema": "Linfoma folicular"
     },
     {
       "id": "ap-c2e-064",
@@ -216,7 +248,11 @@
       "dificultad": "dificil",
       "prioridad": "P2",
       "fuente": "Robbins 10e, p. 600",
-      "diapo": "Clase 13, diapo 36"
+      "diapo": "Clase 13, diapo 36",
+      "respuesta_modelo": "En el folículo reactivo BCL2 se ve en la zona del manto y no en los linfocitos B del centro germinal; el folículo del linfoma folicular es BCL2 positivo de forma intensa.",
+      "palabra_clave": "zona del manto",
+      "trampa": "Esperar BCL2 positivo en el centro germinal normal.",
+      "subtema": "Linfoma folicular"
     },
     {
       "id": "ap-c2e-065",
@@ -240,7 +276,11 @@
       "dificultad": "dificil",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 600",
-      "diapo": "Clase 13, diapo 37"
+      "diapo": "Clase 13, diapo 37",
+      "respuesta_modelo": "El LBDCG se asocia a reordenamientos de BCL6 en cerca del 30%, con t(14;18) y BCL2 en un 10 a 20% y translocaciones de MYC en alrededor del 5%.",
+      "palabra_clave": "BCL6",
+      "trampa": "Atribuirle la t(14;18) como alteración principal; esa es del folicular y aquí aparece en minoría.",
+      "subtema": "Linfoma B difuso de células grandes"
     },
     {
       "id": "ap-c2e-066",
@@ -264,7 +304,11 @@
       "dificultad": "media",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 602",
-      "diapo": "Clase 13, diapo 40"
+      "diapo": "Clase 13, diapo 40",
+      "respuesta_modelo": "El Burkitt endémico da masa mandibular y el esporádico masa ileocecal; las tres formas, endémica, esporádica y asociada al VIH, son histológicamente idénticas.",
+      "palabra_clave": "mandíbula e ileocecal",
+      "trampa": "Invertir las formas: la mandibular no es la esporádica.",
+      "subtema": "Linfoma de Burkitt"
     },
     {
       "id": "ap-c2e-067",
@@ -288,7 +332,11 @@
       "dificultad": "dificil",
       "prioridad": "P2",
       "fuente": "Robbins 10e, p. 602",
-      "diapo": "Clase 13, diapo 41"
+      "diapo": "Clase 13, diapo 41",
+      "respuesta_modelo": "En el Burkitt la translocación de MYC a los loci de Ig sobreexpresa MYC, que impulsa el metabolismo de Warburg y un crecimiento tumoral extremadamente rápido.",
+      "palabra_clave": "metabolismo de Warburg",
+      "trampa": "Confundir MYC con BCL2; el Burkitt casi nunca expresa BCL2.",
+      "subtema": "Linfoma de Burkitt"
     },
     {
       "id": "ap-c2e-068",
@@ -312,7 +360,11 @@
       "dificultad": "media",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 603",
-      "diapo": "Clase 13, diapo 44"
+      "diapo": "Clase 13, diapo 44",
+      "respuesta_modelo": "El linfoma de células del manto es el LNH que con más frecuencia produce poliposis linfomatosa, con lesiones polipoideas en intestino delgado y colon.",
+      "palabra_clave": "poliposis linfomatosa",
+      "trampa": "Asignar la poliposis al Burkitt; es del manto.",
+      "subtema": "Linfoma de células del manto"
     },
     {
       "id": "ap-c2e-069",
@@ -336,7 +388,11 @@
       "dificultad": "dificil",
       "prioridad": "P2",
       "fuente": "Robbins 10e, p. 603",
-      "diapo": "Clase 13, diapo 46"
+      "diapo": "Clase 13, diapo 46",
+      "respuesta_modelo": "El linfoma de la zona marginal recorre la secuencia de reacción policlonal, clon dependiente de linfocitos T y clones independientes del antígeno, y puede regresar mientras dependa del antígeno.",
+      "palabra_clave": "independiente del antígeno",
+      "trampa": "Suponer que el clon nace independiente del antígeno; primero depende de él.",
+      "subtema": "Linfomas de la zona marginal"
     },
     {
       "id": "ap-c2e-070",
@@ -360,7 +416,11 @@
       "dificultad": "media",
       "prioridad": "P2",
       "fuente": "Robbins 10e, p. 604",
-      "diapo": "Clase 13, diapo 48"
+      "diapo": "Clase 13, diapo 48",
+      "respuesta_modelo": "La tricoleucemia infiltra intensamente la pulpa roja, oblitera la pulpa blanca y produce una esplenomegalia roja carnosa.",
+      "palabra_clave": "pulpa roja infiltrada",
+      "trampa": "Esperar nódulos de pulpa blanca; el infiltrado es de pulpa roja.",
+      "subtema": "Tricoleucemia"
     },
     {
       "id": "ap-c2e-071",
@@ -384,7 +444,11 @@
       "dificultad": "media",
       "prioridad": "P2",
       "fuente": "Robbins 10e, p. 605",
-      "diapo": "Clase 13, diapo 54"
+      "diapo": "Clase 13, diapo 54",
+      "respuesta_modelo": "El linfoma anaplásico ALK positivo muestra células con núcleos en herradura y tinción positiva para la proteína de fusión ALK, ausente en linfocitos normales.",
+      "palabra_clave": "ALK",
+      "trampa": "Confundirlo con el linfoma NK/T por el aspecto anaplásico.",
+      "subtema": "Linfoma anaplásico de células grandes"
     },
     {
       "id": "ap-c2e-072",
@@ -408,7 +472,11 @@
       "dificultad": "media",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 608",
-      "diapo": "Clase 13, diapo 60"
+      "diapo": "Clase 13, diapo 60",
+      "respuesta_modelo": "El mieloma produce defectos en sacabocados de 1 a 4 cm, sobre todo en la bóveda craneal, que corresponden a plasmocitomas destructivos del esqueleto axial.",
+      "palabra_clave": "sacabocados",
+      "trampa": "Describir esclerosis; el mieloma produce lesiones líticas.",
+      "subtema": "Mieloma múltiple"
     },
     {
       "id": "ap-c2e-073",
@@ -432,7 +500,11 @@
       "dificultad": "media",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 608",
-      "diapo": "Clase 13, diapo 61"
+      "diapo": "Clase 13, diapo 61",
+      "respuesta_modelo": "La célula de Mott presenta múltiples gotículas citoplásmicas en racimo de uvas; las inclusiones globulares se llaman cuerpos de Russell si son citoplásmicas y de Dutcher si son nucleares.",
+      "palabra_clave": "célula de Mott",
+      "trampa": "Confundir la célula de Mott con los cuerpos de Russell.",
+      "subtema": "Mieloma múltiple"
     },
     {
       "id": "ap-c2e-074",
@@ -456,7 +528,11 @@
       "dificultad": "media",
       "prioridad": "P2",
       "fuente": "Robbins 10e, p. 609",
-      "diapo": "Clase 13, diapo 62"
+      "diapo": "Clase 13, diapo 62",
+      "respuesta_modelo": "Las pilas de monedas se deben a la proteína M alta, que aglutina los eritrocitos en series lineales; es característico del mieloma pero también aparece en el lupus y en el VIH temprano.",
+      "palabra_clave": "pilas de monedas",
+      "trampa": "Tomarlas como prueba específica de mieloma.",
+      "subtema": "Mieloma múltiple"
     },
     {
       "id": "ap-c2e-075",
@@ -480,7 +556,11 @@
       "dificultad": "dificil",
       "prioridad": "P2",
       "fuente": "Robbins 10e, p. 610",
-      "diapo": "Clase 13, diapo 67"
+      "diapo": "Clase 13, diapo 67",
+      "respuesta_modelo": "La GMSI tiene proteína M bajo 3 g/dl sin síntomas y progresa cerca del 1% anual; el mieloma quiescente tiene 10 a 30% de células plasmáticas con proteína M alta pero sin criterios CRAB.",
+      "palabra_clave": "proteína M bajo 3 g/dl",
+      "trampa": "Llamar mieloma quiescente a cualquier GMSI con proteína M baja.",
+      "subtema": "Otras neoplasias de células plasmáticas"
     },
     {
       "id": "ap-c2e-076",
@@ -504,7 +584,11 @@
       "dificultad": "media",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 611",
-      "diapo": "Clase 13, diapo 69"
+      "diapo": "Clase 13, diapo 69",
+      "respuesta_modelo": "El Hodgkin se origina en un ganglio o cadena ganglionar y se extiende por contigüidad a los territorios linfoides vecinos, a diferencia de la diseminación no contigua de los LNH.",
+      "palabra_clave": "contigüidad",
+      "trampa": "Aplicarle al Hodgkin la diseminación hematógena de los LNH.",
+      "subtema": "Linfoma de Hodgkin"
     },
     {
       "id": "ap-c2e-077",
@@ -528,7 +612,11 @@
       "dificultad": "media",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 612",
-      "diapo": "Clase 13, diapo 71"
+      "diapo": "Clase 13, diapo 71",
+      "respuesta_modelo": "La variante lagunar muestra un núcleo plegado o multilobulado dentro de un espacio abierto por retracción del citoplasma y es frecuente en la esclerosis nodular.",
+      "palabra_clave": "lagunar",
+      "trampa": "Leer el espacio perinuclear como una vacuola verdadera.",
+      "subtema": "Linfoma de Hodgkin"
     },
     {
       "id": "ap-c2e-078",
@@ -552,7 +640,11 @@
       "dificultad": "media",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 614",
-      "diapo": "Clase 13, diapo 72"
+      "diapo": "Clase 13, diapo 72",
+      "respuesta_modelo": "Depleción linfocítica con fibrosis difusa",
+      "palabra_clave": "depleción linfocítica",
+      "trampa": "Elegir celularidad mixta por ser la asociada al VEB en el 70%.",
+      "subtema": "Linfoma de Hodgkin"
     },
     {
       "id": "ap-c2e-079",
@@ -576,7 +668,11 @@
       "dificultad": "dificil",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 614",
-      "diapo": "Clase 13, diapo 76"
+      "diapo": "Clase 13, diapo 76",
+      "respuesta_modelo": "El predominio linfocítico nodular es CD20 y BCL6 positivo, CD15 y CD30 negativo, con células L-H en palomita de maíz y sin asociación al VEB.",
+      "palabra_clave": "CD20 positivo",
+      "trampa": "Aplicarle el CD15 y CD30 de los subtipos clásicos.",
+      "subtema": "Linfoma de Hodgkin"
     },
     {
       "id": "ap-c2e-080",
@@ -600,7 +696,11 @@
       "dificultad": "media",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 618",
-      "diapo": "Clase 13, diapo 80"
+      "diapo": "Clase 13, diapo 80",
+      "respuesta_modelo": "Los monoblastos muestran núcleos plegados o lobulados, sin cuerpos de Auer, con esterasa inespecífica positiva; los mieloblastos tienen gránulos peroxidasa positivos y cuerpos de Auer.",
+      "palabra_clave": "esterasa inespecífica",
+      "trampa": "Buscar cuerpos de Auer en la leucemia monocítica.",
+      "subtema": "Leucemia mieloide aguda (LMA)"
     },
     {
       "id": "ap-c2e-081",
@@ -624,7 +724,11 @@
       "dificultad": "media",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 621",
-      "diapo": "Clase 13, diapo 84"
+      "diapo": "Clase 13, diapo 84",
+      "respuesta_modelo": "El SMD se define con blastos bajo 20% en médula y bajo 10% en sangre; el 20% o más de blastos mieloides medulares define la LMA.",
+      "palabra_clave": "menos del 20%",
+      "trampa": "Bajar el techo medular a 10% y llamar leucemia al SMD.",
+      "subtema": "Síndrome mielodisplásico (SMD)"
     },
     {
       "id": "ap-c2e-082",
@@ -648,7 +752,11 @@
       "dificultad": "dificil",
       "prioridad": "P2",
       "fuente": "Robbins 10e, p. 623",
-      "diapo": "Clase 13, diapo 88"
+      "diapo": "Clase 13, diapo 88",
+      "respuesta_modelo": "La LMC muestra médula hipercelular con precursores granulocíticos en maduración, eosinófilos y basófilos aumentados, megacariocitos pequeños displásicos e histiocitos mar azul.",
+      "palabra_clave": "histiocitos mar azul",
+      "trampa": "Atribuir los histiocitos mar azul a la mielofibrosis.",
+      "subtema": "Neoplasias mieloproliferativas"
     },
     {
       "id": "ap-c2e-083",
@@ -672,7 +780,11 @@
       "dificultad": "media",
       "prioridad": "P2",
       "fuente": "Robbins 10e, p. 625",
-      "diapo": "Clase 13, diapo 91"
+      "diapo": "Clase 13, diapo 91",
+      "respuesta_modelo": "La fase de gasto de la policitemia vera es una mielofibrosis con fibrosis medular extensa, hematopoyesis extramedular y esplenomegalia masiva; la transformación a LMA ocurre en 1 a 2%.",
+      "palabra_clave": "fase de gasto",
+      "trampa": "Confundirla con la transformación leucémica, que es infrecuente.",
+      "subtema": "Policitemia vera"
     },
     {
       "id": "ap-c2e-084",
@@ -696,7 +808,11 @@
       "dificultad": "media",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 622",
-      "diapo": "Clase 13, diapo 93"
+      "diapo": "Clase 13, diapo 93",
+      "respuesta_modelo": "Las neoplasias mieloproliferativas dependen de tirosina cinasas constitutivamente activas, como BCR-ABL en la LMC y JAK2 en la policitemia vera, que producen elementos maduros en exceso sin bloquear la diferenciación.",
+      "palabra_clave": "tirosina cinasas",
+      "trampa": "Confundirlas con el SMD, que cursa con hematopoyesis ineficaz y citopenias.",
+      "subtema": "Neoplasias mieloproliferativas"
     },
     {
       "id": "ap-c2e-085",
@@ -720,7 +836,11 @@
       "dificultad": "media",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 633",
-      "diapo": "Clase 13, diapo 99"
+      "diapo": "Clase 13, diapo 99",
+      "respuesta_modelo": "El timoma maligno tipo I se distingue del benigno cortical por su comportamiento invasor, porque la morfología de ambos es idéntica; el carcinoma del timo es el grupo citológicamente maligno.",
+      "palabra_clave": "comportamiento invasor",
+      "trampa": "Buscar atipia citológica; el tipo I es citológicamente benigno.",
+      "subtema": "Timo"
     }
   ]
 }

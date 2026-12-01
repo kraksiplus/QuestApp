@@ -23,7 +23,11 @@
       ],
       "dificultad": "facil",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 1135"
+      "fuente": "Robbins 10e, p. 1135",
+      "respuesta_modelo": "Mácula y pápula miden 5 mm o menos; placa y nódulo, más de 5 mm. Vesícula y ampolla siguen el mismo corte de 5 mm.",
+      "palabra_clave": "corte de 5 mm",
+      "trampa": "creer que placa y nódulo dependen solo de la elevación y no del tamaño mayor de 5 mm.",
+      "subtema": "Nomenclatura dermatológica esencial"
     },
     {
       "id": "ap-c2-341",
@@ -46,7 +50,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 1135-1136"
+      "fuente": "Robbins 10e, p. 1135-1136",
+      "respuesta_modelo": "Peca: melanina aumentada en queratinocitos basales con melanocitos normales. Lentigo: hiperplasia melanocítica lineal sin nidos.",
+      "palabra_clave": "hiperplasia melanocítica",
+      "trampa": "decir que la peca tiene más melanocitos: en la peca la densidad melanocítica es normal.",
+      "subtema": "Lesiones melanocíticas benignas"
     },
     {
       "id": "ap-c2-342",
@@ -69,7 +77,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 1139"
+      "fuente": "Robbins 10e, p. 1139",
+      "respuesta_modelo": "Nevo displásico: componente compuesto asimétrico con atipia citológica y fibrosis laminar de la dermis; se diagnostica por la constelación, no por un hallazgo único.",
+      "palabra_clave": "fibrosis laminar",
+      "trampa": "buscar un criterio patognomónico: la atipia aislada no basta, importa la suma con la fibrosis laminar.",
+      "subtema": "Lesiones melanocíticas benignas"
     },
     {
       "id": "ap-c2-343",
@@ -92,7 +104,11 @@
       ],
       "dificultad": "facil",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 1141"
+      "fuente": "Robbins 10e, p. 1141",
+      "respuesta_modelo": "El melanoma no madura ni se neurotiza en profundidad: células grandes, núcleos irregulares y nucléolos eosinófilos prominentes.",
+      "palabra_clave": "falta de maduración",
+      "trampa": "buscar la atipia solo en la superficie: el discriminador está en la base, donde el nevo madura y el melanoma no.",
+      "subtema": "Melanoma"
     },
     {
       "id": "ap-c2-344",
@@ -115,7 +131,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 1139-1140"
+      "fuente": "Robbins 10e, p. 1139-1140",
+      "respuesta_modelo": "La pérdida de CDKN2A elimina p16 y deja a CDK4/6 frenar menos a RB, y elimina p14ARF, con lo que MDM2 degrada p53: proliferación sin control ni senescencia.",
+      "palabra_clave": "p16 y p14ARF",
+      "trampa": "atribuir todo el efecto a p53: la pérdida de p16 libera CDK4/6 sobre RB, y esa rama es igual de importante.",
+      "subtema": "Melanoma"
     },
     {
       "id": "ap-c2-345",
@@ -138,7 +158,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 1141"
+      "fuente": "Robbins 10e, p. 1141",
+      "respuesta_modelo": "La fase radial crece en epidermis y dermis superficial sin metástasis. La vertical invade la dermis profunda como nódulo y metastatiza.",
+      "palabra_clave": "fase vertical",
+      "trampa": "creer que el lentigo maligno es una fase vertical: es un subtipo de crecimiento radial.",
+      "subtema": "Melanoma"
     },
     {
       "id": "ap-c2-346",
@@ -161,7 +185,11 @@
       ],
       "dificultad": "facil",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 1141-1142"
+      "fuente": "Robbins 10e, p. 1141-1142",
+      "respuesta_modelo": "El espesor de Breslow es el factor pronóstico principal del melanoma: a mayor profundidad, mayor riesgo de metástasis.",
+      "palabra_clave": "espesor de Breslow",
+      "trampa": "elegir el diámetro o el número de mitosis: el primero es clínico y el segundo es un factor secundario.",
+      "subtema": "Melanoma"
     },
     {
       "id": "ap-c2-347",
@@ -184,7 +212,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 1143"
+      "fuente": "Robbins 10e, p. 1143",
+      "respuesta_modelo": "La acantosis nigricans paraneoplásica acompaña adenocarcinomas digestivos. El 80% o más de los casos tiene causas benignas (obesidad, diabetes, rasgo dominante).",
+      "palabra_clave": "adenocarcinoma digestivo",
+      "trampa": "atribuirla siempre a obesidad o diabetes: en el adulto sin esas causas hay que descartar cáncer digestivo.",
+      "subtema": "Tumores benignos"
     },
     {
       "id": "ap-c2-348",
@@ -207,7 +239,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 1145-1146"
+      "fuente": "Robbins 10e, p. 1145-1146",
+      "respuesta_modelo": "La queratosis actínica tiene displasia basal, disqueratosis y paraqueratosis, con puentes intercelulares conservados. El basocelular pierde esa organización y forma nidos con empalizada.",
+      "palabra_clave": "displasia basal",
+      "trampa": "confundir la queratosis actínica con un basocelular superficial por la atipia basal: el basocelular forma nidos y hendiduras.",
+      "subtema": "Queratosis actínica y carcinoma epidermoide"
     },
     {
       "id": "ap-c2-349",
@@ -230,7 +266,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 1146-1147"
+      "fuente": "Robbins 10e, p. 1146-1147",
+      "respuesta_modelo": "La queratosis actínica precede al carcinoma epidermoide y acumula mutaciones tempranas de TP53 por UV.",
+      "palabra_clave": "TP53 temprano",
+      "trampa": "poner a la queratosis seborreica como precursora: es benigna y no sigue la secuencia actínica.",
+      "subtema": "Queratosis actínica y carcinoma epidermoide"
     },
     {
       "id": "ap-c2-350",
@@ -253,7 +293,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 1147-1148"
+      "fuente": "Robbins 10e, p. 1147-1148",
+      "respuesta_modelo": "El carcinoma basocelular activa la vía Hedgehog (PTCH, SMO, GLI1). Su forma hereditaria múltiple es el síndrome de Gorlin, por pérdida de PTCH.",
+      "palabra_clave": "vía Hedgehog",
+      "trampa": "asignar Gorlin a CTNNB1: Gorlin es pérdida de PTCH; CTNNB1 activa se ve en el pilomatrixoma.",
+      "subtema": "Carcinoma basocelular"
     },
     {
       "id": "ap-c2-351",
@@ -276,7 +320,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 1154-1155"
+      "fuente": "Robbins 10e, p. 1154-1155",
+      "respuesta_modelo": "La dermatitis de contacto alérgica es hipersensibilidad tipo IV, con células de Langerhans, linfocitos T y espongiosis.",
+      "palabra_clave": "tipo IV",
+      "trampa": "clasificarla como tipo I por el prurito y el eritema: el eccema es mediado por células T.",
+      "subtema": "Dermatosis inflamatorias"
     },
     {
       "id": "ap-c2-352",
@@ -299,7 +347,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 1157-1158"
+      "fuente": "Robbins 10e, p. 1157-1158",
+      "respuesta_modelo": "Psoriasis: acantosis regular, paraqueratosis, microabscesos de Munro y signo de Auspitz al desprender la escama.",
+      "palabra_clave": "microabscesos de Munro",
+      "trampa": "llamar espongiosis a la psoriasis: la espongiosis es del eccema; la psoriasis es acantósica.",
+      "subtema": "Dermatosis inflamatorias"
     },
     {
       "id": "ap-c2-353",
@@ -322,7 +374,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 1158-1159"
+      "fuente": "Robbins 10e, p. 1158-1159",
+      "respuesta_modelo": "Liquen plano: pápulas purpúreas con estrías de Wickham y dermatitis de interfase en dientes de sierra con cuerpos de Civatte.",
+      "palabra_clave": "cuerpos de Civatte",
+      "trampa": "quedarse con la psoriasis por el prurito: las estrías de Wickham y la interfase en sierra apuntan al liquen.",
+      "subtema": "Dermatosis inflamatorias"
     },
     {
       "id": "ap-c2-354",
@@ -345,7 +401,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 1159-1161"
+      "fuente": "Robbins 10e, p. 1159-1161",
+      "respuesta_modelo": "Pénfigo vulgar: ampolla suprabasal con células basales en fila de lápidas, IgG anti desmogleínas 1 y 3 y patrón reticular.",
+      "palabra_clave": "suprabasal",
+      "trampa": "ubicarla en la unión dermoepidérmica: el pénfigo vulgar es intraepidérmico suprabasal.",
+      "subtema": "Enfermedades vesiculoampollosas"
     },
     {
       "id": "ap-c2-355",
@@ -368,7 +428,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 1162"
+      "fuente": "Robbins 10e, p. 1162",
+      "respuesta_modelo": "Penfigoide ampolloso: ampolla subepidérmica no acantolítica con eosinófilos, IgG anti BPAG2 del hemidesmosoma y depósito lineal de complemento en la unión dermoepidérmica.",
+      "palabra_clave": "BPAG2",
+      "trampa": "Confundir pénfigo vulgar con penfigoide por el nombre: en el vulgar la ampolla es suprabasal, frágil y con acantólisis.",
+      "subtema": "Enfermedades vesiculoampollosas"
     },
     {
       "id": "ap-c2-356",
@@ -391,7 +455,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 1163"
+      "fuente": "Robbins 10e, p. 1163",
+      "respuesta_modelo": "Dermatitis herpetiforme: IgA anti reticulina, depósitos granulares en las papilas y asociación con enfermedad celiaca.",
+      "palabra_clave": "IgA granular",
+      "trampa": "asociarla a linfoma por ser ampollosa: la dermatitis herpetiforme va con celiaquía; el pénfigo paraneoplásico va con linfoma.",
+      "subtema": "Enfermedades vesiculoampollosas"
     },
     {
       "id": "ap-c2-357",
@@ -414,7 +482,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 1168"
+      "fuente": "Robbins 10e, p. 1168",
+      "respuesta_modelo": "El impétigo ampolloso usa una toxina bacteriana que escinde la desmogleína 1 y forma una pústula subcórnea; sin daño dérmico, cura sin cicatriz.",
+      "palabra_clave": "toxina y desmogleína 1",
+      "trampa": "confundirlo con pénfigo foliáceo: mismo plano de ampolla, pero el impétigo es infeccioso y no autoinmune.",
+      "subtema": "Infecciones"
     },
     {
       "id": "ap-c2-358",
@@ -437,7 +509,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 1166"
+      "fuente": "Robbins 10e, p. 1166",
+      "respuesta_modelo": "Eritema nudoso: paniculitis septal sin vasculitis, sin cicatriz. Eritema indurado: lobulillar con vasculitis necrosante y ulceración.",
+      "palabra_clave": "septal vs lobulillar",
+      "trampa": "biopsiar solo la piel: sin tejido subcutáneo no se puede decidir si el proceso es septal o lobulillar.",
+      "subtema": "Paniculitis: eritema nudoso y eritema indurado"
     },
     {
       "id": "ap-c2-520",
@@ -460,7 +536,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 1134"
+      "fuente": "Robbins 10e, p. 1134",
+      "respuesta_modelo": "Los linfocitos T de memoria usan CLA con CCR4 y CCR10 para volver a la dermis. Las células de Langerhans y los dendrocitos capturan el antígeno y lo presentan en el ganglio regional.",
+      "palabra_clave": "CLA y CCR4/CCR10",
+      "trampa": "asignar la presentación del antígeno a los queratinocitos basales: la hacen las células de Langerhans y los dendrocitos.",
+      "subtema": "La piel: estructura y respuesta inmunitaria"
     },
     {
       "id": "ap-c2-521",
@@ -483,7 +563,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 1142-1143"
+      "fuente": "Robbins 10e, p. 1142-1143",
+      "respuesta_modelo": "Queratosis seborreica: células basaloides con quistes córneos y orificios porosos, sostenida por mutaciones activadoras de FGFR3.",
+      "palabra_clave": "quistes córneos",
+      "trampa": "confundirla con melanoma por su pigmentación: los quistes córneos y los orificios porosos son la pista benigna.",
+      "subtema": "Queratosis seborreica"
     },
     {
       "id": "ap-c2-522",
@@ -506,7 +590,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 1144"
+      "fuente": "Robbins 10e, p. 1144",
+      "respuesta_modelo": "Cilindroma: CYLD inactivado. Pilomatrixoma: CTNNB1 activado, con células fantasma y diferenciación pilosa.",
+      "palabra_clave": "CYLD y CTNNB1",
+      "trampa": "asignar CYLD al pilomatrixoma: CYLD es del cilindroma; el pilomatrixoma va con β-catenina.",
+      "subtema": "Tumores de los anejos"
     },
     {
       "id": "ap-c2-523",
@@ -529,7 +617,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 1150-1151"
+      "fuente": "Robbins 10e, p. 1150-1151",
+      "respuesta_modelo": "Dermatofibrosarcoma protuberante: patrón estoriforme, COL1A1-PDGFβ, epidermis adelgazada e infiltración en panal de abeja de la grasa.",
+      "palabra_clave": "patrón estoriforme",
+      "trampa": "quedarse con la hiperplasia seudoepiteliomatosa: es del dermatofibroma benigno y no del sarcoma.",
+      "subtema": "Fibrohistiocitoma benigno y dermatofibrosarcoma"
     },
     {
       "id": "ap-c2-524",
@@ -552,7 +644,11 @@
       ],
       "dificultad": "facil",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 1153-1154"
+      "fuente": "Robbins 10e, p. 1153-1154",
+      "respuesta_modelo": "Habón: degranulación de mastocitos y edema de la dermis superficial. Angioedema: edema de la dermis profunda y de la grasa subcutánea.",
+      "palabra_clave": "edema dérmico",
+      "trampa": "atribuir el angioedema a otro mecanismo: es la continuación profunda del mismo edema, no una enfermedad distinta.",
+      "subtema": "Urticaria"
     },
     {
       "id": "ap-c2-525",
@@ -575,7 +671,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 1156-1157"
+      "fuente": "Robbins 10e, p. 1156-1157",
+      "respuesta_modelo": "Eritema multiforme: linfocitos T CD8+ citotóxicos, dermatitis de interfase y lesiones en diana con necrosis epidérmica.",
+      "palabra_clave": "CD8+ y diana",
+      "trampa": "llamarlo hipersensibilidad tipo III por los inmunocomplejos: el daño es citotóxico sobre el queratinocito.",
+      "subtema": "Eritema multiforme"
     },
     {
       "id": "ap-c2-526",
@@ -598,7 +698,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 1167-1168"
+      "fuente": "Robbins 10e, p. 1167-1168",
+      "respuesta_modelo": "Verruga: coilocitosis por VPH. Los subtipos de alto riesgo expresan E6, que anula p53 y favorece la transformación.",
+      "palabra_clave": "coilocitosis",
+      "trampa": "asignar E6 de alto riesgo a los subtipos 5 y 8: su E6 no afecta p53, aunque causan epidermodisplasia verruciforme.",
+      "subtema": "Verrugas"
     },
     {
       "id": "ap-c2-527",
@@ -621,7 +725,11 @@
       ],
       "dificultad": "facil",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 1168"
+      "fuente": "Robbins 10e, p. 1168",
+      "respuesta_modelo": "Molusco contagioso: poxvirus con cuerpos del molusco, inclusiones elipsoides eosinófilas en el estrato granuloso.",
+      "palabra_clave": "cuerpos del molusco",
+      "trampa": "confundirlo con una verruga: el VPH da coilocitos, no cuerpos del molusco.",
+      "subtema": "Molusco contagioso"
     },
     {
       "id": "ap-c2-528",
@@ -644,7 +752,11 @@
       ],
       "dificultad": "facil",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 1169"
+      "fuente": "Robbins 10e, p. 1169",
+      "respuesta_modelo": "Las hifas se ven con ácido peryódico de Schiff, teñidas de rojo brillante, y quedan limitadas al estrato córneo.",
+      "palabra_clave": "PAS en estrato córneo",
+      "trampa": "buscar hifas en la dermis: la micosis superficial no pasa del estrato córneo, el pelo o la uña.",
+      "subtema": "Infecciones micóticas superficiales"
     },
     {
       "id": "ap-c2-529",
@@ -667,7 +779,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 1165-1166"
+      "fuente": "Robbins 10e, p. 1165-1166",
+      "respuesta_modelo": "Acné vulgar: tapón de queratina en el infundíbulo, hipertrofia sebácea por andrógenos, colonización por P. acnés y rotura con inflamación.",
+      "palabra_clave": "comedón y P. acnés",
+      "trampa": "atribuir el comedón abierto a suciedad: el tapón negro es melanina oxidada, no residuo.",
+      "subtema": "Acné vulgar"
     },
     {
       "id": "ap-c2-530",
@@ -690,7 +806,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 1165"
+      "fuente": "Robbins 10e, p. 1165",
+      "respuesta_modelo": "Rosácea: catelicidina procesada por calicreína 5, con eritema, telangiectasias, pápulas y rinofima como estadio final.",
+      "palabra_clave": "catelicidina",
+      "trampa": "elegir la úlcera rodora: es del carcinoma basocelular avanzado, no de la rosácea.",
+      "subtema": "Rosácea"
     },
     {
       "id": "ap-c2-531",
@@ -713,7 +833,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 1163-1164"
+      "fuente": "Robbins 10e, p. 1163-1164",
+      "respuesta_modelo": "Epidermólisis ampollosa distrófica: falla el colágeno VII y la ampolla se forma bajo la lámina densa, con fibrillas de anclaje defectuosas.",
+      "palabra_clave": "colágeno VII",
+      "trampa": "ubicarla en la lámina lúcida: ese es el tipo de la unión; la distrófica separa bajo la lámina densa.",
+      "subtema": "Trastornos ampollosos no inflamatorios"
     }
   ]
 }

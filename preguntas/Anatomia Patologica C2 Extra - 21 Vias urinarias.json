@@ -24,7 +24,11 @@
       "dificultad": "media",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 954",
-      "diapo": "Clase 21, diapo 2"
+      "diapo": "Clase 21, diapo 2",
+      "respuesta_modelo": "Hidrouréter e hidronefrosis proximales al bloqueo; la estasis urinaria predispone a pielonefritis.",
+      "palabra_clave": "dilatación proximal, estasis, pielonefritis",
+      "trampa": "Ubicar la dilatación distal al bloqueo: la vía se dilata por encima de la obstrucción.",
+      "subtema": "Uréteres: lesiones obstructivas"
     },
     {
       "id": "ap-c2e-256",
@@ -48,7 +52,11 @@
       "dificultad": "facil",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 954",
-      "diapo": "Clase 21, diapo 4"
+      "diapo": "Clase 21, diapo 4",
+      "respuesta_modelo": "En la unión pieloureteral, el cruce de los vasos iliacos y la entrada a la vejiga, que son las zonas de estrechamiento ureteral.",
+      "palabra_clave": "tres estrechamientos, cólico renal",
+      "trampa": "Suponer que impactan en cualquier tramo: lo hacen donde el calibre se reduce.",
+      "subtema": "Uréteres: cálculos"
     },
     {
       "id": "ap-c2e-257",
@@ -72,7 +80,11 @@
       "dificultad": "dificil",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 959-960",
-      "diapo": "Clase 21, diapo 15"
+      "diapo": "Clase 21, diapo 15",
+      "respuesta_modelo": "La NUPBPM engruesa el urotelio con citología casi normal; el carcinoma papilar de bajo grado añade núcleos hipercromáticos y mitosis con arquitectura aún ordenada.",
+      "palabra_clave": "densidad celular sin atipia, mitosis en bajo grado",
+      "trampa": "Llamar benigna a la NUPBPM: es una categoría intermedia que recidiva, aunque casi no progresa.",
+      "subtema": "Neoplasias uroteliales: papilares no invasivas"
     },
     {
       "id": "ap-c2e-258",
@@ -96,7 +108,11 @@
       "dificultad": "media",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 960",
-      "diapo": "Clase 21, diapo 15"
+      "diapo": "Clase 21, diapo 15",
+      "respuesta_modelo": "Células no cohesionadas con núcleos hipercromáticos grandes, anaplasia, desorden y pérdida de la polaridad.",
+      "palabra_clave": "no cohesión, anaplasia, pérdida de polaridad",
+      "trampa": "Confundirlo con el CIS: el CIS es plano; aquí la atipia se monta sobre una arquitectura papilar.",
+      "subtema": "Neoplasias uroteliales: papilares no invasivas"
     },
     {
       "id": "ap-c2e-259",
@@ -120,7 +136,11 @@
       "dificultad": "media",
       "prioridad": "P2",
       "fuente": "Robbins 10e, p. 959",
-      "diapo": "Clase 21, diapo 12"
+      "diapo": "Clase 21, diapo 12",
+      "respuesta_modelo": "Dos linajes paralelos, papilar y plano, cada uno con una forma no infiltrante y otra infiltrante.",
+      "palabra_clave": "dos linajes, papilar y plano, no invasivo frente a invasivo",
+      "trampa": "Leer una progresión lineal del papiloma al CIS: son dos vías morfológicas independientes.",
+      "subtema": "Neoplasias uroteliales: patrones morfológicos"
     },
     {
       "id": "ap-c2e-260",
@@ -144,7 +164,11 @@
       "dificultad": "dificil",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 960",
-      "diapo": "Clase 21, diapo 11"
+      "diapo": "Clase 21, diapo 11",
+      "respuesta_modelo": "Porque el componente infiltrante destruye el carcinoma in situ del que deriva la neoplasia.",
+      "palabra_clave": "precursor destruido por el infiltrado",
+      "trampa": "Concluir que nunca hubo precursor: muchas veces existió y fue destruido.",
+      "subtema": "Neoplasias uroteliales: historia natural"
     },
     {
       "id": "ap-c2e-261",
@@ -168,7 +192,11 @@
       "dificultad": "media",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 965-966",
-      "diapo": "Clase 21, diapo 22"
+      "diapo": "Clase 21, diapo 22",
+      "respuesta_modelo": "El verrugoso es exofítico, bien diferenciado, VPH negativo, con avance compresivo y rara metástasis; el basaloide es VPH positivo, de células pequeñas hipercromáticas, invasión destructiva y curso agresivo.",
+      "palabra_clave": "verrugoso compresivo sin VPH, basaloide destructivo con VPH",
+      "trampa": "Asignar el VPH al verrugoso: la variante viral y agresiva es la basaloide.",
+      "subtema": "Pene: carcinoma epidermoide"
     },
     {
       "id": "ap-c2e-262",
@@ -192,7 +220,11 @@
       "dificultad": "facil",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 965",
-      "diapo": "Clase 21, diapo 22"
+      "diapo": "Clase 21, diapo 22",
+      "respuesta_modelo": "En el glande o la cara interna del prepucio cerca del surco coronal; masa en coliflor, placa plana indurada o tumor verrugoso papilar.",
+      "palabra_clave": "glande, surco coronal, coliflor o placa indurada",
+      "trampa": "Ubicarlo en el cuerpo del pene: ahí se localiza la placa de Bowen, no el carcinoma habitual.",
+      "subtema": "Pene: carcinoma epidermoide"
     },
     {
       "id": "ap-c2e-263",
@@ -216,7 +248,11 @@
       "dificultad": "dificil",
       "prioridad": "P2",
       "fuente": "Robbins 10e, p. 965",
-      "diapo": "Clase 21, diapo 18"
+      "diapo": "Clase 21, diapo 18",
+      "respuesta_modelo": "La PeIN diferenciada es VPH negativa, se asocia a balanitis xerótica obliterante y conserva maduración parcial; Bowen es VPH 16, indiferenciada y solitaria.",
+      "palabra_clave": "diferenciada sin VPH, Bowen con VPH 16",
+      "trampa": "Asignarle VPH a toda PeIN: la diferenciada es precisamente la vía no viral.",
+      "subtema": "Pene: PeIN"
     },
     {
       "id": "ap-c2e-264",
@@ -240,7 +276,11 @@
       "dificultad": "media",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 970",
-      "diapo": "Clase 21, diapo 30"
+      "diapo": "Clase 21, diapo 30",
+      "respuesta_modelo": "Una célula germinal primordial con diferenciación detenida y mutación de KIT, originada in utero, quiescente hasta la pubertad y OCT3/4 positiva.",
+      "palabra_clave": "intrauterina, KIT, OCT3/4, quiescente",
+      "trampa": "Exigirle isocromosoma 12p: ese cambio aparece cuando el tumor ya es invasor.",
+      "subtema": "Testículo: patogenia de los tumores germinales"
     },
     {
       "id": "ap-c2e-265",
@@ -264,7 +304,11 @@
       "dificultad": "dificil",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 972-973",
-      "diapo": "Clase 21, diapo 39"
+      "diapo": "Clase 21, diapo 39",
+      "respuesta_modelo": "Un carcinoma, sarcoma u otro tumor somático quimiorresistente y clonalmente ligado al teratoma por conservar el isocromosoma 12p.",
+      "palabra_clave": "quimiorresistente, conserva 12p",
+      "trampa": "Esperar respuesta a quimioterapia: el componente somático maligno es quimiorresistente.",
+      "subtema": "Testículo: teratoma"
     },
     {
       "id": "ap-c2e-266",
@@ -288,7 +332,11 @@
       "dificultad": "media",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 972",
-      "diapo": "Clase 21, diapo 37"
+      "diapo": "Clase 21, diapo 37",
+      "respuesta_modelo": "Sincitiotrofoblasto multinucleado con hCG y citotrofoblasto de núcleo único, yuxtapuestos en un tumor pequeño con hemorragia y necrosis.",
+      "palabra_clave": "sincitio y citotrofoblasto, hCG",
+      "trampa": "Confundirlo con el carcinoma embrionario: allí no hay componente trofoblástico definido.",
+      "subtema": "Testículo: coriocarcinoma"
     },
     {
       "id": "ap-c2e-267",
@@ -312,7 +360,11 @@
       "dificultad": "media",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 971",
-      "diapo": "Clase 21, diapo 31"
+      "diapo": "Clase 21, diapo 31",
+      "respuesta_modelo": "Masa lobulada pálida sin hemorragia, con láminas de células de citoplasma claro, tabiques linfocíticos y KIT positivo.",
+      "palabra_clave": "pálido, tabiques linfocíticos, KIT positivo",
+      "trampa": "Elegir el cuadro hemorrágico: el seminoma típico no hemorragia ni necrosa.",
+      "subtema": "Testículo: seminoma"
     },
     {
       "id": "ap-c2e-268",
@@ -336,7 +388,11 @@
       "dificultad": "media",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 977",
-      "diapo": "Clase 21, diapo 43"
+      "diapo": "Clase 21, diapo 43",
+      "respuesta_modelo": "Glándulas de tamaño variable con dos capas, secretora interna y basal externa, separadas por estroma fusiforme inocente.",
+      "palabra_clave": "dos capas, estroma fusiforme",
+      "trampa": "Diagnosticar carcinoma por el plegamiento papilar: la HBP conserva las dos capas.",
+      "subtema": "Próstata: hiperplasia benigna"
     },
     {
       "id": "ap-c2e-269",
@@ -360,7 +416,11 @@
       "dificultad": "media",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 979-980",
-      "diapo": "Clase 21, diapo 45"
+      "diapo": "Clase 21, diapo 45",
+      "respuesta_modelo": "Glándulas más pequeñas, de una sola capa y sin células basales, con núcleos agrandados y nucléolos prominentes.",
+      "palabra_clave": "una capa, sin basales, nucléolos",
+      "trampa": "Buscar pleomorfismo marcado: el adenocarcinoma prostático suele tener atipia discreta.",
+      "subtema": "Próstata: adenocarcinoma"
     },
     {
       "id": "ap-c2e-270",
@@ -384,7 +444,11 @@
       "dificultad": "media",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 981",
-      "diapo": "Clase 21, diapo 54"
+      "diapo": "Clase 21, diapo 54",
+      "respuesta_modelo": "Patrón 4: glándulas cribiformes, mal formadas o fusionadas. Patrón 5: láminas, cordones, células aisladas o necrosis, sin glándulas identificables.",
+      "palabra_clave": "cribiforme o fusionado frente a láminas sin glándulas",
+      "trampa": "Bajar el patrón 5 a glándulas fusionadas: la fusión es patrón 4.",
+      "subtema": "Próstata: gradación de Gleason"
     },
     {
       "id": "ap-c2e-271",
@@ -408,7 +472,11 @@
       "dificultad": "media",
       "prioridad": "P2",
       "fuente": "Robbins 10e, p. 980",
-      "diapo": "Clase 21, diapo 46"
+      "diapo": "Clase 21, diapo 46",
+      "respuesta_modelo": "Tejido periprostático, vesículas seminales y base vesical; la primera estación son los ganglios obturadores, luego los paraaórticos.",
+      "palabra_clave": "vesículas seminales, base vesical, obturadores",
+      "trampa": "Enviarlo primero a los ganglios inguinales: el drenaje prostático es pelviano y paraaórtico.",
+      "subtema": "Próstata: diseminación"
     }
   ]
 }

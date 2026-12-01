@@ -24,7 +24,11 @@
       "dificultad": "media",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 828",
-      "diapo": "Clase 18, diapo 9"
+      "diapo": "Clase 18, diapo 9",
+      "respuesta_modelo": "Prehepáticas: trombosis de la vena porta o estenosis antes de su ramificación. Intrahepáticas: cirrosis, hiperplasia nodular regenerativa, CBP, cambio graso masivo, enfermedad fibrosante y tumores. Posthepáticas: insuficiencia cardiaca derecha, pericarditis constrictiva y obstrucción del flujo de salida de la vena hepática.",
+      "palabra_clave": "niveles de la hipertensión portal",
+      "trampa": "Ubicar la cirrosis como causa prehepática: la cirrosis es la causa intrahepática por excelencia.",
+      "subtema": "Insuficiencia hepática y hipertensión portal"
     },
     {
       "id": "ap-c2e-193",
@@ -48,7 +52,11 @@
       "dificultad": "media",
       "prioridad": "P2",
       "fuente": "Robbins 10e, p. 830",
-      "diapo": "Clase 18, diapo 11"
+      "diapo": "Clase 18, diapo 11",
+      "respuesta_modelo": "La hipertensión portal produce esplenomegalia congestiva; el hiperesplenismo secuestra y destruye células sanguíneas en el bazo y genera trombocitopenia, leucopenia y anemia. La trombocitopenia es el hallazgo más temprano y frecuente.",
+      "palabra_clave": "hiperesplenismo",
+      "trampa": "Atribuir la pancitopenia solo al déficit de trombopoyetina: ese mecanismo no cubre las tres líneas celulares.",
+      "subtema": "Insuficiencia hepática y hipertensión portal"
     },
     {
       "id": "ap-c2e-194",
@@ -72,7 +80,11 @@
       "dificultad": "dificil",
       "prioridad": "P2",
       "fuente": "Robbins 10e, p. 827",
-      "diapo": "Clase 18, diapo 13"
+      "diapo": "Clase 18, diapo 13",
+      "respuesta_modelo": "Síndrome hepatorrenal: vasodilatación esplácnica por óxido nítrico, descenso del volumen arterial efectivo, activación del eje renina-angiotensina y vasoconstricción renal, con insuficiencia renal sin causa intrínseca.",
+      "palabra_clave": "vasodilatación esplácnica",
+      "trampa": "Buscar daño renal estructural: en el hepatorrenal el parénquima renal es normal y la alteración es hemodinámica.",
+      "subtema": "Insuficiencia hepática y hipertensión portal"
     },
     {
       "id": "ap-c2e-195",
@@ -96,7 +108,11 @@
       "dificultad": "media",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 830",
-      "diapo": "Clase 18, diapo 12"
+      "diapo": "Clase 18, diapo 12",
+      "respuesta_modelo": "Insuficiencia hepática aguda sobre crónica: hepatopatía crónica avanzada y estable que de pronto muestra encefalopatía, ictericia y coagulopatía. Se desencadena por sobreinfección viral, colangitis, sepsis, fármacos o un tumor, y tiene mortalidad cercana al 50%.",
+      "palabra_clave": "aguda sobre crónica",
+      "trampa": "Confundirla con la insuficiencia aguda clásica: esta última exige que no exista hepatopatía previa.",
+      "subtema": "Insuficiencia hepática y hipertensión portal"
     },
     {
       "id": "ap-c2e-196",
@@ -120,7 +136,11 @@
       "dificultad": "media",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 837",
-      "diapo": "Clase 18, diapo 19"
+      "diapo": "Clase 18, diapo 19",
+      "respuesta_modelo": "Vidrio deslustrado: acumulación de HBsAg en el retículo endoplásmico hepatocitario, con citoplasma rosado claro y finamente granular en H&E. La inmunotinción para HBsAg confirma el contenido.",
+      "palabra_clave": "vidrio deslustrado, HBsAg",
+      "trampa": "Confundirlo con la hialina de Mallory: el vidrio deslustrado es HBsAg y la Mallory son queratinas.",
+      "subtema": "Hepatitis vírica"
     },
     {
       "id": "ap-c2e-197",
@@ -144,7 +164,11 @@
       "dificultad": "media",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 837",
-      "diapo": "Clase 18, diapo 17"
+      "diapo": "Clase 18, diapo 17",
+      "respuesta_modelo": "Hepatitis crónica: hepatopatía continua o recidivante por más de 6 meses, con inflamación linfocítica portal, fibrosis y lesión de interfase. La fibrosis progresa de portal a periportal, luego en puentes y finalmente a cirrosis.",
+      "palabra_clave": "6 meses, lesión de interfase",
+      "trampa": "Definirla solo por transaminasas elevadas: el criterio incluye evidencia de hepatopatía continua y la lesión de interfase.",
+      "subtema": "Hepatitis vírica"
     },
     {
       "id": "ap-c2e-198",
@@ -168,7 +192,11 @@
       "dificultad": "facil",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 839",
-      "diapo": "Clase 18, diapo 21"
+      "diapo": "Clase 18, diapo 21",
+      "respuesta_modelo": "Hepatitis autoinmunitaria: autoanticuerpos, IgG sérica elevada, histología compatible (hepatitis de interfase, células plasmáticas, emperipolesis, rosetas) y exclusión de hepatitis vírica y de fármacos.",
+      "palabra_clave": "cuatro criterios",
+      "trampa": "Diagnosticarla solo con autoanticuerpos: sin exclusión de virus y fármacos el diagnóstico no se sostiene.",
+      "subtema": "Hepatitis autoinmunitaria"
     },
     {
       "id": "ap-c2e-199",
@@ -192,7 +220,11 @@
       "dificultad": "media",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 841",
-      "diapo": "Clase 18, diapo 29"
+      "diapo": "Clase 18, diapo 29",
+      "respuesta_modelo": "Hepatotoxicidad directa: dependiente de la dosis, predecible, afecta a los expuestos, prototipo paracetamol. Reacción idiosincrásica: independiente de la dosis, por hipersensibilidad y genética, en una minoría de personas.",
+      "palabra_clave": "dosis dependiente",
+      "trampa": "Suponer que la forma más frecuente es la directa: la mayoría de las lesiones por fármacos son idiosincrásicas.",
+      "subtema": "Lesión por fármacos y toxinas"
     },
     {
       "id": "ap-c2e-200",
@@ -216,7 +248,11 @@
       "dificultad": "media",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 843",
-      "diapo": "Clase 18, diapo 32"
+      "diapo": "Clase 18, diapo 32",
+      "respuesta_modelo": "Hialina de Mallory: agregados de queratinas 8 y 18 parcialmente degradadas y ubiquitinadas, visibles como madejas eosinófilas en el hepatocito balonizado. Refleja un intento fallido de degradar proteínas citoplásmicas dañadas.",
+      "palabra_clave": "queratinas 8 y 18",
+      "trampa": "Confundirla con los glóbulos de α1-antitripsina: esos son PAS positivos y resistentes a la diastasa.",
+      "subtema": "Hepatopatía alcohólica"
     },
     {
       "id": "ap-c2e-201",
@@ -240,7 +276,11 @@
       "dificultad": "dificil",
       "prioridad": "P2",
       "fuente": "Robbins 10e, p. 843",
-      "diapo": "Clase 18, diapo 31"
+      "diapo": "Clase 18, diapo 31",
+      "respuesta_modelo": "Degeneración espumosa alcohólica: forma microvesicular de esteatosis por lesión del retículo endoplásmico y mitocondrial, infrecuente, en consumidores excesivos de alcohol. La esteatosis alcohólica habitual es macrovesicular y reversible con la abstinencia.",
+      "palabra_clave": "degeneración espumosa",
+      "trampa": "Afirmar que el alcohol solo da esteatosis macrovesicular: la degeneración espumosa es la excepción microvesicular.",
+      "subtema": "Hepatopatía alcohólica"
     },
     {
       "id": "ap-c2e-202",
@@ -264,7 +304,11 @@
       "dificultad": "media",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 843",
-      "diapo": "Clase 18, diapo 33"
+      "diapo": "Clase 18, diapo 33",
+      "respuesta_modelo": "Fibrosis en alambre de gallinero: depósito pericelular y perisinusoidal fino en la zona 3, que se ve con tinción tricrómica. Progresa a fibrosis portal, puentes y cirrosis micronodular de Laénnec.",
+      "palabra_clave": "alambre de gallinero",
+      "trampa": "Ubicarla desde el inicio en el espacio porta: en la esteatohepatitis la fibrosis nace pericentral.",
+      "subtema": "Hepatopatía alcohólica"
     },
     {
       "id": "ap-c2e-203",
@@ -288,7 +332,11 @@
       "dificultad": "media",
       "prioridad": "P2",
       "fuente": "Robbins 10e, p. 846",
-      "diapo": "Clase 18, diapo 39"
+      "diapo": "Clase 18, diapo 39",
+      "respuesta_modelo": "Esteatosis no alcohólica pediátrica: esteatosis difusa, fibrosis portal en vez de pericentral y balonización ausente o escasa. El adulto tiene fibrosis pericentral en alambre de gallinero y balonización cuando hay esteatohepatitis.",
+      "palabra_clave": "fibrosis portal pediátrica",
+      "trampa": "Aplicar al niño el patrón del adulto: en la infancia la fibrosis es portal y la balonización puede faltar.",
+      "subtema": "Esteatosis no alcohólica"
     },
     {
       "id": "ap-c2e-204",
@@ -312,7 +360,11 @@
       "dificultad": "dificil",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 848",
-      "diapo": "Clase 18, diapo 51"
+      "diapo": "Clase 18, diapo 51",
+      "respuesta_modelo": "Hemocromatosis hereditaria: pérdida de función de HFE con descenso de hepcidina; la hepcidina deja de internalizar la ferroportina, el hierro sale sin freno del enterocito y del macrófago y la absorción intestinal aumenta. Se acumulan unos 20 g antes de manifestarse.",
+      "palabra_clave": "hepcidina, ferroportina",
+      "trampa": "Explicarla por exceso de transferrina: el eje alterado es hepcidina-ferroportina.",
+      "subtema": "Hepatopatía hereditaria"
     },
     {
       "id": "ap-c2e-205",
@@ -336,7 +388,11 @@
       "dificultad": "media",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 850",
-      "diapo": "Clase 18, diapo 47"
+      "diapo": "Clase 18, diapo 47",
+      "respuesta_modelo": "En Wilson el cobre se acumula en los ganglios basales y en la membrana de Descemet del limbo corneal. Los anillos de Kayser-Fleischer aparecen en casi todos los pacientes con afectación neurológica.",
+      "palabra_clave": "ganglios basales, Descemet",
+      "trampa": "Ubicar los anillos en la conjuntiva o en el cristalino: están en la córnea, en la membrana de Descemet.",
+      "subtema": "Hepatopatía hereditaria"
     },
     {
       "id": "ap-c2e-206",
@@ -360,7 +416,11 @@
       "dificultad": "dificil",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 851",
-      "diapo": "Clase 18, diapo 51"
+      "diapo": "Clase 18, diapo 51",
+      "respuesta_modelo": "Déficit de α1-antitripsina: la proteína mal plegada se acumula en el retículo endoplásmico del hepatocito y causa lesión por ganancia tóxica; en el pulmón, la falta de inhibidor deja actuar a la elastasa y produce enfisema.",
+      "palabra_clave": "ganancia tóxica, elastasa",
+      "trampa": "Explicar el hígado por falta de proteína: el daño hepático es por acumulación de la proteína mal plegada.",
+      "subtema": "Hepatopatía hereditaria"
     },
     {
       "id": "ap-c2e-207",
@@ -384,7 +444,11 @@
       "dificultad": "media",
       "prioridad": "P2",
       "fuente": "Robbins 10e, p. 849",
-      "diapo": "Clase 18, diapo 44"
+      "diapo": "Clase 18, diapo 44",
+      "respuesta_modelo": "Hemocromatosis avanzada: hígado pequeño y retraído, de color marrón oscuro a casi negro, con cirrosis micronodular. El hierro se deposita primero en hepatocitos periportales y la lesión cursa sin inflamación.",
+      "palabra_clave": "cirrosis micronodular marrón",
+      "trampa": "Esperar inflamación: el hierro es hepatotóxico directo y el depósito inicial no inflama.",
+      "subtema": "Hepatopatía hereditaria"
     },
     {
       "id": "ap-c2e-208",
@@ -408,7 +472,11 @@
       "dificultad": "facil",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 853",
-      "diapo": "Clase 18, diapo 52"
+      "diapo": "Clase 18, diapo 52",
+      "respuesta_modelo": "Colestasis: tapones de pigmento biliar pardoverdoso en hepatocitos y canalículos dilatados, degeneración plumosa por acumulación de sales biliares y células de Kupffer con pigmento regurgitado.",
+      "palabra_clave": "tapones biliares, degeneración plumosa",
+      "trampa": "Buscar solo inflamación: el sello es el pigmento biliar retenido y la dilatación canalicular.",
+      "subtema": "Enfermedad colestásica y obstrucción biliar"
     },
     {
       "id": "ap-c2e-209",
@@ -432,7 +500,11 @@
       "dificultad": "media",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 854",
-      "diapo": "Clase 18, diapo 55"
+      "diapo": "Clase 18, diapo 55",
+      "respuesta_modelo": "Obstrucción aguda de grandes conductos: edema del espacio porta, reacción ductulillar prominente y pericolangitis con neutrófilos en los conductillos. La obstrucción persistente progresa a fibrosis y cirrosis biliar.",
+      "palabra_clave": "pericolangitis",
+      "trampa": "Confundir la reacción ductulillar con proliferación neoplásica: es una respuesta reparativa al estímulo biliar.",
+      "subtema": "Enfermedad colestásica y obstrucción biliar"
     },
     {
       "id": "ap-c2e-210",
@@ -456,7 +528,11 @@
       "dificultad": "media",
       "prioridad": "P2",
       "fuente": "Robbins 10e, p. 855",
-      "diapo": "Clase 18, diapo 58"
+      "diapo": "Clase 18, diapo 58",
+      "respuesta_modelo": "Cirrosis biliar: nódulos irregulares en forma de piezas de rompecabezas y tinción biliar del parénquima, por obstrucción biliar crónica. Los nódulos de la cirrosis alcohólica son micronodulares y redondeados.",
+      "palabra_clave": "nódulos en rompecabezas",
+      "trampa": "Generalizar el nódulo redondeado: la cirrosis biliar es la excepción morfológica.",
+      "subtema": "Enfermedad colestásica y obstrucción biliar"
     },
     {
       "id": "ap-c2e-211",
@@ -480,7 +556,11 @@
       "dificultad": "dificil",
       "prioridad": "P2",
       "fuente": "Robbins 10e, p. 855",
-      "diapo": "Clase 18, diapo 59"
+      "diapo": "Clase 18, diapo 59",
+      "respuesta_modelo": "Colestasis de la sepsis: tapones biliares en conductos de Hering y conductillos dilatados, con escasa inflamación. Se debe a productos microbianos circulantes, isquemia por hipotensión o infección intrahepática directa.",
+      "palabra_clave": "conductos de Hering",
+      "trampa": "Buscarla en el árbol biliar grande: la colestasis de la sepsis es ductulillar y periférica.",
+      "subtema": "Enfermedad colestásica y obstrucción biliar"
     },
     {
       "id": "ap-c2e-212",
@@ -504,7 +584,11 @@
       "dificultad": "media",
       "prioridad": "P2",
       "fuente": "Robbins 10e, p. 855",
-      "diapo": "Clase 18, diapo 61"
+      "diapo": "Clase 18, diapo 61",
+      "respuesta_modelo": "Hepatolitiasis primaria: cálculos de bilirrubinato de calcio en conductos intrahepáticos dilatados, con colangitis recurrente, fibrosis mural e hiperplasia peribiliar. Los episodios repetidos pueden simular una masa tumoral en la imagen.",
+      "palabra_clave": "bilirrubinato de calcio intrahepático",
+      "trampa": "Confundirla con la colelitiasis: aquí los cálculos están dentro del parénquima hepático.",
+      "subtema": "Enfermedad colestásica y obstrucción biliar"
     },
     {
       "id": "ap-c2e-213",
@@ -528,7 +612,11 @@
       "dificultad": "media",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 856",
-      "diapo": "Clase 18, diapo 65"
+      "diapo": "Clase 18, diapo 65",
+      "respuesta_modelo": "Atresia biliar extrahepática: inflamación y fibrosis que obstruyen el árbol biliar extrahepático en los primeros 3 meses de vida, con biopsia de obstrucción biliar y cirrosis a los 3 a 6 meses si no se corrige.",
+      "palabra_clave": "atresia biliar",
+      "trampa": "Confundirla con Alagille: Alagille es escasez de conductos con dismorfia, no obstrucción extrahepática.",
+      "subtema": "Enfermedad colestásica y obstrucción biliar"
     },
     {
       "id": "ap-c2e-214",
@@ -552,7 +640,11 @@
       "dificultad": "media",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 857",
-      "diapo": "Clase 18, diapo 72"
+      "diapo": "Clase 18, diapo 72",
+      "respuesta_modelo": "Colangitis biliar primaria: destrucción inflamatoria granulomatosa de los conductos pequeños y medianos, con lesión florida, granulomas mal formados y pérdida progresiva de conductos hasta la ductopenia.",
+      "palabra_clave": "lesión florida",
+      "trampa": "Asignarle conductos grandes: la CBP ataca conductos pequeños; la CEP, los grandes.",
+      "subtema": "Colangiopatías autoinmunitarias"
     },
     {
       "id": "ap-c2e-215",
@@ -576,7 +668,11 @@
       "dificultad": "dificil",
       "prioridad": "P3",
       "fuente": "Robbins 10e, p. 860",
-      "diapo": "Clase 18, diapo 79"
+      "diapo": "Clase 18, diapo 79",
+      "respuesta_modelo": "Fibrosis hepática congénita: bandas amplias de fibrosis con restos dilatados de la placa ductal y parénquima intermedio conservado, dentro del espectro fibropoliquístico. Puede causar hipertensión portal y varices.",
+      "palabra_clave": "placa ductal",
+      "trampa": "Confundirla con la enfermedad de Caroli: Caroli dilata los conductos sin las bandas fibrosas típicas.",
+      "subtema": "Anomalías estructurales del árbol biliar"
     },
     {
       "id": "ap-c2e-216",
@@ -600,7 +696,11 @@
       "dificultad": "dificil",
       "prioridad": "P2",
       "fuente": "Robbins 10e, p. 861",
-      "diapo": "Clase 18, diapo 82"
+      "diapo": "Clase 18, diapo 82",
+      "respuesta_modelo": "Los conductos biliares dependen solo de la arteria hepática, mientras el parénquima tiene doble aporte portal y arterial. Por eso la trombosis arterial en el trasplante infarta la vía biliar y no todo el hígado.",
+      "palabra_clave": "irrigación arterial biliar",
+      "trampa": "Aplicar al conducto la doble irrigación del hepatocito: el árbol biliar es territorio arterial exclusivo.",
+      "subtema": "Trastornos circulatorios"
     },
     {
       "id": "ap-c2e-217",
@@ -624,7 +724,11 @@
       "dificultad": "media",
       "prioridad": "P2",
       "fuente": "Robbins 10e, p. 861",
-      "diapo": "Clase 18, diapo 81"
+      "diapo": "Clase 18, diapo 81",
+      "respuesta_modelo": "Obstrucción de entrada: varices esofágicas, esplenomegalia y congestión intestinal. Obstrucción de salida: ascitis, hepatomegalia, dolor abdominal, elevación de aminotransferasas e ictericia.",
+      "palabra_clave": "entrada vs salida",
+      "trampa": "Poner la ascitis en la obstrucción de entrada: la ascitis domina el cuadro de salida obstruida.",
+      "subtema": "Trastornos circulatorios"
     },
     {
       "id": "ap-c2e-218",
@@ -648,7 +752,11 @@
       "dificultad": "dificil",
       "prioridad": "P2",
       "fuente": "Robbins 10e, p. 866",
-      "diapo": "Clase 18, diapo 95"
+      "diapo": "Clase 18, diapo 95",
+      "respuesta_modelo": "Adenoma hepatocelular con HNF1α inactivado: mujeres, esteatosis tumoral, LFABP ausente por inmunotinción y riesgo mínimo de transformación maligna. El subtipo inflamatorio tiene gp130 y el de β-catenina, alto riesgo de carcinoma.",
+      "palabra_clave": "HNF1α, LFABP",
+      "trampa": "Atribuir la esteatosis tumoral al subtipo inflamatorio: la esteatosis con LFABP ausente define al HNF1α.",
+      "subtema": "Nódulos y tumores hepáticos"
     },
     {
       "id": "ap-c2e-219",
@@ -672,7 +780,11 @@
       "dificultad": "media",
       "prioridad": "P2",
       "fuente": "Robbins 10e, p. 867",
-      "diapo": "Clase 18, diapo 98"
+      "diapo": "Clase 18, diapo 98",
+      "respuesta_modelo": "Hepatoblastoma mixto: componente epitelial con células fetales o embrionarias más focos mesenquimatosos de mesénquima primitivo, osteoide, cartílago o músculo estriado.",
+      "palabra_clave": "osteoide, cartílago",
+      "trampa": "Confundirlo con el fibrolaminar: el hepatoblastoma es de la primera infancia y el fibrolaminar es un CHC de adultos jóvenes.",
+      "subtema": "Nódulos y tumores hepáticos"
     },
     {
       "id": "ap-c2e-220",
@@ -696,7 +808,11 @@
       "dificultad": "dificil",
       "prioridad": "P2",
       "fuente": "Robbins 10e, p. 869",
-      "diapo": "Clase 18, diapo 102"
+      "diapo": "Clase 18, diapo 102",
+      "respuesta_modelo": "Cambio de células grandes: hepatocitos mayores con núcleos pleomorfos y relación núcleo-citoplasma normal. Cambio de células pequeñas: relación núcleo-citoplasma alta, hipercromasia y pleomorfismo leve, considerado más ominoso.",
+      "palabra_clave": "relación núcleo-citoplasma",
+      "trampa": "Igualar el cambio de células grandes con atipia grave: la relación N/C se mantiene y el rasgo es el tamaño nuclear.",
+      "subtema": "Nódulos y tumores hepáticos"
     },
     {
       "id": "ap-c2e-221",
@@ -720,7 +836,11 @@
       "dificultad": "media",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 870",
-      "diapo": "Clase 18, diapo 104"
+      "diapo": "Clase 18, diapo 104",
+      "respuesta_modelo": "CHC fibrolaminar: células oncocíticas poligonales con citoplasma granular, núcleos vesiculares con nucléolo prominente y laminillas paralelas de colágeno denso. Aparece en hígado sin hepatopatía previa y la α-fetoproteína suele ser negativa.",
+      "palabra_clave": "oncocítico, laminillas",
+      "trampa": "Buscarlo en un hígado cirrótico: el fibrolaminar suele surgir en hígado sano de adultos jóvenes.",
+      "subtema": "Nódulos y tumores hepáticos"
     },
     {
       "id": "ap-c2e-222",
@@ -744,7 +864,11 @@
       "dificultad": "media",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 871",
-      "diapo": "Clase 18, diapo 105"
+      "diapo": "Clase 18, diapo 105",
+      "respuesta_modelo": "Colangiocarcinoma intrahepático: masa firme gris blanquecina en hígado no cirrótico, con adenocarcinoma glandular en estroma desmoplásico e invasión linfovascular y perineural. Se asocia a IDH1/IDH2 y fusiones de FGFR2.",
+      "palabra_clave": "adenocarcinoma, desmoplasia",
+      "trampa": "Confundirlo con el CHC: el colangiocarcinoma forma glándulas y no muestra realce arterial con lavado.",
+      "subtema": "Nódulos y tumores hepáticos"
     },
     {
       "id": "ap-c2e-223",
@@ -768,7 +892,11 @@
       "dificultad": "facil",
       "prioridad": "P2",
       "fuente": "Robbins 10e, p. 872",
-      "diapo": "Clase 18, diapo 107"
+      "diapo": "Clase 18, diapo 107",
+      "respuesta_modelo": "Metástasis hepáticas: múltiples nódulos que reemplazan el parénquima y producen hepatomegalia, más frecuentes que los tumores primarios. Los orígenes habituales son colon, mama, pulmón y páncreas.",
+      "palabra_clave": "múltiples nódulos",
+      "trampa": "Suponer que una masa hepática múltiple es un primario: la multiplicidad favorece metástasis.",
+      "subtema": "Nódulos y tumores hepáticos"
     },
     {
       "id": "ap-c2e-224",
@@ -792,7 +920,11 @@
       "dificultad": "media",
       "prioridad": "P2",
       "fuente": "Robbins 10e, p. 874",
-      "diapo": "Clase 18, diapo 108"
+      "diapo": "Clase 18, diapo 108",
+      "respuesta_modelo": "Pigmentario negro: vesícula con bilis estéril, numeroso, duro, espiculado, radiopaco en 50-75%, asociado a hemólisis crónica. Pigmentario marrón: conductos infectados, laminado, blando y radiotransparente.",
+      "palabra_clave": "negro vs marrón",
+      "trampa": "Ubicar el marrón en la vesícula: el marrón es de los conductos infectados.",
+      "subtema": "Vesícula biliar"
     },
     {
       "id": "ap-c2e-225",
@@ -816,7 +948,11 @@
       "dificultad": "media",
       "prioridad": "P2",
       "fuente": "Robbins 10e, p. 876",
-      "diapo": "Clase 18, diapo 110"
+      "diapo": "Clase 18, diapo 110",
+      "respuesta_modelo": "Vesícula de porcelana y colecistitis hialinizante: la calcificación distrófica extensa y la fibrosis densa que reemplaza la pared se asocian a mayor incidencia de carcinoma de vesícula biliar.",
+      "palabra_clave": "porcelana, hialinizante",
+      "trampa": "Asociar el riesgo a la xantogranulomatosa: esa variante es inflamatoria y no la de mayor riesgo neoplásico.",
+      "subtema": "Vesícula biliar"
     },
     {
       "id": "ap-c2e-226",
@@ -840,7 +976,11 @@
       "dificultad": "dificil",
       "prioridad": "P3",
       "fuente": "Robbins 10e, p. 876",
-      "diapo": "Clase 18, diapo 110"
+      "diapo": "Clase 18, diapo 110",
+      "respuesta_modelo": "Colecistitis xantogranulomatosa: rotura de los senos de Rokitansky-Aschoff con extravasación de bilis y acumulación de macrófagos que ingieren fosfolípidos, con pared engrosada, retraída y nodular.",
+      "palabra_clave": "macrófagos espumosos",
+      "trampa": "Confundirla con la colesterolosis: allí los macrófagos espumosos están en la lámina propia sin rotura de senos ni pared engrosada.",
+      "subtema": "Vesícula biliar"
     }
   ]
 }

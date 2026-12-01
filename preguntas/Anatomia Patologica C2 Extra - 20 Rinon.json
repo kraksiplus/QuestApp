@@ -24,7 +24,11 @@
       "dificultad": "facil",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 896",
-      "diapo": "Clase 20, diapo 2"
+      "diapo": "Clase 20, diapo 2",
+      "respuesta_modelo": "Glomérulos, túbulos, intersticio y vasos sanguíneos. Las nefropatías se agrupan según cuál de esos cuatro componentes está afectado, y de ahí derivan los síndromes glomerulares, tubulares, intersticiales y vasculares.",
+      "palabra_clave": "glomerular, tubular, intersticial, vascular.",
+      "trampa": "contestar con los segmentos de la nefrona: el componente tubular es uno solo, aunque tenga varias porciones.",
+      "subtema": "Clasificación por componente"
     },
     {
       "id": "ap-c2e-238",
@@ -48,7 +52,11 @@
       "dificultad": "media",
       "prioridad": "P2",
       "fuente": "Robbins 10e, p. 897",
-      "diapo": "Clase 20, diapo 4"
+      "diapo": "Clase 20, diapo 4",
+      "respuesta_modelo": "Primarias, sistémicas con afectación glomerular y hereditarias. Las primarias incluyen la GN aguda proliferativa, la GNRP, la membranosa, la enfermedad con cambios mínimos, la GEFS, la GNMP, la enfermedad por depósitos densos y la nefropatía IgA; las sistémicas, el LES, la diabetes, la amiloidosis, el Goodpasture y las vasculitis; las hereditarias, el Alport, la MBG delgada y la Fabry.",
+      "palabra_clave": "primarias, sistémicas, hereditarias.",
+      "trampa": "clasificar por tiempo de evolución o por proliferación: la tabla usa el origen de la enfermedad, no la cronología ni el patrón histológico.",
+      "subtema": "Clasificación de las glomerulopatías"
     },
     {
       "id": "ap-c2e-239",
@@ -72,7 +80,11 @@
       "dificultad": "media",
       "prioridad": "P2",
       "fuente": "Robbins 10e, p. 897",
-      "diapo": "Clase 20, diapo 5"
+      "diapo": "Clase 20, diapo 5",
+      "respuesta_modelo": "Las anomalías urinarias aisladas, que se manifiestan por hematuria glomerular o proteinuria subnefrótica sin síndrome nefrítico ni nefrótico.",
+      "palabra_clave": "hematuria glomerular aislada.",
+      "trampa": "elegir el síndrome nefrítico por la hematuria: ese exige además azoemia, oliguria, edema e hipertensión.",
+      "subtema": "Síndromes glomerulares"
     },
     {
       "id": "ap-c2e-240",
@@ -96,7 +108,11 @@
       "dificultad": "media",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 926",
-      "diapo": "Clase 20, diapo 14"
+      "diapo": "Clase 20, diapo 14",
+      "respuesta_modelo": "Ausencia de síndrome nefrítico o nefrótico y presencia de defectos de función tubular: poliuria o nicturia por pérdida de concentración, pérdida de sal, acidosis metabólica y defectos aislados de reabsorción o secreción.",
+      "palabra_clave": "sin síndrome glomerular, con defecto tubular.",
+      "trampa": "descartar la enfermedad tubulointersticial porque hay azoemia: la azoemia es la manifestación común, lo que falta es el síndrome nefrítico o nefrótico.",
+      "subtema": "Nefritis tubulointersticial"
     },
     {
       "id": "ap-c2e-241",
@@ -120,7 +136,11 @@
       "dificultad": "dificil",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 925",
-      "diapo": "Clase 20, diapo 12"
+      "diapo": "Clase 20, diapo 12",
+      "respuesta_modelo": "Isquémica: necrosis parcheada, con tramos cortos afectados y tubulorrexis. Tóxica: necrosis extensa y continua del túbulo contorneado proximal. En ambas hay cilindros en túbulos distales y conductos colectores.",
+      "palabra_clave": "parcheada vs continua.",
+      "trampa": "suponer que la tóxica respeta la rama ascendente del asa: también la necrosa, y es el segmento más vulnerable en ambas formas.",
+      "subtema": "Lesión tubular aguda"
     },
     {
       "id": "ap-c2e-242",
@@ -144,7 +164,11 @@
       "dificultad": "media",
       "prioridad": "P2",
       "fuente": "Robbins 10e, p. 925",
-      "diapo": "Clase 20, diapo 11"
+      "diapo": "Clase 20, diapo 11",
+      "respuesta_modelo": "Balonamiento y degeneración hidrópica o vacuolar de los túbulos contorneados proximales, con cristales de oxalato cálcico en la luz tubular.",
+      "palabra_clave": "vacuolar, oxalato cálcico.",
+      "trampa": "atribuir las inclusiones acidófilas al etilenglicol: esas son del cloruro mercúrico.",
+      "subtema": "Lesión tubular aguda"
     },
     {
       "id": "ap-c2e-243",
@@ -168,7 +192,11 @@
       "dificultad": "media",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 931",
-      "diapo": "Clase 20, diapo 28"
+      "diapo": "Clase 20, diapo 28",
+      "respuesta_modelo": "Reacción intersticial inmunitaria, como la nefritis aguda por hipersensibilidad; lesión o necrosis tubular aguda; y lesión subclínica pero acumulativa de los túbulos, que tarda años en dar nefropatía crónica.",
+      "palabra_clave": "inmunitaria, tóxica aguda, acumulativa.",
+      "trampa": "reducir el daño por fármacos a la necrosis tubular: la nefritis intersticial por hipersensibilidad es un mecanismo aparte y el más frecuente con meticilina.",
+      "subtema": "Nefritis tubulointersticial por fármacos"
     },
     {
       "id": "ap-c2e-244",
@@ -192,7 +220,11 @@
       "dificultad": "media",
       "prioridad": "P2",
       "fuente": "Robbins 10e, p. 932",
-      "diapo": "Clase 20, diapo 30"
+      "diapo": "Clase 20, diapo 30",
+      "respuesta_modelo": "Edema intersticial con infiltrado de linfocitos y macrófagos más eosinófilos, tubulitis linfocitaria y, con meticilina o tiacidas, granulomas intersticiales no necrosantes. Los glomérulos son normales.",
+      "palabra_clave": "eosinófilos, tubulitis, granulomas no necrosantes.",
+      "trampa": "buscar necrosis caseosa: los granulomas de la nefritis medicamentosa no son necrosantes.",
+      "subtema": "Nefritis tubulointersticial por fármacos"
     },
     {
       "id": "ap-c2e-245",
@@ -216,7 +248,11 @@
       "dificultad": "media",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 928",
-      "diapo": "Clase 20, diapo 18"
+      "diapo": "Clase 20, diapo 18",
+      "respuesta_modelo": "En diabetes, drepanocitosis y obstrucción de vías urinarias. Es bilateral habitualmente y afecta las puntas o los dos tercios distales de las pirámides, con necrosis coagulativa isquémica que conserva los esbozos tubulares.",
+      "palabra_clave": "diabetes, drepanocitosis, obstrucción.",
+      "trampa": "localizarla en la corteza: la necrosis papilar compromete la punta y los dos tercios distales de la pirámide.",
+      "subtema": "Pielonefritis y sus complicaciones"
     },
     {
       "id": "ap-c2e-246",
@@ -240,7 +276,11 @@
       "dificultad": "dificil",
       "prioridad": "P2",
       "fuente": "Robbins 10e, p. 928-929",
-      "diapo": "Clase 20, diapo 19"
+      "diapo": "Clase 20, diapo 19",
+      "respuesta_modelo": "La pionefrosis es el pus retenido que llena pelvis, cálices y uréter cuando la obstrucción es total o casi completa. El absceso perinéfrico es la extensión de la supuración a través de la cápsula renal al tejido perinéfrico.",
+      "palabra_clave": "pus retenido vs extensión capsular.",
+      "trampa": "confundir la pionefrosis con la xantogranulomatosa: los macrófagos espumosos y los nódulos amarillos son de esta última.",
+      "subtema": "Pielonefritis y sus complicaciones"
     },
     {
       "id": "ap-c2e-247",
@@ -264,7 +304,11 @@
       "dificultad": "facil",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 935",
-      "diapo": "Clase 20, diapo 32"
+      "diapo": "Clase 20, diapo 32",
+      "respuesta_modelo": "La patología renal asociada a esclerosis de las arteriolas y pequeñas arterias renales, estrechamente ligada a la hipertensión, que puede ser tanto causa como consecuencia de la lesión.",
+      "palabra_clave": "arteriolas y pequeñas arterias, hipertensión.",
+      "trampa": "definirla como una glomerulonefritis crónica: la lesión primaria es vascular y la glomeruloesclerosis es isquémica y secundaria.",
+      "subtema": "Nefroesclerosis"
     },
     {
       "id": "ap-c2e-248",
@@ -288,7 +332,11 @@
       "dificultad": "facil",
       "prioridad": "P2",
       "fuente": "Solo clase",
-      "diapo": "Clase 20, diapo 37"
+      "diapo": "Clase 20, diapo 37",
+      "respuesta_modelo": "Agenesia renal, hipoplasia, riñones ectópicos y riñones en herradura.",
+      "palabra_clave": "agenesia, hipoplasia, ectópico, herradura.",
+      "trampa": "incluir la displasia multiquística entre las anomalías del desarrollo: la clase la trata en la tabla de nefropatías quísticas.",
+      "subtema": "Anomalías congénitas y del desarrollo"
     },
     {
       "id": "ap-c2e-249",
@@ -312,7 +360,11 @@
       "dificultad": "media",
       "prioridad": "P2",
       "fuente": "Robbins 10e, p. 944",
-      "diapo": "Clase 20, diapo 39"
+      "diapo": "Clase 20, diapo 39",
+      "respuesta_modelo": "Herencia autosómica recesiva, quistes corticomedulares con disminución del volumen renal, pérdida de sal, poliuria, retraso del crecimiento y anemia, con insuficiencia renal progresiva que comienza en la infancia.",
+      "palabra_clave": "corticomedular, pérdida de sal, recesiva.",
+      "trampa": "confundirla con el riñón esponjoso medular: ese no tiene herencia, da quistes medulares en la urografía y es benigno.",
+      "subtema": "Nefropatías quísticas"
     },
     {
       "id": "ap-c2e-250",
@@ -336,7 +388,11 @@
       "dificultad": "media",
       "prioridad": "P2",
       "fuente": "Robbins 10e, p. 945",
-      "diapo": "Clase 20, diapo 39"
+      "diapo": "Clase 20, diapo 39",
+      "respuesta_modelo": "Degeneración quística del parénquima en una nefropatía terminal, con hemorragia, eritrocitosis y riesgo de neoplasia, en pacientes dependientes de diálisis.",
+      "palabra_clave": "diálisis, eritrocitosis, neoplasia.",
+      "trampa": "considerarla benigna como el quiste simple: la quística adquirida multiplica el riesgo de carcinoma de células renales.",
+      "subtema": "Nefropatías quísticas"
     },
     {
       "id": "ap-c2e-251",
@@ -360,7 +416,11 @@
       "dificultad": "dificil",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 946",
-      "diapo": "Clase 20, diapo 47"
+      "diapo": "Clase 20, diapo 47",
+      "respuesta_modelo": "La filtración glomerular persiste pese a la obstrucción y el filtrado difunde retrógradamente al intersticio y a los espacios perirrenales, lo que dilata mucho la pelvis y los cálices. La presión retrógrada atrofia los túbulos y comprime la vasculatura medular.",
+      "palabra_clave": "filtración persistente, difusión retrógrada.",
+      "trampa": "atribuir la dilatación al cese de la filtración: la filtración continúa y es el filtrado el que se escapa al intersticio.",
+      "subtema": "Uropatía obstructiva e hidronefrosis"
     },
     {
       "id": "ap-c2e-252",
@@ -384,7 +444,11 @@
       "dificultad": "media",
       "prioridad": "P2",
       "fuente": "Robbins 10e, p. 947",
-      "diapo": "Clase 20, diapo 50"
+      "diapo": "Clase 20, diapo 50",
+      "respuesta_modelo": "Se asocia a hiperuricemia y a orina ácida, y es menos frecuente que el cálculo cálcico; la mitad de las litiasis úricas es idiopática.",
+      "palabra_clave": "hiperuricemia, orina ácida.",
+      "trampa": "atribuirle la mayor frecuencia: el grupo mayoritario es el oxalato y fosfato cálcico.",
+      "subtema": "Urolitiasis"
     },
     {
       "id": "ap-c2e-253",
@@ -408,7 +472,11 @@
       "dificultad": "media",
       "prioridad": "P2",
       "fuente": "Robbins 10e, p. 948",
-      "diapo": "Clase 20, diapo 53"
+      "diapo": "Clase 20, diapo 53",
+      "respuesta_modelo": "Tumor cortical menor de 1,5 cm, pálido y papilar, sin atipias, con trisomías 7 y 17 igual que el carcinoma papilar de bajo grado.",
+      "palabra_clave": "menor de 1,5 cm, trisomías 7 y 17.",
+      "trampa": "confundirlo con el oncocitoma: ese es marrón, con cicatriz central y células eosinófilas ricas en mitocondrias.",
+      "subtema": "Tumores renales benignos"
     },
     {
       "id": "ap-c2e-254",
@@ -432,7 +500,11 @@
       "dificultad": "dificil",
       "prioridad": "P2",
       "fuente": "Robbins 10e, p. 950",
-      "diapo": "Clase 20, diapo 55"
+      "diapo": "Clase 20, diapo 55",
+      "respuesta_modelo": "Es una variante rara que muestra canales irregulares revestidos por un epitelio intensamente atípico con patrón en tachuela, de localización medular.",
+      "palabra_clave": "conducto de Bellini, patrón en tachuela.",
+      "trampa": "confundirlo con el carcinoma medular: ese aparece en portadores de rasgo falciforme y tiene glándulas malignas en estroma fibroso.",
+      "subtema": "Tumores renales malignos"
     }
   ]
 }

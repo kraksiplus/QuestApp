@@ -24,7 +24,11 @@
       "dificultad": "facil",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 487",
-      "diapo": "Clase 11, diapo 3"
+      "diapo": "Clase 11, diapo 3",
+      "respuesta_modelo": "El capilar es un tubo de una sola célula endotelial con pericitos dispersos en su cara externa. No tiene media muscular ni adventicia, y su pared delgada y el flujo lento hacen posible el intercambio de gases y nutrientes. La difusión de oxígeno se limita a unos 100 µm, de ahí la densidad capilar de miocardio y encéfalo.",
+      "palabra_clave": "endotelio y pericitos",
+      "trampa": "asignarle una media muscular delgada, como si fuera una arteriola pequeña.",
+      "subtema": "Estructura y función vasculares"
     },
     {
       "id": "ap-c2e-002",
@@ -48,7 +52,11 @@
       "dificultad": "media",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 489",
-      "diapo": "Clase 11, diapo 9"
+      "diapo": "Clase 11, diapo 9",
+      "respuesta_modelo": "La lesión vascular desencadena una respuesta de cicatrización estereotipada: las células musculares lisas migran desde la media o se reclutan de precursores circulantes, proliferan en la íntima y sintetizan matriz extracelular. El exceso de este engrosamiento intimal produce estenosis y obstrucción.",
+      "palabra_clave": "engrosamiento de la íntima",
+      "trampa": "confundirla con la degeneración quística de la media, que es una lesión de la pared aórtica y no la respuesta reparativa general.",
+      "subtema": "Estructura y función vasculares"
     },
     {
       "id": "ap-c2e-003",
@@ -72,7 +80,11 @@
       "dificultad": "facil",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 491",
-      "diapo": "Clase 11, diapo 15"
+      "diapo": "Clase 11, diapo 15",
+      "respuesta_modelo": "La expansión de volemia distiende la aurícula y libera péptido natriurético auricular, que excreta sodio y agua y vasodilata. Es el contrapeso fisiológico del sistema renina-angiotensina-aldosterona, que retiene sodio y contrae el vaso.",
+      "palabra_clave": "natriuresis",
+      "trampa": "atribuirle retención de sodio, que es la acción de la aldosterona.",
+      "subtema": "Enfermedad vascular hipertensiva"
     },
     {
       "id": "ap-c2e-004",
@@ -96,7 +108,11 @@
       "dificultad": "media",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 492",
-      "diapo": "Clase 11, diapo 15"
+      "diapo": "Clase 11, diapo 15",
+      "respuesta_modelo": "La estenosis de la arteria renal disminuye el flujo y la presión glomerular, lo que aumenta la renina. La angiotensina II resultante produce vasoconstricción y estimula la aldosterona, que retiene sodio y agua; volemia y resistencia periférica suben y sostienen la hipertensión.",
+      "palabra_clave": "renina",
+      "trampa": "elegir la retención de sodio por canal ENaC, que corresponde al síndrome de Liddle y no a la estenosis renal.",
+      "subtema": "Enfermedad vascular hipertensiva"
     },
     {
       "id": "ap-c2e-005",
@@ -120,7 +136,11 @@
       "dificultad": "media",
       "prioridad": "P2",
       "fuente": "Robbins 10e, p. 493",
-      "diapo": "Clase 11, diapo 17"
+      "diapo": "Clase 11, diapo 17",
+      "respuesta_modelo": "La hipertensión maligna combina el engrosamiento concéntrico laminado en piel de cebolla con necrosis fibrinoide de la pared arteriolar. La arteriolitis necrosante es la lesión que marca la fase aguda grave y afecta preferentemente al riñón.",
+      "palabra_clave": "arteriolitis necrosante",
+      "trampa": "quedarse con el depósito hialino, que caracteriza la hipertensión crónica leve o moderada y no la maligna.",
+      "subtema": "Enfermedad vascular hipertensiva"
     },
     {
       "id": "ap-c2e-006",
@@ -144,7 +164,11 @@
       "dificultad": "media",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 501",
-      "diapo": "Clase 11, diapo 22"
+      "diapo": "Clase 11, diapo 22",
+      "respuesta_modelo": "El centro necrótico contiene lípidos extracelulares, cristales de colesterol que dejan hendiduras, restos de células muertas, células espumosas y calcio. La cubierta fibrosa que lo recubre está formada por células musculares lisas y colágeno denso.",
+      "palabra_clave": "cristales de colesterol",
+      "trampa": "describir la cubierta fibrosa cuando la pregunta pide el núcleo.",
+      "subtema": "Ateroesclerosis"
     },
     {
       "id": "ap-c2e-007",
@@ -168,7 +192,11 @@
       "dificultad": "media",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 497",
-      "diapo": "Clase 11, diapo 26"
+      "diapo": "Clase 11, diapo 26",
+      "respuesta_modelo": "Tras la lesión endotelial, las lipoproteínas se acumulan en la pared y los monocitos se adhieren y migran a la íntima. Solo después ocurre la adhesión plaquetaria, que libera factores para el reclutamiento de células musculares lisas.",
+      "palabra_clave": "acumulación de lipoproteínas",
+      "trampa": "poner la proliferación de células musculares lisas antes de la adhesión plaquetaria, cuando es un paso posterior.",
+      "subtema": "Ateroesclerosis"
     },
     {
       "id": "ap-c2e-008",
@@ -192,7 +220,11 @@
       "dificultad": "dificil",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 498",
-      "diapo": "Clase 11, diapo 32"
+      "diapo": "Clase 11, diapo 32",
+      "respuesta_modelo": "La captación de LDL oxidadas y la cristalización del colesterol dañan los lisosomas del macrófago, lo que ensambla el inflamasoma NLRP3. Este activa por proteólisis la IL-1β y la IL-18, citocinas que reclutan más células inflamatorias y perpetúan la lesión.",
+      "palabra_clave": "inflamasoma NLRP3",
+      "trampa": "atribuir la producción de IL-1β solo a NF-κB y olvidar el paso postraduccional del inflamasoma.",
+      "subtema": "Ateroesclerosis"
     },
     {
       "id": "ap-c2e-009",
@@ -216,7 +248,11 @@
       "dificultad": "dificil",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 503",
-      "diapo": "Clase 11, diapo 43"
+      "diapo": "Clase 11, diapo 43",
+      "respuesta_modelo": "La estabilidad de la placa depende de que la síntesis de colágeno por las células musculares lisas compense su degradación. Las metaloproteinasas de macrófagos y células musculares lisas degradan la cubierta y los inhibidores tisulares las contrarrestan; el desbalance a favor de las enzimas adelgaza la cubierta y favorece la rotura.",
+      "palabra_clave": "metaloproteinasas e inhibidores tisulares",
+      "trampa": "creer que el tamaño del núcleo lipídico por sí solo define la fragilidad, sin considerar la degradación de la cubierta.",
+      "subtema": "Ateroesclerosis"
     },
     {
       "id": "ap-c2e-010",
@@ -240,7 +276,11 @@
       "dificultad": "media",
       "prioridad": "P2",
       "fuente": "Robbins 10e, p. 502",
-      "diapo": "Clase 11, diapo 39"
+      "diapo": "Clase 11, diapo 39",
+      "respuesta_modelo": "La ateroembolia es la embolización de residuos de una placa ateroesclerótica rota hacia la circulación distal. Se distingue de la trombosis local, de la hemorragia intraplaca y del tromboembolismo de origen venoso.",
+      "palabra_clave": "microémbolos de colesterol",
+      "trampa": "confundirla con la hemorragia intraplaca, que queda contenida dentro de la pared.",
+      "subtema": "Ateroesclerosis"
     },
     {
       "id": "ap-c2e-011",
@@ -264,7 +304,11 @@
       "dificultad": "media",
       "prioridad": "P2",
       "fuente": "Robbins 10e, p. 496",
-      "diapo": "Clase 11, diapo 25"
+      "diapo": "Clase 11, diapo 25",
+      "respuesta_modelo": "La proteína C reactiva es un marcador de inflamación que añade información pronóstica a los factores de riesgo tradicionales. Sus valores altos señalan mayor riesgo cardiovascular, pero no demuestran que cause la placa.",
+      "palabra_clave": "marcador, no causa",
+      "trampa": "tratarla como agente causal de la ateroesclerosis en vez de marcador de riesgo.",
+      "subtema": "Ateroesclerosis"
     },
     {
       "id": "ap-c2e-012",
@@ -288,7 +332,11 @@
       "dificultad": "media",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 502",
-      "diapo": "Clase 11, diapo 42"
+      "diapo": "Clase 11, diapo 42",
+      "respuesta_modelo": "El remodelado hacia afuera de la pared permite acomodar la placa sin reducir la luz. Por eso una placa puede ser grande y no dar síntomas hasta que la expansión se agota y el diámetro interno cae.",
+      "palabra_clave": "expansión de la pared externa",
+      "trampa": "suponer que toda placa reduce el flujo desde el inicio.",
+      "subtema": "Ateroesclerosis"
     },
     {
       "id": "ap-c2e-013",
@@ -312,7 +360,11 @@
       "dificultad": "media",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 505",
-      "diapo": "Clase 11, diapo 46"
+      "diapo": "Clase 11, diapo 46",
+      "respuesta_modelo": "El sacular abomba focalmente una parte del perímetro y el fusiforme dilata todo el perímetro en un tramo extenso. Los dos conservan la pared completa, lo que los diferencia del seudoaneurisma, que carece de pared propia.",
+      "palabra_clave": "sacular frente a fusiforme",
+      "trampa": "decir que el sacular no tiene las tres capas, lo que corresponde al seudoaneurisma.",
+      "subtema": "Aneurismas y disección"
     },
     {
       "id": "ap-c2e-014",
@@ -336,7 +388,11 @@
       "dificultad": "media",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 505",
-      "diapo": "Clase 11, diapo 47"
+      "diapo": "Clase 11, diapo 47",
+      "respuesta_modelo": "La media aórtica pierde elastina en fragmentos y acumula proteoglucanos en espacios de apariencia quística. Esta degeneración reduce la resistencia de la pared y predispone a aneurisma y disección; es inespecífica y compartida por varias aortopatías.",
+      "palabra_clave": "fragmentación de la elastina",
+      "trampa": "describirla como quistes verdaderos llenos de líquido.",
+      "subtema": "Aneurismas y disección"
     },
     {
       "id": "ap-c2e-015",
@@ -360,7 +416,11 @@
       "dificultad": "media",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 508",
-      "diapo": "Clase 11, diapo 51"
+      "diapo": "Clase 11, diapo 51",
+      "respuesta_modelo": "La disección tipo A afecta la aorta ascendente y es la más letal, porque puede producir taponamiento, insuficiencia aórtica u obstrucción de ramas. La tipo B queda distal a la subclavia y suele tener mejor pronóstico.",
+      "palabra_clave": "aorta ascendente",
+      "trampa": "clasificar por la extensión total en vez de por el compromiso de la ascendente.",
+      "subtema": "Aneurismas y disección"
     },
     {
       "id": "ap-c2e-016",
@@ -384,7 +444,11 @@
       "dificultad": "media",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 509",
-      "diapo": "Clase 11, diapo 53"
+      "diapo": "Clase 11, diapo 53",
+      "respuesta_modelo": "Cuatro mecanismos inmunitarios explican la vasculitis no infecciosa: inmunocomplejos depositados en la pared, ANCA que activan neutrófilos, anticuerpos antiendotelio y linfocitos T autorreactivos. Las formas por ANCA son pauciinmunitarias porque no hay depósitos demostrables.",
+      "palabra_clave": "cuatro mecanismos inmunitarios",
+      "trampa": "reducirla a inmunocomplejos, que es solo una de las cuatro vías.",
+      "subtema": "Vasculitis"
     },
     {
       "id": "ap-c2e-017",
@@ -408,7 +472,11 @@
       "dificultad": "media",
       "prioridad": "P2",
       "fuente": "Robbins 10e, p. 516",
-      "diapo": "Clase 11, diapo 53"
+      "diapo": "Clase 11, diapo 53",
+      "respuesta_modelo": "Aspergillus y Mucor invaden directamente la pared vascular y causan necrosis, trombosis y debilidad parietal. El resultado es el aneurisma micótico, que puede romperse, y el infarto del territorio afectado.",
+      "palabra_clave": "aneurisma micótico",
+      "trampa": "asignar la invasión directa a los estreptococos, que suelen actuar por inmunocomplejos.",
+      "subtema": "Vasculitis"
     },
     {
       "id": "ap-c2e-018",
@@ -432,7 +500,11 @@
       "dificultad": "dificil",
       "prioridad": "P2",
       "fuente": "Robbins 10e, p. 514",
-      "diapo": "Clase 11, diapo 54"
+      "diapo": "Clase 11, diapo 54",
+      "respuesta_modelo": "La polivasculitis microscópica es una vasculitis de vasos pequeños, pauciinmunitaria y ANCA-MPO, con lesiones simultáneas de la misma edad. La panarteritis nudosa afecta arterias pequeñas y medianas, sin ANCA, y muestra lesiones en distintas fases en el mismo vaso.",
+      "palabra_clave": "lesiones de la misma antigüedad",
+      "trampa": "aplicar a la polivasculitis microscópica la coexistencia de fases propia de la panarteritis nudosa.",
+      "subtema": "Vasculitis"
     },
     {
       "id": "ap-c2e-019",
@@ -456,7 +528,11 @@
       "dificultad": "media",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 521",
-      "diapo": "Clase 11, diapo 64"
+      "diapo": "Clase 11, diapo 64",
+      "respuesta_modelo": "La lesión comienza como mácula plana, pasa a placa elevada y termina en nódulo. La fase nodular muestra láminas de células fusiformes con vasos en hendidura llenos de eritrocitos y glóbulos rosados citoplásmicos, y suele preceder al compromiso visceral.",
+      "palabra_clave": "mácula, placa y nódulo",
+      "trampa": "invertir la secuencia o incluir una fase ulcerada, que no forma parte de la evolución descrita.",
+      "subtema": "Tumores vasculares"
     },
     {
       "id": "ap-c2e-020",
@@ -480,7 +556,11 @@
       "dificultad": "media",
       "prioridad": "P2",
       "fuente": "Robbins 10e, p. 520",
-      "diapo": "Clase 11, diapo 61"
+      "diapo": "Clase 11, diapo 61",
+      "respuesta_modelo": "El cavernoso presenta espacios vasculares amplios y dilatados, es infiltrante y no regresa. El capilar tiene vasos pequeños de pared delgada con escaso estroma y el juvenil en fresa involuciona con los años.",
+      "palabra_clave": "conductos dilatados que no involucionan",
+      "trampa": "aplicar al cavernoso la involución espontánea del hemangioma capilar juvenil.",
+      "subtema": "Tumores vasculares"
     }
   ]
 }

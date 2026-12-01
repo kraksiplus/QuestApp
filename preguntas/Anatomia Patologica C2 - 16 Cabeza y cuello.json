@@ -23,7 +23,11 @@
       ],
       "dificultad": "facil",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 731"
+      "fuente": "Robbins 10e, p. 731",
+      "respuesta_modelo": "Desmineralización focal de esmalte y dentina por ácidos de la fermentación bacteriana de azúcares. La fluorapatita del esmalte resiste mejor la degradación ácida que la hidroxiapatita.",
+      "palabra_clave": "fluorapatita",
+      "trampa": "Confundir caries con periodontitis: la caries destruye el diente y la periodontitis el soporte.",
+      "subtema": "Cavidad oral"
     },
     {
       "id": "ap-c2-125",
@@ -46,7 +50,11 @@
       ],
       "dificultad": "facil",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 731-732"
+      "fuente": "Robbins 10e, p. 731-732",
+      "respuesta_modelo": "Gingivitis: inflamación reversible de la encía por placa y cálculo. Periodontitis: destrucción del ligamento periodontal, hueso alveolar y cemento, con pérdida dentaria.",
+      "palabra_clave": "reversibilidad y soporte",
+      "trampa": "Decir que la gingivitis ya pierde hueso: el hueso se pierde en la periodontitis.",
+      "subtema": "Cavidad oral"
     },
     {
       "id": "ap-c2-126",
@@ -69,7 +77,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 732"
+      "fuente": "Robbins 10e, p. 732",
+      "respuesta_modelo": "En la periodontitis activa la flora pasa a gramnegativos anaerobios y microaerófilos, que incluyen A. actinomycetemcomitans, P. gingivalis y P. intermedia. Ese foco séptico se asocia a endocarditis y a abscesos pulmonares y cerebrales.",
+      "palabra_clave": "gramnegativos anaerobios",
+      "trampa": "Atribuir la periodontitis a grampositivos: esa es la flora de sitios sanos.",
+      "subtema": "Cavidad oral"
     },
     {
       "id": "ap-c2-127",
@@ -92,7 +104,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 733-734"
+      "fuente": "Robbins 10e, p. 733-734",
+      "respuesta_modelo": "Leucoplasia vellosa: mancha blanca fija del borde lateral de la lengua, VEB, hiperparaqueratosis y células balonizadas. No se desprende, a diferencia del muguet.",
+      "palabra_clave": "no se desprende",
+      "trampa": "Tratar como candidiasis una leucoplasia vellosa: el raspado no la quita.",
+      "subtema": "Cavidad oral"
     },
     {
       "id": "ap-c2-128",
@@ -115,7 +131,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 734-735"
+      "fuente": "Robbins 10e, p. 734-735",
+      "respuesta_modelo": "Eritroplasia: área roja aterciopelada y deprimida, sin causa aparente. La biopsia muestra displasia epitelial grave, carcinoma in situ o carcinoma mínimamente invasivo; la forma mixta con leucoplasia es la leucoeritroplasia moteada.",
+      "palabra_clave": "roja aterciopelada",
+      "trampa": "Tratarla como una leucoplasia incipiente: la eritroplasia es deprimida y su biopsia muestra displasia grave o carcinoma.",
+      "subtema": "Cavidad oral"
     },
     {
       "id": "ap-c2-129",
@@ -138,7 +158,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 737"
+      "fuente": "Robbins 10e, p. 737",
+      "respuesta_modelo": "CE VPH+: no queratinizante, basaloide, p16+, paciente más joven, primario pequeño con ganglio grande, mejor pronóstico. El VPH negativo es queratinizante, tabáquico y de peor pronóstico.",
+      "palabra_clave": "p16",
+      "trampa": "Usar p16 como marcador de VEB: p16 subroga VPH, no VEB.",
+      "subtema": "Cavidad oral"
     },
     {
       "id": "ap-c2-130",
@@ -161,7 +185,11 @@
       ],
       "dificultad": "dificil",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 736"
+      "fuente": "Robbins 10e, p. 736",
+      "respuesta_modelo": "TP53 es el gen más mutado. E6 y E7 del VPH de alto riesgo desactivan p53 y RB.",
+      "palabra_clave": "E6 y E7",
+      "trampa": "Confundir E6 y E7 con L1 y L2: las primeras transforman, las segundas forman la cápside.",
+      "subtema": "Cavidad oral"
     },
     {
       "id": "ap-c2-131",
@@ -184,7 +212,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 740"
+      "fuente": "Robbins 10e, p. 740",
+      "respuesta_modelo": "Linfoma NK/T nasal: lesión necrosante VEB positiva de la línea media nasal, en asiáticos o latinoamericanos de quinta a sexta década y sin inmunodepresión de base. Sin tratamiento es rápidamente mortal.",
+      "palabra_clave": "VEB sin inmunodepresión",
+      "trampa": "Atribuir toda lesión necrosante nasal a mucormicosis: eso exige diabetes o inmunosupresión.",
+      "subtema": "Vías respiratorias superiores"
     },
     {
       "id": "ap-c2-132",
@@ -207,7 +239,11 @@
       ],
       "dificultad": "dificil",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 742"
+      "fuente": "Robbins 10e, p. 742",
+      "respuesta_modelo": "EBER-1 por hibridación in situ confirma el VEB. La variante no queratinizante es radiosensible (70 a 98% a 5 años) y la queratinizante solo llega a 20%.",
+      "palabra_clave": "EBER-1",
+      "trampa": "Confundir p16 (VPH) con EBER-1 (VEB): son virus y tumores distintos.",
+      "subtema": "Vías respiratorias superiores"
     },
     {
       "id": "ap-c2-133",
@@ -230,7 +266,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 745"
+      "fuente": "Robbins 10e, p. 745",
+      "respuesta_modelo": "Branquial: lateral, segundo arco, tejido linfoide con centros germinales, adultos jóvenes, no maligniza. Tirogloso: línea media, trayecto desde el orificio ciego, restos tiroideos.",
+      "palabra_clave": "línea media vs lateral",
+      "trampa": "Llamar quiste branquial a todo quiste cervical: un CE quístico del cuello suele ser metástasis.",
+      "subtema": "Cuello"
     },
     {
       "id": "ap-c2-134",
@@ -253,7 +293,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 746"
+      "fuente": "Robbins 10e, p. 746",
+      "respuesta_modelo": "Nidos zellballen: células principales neuroendocrinas rodeadas por células sustentaculares S-100 positivas. La histología no predice el pronóstico; SDHB se asocia a metástasis.",
+      "palabra_clave": "zellballen",
+      "trampa": "Creer que la histología del paraganglioma predice el pronóstico: no lo hace.",
+      "subtema": "Cuello"
     },
     {
       "id": "ap-c2-135",
@@ -276,7 +320,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 751"
+      "fuente": "Robbins 10e, p. 751",
+      "respuesta_modelo": "Carcinoma adenoideo quístico: patrón cribiforme con espacios en queso suizo y material hialino, con infiltración perineural y metástasis tardías a hueso, hígado y encéfalo. Fusión MYB-NFIB.",
+      "palabra_clave": "cribiforme perineural",
+      "trampa": "Confundirlo con el mucoepidermoide: el adenoideo quístico infiltra nervios y metastatiza décadas después.",
+      "subtema": "Glándulas salivales"
     },
     {
       "id": "ap-c2-446",
@@ -299,7 +347,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 733"
+      "fuente": "Robbins 10e, p. 733",
+      "respuesta_modelo": "El granuloma periférico de células gigantes es una lesión gingival reactiva con células gigantes multinucleadas en estroma fibroangiomatoso. Los tumores marrones del hiperparatiroidismo son múltiples y obligan a descartar hiperparatiroidismo.",
+      "palabra_clave": "multiplicidad",
+      "trampa": "Diagnosticar tumor marrón por la histología: la clave es la multiplicidad y el hiperparatiroidismo de fondo.",
+      "subtema": "Lesiones inflamatorias/reactivas"
     },
     {
       "id": "ap-c2-447",
@@ -322,7 +374,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 733"
+      "fuente": "Robbins 10e, p. 733",
+      "respuesta_modelo": "Gingivoestomatitis herpética: vesículas con acantólisis, inclusiones intranucleares eosinófilas y células gigantes multinucleadas, con Tzanck positivo. El VHS-1 queda latente en el ganglio del trigémino.",
+      "palabra_clave": "Tzanck",
+      "trampa": "Confundir el sincitio del carcinoma nasofaríngeo con las células gigantes del herpes: el sincitio es epitelial y VEB positivo.",
+      "subtema": "Infecciones"
     },
     {
       "id": "ap-c2-448",
@@ -345,7 +401,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 737"
+      "fuente": "Robbins 10e, p. 737",
+      "respuesta_modelo": "Tumor odontógeno queratoquístico: epitelio queratinizado con células basales prominentes y superficie ondulada, localmente invasivo y con recidiva hasta 60%. Los quistes múltiples definen el síndrome de Gorlin, con mutación de PTCH en 9q22.",
+      "palabra_clave": "PTCH",
+      "trampa": "Atribuirlo al síndrome de Gardner: los queratoquistes múltiples son Gorlin, con PTCH.",
+      "subtema": "Quistes y tumores odontógenos"
     },
     {
       "id": "ap-c2-449",
@@ -368,7 +428,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 744-745"
+      "fuente": "Robbins 10e, p. 744-745",
+      "respuesta_modelo": "Colesteatoma: quiste no neoplásico de la otitis media crónica, con epitelio escamoso queratinizante, restos de queratina y cristales de colesterol. Erosiona huesecillos, laberinto y hueso adyacente.",
+      "palabra_clave": "no neoplásico",
+      "trampa": "Llamarlo tumor por su crecimiento destructivo: es un quiste con queratina y colesterol.",
+      "subtema": "Oídos"
     },
     {
       "id": "ap-c2-450",
@@ -391,7 +455,11 @@
       ],
       "dificultad": "facil",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 743"
+      "fuente": "Robbins 10e, p. 743",
+      "respuesta_modelo": "Nódulos vocales: bilaterales y por sobreesfuerzo vocal, con epitelio escamoso sobre núcleo mixoide laxo y riesgo de cáncer casi inexistente. Pólipos: unilaterales.",
+      "palabra_clave": "bilateralidad",
+      "trampa": "Temer cáncer ante una ronquera con nódulos: el riesgo de transformación es casi inexistente.",
+      "subtema": "Laringe"
     },
     {
       "id": "ap-c2-451",
@@ -414,7 +482,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 740-741"
+      "fuente": "Robbins 10e, p. 740-741",
+      "respuesta_modelo": "Angiofibroma nasofaríngeo: masa fibrovascular de la pared posterolateral del techo nasal, casi exclusiva de varones adolescentes, con mutación de CTNNB1 que altera la β-catenina. Puede ser esporádica o asociarse a poliposis adenomatosa familiar.",
+      "palabra_clave": "CTNNB1",
+      "trampa": "Confundirlo con el papiloma invertido: ese aparece en adultos y se asocia a EGFR o VPH 6 y 11.",
+      "subtema": "Nasofaringe"
     }
   ]
 }

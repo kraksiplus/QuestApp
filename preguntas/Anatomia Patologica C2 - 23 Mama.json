@@ -23,7 +23,11 @@
       ],
       "dificultad": "facil",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 1038"
+      "fuente": "Robbins 10e, p. 1038",
+      "respuesta_modelo": "Tiene doble capa celular, luminal y mioepitelial, apoyada en membrana basal, con estroma especializado intralobulillar. Cada componente origina tumores propios: papiloma, CDIS, fibroadenoma, carcinoma invasivo, hemangioma o angiosarcoma.",
+      "palabra_clave": "doble capa luminal y mioepitelial",
+      "trampa": "creer que la unidad es solo epitelio luminal y que el estroma interlobulillar la define.",
+      "subtema": "Anatomía, desarrollo y presentación clínica de la mastopatía"
     },
     {
       "id": "ap-c2-293",
@@ -46,7 +50,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 1039"
+      "fuente": "Robbins 10e, p. 1039",
+      "respuesta_modelo": "La masa maligna es dura, escirrosa, de bordes irregulares, invade los planos tisulares y retrae piel o pezón; la benigna es redondeada, elástica, móvil y bien delimitada.",
+      "palabra_clave": "masa dura e irregular",
+      "trampa": "llamar benigna a una masa móvil sin palpar bordes ni buscar retracción de piel.",
+      "subtema": "Anatomía, desarrollo y presentación clínica de la mastopatía"
     },
     {
       "id": "ap-c2-294",
@@ -69,7 +77,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 1040"
+      "fuente": "Robbins 10e, p. 1040",
+      "respuesta_modelo": "El carcinoma inflamatorio, que imita la inflamación por émbolos tumorales en la vasculatura dérmica; los trastornos inflamatorios verdaderos son menos del 1% de los síntomas mamarios.",
+      "palabra_clave": "carcinoma inflamatorio",
+      "trampa": "tratar con antibióticos y controlar en meses sin descartar malignidad.",
+      "subtema": "Trastornos inflamatorios"
     },
     {
       "id": "ap-c2-295",
@@ -92,7 +104,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 1044-1045"
+      "fuente": "Robbins 10e, p. 1044-1045",
+      "respuesta_modelo": "Ambas son proliferaciones monomorfas con espacios cribiformes y alto RE; la hiperplasia ductal atípica ocupa solo parte del conducto, mientras el CDIS lo llena y lo distiende.",
+      "palabra_clave": "llenado parcial del conducto",
+      "trampa": "igualar hiperplasia ductal atípica y CDIS por su histología cribiforme; los separa la extensión del llenado.",
+      "subtema": "Lesiones epiteliales benignas"
     },
     {
       "id": "ap-c2-296",
@@ -115,7 +131,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 1055"
+      "fuente": "Robbins 10e, p. 1055",
+      "respuesta_modelo": "El CLIS pierde cadherina E (CDH1) y crece con células poco cohesivas, es bilateral en 20-40%, no calcifica y suele ser hallazgo casual; el CDIS se detecta por calcificaciones y es unilateral.",
+      "palabra_clave": "cadherina E",
+      "trampa": "buscar calcificaciones para detectar CLIS, que precisamente no las produce.",
+      "subtema": "Carcinoma in situ"
     },
     {
       "id": "ap-c2-297",
@@ -138,7 +158,11 @@
       ],
       "dificultad": "facil",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 1039-1040, 1053"
+      "fuente": "Robbins 10e, p. 1039-1040, 1053",
+      "respuesta_modelo": "Carcinoma ductal in situ; las calcificaciones del CDIS se deben a secreción o necrosis y son su forma habitual de detección. Las benignas acompañan quistes apocrinos, fibroadenomas hialinizados o adenosis esclerosante.",
+      "palabra_clave": "calcificaciones agrupadas = CDIS",
+      "trampa": "llamarlas benignas por ser numerosas; el patrón agrupado e irregular es el sospechoso.",
+      "subtema": "Carcinoma in situ"
     },
     {
       "id": "ap-c2-298",
@@ -161,7 +185,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 1050-1052"
+      "fuente": "Robbins 10e, p. 1050-1052",
+      "respuesta_modelo": "Sobreexpresa HER2 por amplificación en 17q en más del 95% de los positivos, representa el 20% de los cánceres, tiene mal pronóstico espontáneo y responde a anticuerpos anti-HER2 con remisión completa en más de la mitad.",
+      "palabra_clave": "amplificación de HER2",
+      "trampa": "confundirlo con el triple negativo, que es el de TP53 mutado y BRCA1.",
+      "subtema": "Carcinoma de mama: incidencia, factores de riesgo y clasificación molecular"
     },
     {
       "id": "ap-c2-299",
@@ -184,7 +212,11 @@
       ],
       "dificultad": "dificil",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 1050-1053"
+      "fuente": "Robbins 10e, p. 1050-1053",
+      "respuesta_modelo": "TP53 mutado en 70-80%, genoma inestable, asociación con BRCA1 y metástasis a vísceras y encéfalo; recidiva máxima antes de 8 años, tras lo cual la paciente probablemente está curada.",
+      "palabra_clave": "TP53 y BRCA1",
+      "trampa": "esperar recidiva tardía; el triple negativo recae temprano, no después de 10 años.",
+      "subtema": "Carcinoma de mama: incidencia, factores de riesgo y clasificación molecular"
     },
     {
       "id": "ap-c2-300",
@@ -207,7 +239,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 1059-1060"
+      "fuente": "Robbins 10e, p. 1059-1060",
+      "respuesta_modelo": "La afectación ganglionar axilar: la supervivencia libre de enfermedad a 10 años es 70-80% con ganglios negativos, 35-40% con 1-3 positivos y 10-15% con más de 10. Le siguen tamaño, grado de Nottingham e invasión linfovascular.",
+      "palabra_clave": "ganglios axilares",
+      "trampa": "elegir el tamaño tumoral; pesa menos que el estado ganglionar.",
+      "subtema": "Carcinoma infiltrante (invasivo)"
     },
     {
       "id": "ap-c2-301",
@@ -230,7 +266,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 1038"
+      "fuente": "Robbins 10e, p. 1038",
+      "respuesta_modelo": "Pezones o mamas supernumerarios por persistencia de engrosamientos epidérmicos a lo largo de la línea mamaria, de la axila al periné; rara vez originan patología y pueden dar tumefacción dolorosa premenstrual.",
+      "palabra_clave": "línea mamaria",
+      "trampa": "confundirlos con la cola axilar de Spence, que es tejido mamario accesorio sin pezón.",
+      "subtema": "Anatomía, desarrollo y presentación clínica de la mastopatía"
     },
     {
       "id": "ap-c2-302",
@@ -253,7 +293,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 1054"
+      "fuente": "Robbins 10e, p. 1054",
+      "respuesta_modelo": "Las células de Paget migran desde el CDIS por los senos galactóforos hasta la epidermis sin romper la membrana basal; con masa palpable casi siempre hay carcinoma infiltrante, a menudo RE negativo y HER2 positivo.",
+      "palabra_clave": "migración desde el CDIS",
+      "trampa": "diagnosticarla como eccema y tratarla con cremas.",
+      "subtema": "Carcinoma in situ"
     },
     {
       "id": "ap-c2-303",
@@ -276,7 +320,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 1062-1063"
+      "fuente": "Robbins 10e, p. 1062-1063",
+      "respuesta_modelo": "Ambos son bifásicos y comparten MED12, pero el filodes tiene mayor celularidad estromal, mitosis, pleomorfismo y bordes infiltrantes; solo su estroma metastatiza, por vía hematógena.",
+      "palabra_clave": "estroma hipercelular e infiltrante",
+      "trampa": "creer que metastatiza el componente epitelial; solo lo hace el estroma.",
+      "subtema": "Tumores estromales"
     },
     {
       "id": "ap-c2-304",
@@ -299,7 +347,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 1044"
+      "fuente": "Robbins 10e, p. 1044",
+      "respuesta_modelo": "Hipertrofia subareolar en botón, unilateral o bilateral, con aumento de conductos y estroma colágeno denso sin formación de lobulillos; la causa más importante es la cirrosis hepática, por menor metabolismo de estrógenos.",
+      "palabra_clave": "sin lobulillos",
+      "trampa": "buscar lobulillos en la biopsia; su ausencia es parte de la definición.",
+      "subtema": "Mama masculina"
     },
     {
       "id": "ap-c2-305",
@@ -322,7 +374,11 @@
       ],
       "dificultad": "facil",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 1061"
+      "fuente": "Robbins 10e, p. 1061",
+      "respuesta_modelo": "Masa subareolar palpable y firme, a veces con secreción; la escasez de tejido hace que invada pronto la piel y la pared torácica, con ganglios axilares frecuentes al diagnóstico.",
+      "palabra_clave": "masa subareolar firme",
+      "trampa": "atribuir todo botón subareolar a ginecomastia y no biopsiar una masa firme y unilateral.",
+      "subtema": "Mama masculina"
     },
     {
       "id": "ap-c2-511",
@@ -345,7 +401,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 1040-1041"
+      "fuente": "Robbins 10e, p. 1040-1041",
+      "respuesta_modelo": "Metaplasia escamosa queratinizante de la porción profunda del conducto galactóforo: la queratina obstruye la luz, el conducto se rompe y la queratina extravasada induce inflamación granulomatosa, con masa subareolar dolorosa y fístula recidivante.",
+      "palabra_clave": "metaplasia escamosa queratinizante",
+      "trampa": "tratarla como mastitis aguda recidivante y no extirpar el conducto con su trayecto fistuloso.",
+      "subtema": "Metaplasia escamosa de los conductos galactóforos"
     },
     {
       "id": "ap-c2-512",
@@ -368,7 +428,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 1041"
+      "fuente": "Robbins 10e, p. 1041",
+      "respuesta_modelo": "Conductos dilatados llenos de secreción espesa con macrófagos espumosos; la rotura del conducto produce inflamación crónica periductal, granulomas y fibrosis que retrae piel y pezón.",
+      "palabra_clave": "secreción espesa y macrófagos espumosos",
+      "trampa": "leer la fibrosis periductal como desmoplasia y llamarla carcinoma.",
+      "subtema": "Ectasia ductal"
     },
     {
       "id": "ap-c2-513",
@@ -391,7 +455,11 @@
       ],
       "dificultad": "facil",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 1042"
+      "fuente": "Robbins 10e, p. 1042",
+      "respuesta_modelo": "Quistes por dilatación y fusión de lobulillos, con contenido turbio marrón azulado y revestimiento metaplásico apocrino de citoplasma eosinófilo granular; llevan calcificaciones frecuentes y no aumentan el riesgo de carcinoma.",
+      "palabra_clave": "metaplasia apocrina",
+      "trampa": "atribuir riesgo de carcinoma a los quistes simples, que son cambios no proliferativos.",
+      "subtema": "Cambios no proliferativos (cambios fibroquísticos)"
     },
     {
       "id": "ap-c2-514",
@@ -414,7 +482,11 @@
       ],
       "dificultad": "dificil",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 1043-1044"
+      "fuente": "Robbins 10e, p. 1043-1044",
+      "respuesta_modelo": "Los ácinos comprimidos y distorsionados por fibrosis giran en remolino y el margen es bien delimitado, lo que la separa del carcinoma infiltrante; puede manifestarse como masa, densidad o calcificaciones.",
+      "palabra_clave": "ácinos en remolino",
+      "trampa": "llamarla carcinoma por los cordones sólidos que imitan infiltración.",
+      "subtema": "Adenosis esclerosante y lesión esclerosante compleja"
     },
     {
       "id": "ap-c2-515",
@@ -437,7 +509,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 1053-1054"
+      "fuente": "Robbins 10e, p. 1053-1054",
+      "respuesta_modelo": "El patrón papilar forma papilas verdaderas con eje fibrovascular y sin capa mioepitelial; el micropapilar forma proyecciones bulbosas que carecen de ejes.",
+      "palabra_clave": "eje fibrovascular",
+      "trampa": "igualar micropapilar y papilar por el aspecto de dedos que ambos proyectan a la luz.",
+      "subtema": "Patrones arquitecturales del CDIS"
     },
     {
       "id": "ap-c2-516",
@@ -460,7 +536,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 1058"
+      "fuente": "Robbins 10e, p. 1058",
+      "respuesta_modelo": "Láminas sólidas de células grandes con infiltrado linfoplasmocítico y borde compresivo, con CDIS mínimo; corresponde al grupo triple negativo y a más de la mitad de los cánceres de portadoras de BRCA1.",
+      "palabra_clave": "infiltrado linfoplasmocítico",
+      "trampa": "leer el infiltrado linfoplasmocítico como mastitis y no como parte del tumor.",
+      "subtema": "Tipos histológicos especiales"
     },
     {
       "id": "ap-c2-517",
@@ -483,7 +563,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 1047-1049"
+      "fuente": "Robbins 10e, p. 1047-1049",
+      "respuesta_modelo": "Los dos son autosómicos dominantes y reparan por recombinación homóloga; BRCA1 se asocia sobre todo a triple negativo y BRCA2 a tumores RE positivos y al cáncer de mama masculino.",
+      "palabra_clave": "BRCA1 triple negativo",
+      "trampa": "invertir la asociación y atribuir el triple negativo a BRCA2.",
+      "subtema": "Patogenia hereditaria"
     },
     {
       "id": "ap-c2-518",
@@ -506,7 +590,11 @@
       ],
       "dificultad": "dificil",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 1051"
+      "fuente": "Robbins 10e, p. 1051",
+      "respuesta_modelo": "Usa la atipia epitelial plana y las hiperplasias ductal y lobulillar atípicas como precursoras no obligadas, con ganancias de 1q, pérdidas de 16q y mutaciones activadoras de PIK3CA.",
+      "palabra_clave": "PIK3CA y 16q",
+      "trampa": "suponer que toda hiperplasia atípica progresa; son precursoras no obligadas.",
+      "subtema": "Vías de carcinogénesis esporádica"
     },
     {
       "id": "ap-c2-519",
@@ -529,7 +617,11 @@
       ],
       "dificultad": "facil",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 1056"
+      "fuente": "Robbins 10e, p. 1056",
+      "respuesta_modelo": "Formación de túbulos, pleomorfismo nuclear y tasa mitótica; el grado 3 combina sábanas sólidas irregulares, núcleos pleomórficos grandes, alta proliferación y necrosis.",
+      "palabra_clave": "túbulos, núcleo y mitosis",
+      "trampa": "meter el estado ganglionar en el grado; el grado es citoarquitectural.",
+      "subtema": "Gradación histológica"
     }
   ]
 }

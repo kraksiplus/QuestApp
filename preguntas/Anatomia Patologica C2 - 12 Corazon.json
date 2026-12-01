@@ -23,7 +23,11 @@
       ],
       "dificultad": "facil",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 528"
+      "fuente": "Robbins 10e, p. 528",
+      "respuesta_modelo": "La hipertrofia es aumento de peso y engrosamiento de la pared; la dilatación es aumento de la cavidad. Cardiomegalia es el aumento de peso por hipertrofia, por dilatación o por ambas.",
+      "palabra_clave": "hipertrofia y dilatación",
+      "trampa": "Creer que cardiomegalia es solo hipertrofia; también incluye dilatación.",
+      "subtema": "Corazón normal y envejecido"
     },
     {
       "id": "ap-c2-023",
@@ -46,7 +50,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 530"
+      "fuente": "Robbins 10e, p. 530",
+      "respuesta_modelo": "La sobrecarga de presión agrega sarcómeros en paralelo y produce hipertrofia concéntrica. La sobrecarga de volumen los agrega en serie y produce dilatación.",
+      "palabra_clave": "sarcómeros en paralelo",
+      "trampa": "Invertir el par: la presión engruesa la pared y el volumen dilata la cavidad.",
+      "subtema": "Insuficiencia cardiaca e hipertrofia"
     },
     {
       "id": "ap-c2-024",
@@ -69,7 +77,11 @@
       ],
       "dificultad": "dificil",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 530"
+      "fuente": "Robbins 10e, p. 530",
+      "respuesta_modelo": "En corazones dilatados se pesa el corazón: el espesor de pared se reduce a medida que la cavidad crece y subestima la hipertrofia.",
+      "palabra_clave": "peso vs espesor",
+      "trampa": "Usar el espesor de pared en un corazón dilatado y concluir que no hay hipertrofia.",
+      "subtema": "Insuficiencia cardiaca e hipertrofia"
     },
     {
       "id": "ap-c2-025",
@@ -92,7 +104,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 528"
+      "fuente": "Robbins 10e, p. 528",
+      "respuesta_modelo": "Tres capas: fibrosa del lado del flujo de salida, esponjosa central y ventricular o auricular con elastina del lado del flujo de entrada.",
+      "palabra_clave": "capas valvulares",
+      "trampa": "Confundir la válvula con la pared de un vaso y hablar de endotelio, media y adventicia.",
+      "subtema": "Corazón normal y envejecido"
     },
     {
       "id": "ap-c2-026",
@@ -115,7 +131,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 528"
+      "fuente": "Robbins 10e, p. 528",
+      "respuesta_modelo": "La válvula auriculoventricular depende de valvas, cuerdas tendinosas y músculos papilares. La semilunar depende solo de sus cúspides.",
+      "palabra_clave": "aparato de soporte",
+      "trampa": "Trasladar a la mitral la dependencia exclusiva de las cúspides que tiene la aórtica.",
+      "subtema": "Corazón normal y envejecido"
     },
     {
       "id": "ap-c2-027",
@@ -138,7 +158,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 532"
+      "fuente": "Robbins 10e, p. 532",
+      "respuesta_modelo": "Son macrófagos alveolares con hemosiderina, producto de la congestión y las microhemorragias crónicas.",
+      "palabra_clave": "hemosiderina alveolar",
+      "trampa": "Llamar células de la insuficiencia cardiaca a los neumocitos hiperplásicos o a histiocitos con antracosis.",
+      "subtema": "Insuficiencia cardiaca e hipertrofia"
     },
     {
       "id": "ap-c2-028",
@@ -161,7 +185,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 533"
+      "fuente": "Robbins 10e, p. 533",
+      "respuesta_modelo": "Hígado en nuez moscada: congestión y necrosis centrolobulillar que en casos crónicos lleva a cirrosis cardiaca.",
+      "palabra_clave": "hígado en nuez moscada",
+      "trampa": "Ubicar la necrosis en la zona periportal cuando la congestión pasiva daña el centro del lobulillo.",
+      "subtema": "Insuficiencia cardiaca e hipertrofia"
     },
     {
       "id": "ap-c2-029",
@@ -184,7 +212,11 @@
       ],
       "dificultad": "facil",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 556"
+      "fuente": "Robbins 10e, p. 556",
+      "respuesta_modelo": "El corazón pulmonar agudo es dilatación del ventrículo derecho sin hipertrofia por embolia masiva. El crónico muestra hipertrofia, con pared del ventrículo derecho de 1,0 cm o más.",
+      "palabra_clave": "corazón pulmonar agudo",
+      "trampa": "Atribuir hipertrofia al corazón pulmonar agudo, que por definición solo está dilatado.",
+      "subtema": "Insuficiencia cardiaca e hipertrofia"
     },
     {
       "id": "ap-c2-030",
@@ -207,7 +239,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 534"
+      "fuente": "Robbins 10e, p. 534",
+      "respuesta_modelo": "El BNP sérico es cuantitativo y su mayor rendimiento está en descartar IC cuando la cifra es baja.",
+      "palabra_clave": "valor predictivo negativo",
+      "trampa": "Convertir un BNP alto en prueba confirmatoria absoluta y omitir el ecocardiograma.",
+      "subtema": "Insuficiencia cardiaca e hipertrofia"
     },
     {
       "id": "ap-c2-031",
@@ -230,7 +266,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 534"
+      "fuente": "Robbins 10e, p. 534",
+      "respuesta_modelo": "Las células de la cresta neural tabican los tractos de salida aórtico y pulmonar y forman parte del cayado; los cojinetes endocárdicos dividen los canales auriculoventriculares.",
+      "palabra_clave": "cresta neural",
+      "trampa": "Asignar los defectos del tracto de salida a los cojinetes endocárdicos y no a la cresta neural.",
+      "subtema": "Cardiopatías congénitas"
     },
     {
       "id": "ap-c2-032",
@@ -253,7 +293,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 535"
+      "fuente": "Robbins 10e, p. 535",
+      "respuesta_modelo": "DiGeorge: deleción 22q11.2 con pérdida de una copia de TBX1, el factor de transcripción del arco faríngeo.",
+      "palabra_clave": "22q11.2 y TBX1",
+      "trampa": "Quedarse con el cromosoma correcto pero cambiar el gen por JAG1, que pertenece a Alagille.",
+      "subtema": "Cardiopatías congénitas"
     },
     {
       "id": "ap-c2-033",
@@ -276,7 +320,11 @@
       ],
       "dificultad": "dificil",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 537"
+      "fuente": "Robbins 10e, p. 537",
+      "respuesta_modelo": "La CIA es un defecto de formación del tabique. El agujero oval persistente es la falta de cierre de una estructura normal y aparece en 20% de los adultos.",
+      "palabra_clave": "defecto vs falta de cierre",
+      "trampa": "Tratar la persistencia del agujero oval como una CIA y atribuirle cierre quirúrgico sistemático.",
+      "subtema": "Cardiopatías congénitas"
     },
     {
       "id": "ap-c2-034",
@@ -299,7 +347,11 @@
       ],
       "dificultad": "facil",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 537"
+      "fuente": "Robbins 10e, p. 537",
+      "respuesta_modelo": "La CIV membranosa, la variedad habitual, mide 2 a 3 cm y ocupa el tabique membranoso, inmediatamente proximal a la válvula aórtica.",
+      "palabra_clave": "CIV membranosa",
+      "trampa": "Ubicar la CIV membranosa bajo la válvula pulmonar, que es el sitio de la infundibular.",
+      "subtema": "Cardiopatías congénitas"
     },
     {
       "id": "ap-c2-035",
@@ -322,7 +374,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 536"
+      "fuente": "Robbins 10e, p. 536",
+      "respuesta_modelo": "La enfermedad vascular pulmonar progresiva eleva la presión derecha y vuelve derecha-izquierda el cortocircuito (Eisenmenger); una vez instaurado, el defecto es inoperable.",
+      "palabra_clave": "síndrome de Eisenmenger",
+      "trampa": "Creer que la hipertrofia del ventrículo derecho por sí sola invierte el cortocircuito, sin daño vascular pulmonar.",
+      "subtema": "Cardiopatías congénitas"
     },
     {
       "id": "ap-c2-036",
@@ -345,7 +401,11 @@
       ],
       "dificultad": "facil",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 538"
+      "fuente": "Robbins 10e, p. 538",
+      "respuesta_modelo": "CIV, estenosis subpulmonar, aorta acabalgada e hipertrofia del ventrículo derecho, todos por el desplazamiento anterosuperior del tabique infundibular.",
+      "palabra_clave": "tetralogía de Fallot",
+      "trampa": "Cambiar la hipertrofia del VD por la del VI o la estenosis subpulmonar por valvular.",
+      "subtema": "Cardiopatías congénitas"
     },
     {
       "id": "ap-c2-037",
@@ -368,7 +428,11 @@
       ],
       "dificultad": "dificil",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 539"
+      "fuente": "Robbins 10e, p. 539",
+      "respuesta_modelo": "En la D-TGA el VD actúa como ventrículo sistémico y se hipertrofia, mientras el VI, que perfunde el pulmón, se atrofia.",
+      "palabra_clave": "VD sistémico",
+      "trampa": "Suponer que el ventrículo izquierdo sigue siendo el sistémico pese a la discordancia ventrículoarterial.",
+      "subtema": "Cardiopatías congénitas"
     },
     {
       "id": "ap-c2-038",
@@ -391,7 +455,11 @@
       ],
       "dificultad": "dificil",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 541"
+      "fuente": "Robbins 10e, p. 541",
+      "respuesta_modelo": "La coartación preductal mantiene el CAP abierto y la aorta distal recibe sangre desaturada de la arteria pulmonar; de ahí la cianosis de los miembros inferiores.",
+      "palabra_clave": "CAP preductal",
+      "trampa": "Explicar la cianosis por la obstrucción del cayado y no por el cortocircuito a través del conducto.",
+      "subtema": "Cardiopatías congénitas"
     },
     {
       "id": "ap-c2-039",
@@ -414,7 +482,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 542"
+      "fuente": "Robbins 10e, p. 542",
+      "respuesta_modelo": "La estenosis crítica es mayor de 70% del área transversal y explica la angina de esfuerzo; sobre 90% aparece isquemia en reposo.",
+      "palabra_clave": "70% área transversal",
+      "trampa": "Atribuir al 70% la isquemia de reposo y al 90% la angina de esfuerzo.",
+      "subtema": "Cardiopatía isquémica"
     },
     {
       "id": "ap-c2-040",
@@ -437,7 +509,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 545"
+      "fuente": "Robbins 10e, p. 545",
+      "respuesta_modelo": "La necrosis irreversible aparece a los 20 a 30 minutos de isquemia grave y el infarto alcanza su extensión máxima a las 3 a 6 horas.",
+      "palabra_clave": "20 a 30 minutos",
+      "trampa": "Adelantar la necrosis a los 2 a 4 minutos, que es cuando se pierde la contractilidad.",
+      "subtema": "Cardiopatía isquémica"
     },
     {
       "id": "ap-c2-041",
@@ -460,7 +536,11 @@
       ],
       "dificultad": "dificil",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 548"
+      "fuente": "Robbins 10e, p. 548",
+      "respuesta_modelo": "El TTC colorea de rojo ladrillo el miocardio viable y deja pálido el infarto, útil entre las 2 y 12 horas.",
+      "palabra_clave": "TTC infarto pálido",
+      "trampa": "Invertir la tinción y decir que el infarto se tiñe y el tejido sano queda pálido.",
+      "subtema": "Cardiopatía isquémica"
     },
     {
       "id": "ap-c2-042",
@@ -483,7 +563,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 551"
+      "fuente": "Robbins 10e, p. 551",
+      "respuesta_modelo": "La rotura del miocardio ocurre en los días 3 a 7 y predomina en el primer infarto, sin hipertrofia del VI, en mayores de 60 años y en mujeres.",
+      "palabra_clave": "días 3 a 7",
+      "trampa": "Colocar la rotura en las primeras 24 horas, cuando el tejido aún no se ha licuado.",
+      "subtema": "Cardiopatía isquémica"
     },
     {
       "id": "ap-c2-043",
@@ -506,7 +590,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 552"
+      "fuente": "Robbins 10e, p. 552",
+      "respuesta_modelo": "El aneurisma ventricular es tardío, tiene pared fibrosa y no se rompe; se asocia a trombo mural, arritmias e insuficiencia cardiaca.",
+      "palabra_clave": "aneurisma no se rompe",
+      "trampa": "Temer la rotura de un aneurisma ventricular cuando la complicación real es el trombo y la arritmia.",
+      "subtema": "Cardiopatía isquémica"
     },
     {
       "id": "ap-c2-044",
@@ -529,7 +617,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 561"
+      "fuente": "Robbins 10e, p. 561",
+      "respuesta_modelo": "Son macrófagos activados con cromatina en lazo, la célula oruga de los cuerpos de Aschoff de la fiebre reumática.",
+      "palabra_clave": "célula de Anichkov",
+      "trampa": "Confundir la célula de Anichkov con una célula gigante o con un histiocito de la insuficiencia cardiaca.",
+      "subtema": "Cardiopatía valvular"
     },
     {
       "id": "ap-c2-045",
@@ -552,7 +644,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 558"
+      "fuente": "Robbins 10e, p. 558",
+      "respuesta_modelo": "La degenerativa deposita calcio en las cúspides sin fusionar las comisuras; la reumática fusiona comisuras y cicatriza.",
+      "palabra_clave": "fusión de comisuras",
+      "trampa": "Decir que la degenerativa fusiona comisuras, que es justamente el sello de la reumática.",
+      "subtema": "Cardiopatía valvular"
     },
     {
       "id": "ap-c2-046",
@@ -575,7 +671,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 563"
+      "fuente": "Robbins 10e, p. 563",
+      "respuesta_modelo": "En el usuario de drogas intravenosas predomina Staphylococcus aureus sobre válvulas derechas, con frecuencia normales.",
+      "palabra_clave": "S. aureus derechas",
+      "trampa": "Asignar S. viridans al drogadicto y S. aureus a la válvula izquierda deformada.",
+      "subtema": "Endocarditis y endocarditis verrugosas no infecciosas"
     },
     {
       "id": "ap-c2-047",
@@ -598,7 +698,11 @@
       ],
       "dificultad": "facil",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 579"
+      "fuente": "Robbins 10e, p. 579",
+      "respuesta_modelo": "El mixoma es una masa gelatinosa, a menudo pediculada, en la fosa oval de la aurícula izquierda; su movilidad obstruye intermitentemente el orificio auriculoventricular.",
+      "palabra_clave": "mixoma en fosa oval",
+      "trampa": "Confundir el mixoma auricular gelatinoso con el rabdomioma ventricular de células cargadas de glucógeno.",
+      "subtema": "Tumores del corazón"
     },
     {
       "id": "ap-c2-048",
@@ -621,7 +725,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 573"
+      "fuente": "Robbins 10e, p. 573",
+      "respuesta_modelo": "La MCH muestra hipertrofia septal asimétrica, cavidad del VI en plátano, desorganización de las miofibrillas, fibrosis intersticial y placa endocárdica fibrosa subaórtica.",
+      "palabra_clave": "hipertrofia septal asimétrica",
+      "trampa": "Llamar MCH a una hipertrofia concéntrica simétrica sin desorganización de miofibrillas.",
+      "subtema": "Miocardiopatías"
     },
     {
       "id": "ap-c2-049",
@@ -644,7 +752,11 @@
       ],
       "dificultad": "dificil",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 576"
+      "fuente": "Robbins 10e, p. 576",
+      "respuesta_modelo": "El infiltrado de la miocarditis es parcheado, por lo que la biopsia endomiocárdica puede muestrear tejido indemne y ser falsamente negativa.",
+      "palabra_clave": "inflamación parcheada",
+      "trampa": "Interpretar una biopsia negativa como prueba de que no hay miocarditis.",
+      "subtema": "Miocarditis y otras miocardiopatías"
     },
     {
       "id": "ap-c2-399",
@@ -667,7 +779,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 560"
+      "fuente": "Robbins 10e, p. 560",
+      "respuesta_modelo": "Degeneración mixomatosa: matriz hidrófila altamente sulfatada en la capa esponjosa, con la capa fibrosa colágena atenuada; el pentacrómico de Movat la destaca en azul.",
+      "palabra_clave": "capa esponjosa mixomatosa",
+      "trampa": "Atribuir el prolapso a fibrosis de la capa fibrosa, cuando la lesión es mixomatosa en la esponjosa.",
+      "subtema": "Prolapso de la válvula mitral"
     },
     {
       "id": "ap-c2-400",
@@ -690,7 +806,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 577"
+      "fuente": "Robbins 10e, p. 577",
+      "respuesta_modelo": "El taponamiento depende de la velocidad de acumulación: 200 a 300 ml rápidos comprimen las cavidades porque el saco no alcanza a remodelarse, mientras el derrame crónico lo distiende.",
+      "palabra_clave": "velocidad de acumulación",
+      "trampa": "Creer que el taponamiento se decide por el volumen total y no por la rapidez con que se acumula.",
+      "subtema": "Enfermedad pericárdica"
     },
     {
       "id": "ap-c2-401",
@@ -713,7 +833,11 @@
       ],
       "dificultad": "dificil",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 554"
+      "fuente": "Robbins 10e, p. 554",
+      "respuesta_modelo": "El Brugada asocia elevación del ST y bloqueo de rama derecha sin cardiopatía estructural, con síncope o muerte súbita en reposo, durante el sueño o tras comidas copiosas.",
+      "palabra_clave": "Brugada sin cardiopatía estructural",
+      "trampa": "Tratar el Brugada como una forma de QT largo y esperar los eventos con el esfuerzo.",
+      "subtema": "Arritmias y muerte súbita cardiaca"
     },
     {
       "id": "ap-c2-402",
@@ -736,7 +860,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 555"
+      "fuente": "Robbins 10e, p. 555",
+      "respuesta_modelo": "Cardiopatía hipertensiva: hipertrofia concéntrica del VI sin otra cardiopatía, con peso cardiaco sobre 500 g, pared sobre 2,0 cm, luz reducida y fibrosis intersticial, más evidencia de hipertensión en otros órganos.",
+      "palabra_clave": "500 g y 2,0 cm",
+      "trampa": "Aceptar cualquier hipertrofia del VI como hipertensiva sin excluir otra cardiopatía ni exigir los cortes de peso y grosor.",
+      "subtema": "Cardiopatía hipertensiva"
     },
     {
       "id": "ap-c2-403",
@@ -759,7 +887,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 581"
+      "fuente": "Robbins 10e, p. 581",
+      "respuesta_modelo": "La vasculopatía del aloinjerto es una proliferación intimal difusa que causa infartos silentes, porque el corazón trasplantado está denervado y no tiene angina.",
+      "palabra_clave": "corazón denervado",
+      "trampa": "Explicar el infarto silente por la inmunodepresión y no por la denervación del injerto.",
+      "subtema": "Trasplante cardiaco y dispositivos"
     },
     {
       "id": "ap-c2-404",
@@ -782,7 +914,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 529"
+      "fuente": "Robbins 10e, p. 529",
+      "respuesta_modelo": "El miocardio se perfunde principalmente en diástole, y la taquicardia acorta la diástole además de aumentar la demanda, de modo que reduce el suministro.",
+      "palabra_clave": "perfusión diastólica",
+      "trampa": "Atribuir el deterioro solo al aumento de la demanda y olvidar el acortamiento de la diástole.",
+      "subtema": "Circulación coronaria"
     },
     {
       "id": "ap-c2-405",
@@ -805,7 +941,11 @@
       ],
       "dificultad": "dificil",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 534"
+      "fuente": "Robbins 10e, p. 534",
+      "respuesta_modelo": "La primera oleada del mesodermo lateral puebla el ventrículo izquierdo; la segunda aporta el tracto de salida, el ventrículo derecho y la mayor parte de las aurículas.",
+      "palabra_clave": "segundo campo cardiaco",
+      "trampa": "Asignar las aurículas y el tracto de salida a la primera oleada, que en realidad forma el ventrículo izquierdo.",
+      "subtema": "Desarrollo del corazón"
     }
   ]
 }

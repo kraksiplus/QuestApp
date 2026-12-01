@@ -23,7 +23,11 @@
       ],
       "dificultad": "facil",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 823"
+      "fuente": "Robbins 10e, p. 823",
+      "respuesta_modelo": "La doble irrigación (vena porta 60-70% y arteria hepática 30-40%) hace que la oclusión de un solo vaso no alcance para infartar el parénquima. Por eso el infarto hepático es infrecuente y, cuando aparece, suele deberse a lesión arterial o a obstrucción combinada.",
+      "palabra_clave": "doble irrigación",
+      "trampa": "Atribuir la protección a los sinusoides fenestrados o a la cápsula: la razón es el aporte portal y arterial simultáneo.",
+      "subtema": "Anatomía y respuestas a la lesión hepática"
     },
     {
       "id": "ap-c2-171",
@@ -46,7 +50,11 @@
       ],
       "dificultad": "facil",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 824"
+      "fuente": "Robbins 10e, p. 824",
+      "respuesta_modelo": "La zona 3 (pericentral) es la más vulnerable: recibe la sangre más pobre en oxígeno, concentra el CYP450 que activa tóxicos como el paracetamol y sufre primero la congestión retrógrada. La zona 1 periportal es la mejor oxigenada y la última en lesionarse por isquemia.",
+      "palabra_clave": "zona 3 pericentral",
+      "trampa": "Elegir la zona 1 por ser la primera que contacta la sangre: ese contacto le da más oxígeno, no menos.",
+      "subtema": "Anatomía y respuestas a la lesión hepática"
     },
     {
       "id": "ap-c2-172",
@@ -69,7 +77,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 825"
+      "fuente": "Robbins 10e, p. 825",
+      "respuesta_modelo": "Los cuerpos acidófilos son hepatocitos en apoptosis: retracción, picnosis, cariorrexis y citoplasma eosinófilo. El epónimo cuerpos de Councilman se reserva por convención a la fiebre amarilla, aunque el hallazgo en sí aparece en cualquier hepatitis aguda.",
+      "palabra_clave": "apoptosis, Councilman",
+      "trampa": "Llamar Councilman a todo cuerpo acidófilo: el epónimo es exclusivo de la fiebre amarilla.",
+      "subtema": "Anatomía y respuestas a la lesión hepática"
     },
     {
       "id": "ap-c2-173",
@@ -92,7 +104,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 826"
+      "fuente": "Robbins 10e, p. 826",
+      "respuesta_modelo": "Insuficiencia hepática aguda: encefalopatía y coagulopatía que aparecen en 26 semanas o menos, sin hepatopatía previa. Lo habitual es que se instale en las primeras 8 semanas y que el paciente entre en coma en alrededor de una semana.",
+      "palabra_clave": "26 semanas, encefalopatía",
+      "trampa": "Incluir ascitis o varices: son datos de cirrosis descompensada, no del fallo agudo.",
+      "subtema": "Insuficiencia hepática"
     },
     {
       "id": "ap-c2-174",
@@ -115,7 +131,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 842"
+      "fuente": "Robbins 10e, p. 842",
+      "respuesta_modelo": "El paracetamol se activa por el CYP450 a NAPQI, que agota el glutatión y produce necrosis zonal en la zona 3 en horas a días, sin cicatriz ni regeneración visible. Alcohol y codeína inducen el CYP450 y agravan la sobredosis accidental.",
+      "palabra_clave": "NAPQI, zona 3",
+      "trampa": "Confundir el tóxico con el acetaldehído del alcohol: comparten zona de necrosis, pero el metabolito del paracetamol es NAPQI.",
+      "subtema": "Lesión inducida por fármacos y toxinas"
     },
     {
       "id": "ap-c2-175",
@@ -138,7 +158,11 @@
       ],
       "dificultad": "dificil",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 827"
+      "fuente": "Robbins 10e, p. 827",
+      "respuesta_modelo": "El descenso de transaminasas en el fallo hepático agudo no es mejoría: indica que quedan pocos hepatocitos viables capaces de liberar enzimas. Si hay mejoría real, bajan también la bilirrubina y el tiempo de protrombina.",
+      "palabra_clave": "pocos hepatocitos viables",
+      "trampa": "Leer la caída de transaminasas como recuperación: en el fallo agudo es un signo de gravedad.",
+      "subtema": "Insuficiencia hepática"
     },
     {
       "id": "ap-c2-176",
@@ -161,7 +185,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 828"
+      "fuente": "Robbins 10e, p. 828",
+      "respuesta_modelo": "Cirrosis: nódulos parenquimatosos rodeados de bandas fibrosas densas. Insuficiencia hepática crónica: estado funcional que puede aparecer sin cirrosis (CBP, CEP, hiperplasia nodular regenerativa, esquistosomiasis).",
+      "palabra_clave": "nódulos vs función",
+      "trampa": "Igualar cirrosis con descompensación: muchos cirróticos compensados no tienen encefalopatía ni ascitis.",
+      "subtema": "Insuficiencia hepática crónica y cirrosis"
     },
     {
       "id": "ap-c2-177",
@@ -184,7 +212,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 829"
+      "fuente": "Robbins 10e, p. 829",
+      "respuesta_modelo": "La ascitis cirrótica tiene proteínas totales menores de 3 g/dl y gradiente de albúmina suero-ascitis de 1,1 g/dl o más. Neutrófilos altos sugieren infección y eritrocitos sugieren tumor; ninguno de los dos cambia el origen cirrótico.",
+      "palabra_clave": "gradiente 1,1",
+      "trampa": "Pedir el recuento de neutrófilos para diagnosticar ascitis cirrótica: sirve para detectar infección, no para definir el origen.",
+      "subtema": "Hipertensión portal"
     },
     {
       "id": "ap-c2-178",
@@ -207,7 +239,11 @@
       ],
       "dificultad": "dificil",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 830"
+      "fuente": "Robbins 10e, p. 830",
+      "respuesta_modelo": "Hepatopulmonar: vasodilatación intrapulmonar con derivación derecha-izquierda e hipoxemia que empeora de pie. Portopulmonar: hipertensión arterial pulmonar asociada a hepatopatía, con disnea de esfuerzo y dedos en palillo.",
+      "palabra_clave": "dilatación vs vasoconstricción",
+      "trampa": "Quedarse con que ambos dan disnea: el hepatopulmonar tiene hipoxemia por derivación y el portopulmonar, hipertensión pulmonar.",
+      "subtema": "Hipertensión portal"
     },
     {
       "id": "ap-c2-179",
@@ -230,7 +266,11 @@
       ],
       "dificultad": "facil",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 832"
+      "fuente": "Robbins 10e, p. 832",
+      "respuesta_modelo": "La hepatitis A se diagnostica con IgM anti-VHA, que aparece con los síntomas y persiste 3 a 6 meses; la IgG queda de por vida y protege. La infección es autolimitada y nunca cronifica; la falla aguda ocurre en 0,1-0,3%.",
+      "palabra_clave": "nunca cronifica",
+      "trampa": "Marcar cronificación en un porcentaje: el VHA y el VHE no cronifican en inmunocompetentes.",
+      "subtema": "Hepatitis vírica"
     },
     {
       "id": "ap-c2-180",
@@ -253,7 +293,11 @@
       ],
       "dificultad": "dificil",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 833"
+      "fuente": "Robbins 10e, p. 833",
+      "respuesta_modelo": "El perfil es una ventana inmunológica: HBsAg ya negativo, anti-HBs aún negativo e IgM anti-HBc positiva. La IgM anti-HBc es el marcador que rescata el diagnóstico de hepatitis B aguda en ese intervalo.",
+      "palabra_clave": "IgM anti-HBc",
+      "trampa": "Pedir anti-HBs para confirmar infección aguda: en la ventana todavía es negativo.",
+      "subtema": "Hepatitis vírica"
     },
     {
       "id": "ap-c2-181",
@@ -276,7 +320,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 835"
+      "fuente": "Robbins 10e, p. 835",
+      "respuesta_modelo": "VHC: ARN monocatenario con envoltura y proteínas NS3/4A, NS5A y NS5B. La baja fidelidad de la polimerasa genera cuasiespecies que escapan a los anticuerpos anti-E2, y el virus no se integra al genoma, por lo que la curación es posible.",
+      "palabra_clave": "NS5B, cuasiespecies",
+      "trampa": "Atribuirle integración al genoma: el VHC no se integra, y por eso la curación con antivirales es posible.",
+      "subtema": "Hepatitis vírica"
     },
     {
       "id": "ap-c2-182",
@@ -299,7 +347,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 836"
+      "fuente": "Robbins 10e, p. 836",
+      "respuesta_modelo": "Coinfección: VHB y VHD simultáneos, hepatitis aguda indistinguible de la B y curso autolimitado. Superinfección: VHD sobre un portador de VHB, con hepatitis grave y cronificación en más de 80%, y mayor riesgo de cirrosis y CHC.",
+      "palabra_clave": "superinfección cronifica",
+      "trampa": "Elegir la coinfección como la grave: la superinfección es la que cronifica y agrava.",
+      "subtema": "Hepatitis vírica"
     },
     {
       "id": "ap-c2-183",
@@ -322,7 +374,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 840"
+      "fuente": "Robbins 10e, p. 840",
+      "respuesta_modelo": "Hepatitis autoinmunitaria: hepatitis de interfase intensa con numerosas células plasmáticas, emperipolesis y rosetas hepatocitarias. El tipo 1, de adultos, se marca con ANA y anti-actina de músculo liso; el tipo 2, de niños, con anti-LKM-1.",
+      "palabra_clave": "emperipolesis, anti-actina",
+      "trampa": "Elegir el tipo 2 por la gravedad histológica: el tipo depende de la edad y los autoanticuerpos, no de la intensidad.",
+      "subtema": "Hepatitis autoinmunitaria"
     },
     {
       "id": "ap-c2-184",
@@ -345,7 +401,11 @@
       ],
       "dificultad": "dificil",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 842"
+      "fuente": "Robbins 10e, p. 842",
+      "respuesta_modelo": "Hepatocelular: GPT de 5 veces el límite normal o más, o relación GPT/FA mayor de 5. Colestásico: FA de 2 veces o más, o relación GPT/FA menor de 2. Mixto: relación entre 2 y 5.",
+      "palabra_clave": "GPT/FA mayor de 5",
+      "trampa": "Confundir el corte de la relación: sobre 5 es hepatocelular, bajo 2 es colestásico, y entre 2 y 5 es mixto.",
+      "subtema": "Lesión inducida por fármacos y toxinas"
     },
     {
       "id": "ap-c2-185",
@@ -368,7 +428,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 844"
+      "fuente": "Robbins 10e, p. 844",
+      "respuesta_modelo": "La hepatitis alcohólica da GOT/GPT de 2:1 o más, hepatomegalia dolorosa, hiperbilirrubinemia y leucocitosis neutrofílica tras un atracón. El umbral de lesión grave es 80 g de etanol al día, y solo 10-15% de los alcohólicos desarrolla cirrosis.",
+      "palabra_clave": "GOT/GPT 2:1",
+      "trampa": "Usar la relación GPT/GOT de la esteatosis no alcohólica: en el alcohol la GOT predomina.",
+      "subtema": "Hepatopatía alcohólica"
     },
     {
       "id": "ap-c2-186",
@@ -391,7 +455,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 843"
+      "fuente": "Robbins 10e, p. 843",
+      "respuesta_modelo": "Hepatitis alcohólica: esteatosis macrovesicular, hepatocitos balonizados con hialina de Mallory y neutrófilos que rodean las células balonizadas. La fibrosis perivenular en alambre de gallinero lleva a cirrosis micronodular de Laénnec.",
+      "palabra_clave": "Mallory y neutrófilos",
+      "trampa": "Confundirla con la EHNA: ambas tienen balonización y Mallory, pero el alcohol suma más neutrófilos y menos esteatosis.",
+      "subtema": "Hepatopatía alcohólica"
     },
     {
       "id": "ap-c2-187",
@@ -414,7 +482,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 846"
+      "fuente": "Robbins 10e, p. 846",
+      "respuesta_modelo": "La EHNA requiere esteatosis en 5% o más de los hepatocitos, inflamación lobulillar y balonización. La fibrosis comienza pericentral en alambre de gallinero; en niños el patrón es difuso con fibrosis portal y sin balonización.",
+      "palabra_clave": "5%, balonización",
+      "trampa": "Diagnosticar EHNA con esteatosis sola: sin balonización e inflamación es esteatosis simple.",
+      "subtema": "Esteatosis no alcohólica"
     },
     {
       "id": "ap-c2-188",
@@ -437,7 +509,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 849"
+      "fuente": "Robbins 10e, p. 849",
+      "respuesta_modelo": "Hemocromatosis: absorción intestinal de hierro desregulada por déficit de hepcidina; depósito de hemosiderina primero en hepatocitos periportales, sin inflamación, y luego difuso. HFE C282Y es el defecto clásico y la enfermedad se manifiesta tras acumular unos 20 g de hierro.",
+      "palabra_clave": "periportal, C282Y",
+      "trampa": "Esperar inflamación: el hierro es hepatotóxico directo y el daño inicial es sin inflamación.",
+      "subtema": "Hepatopatía hereditaria"
     },
     {
       "id": "ap-c2-189",
@@ -460,7 +536,11 @@
       ],
       "dificultad": "dificil",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 851"
+      "fuente": "Robbins 10e, p. 851",
+      "respuesta_modelo": "Wilson: ATP7B con pérdida de función, ceruloplasmina baja, cobre hepático alto (más sensible) y cobre urinario alto (más específico). Los anillos de Kayser-Fleischer aparecen en casi todos los pacientes con afectación neurológica.",
+      "palabra_clave": "ATP7B, cobre",
+      "trampa": "Confiar en la tinción histoquímica de cobre: no es sensible ni específica; el diagnóstico se apoya en ceruloplasmina, cobre tisular y urinario.",
+      "subtema": "Hepatopatía hereditaria"
     },
     {
       "id": "ap-c2-190",
@@ -483,7 +563,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 851"
+      "fuente": "Robbins 10e, p. 851",
+      "respuesta_modelo": "La deficiencia de α1-antitripsina PiZZ deja glóbulos citoplásmicos PAS positivos resistentes a la diastasa en hepatocitos periportales, por acúmulo de la proteína mal plegada en el retículo. El trasplante hepático cura el hígado pero no el enfisema.",
+      "palabra_clave": "PAS resistente a diastasa",
+      "trampa": "Elegir PAS sensible a la diastasa: eso borra el glucógeno y no la α1-antitripsina.",
+      "subtema": "Hepatopatía hereditaria"
     },
     {
       "id": "ap-c2-191",
@@ -506,7 +590,11 @@
       ],
       "dificultad": "facil",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 853"
+      "fuente": "Robbins 10e, p. 853",
+      "respuesta_modelo": "Dubin-Johnson: MRP2 defectuoso, hiperbilirrubinemia conjugada inocua y pigmento melánico pardo-negruzco que ennegrece el hígado. Rotor también es conjugada, pero sin ese pigmento; Gilbert y Crigler-Najjar son no conjugadas.",
+      "palabra_clave": "MRP2, conjugada",
+      "trampa": "Confundir Dubin-Johnson con Rotor: ambas son conjugadas e inocuas, pero solo Dubin-Johnson pigmenta el hígado.",
+      "subtema": "Hiperbilirrubinemia hereditaria"
     },
     {
       "id": "ap-c2-192",
@@ -529,7 +617,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 858"
+      "fuente": "Robbins 10e, p. 858",
+      "respuesta_modelo": "CBP: mujer de 50 años, destrucción de conductos pequeños, AMA contra PDC-E2 en 95%. CEP: hombre de 30 años, fibrosis obliterativa de conductos grandes en capas de cebolla, 70% con EII, arrosariado en CPRE y 20% de riesgo vital de colangiocarcinoma.",
+      "palabra_clave": "AMA vs capas de cebolla",
+      "trampa": "Asignar el AMA a la CEP: el AMA es de la CBP, y la CEP es AMA negativa con ANCA-p atípicos.",
+      "subtema": "Colangiopatías autoinmunitarias"
     },
     {
       "id": "ap-c2-193",
@@ -552,7 +644,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 876"
+      "fuente": "Robbins 10e, p. 876",
+      "respuesta_modelo": "Colecistitis crónica: pared engrosada y fibrosa con linfocitos y células plasmáticas, proliferación de la mucosa y senos de Rokitansky-Aschoff. Se asocia a cálculos en la mayoría de los casos y puede mostrar vesícula de porcelana o hidropesía.",
+      "palabra_clave": "Rokitansky-Aschoff",
+      "trampa": "Confundir los senos de Rokitansky-Aschoff con criptas neoplásicas: son invaginaciones benignas de la mucosa.",
+      "subtema": "Colecistitis"
     },
     {
       "id": "ap-c2-194",
@@ -575,7 +671,11 @@
       ],
       "dificultad": "dificil",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 863"
+      "fuente": "Robbins 10e, p. 863",
+      "respuesta_modelo": "Budd-Chiari: trombosis de venas hepáticas mayores por trombofilia o CHC, con hepatomegalia, dolor, ascitis y necrosis centrolobulillar. Obstrucción sinusoidal: daño tóxico del endotelio por alcaloides, quimioterapia o trasplante de células madre, con obliteración de vénulas terminales.",
+      "palabra_clave": "venas mayores vs endotelio",
+      "trampa": "Atribuir la obstrucción sinusoidal a trombosis: es lesión endotelial tóxica, no trombosis de venas grandes.",
+      "subtema": "Trastornos circulatorios"
     },
     {
       "id": "ap-c2-195",
@@ -598,7 +698,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 866"
+      "fuente": "Robbins 10e, p. 866",
+      "respuesta_modelo": "Hiperplasia nodular focal: lesión benigna no neoplásica con cicatriz estrellada central, arterias de pared gruesa, reacción ductulillar, ausencia de conductos interlobulillares y glutamina sintetasa en patrón de mapa. No requiere tratamiento.",
+      "palabra_clave": "cicatriz estrellada",
+      "trampa": "Operarla por sospecha de adenoma: la HNF no es neoplásica y no requiere resección.",
+      "subtema": "Nódulos y tumores hepáticos"
     },
     {
       "id": "ap-c2-196",
@@ -621,7 +725,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 870"
+      "fuente": "Robbins 10e, p. 870",
+      "respuesta_modelo": "CHC: masa pálida amarillenta o verde, con trabéculas y seudoacinos de hepatocitos atípicos. En TC o RM muestra realce arterial con lavado venoso precoz. La variante fibrolaminar tiene células oncocíticas y laminillas de colágeno.",
+      "palabra_clave": "trabéculas, lavado precoz",
+      "trampa": "Pedir α-fetoproteína para el diagnóstico: se eleva en enfermedad avanzada y es negativa en el fibrolaminar; la imagen dinámica es la clave.",
+      "subtema": "Nódulos y tumores hepáticos"
     },
     {
       "id": "ap-c2-197",
@@ -644,7 +752,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 873"
+      "fuente": "Robbins 10e, p. 873",
+      "respuesta_modelo": "Cálculo de colesterol: amarillo pálido, superficie finamente granular, corte cristalino radiante, formado solo en la vesícula. Deriva de bilis sobresaturada con nucleación de cristales de colesterol monohidrato e hipomotilidad vesicular; 10-20% son radiopacos.",
+      "palabra_clave": "cristal radiante",
+      "trampa": "Confundirlo con el pigmentario negro: el de colesterol es claro y casi siempre radiotransparente.",
+      "subtema": "Colelitiasis"
     },
     {
       "id": "ap-c2-198",
@@ -667,7 +779,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 877"
+      "fuente": "Robbins 10e, p. 877",
+      "respuesta_modelo": "Carcinoma de vesícula: adenocarcinoma en el fondo vesicular, con estroma desmoplásico e invasión perineural y vascular. Puede infiltrar difusamente y simular colecistitis crónica. Sus precursoras son la displasia plana in situ, la neoplasia tubular papilar intracolecística y la metaplasia intestinal.",
+      "palabra_clave": "adenocarcinoma, perineural",
+      "trampa": "Esperar una masa exofítica: el tumor suele infiltrar la pared de forma difusa y confundirse con colecistitis crónica.",
+      "subtema": "Carcinoma de vesícula biliar"
     },
     {
       "id": "ap-c2-465",
@@ -690,7 +806,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 825"
+      "fuente": "Robbins 10e, p. 825",
+      "respuesta_modelo": "Las células estrelladas hepáticas, que en reposo almacenan vitamina A, se activan a miofibroblastos por TNF, TGF-β, IL-17 y especies reactivas del oxígeno. El colágeno se deposita en el espacio de Disse y produce capilarización sinusoidal con pérdida de fenestraciones.",
+      "palabra_clave": "células estrelladas",
+      "trampa": "Atribuir la fibrogénesis a los hepatocitos o a las células de Kupffer: el miofibroblasto perisinusoidal deriva de la célula estrellada.",
+      "subtema": "Fibrosis y células estrelladas"
     },
     {
       "id": "ap-c2-466",
@@ -713,7 +833,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 827"
+      "fuente": "Robbins 10e, p. 827",
+      "respuesta_modelo": "Encefalopatía hepática: el amoníaco intestinal no se metaboliza en el ciclo de la urea y se convierte en glutamina en el astrocito; la glutamina actúa como osmolito y produce edema cerebral. El espectro va de alteraciones sutiles al coma, con asterixis característica.",
+      "palabra_clave": "amoníaco, glutamina",
+      "trampa": "Buscar una lesión estructural del sistema nervioso: la encefalopatía es metabólica y la glutamina astrocitaria explica el edema.",
+      "subtema": "Encefalopatía hepática"
     },
     {
       "id": "ap-c2-467",
@@ -736,7 +860,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 857"
+      "fuente": "Robbins 10e, p. 857",
+      "respuesta_modelo": "La colestasis neonatal no obstructiva muestra hepatocitos gigantes multinucleados (cambio sincitial), colestasis hepatocanalicular y hematopoyesis extramedular. Es un patrón reactivo que no identifica por sí solo la causa.",
+      "palabra_clave": "hepatocitos gigantes",
+      "trampa": "Leer los hepatocitos gigantes como displasia o tumor: son un cambio sincitial reactivo del hígado neonatal.",
+      "subtema": "Colestasis neonatal"
     },
     {
       "id": "ap-c2-468",
@@ -759,7 +887,11 @@
       ],
       "dificultad": "facil",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 860"
+      "fuente": "Robbins 10e, p. 860",
+      "respuesta_modelo": "Enfermedad de Caroli: dilatación quística multifocal de los conductos intrahepáticos, dentro del espectro de la enfermedad fibropoliquística. Con fibrosis hepática congénita asociada se llama síndrome de Caroli, con riesgo de colangitis y colangiocarcinoma.",
+      "palabra_clave": "Caroli, intrahepático",
+      "trampa": "Confundirla con el quiste de colédoco: ese es una dilatación congénita de la vía biliar extrahepática.",
+      "subtema": "Anomalías estructurales del árbol biliar"
     },
     {
       "id": "ap-c2-469",
@@ -782,7 +914,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 863"
+      "fuente": "Robbins 10e, p. 863",
+      "respuesta_modelo": "Hígado de nuez moscada: necrosis hemorrágica centrolobulillar por hipoperfusión combinada con congestión retrógrada, en insuficiencia cardiaca derecha o shock. En la insuficiencia cardiaca crónica la fibrosis centrolobulillar produce esclerosis cardiaca.",
+      "palabra_clave": "nuez moscada",
+      "trampa": "Confundirlo con la esteatosis: el hígado graso es amarillo y blando, no un moteado congestivo oscuro.",
+      "subtema": "Congestión pasiva hepática"
     },
     {
       "id": "ap-c2-470",
@@ -805,7 +941,11 @@
       ],
       "dificultad": "dificil",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 864"
+      "fuente": "Robbins 10e, p. 864",
+      "respuesta_modelo": "Esteatosis hepática aguda del embarazo: esteatosis microvesicular difusa por disfunción mitocondrial, con progresión rápida a insuficiencia. HELLP: hemólisis, enzimas hepáticas elevadas y plaquetas bajas, con fibrina en sinusoides periportales y necrosis coagulativa periportal.",
+      "palabra_clave": "microvesicular vs HELLP",
+      "trampa": "Intercambiar los patrones: el HELLP es periportal y fibrinoso; la esteatosis aguda es microvesicular y difusa.",
+      "subtema": "Hepatopatía del embarazo"
     },
     {
       "id": "ap-c2-471",
@@ -828,7 +968,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 875"
+      "fuente": "Robbins 10e, p. 875",
+      "respuesta_modelo": "Colecistitis aguda calculosa: obstrucción del cuello o del conducto cístico, con irritación química por lisolecitinas, prostaglandinas e isquemia por distensión. Acalculosa: isquemia por la arteria cística terminal en pacientes graves, con más gangrena y perforación.",
+      "palabra_clave": "acalculosa isquémica",
+      "trampa": "Suponer que toda colecistitis aguda es infecciosa: la bacteria es secundaria y la forma acalculosa es isquémica.",
+      "subtema": "Colecistitis aguda"
     },
     {
       "id": "ap-c2-472",
@@ -851,7 +995,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 872"
+      "fuente": "Robbins 10e, p. 872",
+      "respuesta_modelo": "Tumor de Klatskin: adenocarcinoma de la unión de los conductos hepáticos derecho e izquierdo, que representa 60-70% de los colangiocarcinomas extrahepáticos. El intrahepático se asocia a IDH1/IDH2 y FGFR2, y el extrahepático a TP53 y SMAD4.",
+      "palabra_clave": "Klatskin",
+      "trampa": "Ubicarlo en el colédoco distal: Klatskin es la confluencia alta de los conductos hepáticos.",
+      "subtema": "Colangiocarcinoma"
     }
   ]
 }

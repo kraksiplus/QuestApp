@@ -23,7 +23,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 635"
+      "fuente": "Robbins 10e, p. 635",
+      "respuesta_modelo": "Microcítica-hipocrómica: defecto de síntesis de Hb (ferropenia, talasemia). Macrocítica: maduración eritroide alterada (megaloblastosis). Normocítica-normocrómica: etiologías diversas, como pérdida aguda o hemólisis.",
+      "palabra_clave": "síntesis de hemoglobina",
+      "trampa": "Asignar la microcitosis a la hemólisis: la hemólisis suele dar VCM normal o alto por reticulocitosis.",
+      "subtema": "Anemias"
     },
     {
       "id": "ap-c2-077",
@@ -46,7 +50,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 636-637"
+      "fuente": "Robbins 10e, p. 636-637",
+      "respuesta_modelo": "La hemorragia aguda se domina por la caída del volumen intravascular: el líquido intersticial rellena el espacio vascular y produce hemodilución, con descenso tardío de la Hb y el hematocrito. La hipoxia eleva la eritropoyetina y la médula responde con reticulocitosis, además de leucocitosis y trombocitosis reactivas.",
+      "palabra_clave": "hemodilución",
+      "trampa": "Esperar anemia inmediata: al inicio el hematocrito es normal y la ferropenia aparece solo con pérdida crónica o externa sostenida.",
+      "subtema": "Anemias por pérdida de sangre"
     },
     {
       "id": "ap-c2-078",
@@ -69,7 +77,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 637"
+      "fuente": "Robbins 10e, p. 637",
+      "respuesta_modelo": "Intravascular: hemoglobinemia, hemoglobinuria, hemosiderinuria y haptoglobina agotada, sin esplenomegalia. Extravascular: anemia, esplenomegalia e ictericia por fagocitosis en bazo, hígado y médula.",
+      "palabra_clave": "hemoglobinuria",
+      "trampa": "Usar la esplenomegalia como criterio de hemólisis intravascular: es propia de la extravascular.",
+      "subtema": "Anemias hemolíticas"
     },
     {
       "id": "ap-c2-079",
@@ -92,7 +104,11 @@
       ],
       "dificultad": "dificil",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 638-639"
+      "fuente": "Robbins 10e, p. 638-639",
+      "respuesta_modelo": "Se confirma con historia familiar, esferocitos y sensibilidad a la lisis osmótica. La CHCM está elevada por deshidratación celular; el esferocito es hipercrómico y sin palidez central.",
+      "palabra_clave": "lisis osmótica",
+      "trampa": "Pedir Coombs directo: es positivo en la hemólisis autoinmunitaria, no en la esferocitosis hereditaria.",
+      "subtema": "Esferocitosis hereditaria"
     },
     {
       "id": "ap-c2-080",
@@ -115,7 +131,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 640"
+      "fuente": "Robbins 10e, p. 640",
+      "respuesta_modelo": "Déficit de G6PD, recesivo ligado al X: sin NADPH no hay glutatión reducido y el H2O2 oxida la hemoglobina. Aparecen cuerpos de Heinz y células mordidas, con hemólisis episódica 2-3 días después del oxidante.",
+      "palabra_clave": "cuerpos de Heinz",
+      "trampa": "Confundir los cuerpos de Heinz con cuerpos de Howell-Jolly: los Heinz son globina precipitada, no núcleo residual.",
+      "subtema": "Deficiencia de G6PD"
     },
     {
       "id": "ap-c2-081",
@@ -138,7 +158,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 641"
+      "fuente": "Robbins 10e, p. 641",
+      "respuesta_modelo": "Mutación puntual de la β-globina, Glu a Val, que genera HbS. La HbS desoxigenada polimeriza; la HbF inhibe la polimerización y explica el inicio de síntomas a los 5-6 meses, cuando cae.",
+      "palabra_clave": "Glu a Val",
+      "trampa": "Ubicar la mutación en la α-globina: la drepanocitosis es siempre un cambio de la β-globina.",
+      "subtema": "Enfermedad de células falciformes"
     },
     {
       "id": "ap-c2-082",
@@ -161,7 +185,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 643"
+      "fuente": "Robbins 10e, p. 643",
+      "respuesta_modelo": "Crisis de secuestro esplénico: atrapamiento masivo de sangre en el bazo, con hipovolemia y shock, propia de niños con drepanocitosis y de instauración en horas.",
+      "palabra_clave": "secuestro esplénico",
+      "trampa": "Atribuir el shock a la anemia aplásica: allí el problema es la caída de reticulocitos, no la hipovolemia por secuestro.",
+      "subtema": "Enfermedad de células falciformes"
     },
     {
       "id": "ap-c2-083",
@@ -184,7 +212,11 @@
       ],
       "dificultad": "dificil",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 645-646"
+      "fuente": "Robbins 10e, p. 645-646",
+      "respuesta_modelo": "La eritropoyesis ineficaz libera eritroferrona, que suprime la hepcidina y aumenta la absorción intestinal de hierro. A eso se suman las transfusiones, con hemocromatosis secundaria en corazón, hígado y páncreas.",
+      "palabra_clave": "eritroferrona y hepcidina",
+      "trampa": "Explicar la sobrecarga solo por las transfusiones: la eritropoyesis ineficaz ya aumenta la absorción de hierro.",
+      "subtema": "Talasemias"
     },
     {
       "id": "ap-c2-084",
@@ -207,7 +239,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 646-648"
+      "fuente": "Robbins 10e, p. 646-648",
+      "respuesta_modelo": "Cuatro genes α delecionados producen hidropesía fetal por tetrámeros γ4 (Hb de Bart). Es letal intraútero o al parto; hoy es salvable con transfusiones intraútero.",
+      "palabra_clave": "Hb de Bart",
+      "trampa": "Asignar la HbH a cuatro deleciones: la HbH es de tres genes y la hidropesía fetal de cuatro.",
+      "subtema": "Talasemias"
     },
     {
       "id": "ap-c2-085",
@@ -230,7 +266,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 648-649"
+      "fuente": "Robbins 10e, p. 648-649",
+      "respuesta_modelo": "Mutación somática de PIGA en una célula madre, que impide el anclaje GPI y deja el eritrocito sin CD55 ni CD59. La lisis por C5b-C9 causa hemólisis intravascular; se diagnostica por citometría de flujo.",
+      "palabra_clave": "PIGA y CD59",
+      "trampa": "Confundirla con una hemoglobinuria nocturna permanente: la hemólisis clásica nocturna aparece solo en el 25% de los casos.",
+      "subtema": "Hemoglobinuria paroxística nocturna"
     },
     {
       "id": "ap-c2-086",
@@ -253,7 +293,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 651-652"
+      "fuente": "Robbins 10e, p. 651-652",
+      "respuesta_modelo": "Asincronía núcleo-citoplasma: cromatina nuclear inmadura y abierta con citoplasma ya hemoglobinizado. Se acompaña de macroovalocitos, neutrófilos hipersegmentados y pancitopenia.",
+      "palabra_clave": "asincronía núcleo-citoplasma",
+      "trampa": "Llamar megaloblasto al eritrocito grande de la hepatopatía: el megaloblasto tiene asincronía núcleo-citoplasma y neutrófilos hipersegmentados.",
+      "subtema": "Anemia megaloblástica"
     },
     {
       "id": "ap-c2-087",
@@ -276,7 +320,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 653-655"
+      "fuente": "Robbins 10e, p. 653-655",
+      "respuesta_modelo": "El ácido metilmalónico solo se eleva en el déficit de B12, porque la adenosilcobalamina es cofactor de la metilmalonil-CoA mutasa. La homocisteína sube en ambas; la neuropatía también es exclusiva de la B12.",
+      "palabra_clave": "ácido metilmalónico",
+      "trampa": "Suplementar folato antes de descartar B12: corrige la anemia y puede agravar la neuropatía.",
+      "subtema": "Anemia megaloblástica"
     },
     {
       "id": "ap-c2-088",
@@ -299,7 +347,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 656-658"
+      "fuente": "Robbins 10e, p. 656-658",
+      "respuesta_modelo": "Ferritina <12 µg/l, TBC aumentada, saturación de transferrina <15% y hepcidina baja. La ferritina baja es el mejor reflejo de reservas agotadas.",
+      "palabra_clave": "ferritina y TBC",
+      "trampa": "Leer la ferritina baja como inflamación: en la inflamación la ferritina es alta y la TBC baja.",
+      "subtema": "Anemia ferropénica"
     },
     {
       "id": "ap-c2-089",
@@ -322,7 +374,11 @@
       ],
       "dificultad": "facil",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 658"
+      "fuente": "Robbins 10e, p. 658",
+      "respuesta_modelo": "Primero se agotan los depósitos (ferritina <12 µg/l), después cae el hierro sérico y la saturación de transferrina, y la anemia microcítica aparece al final, con las reservas ya vacías.",
+      "palabra_clave": "agotamiento de reservas",
+      "trampa": "Exigir anemia para diagnosticar ferropenia: con depósitos agotados y hemoglobina aún normal ya hay ferropenia latente.",
+      "subtema": "Anemia ferropénica"
     },
     {
       "id": "ap-c2-090",
@@ -345,7 +401,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 668"
+      "fuente": "Robbins 10e, p. 668",
+      "respuesta_modelo": "TTPa prolongado con TP normal, hematomas, hemartrosis y hemorragias profundas sin petequias. Es un déficit de factor VIII, recesivo ligado al X.",
+      "palabra_clave": "TTPa prolongado",
+      "trampa": "Buscar petequias: la hemofilia da hemorragias profundas y hemartrosis, no púrpura.",
+      "subtema": "Hemofilia A"
     },
     {
       "id": "ap-c2-091",
@@ -368,7 +428,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 667-668"
+      "fuente": "Robbins 10e, p. 667-668",
+      "respuesta_modelo": "El vWF media la adhesión plaquetaria al unir GpIb-IX con el colágeno subendotelial y estabiliza el factor VIII, cuya semivida pasa de ~2,4 a 12 h. Su déficit produce hemorragia de mucosas y TTPa prolongado en los tipos 1 y 3, con recuento plaquetario normal.",
+      "palabra_clave": "adhesión y factor VIII",
+      "trampa": "Atribuir el TTPa prolongado a un déficit de factor IX: el vWF estabiliza el factor VIII, y el recuento plaquetario se mantiene normal.",
+      "subtema": "Enfermedad de von Willebrand"
     },
     {
       "id": "ap-c2-092",
@@ -391,7 +455,11 @@
       ],
       "dificultad": "facil",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 664"
+      "fuente": "Robbins 10e, p. 664",
+      "respuesta_modelo": "PTI crónica: IgG contra GpIIb-IIIa o Ib-IX que opsoniza las plaquetas para la fagocitosis esplénica, con megacariocitos aumentados, TP y TTPa normales y bazo de tamaño normal.",
+      "palabra_clave": "trombocitopenia aislada",
+      "trampa": "Exigir esplenomegalia para el diagnóstico: en la PTI primaria el bazo no está aumentado, y su presencia obliga a buscar otra causa.",
+      "subtema": "Púrpura trombocitopénica inmunitaria"
     },
     {
       "id": "ap-c2-093",
@@ -414,7 +482,11 @@
       ],
       "dificultad": "dificil",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 665-666"
+      "fuente": "Robbins 10e, p. 665-666",
+      "respuesta_modelo": "La PTT es un déficit de ADAMTS13, hereditario o por autoanticuerpos, con TP y TTPa normales. El SHU típico se debe a toxina Shiga de E. coli O157:H7 y también respeta la coagulación.",
+      "palabra_clave": "ADAMTS13",
+      "trampa": "Esperar TP y TTPa prolongados: en la PTT y el SHU suelen ser normales, y su prolongación orienta a CID.",
+      "subtema": "Microangiopatías trombóticas"
     },
     {
       "id": "ap-c2-094",
@@ -437,7 +509,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 669-671"
+      "fuente": "Robbins 10e, p. 669-671",
+      "respuesta_modelo": "Es siempre secundaria, con consumo de plaquetas, fibrinógeno y factores, más fibrinólisis. TP y TTPa prolongados y dímeros D altos la separan de la PTT y el SHU, que respetan la coagulación.",
+      "palabra_clave": "consumo de factores",
+      "trampa": "Confundirla con la PTT: en la CID el TP y el TTPa se prolongan y los dímeros D suben; en la PTT la coagulación suele ser normal.",
+      "subtema": "Coagulación intravascular diseminada"
     },
     {
       "id": "ap-c2-417",
@@ -460,7 +536,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 649"
+      "fuente": "Robbins 10e, p. 649",
+      "respuesta_modelo": "Anticuerpos calientes: IgG que se une a antígenos Rh a 37 °C y opsoniza el eritrocito para la fagocitosis esplénica, con hemólisis extravascular. El Coombs directo es positivo; la IgM fría y la IgG anti-P corresponden a las otras variantes.",
+      "palabra_clave": "IgG anti-Rh",
+      "trampa": "Atribuir la hemólisis caliente a IgM: la IgM activa el complemento en frío y define las crioaglutininas.",
+      "subtema": "Anemia hemolítica inmunitaria"
     },
     {
       "id": "ap-c2-418",
@@ -483,7 +563,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 649-650"
+      "fuente": "Robbins 10e, p. 649-650",
+      "respuesta_modelo": "La hemolisina fría es IgG anti-P: fija complemento al recircular la sangre y causa hemólisis intravascular con hemoglobinuria a frigore. Las crioaglutininas son IgM que dejan C3b sublítico y dan hemólisis extravascular con acrocianosis.",
+      "palabra_clave": "IgG anti-P",
+      "trampa": "Igualar las dos variantes frías: la IgM produce hemólisis extravascular y la IgG anti-P, intravascular.",
+      "subtema": "Crioaglutininas y hemolisina fría"
     },
     {
       "id": "ap-c2-419",
@@ -506,7 +590,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 650"
+      "fuente": "Robbins 10e, p. 650",
+      "respuesta_modelo": "Hemólisis por traumatismo mecánico: el cizallamiento del flujo turbulento fragmenta el eritrocito y deja esquistocitos, equinocitos y fragmentos triangulares. También ocurre en las microangiopatías trombóticas.",
+      "palabra_clave": "esquistocitos",
+      "trampa": "Buscar esferocitos: la hemólisis mecánica fragmenta el eritrocito y deja esquistocitos.",
+      "subtema": "Anemia hemolítica por traumatismo"
     },
     {
       "id": "ap-c2-420",
@@ -529,7 +617,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 658-659"
+      "fuente": "Robbins 10e, p. 658-659",
+      "respuesta_modelo": "La IL-6 eleva la hepcidina, que bloquea la ferroportina y atrapa el hierro en los macrófagos; la ferritina sube y el hierro sérico cae. Se suma una eritropoyetina inadecuadamente baja por citocinas.",
+      "palabra_clave": "hepcidina y ferroportina",
+      "trampa": "Leer la ferritina alta como reservas suficientes: en la inflamación el hierro está atrapado, no disponible.",
+      "subtema": "Anemia de la inflamación crónica"
     },
     {
       "id": "ap-c2-421",
@@ -552,7 +644,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 660-661"
+      "fuente": "Robbins 10e, p. 660-661",
+      "respuesta_modelo": "Médula hipocelular con adipocitos y estroma, pancitopenia y reticulocitopenia, sin esplenomegalia. La biopsia medular confirma y separa del SMD y de la leucemia aleucémica, que tienen médula hipercelular.",
+      "palabra_clave": "médula hipocelular",
+      "trampa": "Pedir esplenomegalia: en la anemia aplásica primaria el bazo no está aumentado.",
+      "subtema": "Anemia aplásica"
     },
     {
       "id": "ap-c2-422",
@@ -575,7 +671,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 661"
+      "fuente": "Robbins 10e, p. 661",
+      "respuesta_modelo": "Leucoeritroblastosis y dacriocitos con médula ocupada por células neoplásicas. La infiltración rompe la arquitectura medular y libera precursores y eritrocitos en lágrima.",
+      "palabra_clave": "leucoeritroblastosis",
+      "trampa": "Confundir los dacriocitos con esquistocitos: el dacriocito indica ocupación medular, el esquistocito hemólisis mecánica.",
+      "subtema": "Anemia mieloptísica"
     },
     {
       "id": "ap-c2-423",
@@ -598,7 +698,11 @@
       ],
       "dificultad": "dificil",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 662"
+      "fuente": "Robbins 10e, p. 662",
+      "respuesta_modelo": "La relativa es hemoconcentración con masa eritrocitaria normal; la absoluta primaria es la policitemia vera, neoplasia mieloproliferativa con eritropoyetina baja. Las secundarias tienen eritropoyetina alta por hipoxia o tumores secretores.",
+      "palabra_clave": "masa eritrocitaria",
+      "trampa": "Llamar primaria a toda policitemia con eritropoyetina alta: la primaria tiene eritropoyetina baja.",
+      "subtema": "Policitemia"
     },
     {
       "id": "ap-c2-424",
@@ -621,7 +725,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 663"
+      "fuente": "Robbins 10e, p. 663",
+      "respuesta_modelo": "Telangiectasia hemorrágica hereditaria: autosómica dominante por genes del TGF-β, con epistaxis, hemorragias digestivas y telangiectasias mucocutáneas. Plaquetas y pruebas de coagulación normales.",
+      "palabra_clave": "telangiectasia hemorrágica",
+      "trampa": "Buscar trombocitopenia o coagulopatía: en los trastornos de pared vascular ambas son normales.",
+      "subtema": "Trastornos de la pared vascular"
     },
     {
       "id": "ap-c2-425",
@@ -644,7 +752,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 663-664"
+      "fuente": "Robbins 10e, p. 663-664",
+      "respuesta_modelo": "Secuestro esplénico (hasta 80-90% de las plaquetas en la esplenomegalia) y dilución por transfusión masiva. Son mecanismos sin destrucción inmunitaria ni falla de producción.",
+      "palabra_clave": "secuestro esplénico",
+      "trampa": "Sumar el bazo como sitio de destrucción: secuestra plaquetas viables, y la esplenectomía las recupera.",
+      "subtema": "Trombocitopenia"
     },
     {
       "id": "ap-c2-426",
@@ -667,7 +779,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 665"
+      "fuente": "Robbins 10e, p. 665",
+      "respuesta_modelo": "Anticuerpos contra el complejo heparina-factor plaquetario 4 que activan las plaquetas y provocan trombosis paradójica a los 5-14 días. La tipo I es un efecto agregante directo, inmediato y leve.",
+      "palabra_clave": "heparina-PF4",
+      "trampa": "Confundirla con la tipo I: la tipo I es inmediata y leve; la tipo II tarda 5-14 días y trombosa.",
+      "subtema": "Trombocitopenia inducida por heparina"
     },
     {
       "id": "ap-c2-427",
@@ -690,7 +806,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 666"
+      "fuente": "Robbins 10e, p. 666",
+      "respuesta_modelo": "Bernard-Soulier: déficit de GpIb-IX, defecto de adhesión al vWF. Glanzmann: déficit de GpIIb-IIIa, defecto de agregación por falta de unión al fibrinógeno. Ambos autosómicos recesivos con plaquetas normales en número.",
+      "palabra_clave": "GpIb-IX y GpIIb-IIIa",
+      "trampa": "Invertir las glucoproteínas: GpIb-IX adhiere al vWF y GpIIb-IIIa agrega por fibrinógeno.",
+      "subtema": "Defectos cualitativos plaquetarios"
     },
     {
       "id": "ap-c2-428",
@@ -713,7 +833,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 671"
+      "fuente": "Robbins 10e, p. 671",
+      "respuesta_modelo": "Incompatibilidad ABO por IgM preformadas que activan el complemento y causan hemólisis intravascular inmediata, con fiebre, escalofríos y dolor lumbar; la Coombs directa es positiva.",
+      "palabra_clave": "incompatibilidad ABO",
+      "trampa": "Atribuir el cuadro a una reacción febril no hemolítica: allí no hay dolor lumbar ni Coombs positiva.",
+      "subtema": "Reacciones transfusionales hemolíticas"
     },
     {
       "id": "ap-c2-429",
@@ -736,7 +860,11 @@
       ],
       "dificultad": "dificil",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 672"
+      "fuente": "Robbins 10e, p. 672",
+      "respuesta_modelo": "Doble golpe: secuestro e iniciación de neutrófilos en el pulmón y activación por anticuerpos del donante, a menudo anti-CPH de mujeres multíparas. Insuficiencia respiratoria súbita con infiltrados que no responden a diuréticos.",
+      "palabra_clave": "doble golpe",
+      "trampa": "Tratarla como sobrecarga de volumen: los infiltrados del TRALI no responden a diuréticos.",
+      "subtema": "Lesión pulmonar aguda asociada a transfusión"
     },
     {
       "id": "ap-c2-430",
@@ -759,7 +887,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 658"
+      "fuente": "Robbins 10e, p. 658",
+      "respuesta_modelo": "Microcitosis con hipocromia y células en lápiz, más coiloniquia, alopecia y glositis atrófica en la ferropenia grave. La médula no tiene hierro teñible con azul de Prusia.",
+      "palabra_clave": "células en lápiz",
+      "trampa": "Confundir la glositis ferropénica con la megaloblástica: la ferropenia no da macroovalocitos ni neutrófilos hipersegmentados.",
+      "subtema": "Morfología de la ferropenia"
     }
   ]
 }

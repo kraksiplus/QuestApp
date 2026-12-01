@@ -23,7 +23,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 1171, 1197"
+      "fuente": "Robbins 10e, p. 1171, 1197",
+      "respuesta_modelo": "Sólidas o sinartrosis: sin espacio articular y movimiento mínimo (suturas, sínfisis). Cavitadas o sinoviales: amplio movimiento, membrana sinovial con sinoviocitos A fagocíticos y B productores de ácido hialurónico, sin membrana basal.",
+      "palabra_clave": "espacio articular y sinoviocitos",
+      "trampa": "atribuir membrana basal a la sinovial: justamente carece de ella, y eso explica que el líquido sea un filtrado plasmático.",
+      "subtema": "Articulaciones"
     },
     {
       "id": "ap-c2-360",
@@ -46,7 +50,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 1197"
+      "fuente": "Robbins 10e, p. 1197",
+      "respuesta_modelo": "Agua 70%, colágeno tipo II 10%, proteoglucanos 8% y condrocitos. Es avascular, sin linfáticos ni nervios, y se nutre desde el líquido sinovial; por eso su destrucción es irreversible.",
+      "palabra_clave": "avascular",
+      "trampa": "asignarle colágeno tipo I: el articular es tipo II, y las enfermedades articulares activan enzimas que lo degradan.",
+      "subtema": "Articulaciones"
     },
     {
       "id": "ap-c2-361",
@@ -69,7 +77,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 1187"
+      "fuente": "Robbins 10e, p. 1187",
+      "respuesta_modelo": "Cinco grupos: formadores de hueso (osteoma osteoide, osteoblastoma, osteosarcoma), formadores de cartílago (osteocondroma, condroma, condrosarcoma), células gigantes, sarcoma de Ewing y lesiones seudotumorales.",
+      "palabra_clave": "Ewing como categoría propia",
+      "trampa": "incluir el mieloma entre los grupos: se excluye de la cuenta de sarcomas primarios, pero no forma una categoría de esta clasificación.",
+      "subtema": "Tumores óseos benignos y malignos"
     },
     {
       "id": "ap-c2-362",
@@ -92,7 +104,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 1187"
+      "fuente": "Robbins 10e, p. 1187",
+      "respuesta_modelo": "Biopsia del tejido, porque la imagen no basta: orienta el diagnóstico y la agresividad, pero el tipo histológico se define en la muestra.",
+      "palabra_clave": "biopsia obligatoria",
+      "trampa": "confiar en la radiología típica: el aspecto lítico o blástico no reemplaza el estudio histológico.",
+      "subtema": "Tumores óseos benignos y malignos"
     },
     {
       "id": "ap-c2-363",
@@ -115,7 +131,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 1188-1189"
+      "fuente": "Robbins 10e, p. 1188-1189",
+      "respuesta_modelo": "Células malignas que producen osteoide mineralizado o no, en la metáfisis de huesos largos, casi la mitad en fémur distal o tibia proximal, cerca de la rodilla.",
+      "palabra_clave": "osteoide maligno",
+      "trampa": "atribuirlo al Ewing por las células pequeñas: esas sábanas carecen de osteoide y asientan en la diáfisis.",
+      "subtema": "Osteosarcoma"
     },
     {
       "id": "ap-c2-364",
@@ -138,7 +158,11 @@
       ],
       "dificultad": "dificil",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 1188"
+      "fuente": "Robbins 10e, p. 1188",
+      "respuesta_modelo": "RB mutado hasta en 70%, TP53 alterado, CDKN2A inactivado y amplificación de MDM2/CDK4 en 12q13-q15; la mutación germinal de RB multiplica el riesgo.",
+      "palabra_clave": "RB y TP53",
+      "trampa": "atribuirle IDH: el oncometabolito 2-hidroxiglutarato pertenece a los encondromas.",
+      "subtema": "Osteosarcoma"
     },
     {
       "id": "ap-c2-365",
@@ -161,7 +185,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 1188-1189"
+      "fuente": "Robbins 10e, p. 1188-1189",
+      "respuesta_modelo": "Hueso reactivo periosteal levantado por un tumor que atraviesa la corteza; el triángulo resultante indica agresividad, como en el osteosarcoma.",
+      "palabra_clave": "periostio levantado",
+      "trampa": "confundirlo con la piel de cebolla: esa es una reacción perióstica laminar del Ewing.",
+      "subtema": "Osteosarcoma"
     },
     {
       "id": "ap-c2-366",
@@ -184,7 +212,11 @@
       ],
       "dificultad": "dificil",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 1191-1192"
+      "fuente": "Robbins 10e, p. 1191-1192",
+      "respuesta_modelo": "Nódulos de cartílago translúcido blancogrisáceo con matriz gelatinosa o mixoide, calcificación irregular y necrosis central quística; el cartílago neoplásico infiltra la médula y rodea trabéculas preexistentes. El desdiferenciado agrega un componente de alto grado que no produce cartílago.",
+      "palabra_clave": "cartílago que infiltra médula",
+      "trampa": "leerlo como condroma benigno: el condroma es un nódulo circunscrito; el condrosarcoma rodea trabéculas y destruye la corteza.",
+      "subtema": "Condrosarcoma"
     },
     {
       "id": "ap-c2-367",
@@ -207,7 +239,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 1192-1193"
+      "fuente": "Robbins 10e, p. 1192-1193",
+      "respuesta_modelo": "Diáfisis de huesos largos, sábanas de células pequeñas redondas con glucógeno y rosetas de Homer-Wright, y fusión EWSR1-FLI1 por t(11;22) en más del 90%.",
+      "palabra_clave": "EWSR1-FLI1",
+      "trampa": "quedarse con la fiebre y la leucocitosis como signo de infección: son parte del tumor y no descartan la translocación.",
+      "subtema": "Sarcoma de Ewing"
     },
     {
       "id": "ap-c2-368",
@@ -230,7 +266,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 1193"
+      "fuente": "Robbins 10e, p. 1193",
+      "respuesta_modelo": "Precursores de osteoblastos que expresan RANKL y promueven osteoclastos maduros no neoplásicos; nace en la epífisis y porta mutaciones del gen de la histona 3.3.",
+      "palabra_clave": "RANKL y epífisis",
+      "trampa": "suponer que las células gigantes son neoplásicas: son osteoclastos reactivos; el componente tumoral es el precursor mononuclear.",
+      "subtema": "Tumor de células gigantes"
     },
     {
       "id": "ap-c2-369",
@@ -253,7 +293,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 1188"
+      "fuente": "Robbins 10e, p. 1188",
+      "respuesta_modelo": "Tamaño y conducta: osteoma osteoide menor de 2 cm, cortical, dolor nocturno que cede con AINE; osteoblastoma mayor de 2 cm, en elementos posteriores vertebrales, sin respuesta al AINE.",
+      "palabra_clave": "tamaño y respuesta al AINE",
+      "trampa": "creer que el osteoblastoma es maligno: ambos son benignos; lo que cambia es el tamaño y el sitio.",
+      "subtema": "Tumores formadores de hueso"
     },
     {
       "id": "ap-c2-370",
@@ -276,7 +320,11 @@
       ],
       "dificultad": "facil",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 1190"
+      "fuente": "Robbins 10e, p. 1190",
+      "respuesta_modelo": "Excrecencia metafisaria sésil o pediculada con casquete de cartílago hialino que imita una placa de crecimiento desorganizada; la corteza del tallo se fusiona con la del hueso huésped y la cavidad medular es continua. Cesa con el cierre de la placa y en la forma hereditaria se debe a pérdida de EXT1 o EXT2.",
+      "palabra_clave": "casquete tipo placa de crecimiento",
+      "trampa": "llamarlo condrosarcoma por el cartílago: el casquete es benigno, ordenado y cesa con el cierre de la placa.",
+      "subtema": "Tumores formadores de cartílago"
     },
     {
       "id": "ap-c2-371",
@@ -299,7 +347,11 @@
       ],
       "dificultad": "dificil",
       "prioridad": "P3",
-      "fuente": "Robbins 10e, p. 1190-1191"
+      "fuente": "Robbins 10e, p. 1190-1191",
+      "respuesta_modelo": "Síndrome de Maffucci: encondromatosis múltiple más hemangiomas de células fusiformes; comparte las mutaciones de IDH1/IDH2 y el oncometabolito 2-hidroxiglutarato.",
+      "palabra_clave": "Maffucci",
+      "trampa": "confundirlo con Ollier: Ollier tiene encondromas múltiples sin hemangiomas.",
+      "subtema": "Tumores formadores de cartílago"
     },
     {
       "id": "ap-c2-372",
@@ -322,7 +374,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 1196"
+      "fuente": "Robbins 10e, p. 1196",
+      "respuesta_modelo": "Siembra intramedular a través del plexo venoso de Batson, que carece de válvulas, sobre la médula axial con red capilar rica. Las lesiones son líticas o escleróticas y las células tumorales liberan TGF-β, IGF-1 y FGF al resorberse el hueso.",
+      "palabra_clave": "plexo de Batson",
+      "trampa": "atribuir el predominio axial a la vía arterial: la siembra venosa retrógrada por Batson es la que lleva las células a columna y pelvis.",
+      "subtema": "Tumores metastásicos del esqueleto"
     },
     {
       "id": "ap-c2-373",
@@ -345,7 +401,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 1198-1199"
+      "fuente": "Robbins 10e, p. 1198-1199",
+      "respuesta_modelo": "Degeneración mecánica: fibrilación y pérdida de cartílago, hueso subcondral ebúrneo, quistes subcondrales y osteófitos marginales, con inflamación mínima.",
+      "palabra_clave": "hueso ebúrneo y osteófitos",
+      "trampa": "buscar pannus: el pannus es inflamatorio y pertenece a la artritis reumatoide, no a la artrosis.",
+      "subtema": "Artrosis"
     },
     {
       "id": "ap-c2-374",
@@ -368,7 +428,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 1198-1201"
+      "fuente": "Robbins 10e, p. 1198-1201",
+      "respuesta_modelo": "Autoinmunidad con pannus, erosiones, ACPA y factor reumatoide, y compromiso de órganos, frente a degeneración mecánica con osteófitos, hueso ebúrneo y serología negativa.",
+      "palabra_clave": "pannus frente a osteófitos",
+      "trampa": "creer que la artrosis tiene inflamación primaria: en ella la inflamación es secundaria y mínima.",
+      "subtema": "Artritis reumatoide"
     },
     {
       "id": "ap-c2-375",
@@ -391,7 +455,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 1204-1206"
+      "fuente": "Robbins 10e, p. 1204-1206",
+      "respuesta_modelo": "Urato monosódico en cristales finos en aguja, fagocitados por macrófagos y neutrófilos, que activan el inflamasoma y liberan IL-1; la hiperuricemia se debe sobre todo a excreción renal reducida.",
+      "palabra_clave": "cristales en aguja",
+      "trampa": "confundirla con seudogota: el pirofosfato forma cristales romboides, no agujas.",
+      "subtema": "Gota"
     },
     {
       "id": "ap-c2-376",
@@ -414,7 +482,11 @@
       ],
       "dificultad": "dificil",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 1206"
+      "fuente": "Robbins 10e, p. 1206",
+      "respuesta_modelo": "Pirofosfato cálcico dihidrato en cristales romboides de 0,5 a 5 micras, birrefringentes, con condrocalcinosis y ANKH en la forma hereditaria; inflamación más leve que la gota.",
+      "palabra_clave": "cristales romboides",
+      "trampa": "igualar seudogota con gota por la artritis aguda: cambian el cristal, la birrefringencia y la enfermedad de base.",
+      "subtema": "Enfermedad por depósito de pirofosfato de calcio"
     },
     {
       "id": "ap-c2-377",
@@ -437,7 +509,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 1203"
+      "fuente": "Robbins 10e, p. 1203",
+      "respuesta_modelo": "Bacterias que llegan por diseminación hematógena, inoculación directa o extensión contigua; el cartílago tiene capacidad regenerativa limitada, de modo que su destrucción rápida deja deformidades permanentes.",
+      "palabra_clave": "destrucción rápida del cartílago",
+      "trampa": "esperar restitución completa tras el drenaje: el cartílago articular no regenera y la artritis supurativa deja deformidad.",
+      "subtema": "Artritis infecciosa"
     },
     {
       "id": "ap-c2-378",
@@ -460,7 +536,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 1215-1216"
+      "fuente": "Robbins 10e, p. 1215-1216",
+      "respuesta_modelo": "De progenitores mesenquimatosos pluripotenciales. Los cariotipos simples con translocaciones características tienen valor diagnóstico; el grado y el estadio (tamaño y profundidad) son los mejores pronósticos.",
+      "palabra_clave": "progenitor mesenquimatoso",
+      "trampa": "buscar el origen en la célula que el tumor imita: el liposarcoma no nace del adipocito maduro.",
+      "subtema": "Tumores de tejidos blandos"
     },
     {
       "id": "ap-c2-379",
@@ -483,7 +563,11 @@
       ],
       "dificultad": "dificil",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 1213"
+      "fuente": "Robbins 10e, p. 1213",
+      "respuesta_modelo": "t(X;18)(p11;q11) con fusión SS18-SSX y positividad para queratinas; no deriva de la sinovial y puede metastatizar a pulmón y ganglios linfáticos regionales.",
+      "palabra_clave": "SS18-SSX y queratina",
+      "trampa": "deducir origen sinovial por el nombre: el tumor es de histiotipo incierto y no nace de la membrana sinovial.",
+      "subtema": "Tumores de origen incierto"
     },
     {
       "id": "ap-c2-380",
@@ -506,7 +590,11 @@
       ],
       "dificultad": "dificil",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 1212"
+      "fuente": "Robbins 10e, p. 1212",
+      "respuesta_modelo": "Alveolar: células redondas uniformes entre septos, con FOXO1-PAX3 o FOXO1-PAX7 por t(2;13) o t(1;13). Embrionario: células primitivas redondas y fusiformes en estroma mixoide, con rabdomioblastos; el botrioideo es su variante en estructuras huecas.",
+      "palabra_clave": "FOXO1-PAX3",
+      "trampa": "separarlos por la miogenina: esa tinción confirma diferenciación muscular y se usa sobre todo en el pleomorfo; el eje alveolar frente a embrionario es la fusión FOXO1.",
+      "subtema": "Tumores del músculo esquelético"
     },
     {
       "id": "ap-c2-381",
@@ -529,7 +617,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 1211-1212"
+      "fuente": "Robbins 10e, p. 1211-1212",
+      "respuesta_modelo": "Infiltra músculo, nervios y grasa, recidiva con frecuencia tras la resección, pero no metastatiza; mutaciones de APC o CTNNB1 activan Wnt y se asocia a poliposis adenomatosa familiar.",
+      "palabra_clave": "recidiva sin metástasis",
+      "trampa": "llamarlo maligno por su infiltración: el desmoide es localmente agresivo pero no metastatiza.",
+      "subtema": "Tumores fibrosos"
     },
     {
       "id": "ap-c2-532",
@@ -552,7 +644,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 1195-1196"
+      "fuente": "Robbins 10e, p. 1195-1196",
+      "respuesta_modelo": "Trabéculas curvilíneas de hueso inmaduro sin reborde osteoblástico prominente en un estroma fibroblástico, por mutación somática con ganancia de función de GNAS1 que activa Gs de forma constitutiva.",
+      "palabra_clave": "sin reborde osteoblástico",
+      "trampa": "atribuirla a APC o CTNNB1 por el componente fibroso: esas mutaciones son de la fibromatosis profunda y activan Wnt, no Gs.",
+      "subtema": "Displasia fibrosa"
     },
     {
       "id": "ap-c2-533",
@@ -575,7 +671,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 1194-1195"
+      "fuente": "Robbins 10e, p. 1194-1195",
+      "respuesta_modelo": "Espacios hemorrágicos multiloculados con tabiques de células fusiformes, células gigantes tipo osteoclasto y hueso azul metaplásico; en cerca del 70% hay reordenamiento de 17p13 con fusión de USP6.",
+      "palabra_clave": "USP6 y espacios hemorrágicos",
+      "trampa": "confundirlo con el defecto cortical fibroso por las células fusiformes: ese muestra patrón estoriforme con macrófagos espumosos y no tiene translocación.",
+      "subtema": "Quiste óseo aneurismático"
     }
   ]
 }

@@ -23,7 +23,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 881"
+      "fuente": "Robbins 10e, p. 881",
+      "respuesta_modelo": "Páncreas dividido: falta de fusión de los sistemas ductales fetales, de modo que el primordio dorsal, que es casi toda la glándula, drena por la papila menor de pequeño calibre. Se ha discutido si ese drenaje predispone a pancreatitis crónica.",
+      "palabra_clave": "páncreas dividido, papila menor",
+      "trampa": "Confundirlo con páncreas anular, que también es congénito pero se manifiesta por obstrucción duodenal, no por el patrón de drenaje.",
+      "subtema": "Anomalías congénitas"
     },
     {
       "id": "ap-c2-200",
@@ -46,7 +50,11 @@
       ],
       "dificultad": "facil",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 881"
+      "fuente": "Robbins 10e, p. 881",
+      "respuesta_modelo": "El acino es la unidad exocrina: células con gránulos de cimógeno apicales que guardan proenzimas digestivas inactivas. El islote es la unidad endocrina y el conducto aporta líquido y bicarbonato.",
+      "palabra_clave": "acino, gránulos de cimógeno",
+      "trampa": "Confundir el acino con el islote o atribuir la secreción exocrina al conducto.",
+      "subtema": "Introducción"
     },
     {
       "id": "ap-c2-201",
@@ -69,7 +77,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 882"
+      "fuente": "Robbins 10e, p. 882",
+      "respuesta_modelo": "La enteropeptidasa duodenal convierte el tripsinógeno en tripsina; la tripsina activa después quimotripsinógeno, procarboxipeptidasa, proelastasa y profosfolipasa. Las células acinares y ductales secretan además inhibidores de tripsina (SPINK1).",
+      "palabra_clave": "enteropeptidasa, tripsina",
+      "trampa": "Atribuir la activación al ácido gástrico o a la amilasa, que actúan sobre otros sustratos.",
+      "subtema": "Pancreatitis aguda"
     },
     {
       "id": "ap-c2-202",
@@ -92,7 +104,11 @@
       ],
       "dificultad": "dificil",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 883"
+      "fuente": "Robbins 10e, p. 883",
+      "respuesta_modelo": "Obstrucción ductal (cálculos, tumores, parásitos), lesión primaria de células acinares (estrés oxidativo, calcio) y transporte intracelular defectuoso de proenzimas hacia lisosomas. Las tres convergen en activación intraparenquimatosa de tripsina.",
+      "palabra_clave": "tres vías iniciadoras",
+      "trampa": "Contestar una lista de causas etiológicas en lugar de los mecanismos iniciadores.",
+      "subtema": "Pancreatitis aguda"
     },
     {
       "id": "ap-c2-203",
@@ -115,7 +131,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 885"
+      "fuente": "Robbins 10e, p. 885",
+      "respuesta_modelo": "La lipasa hidroliza la grasa y los ácidos grasos libres secuestran calcio, formando jabones cálcicos insolubles. Es la saponificación: focos blanquecinos de tiza o azulados granulares en la grasa peripancreática, base de la hipocalcemia.",
+      "palabra_clave": "saponificación, necrosis grasa",
+      "trampa": "Confundirla con necrosis de coagulación o atribuir la lesión grasa a la tripsina.",
+      "subtema": "Pancreatitis aguda"
     },
     {
       "id": "ap-c2-204",
@@ -138,7 +158,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 885"
+      "fuente": "Robbins 10e, p. 885",
+      "respuesta_modelo": "La necrosis compromete ácinos, conductos e islotes. La forma hemorrágica muestra parénquima rojizo-negro con focos blanquecino-amarillentos de necrosis grasa y líquido peritoneal pardo con glóbulos grasos.",
+      "palabra_clave": "necrosis de ácinos, hemorrágica",
+      "trampa": "Quedarse con la pancreatitis intersticial, que solo da edema y necrosis grasa focal.",
+      "subtema": "Pancreatitis aguda"
     },
     {
       "id": "ap-c2-205",
@@ -161,7 +185,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 886"
+      "fuente": "Robbins 10e, p. 886",
+      "respuesta_modelo": "El eje fibrógeno es TGF-β y PDGF: activan las células estrelladas pancreáticas y las convierten en miofibroblastos que depositan colágeno. El resultado es fibrosis perilobulillar irreversible.",
+      "palabra_clave": "TGF-β, PDGF, células estrelladas",
+      "trampa": "Trasladar a la crónica los mediadores agudos (IL-1, TNF) o la IgG4 de la autoinmunitaria.",
+      "subtema": "Pancreatitis crónica"
     },
     {
       "id": "ap-c2-206",
@@ -184,7 +212,11 @@
       ],
       "dificultad": "dificil",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 886-887"
+      "fuente": "Robbins 10e, p. 886-887",
+      "respuesta_modelo": "El tipo 2 muestra lesiones epiteliales granulocíticas ductales, está limitado al páncreas (salvo colitis ulcerosa) y no tiene IgG4 abundante. El tipo 1 es sistémico, con fibrosis estoriforme, flebitis obliterante y células plasmáticas IgG4+.",
+      "palabra_clave": "granulocítica, sin IgG4",
+      "trampa": "Asignar la fibrosis estoriforme y la flebitis al tipo 2; son rasgos del tipo 1.",
+      "subtema": "Pancreatitis autoinmunitaria"
     },
     {
       "id": "ap-c2-207",
@@ -207,7 +239,11 @@
       ],
       "dificultad": "facil",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 888"
+      "fuente": "Robbins 10e, p. 888",
+      "respuesta_modelo": "Ausencia de revestimiento epitelial: la pared es fibrina y tejido de granulación que tabica un área de necrosis grasa. Mide 2 a 30 cm y sigue a pancreatitis aguda o traumatismo.",
+      "palabra_clave": "sin revestimiento epitelial",
+      "trampa": "Atribuirle epitelio cúbico, que es propio del quiste congénito.",
+      "subtema": "Quistes no neoplásicos"
     },
     {
       "id": "ap-c2-208",
@@ -230,7 +266,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 889"
+      "fuente": "Robbins 10e, p. 889",
+      "respuesta_modelo": "GNAS mutado en dos tercios, junto con KRAS en 80% y RNF43 hasta 50%. La NMPI afecta conductos grandes, predomina en hombres y carece de estroma ovárico.",
+      "palabra_clave": "GNAS, NMPI",
+      "trampa": "Cambiar GNAS por VHL o CTNNB1, que identifican a la serosa y a la sólida-seudopapilar.",
+      "subtema": "Neoplasias quísticas"
     },
     {
       "id": "ap-c2-209",
@@ -253,7 +293,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 890-891"
+      "fuente": "Robbins 10e, p. 890-891",
+      "respuesta_modelo": "Telómeros cortos y KRAS mutado primero; luego CDKN2A (p16); y en la PanIN de alto grado, TP53, SMAD4 y BRCA2. Más de 90% de los carcinomas pancreáticos se desarrollan a partir de una PanIN.",
+      "palabra_clave": "KRAS, CDKN2A, TP53",
+      "trampa": "Poner TP53 como primer evento; en la secuencia real llega en la PanIN de alto grado.",
+      "subtema": "Carcinoma pancreático"
     },
     {
       "id": "ap-c2-210",
@@ -276,7 +320,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 893"
+      "fuente": "Robbins 10e, p. 893",
+      "respuesta_modelo": "Signo de Courvoisier: vesícula palpable, agrandada e indolora por obstrucción del colédoco distal en un carcinoma de cabeza de páncreas. Se acompaña de ictericia obstructiva indolora.",
+      "palabra_clave": "Courvoisier, vesícula palpable",
+      "trampa": "Confundirlo con Trousseau (tromboflebitis migratoria) o con Murphy (colecistitis).",
+      "subtema": "Carcinoma pancreático"
     },
     {
       "id": "ap-c2-473",
@@ -299,7 +347,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 884"
+      "fuente": "Robbins 10e, p. 884",
+      "respuesta_modelo": "PRSS1 es ganancia de función de la tripsina catiónica, autosómica dominante, porque impide su autoinactivación. SPINK1 es pérdida de función del inhibidor de tripsina, autosómica recesiva. El rasgo común es una actividad de tripsina aumentada o mantenida.",
+      "palabra_clave": "PRSS1, SPINK1",
+      "trampa": "Atribuir a PRSS1 la pérdida del inhibidor y a SPINK1 la ganancia de función; es al revés.",
+      "subtema": "Predisposición genética"
     },
     {
       "id": "ap-c2-474",
@@ -322,7 +374,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 886-887"
+      "fuente": "Robbins 10e, p. 886-887",
+      "respuesta_modelo": "Fibrosis perilobulillar, atrofia y pérdida acinar, dilatación ductal con tapones proteicos y calcificaciones intraluminales; los islotes se conservan relativamente y el epitelio ductal puede ser atrófico, hiperplásico o escamoso.",
+      "palabra_clave": "tapones proteicos, calcificaciones",
+      "trampa": "Llamar estoriforme a la fibrosis alcohólica; ese patrón es de la pancreatitis autoinmunitaria tipo 1.",
+      "subtema": "Morfología de la pancreatitis crónica"
     },
     {
       "id": "ap-c2-475",
@@ -345,7 +401,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 889"
+      "fuente": "Robbins 10e, p. 889",
+      "respuesta_modelo": "Quistes de 1 a 3 mm en panal de abejas, con epitelio cúbico rico en glucógeno, líquido acuoso amarillo pajizo e inactivación de VHL (3p). Es casi siempre benigna y se localiza en la cola.",
+      "palabra_clave": "panal de abejas, VHL",
+      "trampa": "Confundirla con la mucinosa por ser quística; la serosa no tiene mucina ni estroma ovárico.",
+      "subtema": "Neoplasia serosa"
     },
     {
       "id": "ap-c2-476",
@@ -368,7 +428,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 892"
+      "fuente": "Robbins 10e, p. 892",
+      "respuesta_modelo": "Masa dura, estrellada, gris-blanquecina y poco definida, con glándulas infiltrantes, células pleomorfas, crecimiento perineural e intensa desmoplasia. La biopsia puede ser difícil porque la desmoplasia se confunde con la pancreatitis crónica.",
+      "palabra_clave": "desmoplasia, masa dura",
+      "trampa": "Esperar una masa blanda y capsulada; el rasgo del ductal es la desmoplasia que lo endurece.",
+      "subtema": "Morfología del carcinoma pancreático"
     },
     {
       "id": "ap-c2-477",
@@ -391,7 +455,11 @@
       ],
       "dificultad": "dificil",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 894"
+      "fuente": "Robbins 10e, p. 894",
+      "respuesta_modelo": "La lipasa que el tumor vierte a la circulación hidroliza triglicéridos de la grasa subcutánea y medular y produce necrosis grasa metastásica. El tumor conserva gránulos de cimógeno y activa la vía Wnt (CTNNB1).",
+      "palabra_clave": "lipasa circulante, necrosis grasa",
+      "trampa": "Atribuirlo a metástasis tumorales en la grasa; el mecanismo es enzimático, por lipasa circulante.",
+      "subtema": "Carcinoma de células acinares"
     },
     {
       "id": "ap-c2-478",
@@ -414,7 +482,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P3",
-      "fuente": "Robbins 10e, p. 894"
+      "fuente": "Robbins 10e, p. 894",
+      "respuesta_modelo": "Islotes escamosos mezclados con células acinares. Es una neoplasia pediátrica de 1 a 15 años, maligna pero de mejor pronóstico que el adenocarcinoma ductal, con activación de la vía Wnt.",
+      "palabra_clave": "islotes escamosos",
+      "trampa": "Confundirlo con el carcinoma de células acinares: ambos activan Wnt, pero solo el pancreatoblastoma tiene islotes escamosos.",
+      "subtema": "Pancreatoblastoma"
     }
   ]
 }

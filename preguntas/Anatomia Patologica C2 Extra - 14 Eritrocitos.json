@@ -24,7 +24,11 @@
       "dificultad": "dificil",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 641-642",
-      "diapo": "Clase 14, diapo 14"
+      "diapo": "Clase 14, diapo 14",
+      "respuesta_modelo": "Salida de K+ y agua con entrada de Ca2+: la célula se deshidrata, la HbS se concentra y polimeriza más, y el calcio daña la membrana hasta la falciformación irreversible.",
+      "palabra_clave": "deshidratación celular",
+      "trampa": "Invertir los flujos: en la drepanocitosis el eritrocito pierde potasio y agua, no los gana.",
+      "subtema": "Enfermedad de células falciformes"
     },
     {
       "id": "ap-c2e-087",
@@ -48,7 +52,11 @@
       "dificultad": "media",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 642-643",
-      "diapo": "Clase 14, diapo 15"
+      "diapo": "Clase 14, diapo 15",
+      "respuesta_modelo": "Autoesplenectomía: infartos y fibrosis repetidos dejan una masa esplénica atrófica en la adolescencia o adultez, tras la esplenomegalia congestiva de la primera infancia.",
+      "palabra_clave": "autoesplenectomía",
+      "trampa": "Suponer que el bazo sigue aumentado: en el adulto suele estar fibrosado y atrófico.",
+      "subtema": "Enfermedad de células falciformes"
     },
     {
       "id": "ap-c2e-088",
@@ -72,7 +80,11 @@
       "dificultad": "media",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 642",
-      "diapo": "Clase 14, diapo 16"
+      "diapo": "Clase 14, diapo 16",
+      "respuesta_modelo": "Cuerpos de Howell-Jolly por autoesplenectomía funcional, junto con falciformes irreversibles, reticulocitosis y dianocitos por deshidratación.",
+      "palabra_clave": "Howell-Jolly",
+      "trampa": "Confundir Howell-Jolly con Heinz: el primero es un resto nuclear por asplenia y el segundo, globina oxidada.",
+      "subtema": "Enfermedad de células falciformes"
     },
     {
       "id": "ap-c2e-089",
@@ -96,7 +108,11 @@
       "dificultad": "media",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 645",
-      "diapo": "Clase 14, diapo 20"
+      "diapo": "Clase 14, diapo 20",
+      "respuesta_modelo": "El exceso de cadenas α precipita en agregados insolubles que dañan el precursor y lo llevan a apoptosis: eritropoyesis ineficaz con anemia e hiperplasia medular.",
+      "palabra_clave": "agregados de α-globina",
+      "trampa": "Trasladar la HbH a la β-talasemia: los tetrámeros β4 son de la α-talasemia con tres genes delecionados.",
+      "subtema": "Talasemias"
     },
     {
       "id": "ap-c2e-090",
@@ -120,7 +136,11 @@
       "dificultad": "media",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 647",
-      "diapo": "Clase 14, diapo 21"
+      "diapo": "Clase 14, diapo 21",
+      "respuesta_modelo": "La HbA2 elevada al 4-8% con hierro y ferritina normales. La ferropenia da ferritina baja, TBC alta y saturación bajo 15%, con microcitosis semejante.",
+      "palabra_clave": "HbA2",
+      "trampa": "Tratar como ferropenia toda microcitosis: si la ferritina es normal, mida la HbA2.",
+      "subtema": "Talasemias"
     },
     {
       "id": "ap-c2e-091",
@@ -144,7 +164,11 @@
       "dificultad": "media",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 647",
-      "diapo": "Clase 14, diapo 22"
+      "diapo": "Clase 14, diapo 22",
+      "respuesta_modelo": "Células en diana y punteado basófilo, con reticulocitos elevados pero insuficientes para la anemia por eritropoyesis ineficaz; se suman normoblastos circulantes.",
+      "palabra_clave": "células en diana",
+      "trampa": "Exigir reticulocitosis proporcional a la anemia: en la talasemia la eritropoyesis es ineficaz y la respuesta queda corta.",
+      "subtema": "Talasemias"
     },
     {
       "id": "ap-c2e-092",
@@ -168,7 +192,11 @@
       "dificultad": "media",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 651",
-      "diapo": "Clase 14, diapo 26"
+      "diapo": "Clase 14, diapo 26",
+      "respuesta_modelo": "Déficit de B12 o folato que impide sintetizar timidina y replicar el ADN: precursores grandes (megaloblastos), hematopoyesis ineficaz, anemia macrocítica y pancitopenia.",
+      "palabra_clave": "síntesis de ADN",
+      "trampa": "Atribuirla al tamaño del eritrocito: la macrocitosis es consecuencia del defecto de ADN, no la causa.",
+      "subtema": "Anemia megaloblástica"
     },
     {
       "id": "ap-c2e-093",
@@ -192,7 +220,11 @@
       "dificultad": "media",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 652-654",
-      "diapo": "Clase 14, diapo 27"
+      "diapo": "Clase 14, diapo 27",
+      "respuesta_modelo": "Gastritis autoinmunitaria del fondo gástrico con pérdida de células parietales y de factor intrínseco: la B12 no se absorbe en el íleon y aparece megaloblastosis con daño neurológico.",
+      "palabra_clave": "factor intrínseco",
+      "trampa": "Ubicar la absorción de B12 en el yeyuno: es ileal, mediada por el complejo con factor intrínseco y el receptor cubilina.",
+      "subtema": "Anemia perniciosa"
     },
     {
       "id": "ap-c2e-094",
@@ -216,7 +248,11 @@
       "dificultad": "media",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 651-652",
-      "diapo": "Clase 14, diapo 29"
+      "diapo": "Clase 14, diapo 29",
+      "respuesta_modelo": "Neutrófilos hipersegmentados, con cinco o más lóbulos nucleares, junto con macroovalocitos y reticulocitopenia.",
+      "palabra_clave": "hipersegmentación",
+      "trampa": "Contar tres o cuatro lóbulos como anormalidad: ese es el rango normal y el criterio megaloblástico es cinco o más.",
+      "subtema": "Anemia megaloblástica"
     },
     {
       "id": "ap-c2e-095",
@@ -240,7 +276,11 @@
       "dificultad": "media",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 654",
-      "diapo": "Clase 14, diapo 32"
+      "diapo": "Clase 14, diapo 32",
+      "respuesta_modelo": "Gastritis atrófica autoinmunitaria del fondo, con pérdida de células parietales y principales, metaplasia intestinal y glositis atrófica; la atrofia persiste tras reponer B12.",
+      "palabra_clave": "células parietales",
+      "trampa": "Esperar que la atrofia gástrica revierta con B12: revierte la megaloblastosis, no la lesión autoinmunitaria.",
+      "subtema": "Anemia perniciosa"
     },
     {
       "id": "ap-c2e-096",
@@ -264,7 +304,11 @@
       "dificultad": "media",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 658",
-      "diapo": "Clase 14, diapo 36"
+      "diapo": "Clase 14, diapo 36",
+      "respuesta_modelo": "Microcitosis, hipocromía con palidez central mayor de un tercio, células en lápiz y ausencia de hierro teñible en los macrófagos medulares.",
+      "palabra_clave": "azul de Prusia",
+      "trampa": "Confundir la célula en diana de la talasemia con el eritrocito hipocromo de la ferropenia: la diana tiene hemoglobina central y periférica.",
+      "subtema": "Anemia ferropénica"
     },
     {
       "id": "ap-c2e-097",
@@ -288,7 +332,11 @@
       "dificultad": "dificil",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 659-660",
-      "diapo": "Clase 14, diapo 39"
+      "diapo": "Clase 14, diapo 39",
+      "respuesta_modelo": "Reacción idiosincrásica, sin relación con la dosis, a fármacos como cloranfenicol, fenilbutazona o carbamacepina; el cloranfenicol también aparece entre las causas dosis-dependientes.",
+      "palabra_clave": "idiosincrásica",
+      "trampa": "Atribuir toda aplasia a la dosis del tóxico: la forma idiosincrásica es imprevisible y no depende de la dosis.",
+      "subtema": "Anemia aplásica"
     },
     {
       "id": "ap-c2e-098",
@@ -312,7 +360,11 @@
       "dificultad": "media",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 661",
-      "diapo": "Clase 14, diapo 43"
+      "diapo": "Clase 14, diapo 43",
+      "respuesta_modelo": "Suprime solo la línea eritroide, con anemia y reticulocitopenia sin leucopenia ni trombocitopenia. La forma aguda es por parvovirus B19 y la crónica se asocia a timoma.",
+      "palabra_clave": "progenitores eritroides",
+      "trampa": "Llamar pancitopenia a la aplasia pura: las otras líneas están conservadas.",
+      "subtema": "Aplasia eritrocítica pura"
     },
     {
       "id": "ap-c2e-099",
@@ -336,7 +388,11 @@
       "dificultad": "facil",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 663-664",
-      "diapo": "Clase 14, diapo 50"
+      "diapo": "Clase 14, diapo 50",
+      "respuesta_modelo": "Secuestro esplénico: el bazo aumentado retiene hasta 80-90% de las plaquetas sin destruirlas, y la esplenectomía normaliza el recuento.",
+      "palabra_clave": "secuestro esplénico",
+      "trampa": "Confundir secuestro con destrucción: en el hiperesplenismo las plaquetas secuestradas son viables.",
+      "subtema": "Trombocitopenia"
     },
     {
       "id": "ap-c2e-100",
@@ -360,7 +416,11 @@
       "dificultad": "media",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 664",
-      "diapo": "Clase 14, diapo 52"
+      "diapo": "Clase 14, diapo 52",
+      "respuesta_modelo": "Megacariocitos aumentados y a menudo inmaduros en la médula, con megatrombocitos en sangre periférica; el bazo conserva su tamaño.",
+      "palabra_clave": "megatrombocitos",
+      "trampa": "Esperar megacariocitos bajos: en la PTI están aumentados porque la destrucción periférica acelera la trombopoyesis.",
+      "subtema": "Púrpura trombocitopénica inmunitaria"
     },
     {
       "id": "ap-c2e-101",
@@ -384,7 +444,11 @@
       "dificultad": "dificil",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 665-666",
-      "diapo": "Clase 14, diapo 54"
+      "diapo": "Clase 14, diapo 54",
+      "respuesta_modelo": "El típico es postinfeccioso por toxina Shiga de E. coli O157:H7; el atípico, por déficit de reguladores del complemento (factor H, CD46, factor I), con ADAMTS13 normal en ambos.",
+      "palabra_clave": "toxina Shiga",
+      "trampa": "Atribuir el SHU atípico a ADAMTS13: esa enzima define la PTT y está normal en el SHU.",
+      "subtema": "Microangiopatías trombóticas"
     },
     {
       "id": "ap-c2e-102",
@@ -408,7 +472,11 @@
       "dificultad": "media",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 668",
-      "diapo": "Clase 14, diapo 56"
+      "diapo": "Clase 14, diapo 56",
+      "respuesta_modelo": "El tipo 2 es el cualitativo: los multímeros de alto y mediano peso están ausentes y la proteína no cumple su función. Los tipos 1 y 3 son cuantitativos.",
+      "palabra_clave": "tipo 2",
+      "trampa": "Seguir la diapositiva que llama cualitativo al tipo 3: el tipo 3 es cuantitativo grave y el 2 es el cualitativo.",
+      "subtema": "Enfermedad de von Willebrand"
     },
     {
       "id": "ap-c2e-103",
@@ -432,7 +500,11 @@
       "dificultad": "media",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 669",
-      "diapo": "Clase 14, diapo 58"
+      "diapo": "Clase 14, diapo 58",
+      "respuesta_modelo": "Solo el factor: VIII en la A y IX en la B. La clínica, la herencia ligada al X y el TTPa prolongado con TP normal son iguales, y el diagnóstico exige dosificar el factor.",
+      "palabra_clave": "factor IX",
+      "trampa": "Buscar una diferencia clínica: son indistinguibles y solo la dosificación del factor las separa.",
+      "subtema": "Hemofilia"
     },
     {
       "id": "ap-c2e-104",
@@ -456,7 +528,11 @@
       "dificultad": "media",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 669-670",
-      "diapo": "Clase 14, diapo 59"
+      "diapo": "Clase 14, diapo 59",
+      "respuesta_modelo": "Liberación de factor tisular o procoagulantes a la circulación y lesión endotelial extensa. Ambas activan la coagulación de forma sistémica, con trombosis microvascular y consumo de plaquetas y factores.",
+      "palabra_clave": "factor tisular",
+      "trampa": "Explicar la CID por un déficit enzimático: siempre es secundaria a un desencadenante que activa la coagulación.",
+      "subtema": "Coagulación intravascular diseminada"
     },
     {
       "id": "ap-c2e-105",
@@ -480,7 +556,11 @@
       "dificultad": "dificil",
       "prioridad": "P2",
       "fuente": "Robbins 10e, p. 670",
-      "diapo": "Clase 14, diapo 61"
+      "diapo": "Clase 14, diapo 61",
+      "respuesta_modelo": "Hemorragias suprarrenales masivas por trombos de fibrina en la cortical, que con la meningococemia configuran el síndrome de Waterhouse-Friderichsen.",
+      "palabra_clave": "Waterhouse-Friderichsen",
+      "trampa": "Ubicar la lesión suprarrenal en la médula: los trombos comprometen la microcirculación cortical.",
+      "subtema": "Coagulación intravascular diseminada"
     }
   ]
 }

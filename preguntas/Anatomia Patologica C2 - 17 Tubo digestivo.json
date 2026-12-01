@@ -23,7 +23,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 754"
+      "fuente": "Robbins 10e, p. 754",
+      "respuesta_modelo": "En la variedad clásica el segmento esofágico superior termina en fondo de saco y el inferior se comunica con la tráquea por una fístula. Se asocia a malformaciones VACTERL.",
+      "palabra_clave": "segmento superior ciego",
+      "trampa": "creer que toda atresia esofágica trae fístula: la fístula es habitual, pero no obligatoria.",
+      "subtema": "Anomalías congénitas"
     },
     {
       "id": "ap-c2-137",
@@ -46,7 +50,11 @@
       ],
       "dificultad": "facil",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 755"
+      "fuente": "Robbins 10e, p. 755",
+      "respuesta_modelo": "El divertículo de Meckel es un divertículo verdadero por fallo de involución del conducto vitelino, solitario y en la cara antimesentérica del íleon. La ectopia gástrica que contiene produce úlcera péptica y hemorragia oculta.",
+      "palabra_clave": "verdadero antimesentérico",
+      "trampa": "llamarlo seudivertículo: Meckel tiene las tres capas de la pared.",
+      "subtema": "Divertículo de Meckel"
     },
     {
       "id": "ap-c2-138",
@@ -69,7 +77,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 797"
+      "fuente": "Robbins 10e, p. 797",
+      "respuesta_modelo": "La amebiasis intestinal por Entamoeba histolytica deja úlceras en matraz, de cuello estrecho y base ancha, en ciego y colon ascendente. Los trofozoítos invaden la mucosa y pueden confundirse con macrófagos.",
+      "palabra_clave": "úlcera en matraz",
+      "trampa": "llamar aftosas a las úlceras amebianas: la ameba deja úlcera en matraz y puede producir absceso hepático.",
+      "subtema": "Enterocolitis parasitaria"
     },
     {
       "id": "ap-c2-139",
@@ -92,7 +104,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 756"
+      "fuente": "Robbins 10e, p. 756",
+      "respuesta_modelo": "El diagnóstico se confirma por ausencia de células ganglionares en el segmento distal; el recto siempre está afectado y el colon proximal inervado se dilata.",
+      "palabra_clave": "aganglionosis distal",
+      "trampa": "biopsiar el colon dilatado: el segmento aganglionar es el distal.",
+      "subtema": "Enfermedad de Hirschsprung"
     },
     {
       "id": "ap-c2-140",
@@ -115,7 +131,11 @@
       ],
       "dificultad": "dificil",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 757"
+      "fuente": "Robbins 10e, p. 757",
+      "respuesta_modelo": "La acalasia primaria se debe a degeneración de neuronas productoras de óxido nítrico; la secundaria clásica es la enfermedad de Chagas, que destruye el plexo mientérico.",
+      "palabra_clave": "óxido nítrico, plexo mientérico",
+      "trampa": "atribuir Chagas a fibrosis esofágica: es destrucción del plexo mientérico.",
+      "subtema": "Acalasia"
     },
     {
       "id": "ap-c2-141",
@@ -138,7 +158,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 758"
+      "fuente": "Robbins 10e, p. 758",
+      "respuesta_modelo": "El cuadro es un Boerhaave: rotura transparietal del esófago distal, con dolor torácico, taquipnea y shock. Mallory-Weiss es un desgarro mucoso por vómitos y no perfora la pared.",
+      "palabra_clave": "transparietal",
+      "trampa": "confundir Boerhaave con infarto: el dolor torácico y el shock imitan un síndrome coronario.",
+      "subtema": "Desgarros (Mallory-Weiss y Boerhaave)"
     },
     {
       "id": "ap-c2-142",
@@ -161,7 +185,11 @@
       ],
       "dificultad": "dificil",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 759"
+      "fuente": "Robbins 10e, p. 759",
+      "respuesta_modelo": "El CMV produce úlceras más superficiales con inclusiones nucleares y citoplásmicas en células endoteliales y estromales. El VHS produce úlceras en sacabocados con inclusiones en células epiteliales multinucleadas.",
+      "palabra_clave": "inclusiones endoteliales",
+      "trampa": "asignar las úlceras en sacabocados al CMV: son el patrón del VHS.",
+      "subtema": "Esofagitis química e infecciosa"
     },
     {
       "id": "ap-c2-143",
@@ -184,7 +212,11 @@
       ],
       "dificultad": "dificil",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 759"
+      "fuente": "Robbins 10e, p. 759",
+      "respuesta_modelo": "En la ERGE los hallazgos son eosinófilos intraepiteliales, hiperplasia de la zona basal y papilas alargadas. Los neutrófilos son poco frecuentes y obligan a descartar infección o daño químico.",
+      "palabra_clave": "neutrófilos",
+      "trampa": "leer los eosinófilos como infección: en ERGE son parte del patrón de reflujo.",
+      "subtema": "Esofagitis por reflujo (ERGE)"
     },
     {
       "id": "ap-c2-144",
@@ -207,7 +239,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 760"
+      "fuente": "Robbins 10e, p. 760",
+      "respuesta_modelo": "La esofagitis eosinófila se asocia a atopia y muestra esófago felino en la endoscopia, con eosinófilos intraepiteliales en sábanas. No aumenta el riesgo de esófago de Barrett.",
+      "palabra_clave": "esófago felino",
+      "trampa": "creer que la esofagitis eosinófila aumenta el riesgo de Barrett: no lo hace.",
+      "subtema": "Esofagitis eosinófila"
     },
     {
       "id": "ap-c2-145",
@@ -230,7 +266,11 @@
       ],
       "dificultad": "dificil",
       "prioridad": "P3",
-      "fuente": "Robbins 10e, p. 760"
+      "fuente": "Robbins 10e, p. 760",
+      "respuesta_modelo": "Las varices esofágicas son venas dilatadas del esófago distal por hipertensión portal, con canales colaterales porta-cava y congestión de los plexos venosos subepitelial y submucoso.",
+      "palabra_clave": "hipertensión portal",
+      "trampa": "atribuirlas al reflujo: nacen de hipertensión portal y no de ERGE.",
+      "subtema": "Varices esofágicas"
     },
     {
       "id": "ap-c2-146",
@@ -253,7 +293,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 762"
+      "fuente": "Robbins 10e, p. 762",
+      "respuesta_modelo": "Barrett es metaplasia intestinal con células caliciformes de vacuolas azul pálido. En endoscopia se ven lengüetas de mucosa roja aterciopelada que ascienden desde la unión gastroesofágica.",
+      "palabra_clave": "células caliciformes",
+      "trampa": "aceptar células foveolares gástricas como Barrett: el criterio es la célula caliciforme.",
+      "subtema": "Esófago de Barrett"
     },
     {
       "id": "ap-c2-147",
@@ -276,7 +320,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 762"
+      "fuente": "Robbins 10e, p. 762",
+      "respuesta_modelo": "El adenocarcinoma esofágico nace en Barrett, se localiza en el tercio distal y presenta alteraciones tempranas de TP53 y CDKN2A.",
+      "palabra_clave": "Barrett distal",
+      "trampa": "asignarle SOX2: esa amplificación pertenece al carcinoma epidermoide.",
+      "subtema": "Tumores esofágicos"
     },
     {
       "id": "ap-c2-148",
@@ -299,7 +347,11 @@
       ],
       "dificultad": "facil",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 764"
+      "fuente": "Robbins 10e, p. 764",
+      "respuesta_modelo": "El carcinoma epidermoide se localiza en el tercio medio en la mitad de los casos y comienza como displasia escamosa, o carcinoma in situ, antes de formar placas blanco-grisáceas o masas.",
+      "palabra_clave": "displasia escamosa",
+      "trampa": "ubicarlo en el distal por Barrett: ese es el adenocarcinoma.",
+      "subtema": "Tumores esofágicos"
     },
     {
       "id": "ap-c2-149",
@@ -322,7 +374,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 765"
+      "fuente": "Robbins 10e, p. 765",
+      "respuesta_modelo": "La gastritis se define por neutrófilos; la gastropatía tiene células inflamatorias escasas o ausentes. En el tubo digestivo, agudo alude a la duración y no al patrón inflamatorio.",
+      "palabra_clave": "neutrófilos",
+      "trampa": "llamar gastritis a toda mucosa dañada por AINE: sin neutrófilos es gastropatía.",
+      "subtema": "Gastropatía y gastritis aguda"
     },
     {
       "id": "ap-c2-150",
@@ -345,7 +401,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 766"
+      "fuente": "Robbins 10e, p. 766",
+      "respuesta_modelo": "Las úlceras de Cushing ocurren en la enfermedad intracraneal y tienen alto riesgo de perforación. Las de Curling aparecen en el duodeno proximal tras quemaduras o traumatismos.",
+      "palabra_clave": "Cushing perfora",
+      "trampa": "invertir los epónimos: Curling es quemadura, Cushing es intracraneal.",
+      "subtema": "Enfermedad de la mucosa relacionada con el estrés"
     },
     {
       "id": "ap-c2-151",
@@ -368,7 +428,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 767"
+      "fuente": "Robbins 10e, p. 767",
+      "respuesta_modelo": "H. pylori produce gastritis antral con ácido normal o aumentado y mayor riesgo de úlcera. La progresión a pangastritis atrófica reduce el ácido, protege de la úlcera y aumenta el riesgo de adenocarcinoma.",
+      "palabra_clave": "antro, atrofia",
+      "trampa": "creer que la atrofia protege del cáncer: protege de la úlcera y predispone al adenocarcinoma.",
+      "subtema": "Gastritis por Helicobacter pylori"
     },
     {
       "id": "ap-c2-152",
@@ -391,7 +455,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 769"
+      "fuente": "Robbins 10e, p. 769",
+      "respuesta_modelo": "La gastritis atrófica autoinmunitaria ataca la mucosa oxíntica de cuerpo y fondo, respeta el antro y produce anticuerpos contra células parietales y factor intrínseco, con anemia perniciosa por déficit de B12.",
+      "palabra_clave": "células parietales",
+      "trampa": "decir que los anticuerpos son los efectores: los linfocitos T CD4+ contra la bomba de protones son los principales.",
+      "subtema": "Gastritis atrófica autoinmunitaria"
     },
     {
       "id": "ap-c2-153",
@@ -414,7 +482,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 771"
+      "fuente": "Robbins 10e, p. 771",
+      "respuesta_modelo": "La úlcera péptica suele ser solitaria, redondeada o en sacabocados, con márgenes al nivel de la mucosa y una base de tejido de granulación con vasos engrosados y trombosados que pueden sangrar.",
+      "palabra_clave": "vasos trombosados",
+      "trampa": "leer los márgenes sobreelevados como úlcera benigna: esos márgenes sugieren cáncer.",
+      "subtema": "Enfermedad ulcerosa péptica (EUP)"
     },
     {
       "id": "ap-c2-154",
@@ -437,7 +509,11 @@
       ],
       "dificultad": "dificil",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 772"
+      "fuente": "Robbins 10e, p. 772",
+      "respuesta_modelo": "La enfermedad de Ménétrier se debe a exceso de TGF-α, ligando del EGFR, con hiperplasia foveolar de fondo y cuerpo e hipoproteinemia por pérdida de albúmina que puede llegar a 10 g/día.",
+      "palabra_clave": "TGF-α, hipoproteinemia",
+      "trampa": "confundirla con Zollinger-Ellison: Ménétrier pierde proteína, no produce úlceras por gastrina.",
+      "subtema": "Gastropatías hipertróficas"
     },
     {
       "id": "ap-c2-155",
@@ -460,7 +536,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 773"
+      "fuente": "Robbins 10e, p. 773",
+      "respuesta_modelo": "El síndrome de Zollinger-Ellison se debe a gastrinomas casi siempre en intestino delgado o páncreas. La gastrina produce hiperplasia de células parietales y engrosamiento de la mucosa oxíntica.",
+      "palabra_clave": "gastrinoma, células parietales",
+      "trampa": "esperar atrofia: la gastrina hiperplasia la célula parietal.",
+      "subtema": "Síndrome de Zollinger-Ellison"
     },
     {
       "id": "ap-c2-156",
@@ -483,7 +563,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 774"
+      "fuente": "Robbins 10e, p. 774",
+      "respuesta_modelo": "Las metástasis típicas del adenocarcinoma gástrico son el ganglio de Virchow supraclavicular, el nódulo de la hermana María José periumbilical y el tumor de Krukenberg en el ovario.",
+      "palabra_clave": "Virchow, Krukenberg",
+      "trampa": "cambiar de sitio los epónimos: Krukenberg es ovárico, no umbilical.",
+      "subtema": "Adenocarcinoma gástrico"
     },
     {
       "id": "ap-c2-157",
@@ -506,7 +590,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 776"
+      "fuente": "Robbins 10e, p. 776",
+      "respuesta_modelo": "El tipo intestinal predomina en el antro, tiene lesión precursora y vía APC/Wnt. El difuso pierde cadherina E por CDH1, forma células en anillo de sello y produce linitis plástica.",
+      "palabra_clave": "CDH1, anillo de sello",
+      "trampa": "poner la linitis plástica en el intestinal: es la forma difusa con pared engrosada.",
+      "subtema": "Adenocarcinoma gástrico"
     },
     {
       "id": "ap-c2-158",
@@ -529,7 +617,11 @@
       ],
       "dificultad": "dificil",
       "prioridad": "P3",
-      "fuente": "Robbins 10e, p. 777"
+      "fuente": "Robbins 10e, p. 777",
+      "respuesta_modelo": "Las lesiones linfoepiteliales son diagnósticas de MALToma gástrico. La t(11;18) fusiona API2 con MALT1 y activa NF-κB; los tumores con esa translocación no responden a la erradicación de H. pylori.",
+      "palabra_clave": "linfoepitelial, t(11;18)",
+      "trampa": "creer que todo MALToma responde a erradicación: las translocaciones lo impiden.",
+      "subtema": "Linfoma (MALToma)"
     },
     {
       "id": "ap-c2-159",
@@ -552,7 +644,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 779"
+      "fuente": "Robbins 10e, p. 779",
+      "respuesta_modelo": "El GIST deriva de las células intersticiales de Cajal y expresa KIT (CD117) en el 95% de los casos gástricos. Los mutados en KIT o PDGFRA responden a imatinib.",
+      "palabra_clave": "KIT (CD117)",
+      "trampa": "tratarlo como leiomioma: el GIST es KIT positivo y responde a imatinib.",
+      "subtema": "Tumor del estroma gastrointestinal (GIST)"
     },
     {
       "id": "ap-c2-160",
@@ -575,7 +671,11 @@
       ],
       "dificultad": "facil",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 781"
+      "fuente": "Robbins 10e, p. 781",
+      "respuesta_modelo": "En la invaginación un segmento se pliega en el inmediatamente distal y el peristaltismo lo impulsa tirando del mesenterio, lo que obstruye la luz y comprime los vasos. En niños, la hiperplasia de placas de Peyer es el frente de avance habitual.",
+      "palabra_clave": "invaginación",
+      "trampa": "confundirla con el vólvulo: la invaginación telescopa un asa y el vólvulo la retuerce sobre su mesenterio.",
+      "subtema": "Obstrucción intestinal"
     },
     {
       "id": "ap-c2-161",
@@ -598,7 +698,11 @@
       ],
       "dificultad": "dificil",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 782"
+      "fuente": "Robbins 10e, p. 782",
+      "respuesta_modelo": "La isquemia intestinal produce atrofia del epitelio superficial con criptas preservadas o hiperproliferativas. Las zonas de penumbra son el ángulo esplénico y, en menor grado, el sigmoide y el recto.",
+      "palabra_clave": "atrofia superficial",
+      "trampa": "buscar necrosis de la muscular propia en la biopsia endoscópica: eso es de la pared y aparece a los 1-4 días.",
+      "subtema": "Enfermedad isquémica intestinal"
     },
     {
       "id": "ap-c2-162",
@@ -621,7 +725,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 785"
+      "fuente": "Robbins 10e, p. 785",
+      "respuesta_modelo": "La tríada histológica es linfocitosis intraepitelial, hiperplasia de criptas y atrofia vellosa. El anticuerpo más sensible es la IgA antitransglutaminasa tisular.",
+      "palabra_clave": "atrofia vellosa",
+      "trampa": "usar IgG antitransglutaminasa de entrada: se reserva para déficit de IgA.",
+      "subtema": "Malabsorción y diarrea"
     },
     {
       "id": "ap-c2-163",
@@ -644,7 +752,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 789"
+      "fuente": "Robbins 10e, p. 789",
+      "respuesta_modelo": "La toxina colérica eleva el AMPc, abre el CFTR y produce diarrea secretora cuantiosa. La biopsia de la mucosa muestra solo alteraciones mínimas.",
+      "palabra_clave": "AMPc, CFTR",
+      "trampa": "esperar colitis inflamatoria: en el cólera la mucosa se ve casi normal.",
+      "subtema": "Cólera"
     },
     {
       "id": "ap-c2-164",
@@ -667,7 +779,11 @@
       ],
       "dificultad": "dificil",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 794"
+      "fuente": "Robbins 10e, p. 794",
+      "respuesta_modelo": "La enfermedad de Whipple muestra macrófagos espumosos con gránulos PAS positivos resistentes a la diastasa y es ácido-alcohol resistente negativa. Las micobacterias también son PAS positivas, pero son ácido-alcohol resistentes positivas.",
+      "palabra_clave": "PAS diastasa-resistente",
+      "trampa": "igualar Whipple con micobacterias: ambas son PAS positivas, pero Whipple es AAR negativa.",
+      "subtema": "Enfermedad de Whipple"
     },
     {
       "id": "ap-c2-165",
@@ -690,7 +806,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 799"
+      "fuente": "Robbins 10e, p. 799",
+      "respuesta_modelo": "Crohn es salteado, transparietal, con granulomas, fístulas y estenosis. La colitis ulcerosa es continua desde el recto, limitada a mucosa y submucosa, con megacolon tóxico y sin granulomas.",
+      "palabra_clave": "transparietal vs mucosa",
+      "trampa": "poner el megacolon tóxico en Crohn: es complicación de la colitis ulcerosa.",
+      "subtema": "Enfermedad inflamatoria intestinal (EII)"
     },
     {
       "id": "ap-c2-166",
@@ -713,7 +833,11 @@
       ],
       "dificultad": "dificil",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 811"
+      "fuente": "Robbins 10e, p. 811",
+      "respuesta_modelo": "El pólipo hiperplásico muestra arquitectura serrada solo en el tercio superior de la cripta y no tiene potencial maligno. El adenoma serrado sésil compromete toda la cripta, predomina en el colon ascendente y puede malignizarse.",
+      "palabra_clave": "tercio superior vs base",
+      "trampa": "llamar premaligno al hiperplásico: el serrado sésil es el que tiene potencial.",
+      "subtema": "Pólipos"
     },
     {
       "id": "ap-c2-167",
@@ -736,7 +860,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 812"
+      "fuente": "Robbins 10e, p. 812",
+      "respuesta_modelo": "La PAF es autosómica dominante por APC y exige al menos 100 adenomas. La MAP es autosómica recesiva por MUTYH, con menos de 100 pólipos y presentación más tardía.",
+      "palabra_clave": "APC vs MUTYH",
+      "trampa": "asignar MUTYH a la vía dominante: MAP es autosómica recesiva.",
+      "subtema": "Poliposis adenomatosa familiar (PAF) y MAP"
     },
     {
       "id": "ap-c2-168",
@@ -759,7 +887,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 816"
+      "fuente": "Robbins 10e, p. 816",
+      "respuesta_modelo": "El cáncer de colon derecho crece como masa exofítica y debuta con anemia ferropénica. El izquierdo produce lesiones anulares estenosantes, hemorragia oculta y cambios del hábito intestinal.",
+      "palabra_clave": "exofítico vs anular",
+      "trampa": "atribuir la anemia al colon izquierdo: el derecho sangra oculto y debuta con anemia.",
+      "subtema": "Adenocarcinoma de colon"
     },
     {
       "id": "ap-c2-169",
@@ -782,7 +914,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 819"
+      "fuente": "Robbins 10e, p. 819",
+      "respuesta_modelo": "El diagnóstico histológico de apendicitis aguda exige infiltración por neutrófilos de la muscular propia. La obstrucción luminal, habitualmente por un fecalito, está presente en 50-80%.",
+      "palabra_clave": "neutrófilos en muscular propia",
+      "trampa": "aceptar neutrófilos solo en la mucosa: la apendicitis exige compromiso de la muscular propia.",
+      "subtema": "Apendicitis aguda"
     },
     {
       "id": "ap-c2-452",
@@ -805,7 +941,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 755"
+      "fuente": "Robbins 10e, p. 755",
+      "respuesta_modelo": "La estenosis hipertrófica congénita del píloro es una hiperplasia de la muscular propia que ocluye la luz y produce vómitos no biliosos en escopetazo entre la tercera y sexta semana. En el adulto la estenosis pilórica es fibrosa, por úlcera péptica yuxtapilórica o carcinoma distal.",
+      "palabra_clave": "hipertrofia muscular pilórica",
+      "trampa": "atribuirla a espasmo: hay una masa muscular real y palpable, no una contracción funcional.",
+      "subtema": "Estenosis hipertrófica del píloro"
     },
     {
       "id": "ap-c2-453",
@@ -828,7 +968,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 754"
+      "fuente": "Robbins 10e, p. 754",
+      "respuesta_modelo": "El onfalocele es una herniación ventral cubierta por amnios y peritoneo con gelatina de Wharton, a menudo con hígado y otras anomalías. La gastrosquisis compromete todas las capas de la pared, expone solo intestino y suele ser aislada.",
+      "palabra_clave": "amnios y peritoneo",
+      "trampa": "creer que la gastrosquisis conserva membrana: es el onfalocele el que está cubierto.",
+      "subtema": "Defectos de la pared abdominal"
     },
     {
       "id": "ap-c2-454",
@@ -851,7 +995,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 757"
+      "fuente": "Robbins 10e, p. 757",
+      "respuesta_modelo": "El divertículo de Zenker es una herniación de la mucosa por encima del esfínter esofágico superior, atribuida a espasmo del cricofaríngeo. Produce regurgitación y halitosis en adultos mayores de 50 años.",
+      "palabra_clave": "cricofaríngeo",
+      "trampa": "ubicarlo en el esófago distal: Zenker nace sobre el esfínter esofágico superior.",
+      "subtema": "Divertículo de Zenker"
     },
     {
       "id": "ap-c2-455",
@@ -874,7 +1022,11 @@
       ],
       "dificultad": "dificil",
       "prioridad": "P3",
-      "fuente": "Robbins 10e, p. 757"
+      "fuente": "Robbins 10e, p. 757",
+      "respuesta_modelo": "El anillo A está sobre la unión gastroesofágica y tiene mucosa escamosa; el anillo B se ubica en la unión escamocolumnar. Ambos son circulares y gruesos.",
+      "palabra_clave": "unión escamocolumnar",
+      "trampa": "confundir anillos con membranas: las membranas se asocian a Plummer-Vinson o a la EICH.",
+      "subtema": "Membranas y anillos esofágicos"
     },
     {
       "id": "ap-c2-456",
@@ -897,7 +1049,11 @@
       ],
       "dificultad": "dificil",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 762"
+      "fuente": "Robbins 10e, p. 762",
+      "respuesta_modelo": "En Barrett, la displasia grave muestra mitosis atípicas, hipercromatismo y glándulas adosadas o cribiformes. La infiltración de la lámina propia por esas glándulas define el carcinoma intramucoso.",
+      "palabra_clave": "lámina propia",
+      "trampa": "llamar carcinoma a las glándulas cribiformes: sin invasión siguen siendo displasia grave.",
+      "subtema": "Displasia en esófago de Barrett"
     },
     {
       "id": "ap-c2-457",
@@ -920,7 +1076,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 774"
+      "fuente": "Robbins 10e, p. 774",
+      "respuesta_modelo": "El riesgo de carcinoma en un adenoma gástrico aumenta con el tamaño, especialmente cuando supera los 2 cm, donde alcanza hasta 30%. Por eso exige un tratamiento más intensivo que el adenoma de colon.",
+      "palabra_clave": "más de 2 cm",
+      "trampa": "guiarse por la displasia leve: el corte práctico es el tamaño mayor de 2 cm.",
+      "subtema": "Adenoma gástrico"
     },
     {
       "id": "ap-c2-458",
@@ -943,7 +1103,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P3",
-      "fuente": "Robbins 10e, p. 778"
+      "fuente": "Robbins 10e, p. 778",
+      "respuesta_modelo": "Los tumores neuroendocrinos bien diferenciados expresan sinaptofisina y cromogranina A y tienen células uniformes con cromatina en sal y pimienta. Su estroma desmoplásico puede acodar el intestino delgado.",
+      "palabra_clave": "sal y pimienta",
+      "trampa": "pedir KIT para un carcinoide: KIT es del GIST.",
+      "subtema": "Neoplasias neuroendocrinas"
     },
     {
       "id": "ap-c2-459",
@@ -966,7 +1130,11 @@
       ],
       "dificultad": "facil",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 781"
+      "fuente": "Robbins 10e, p. 781",
+      "respuesta_modelo": "El vólvulo es la retorsión de un asa intestinal sobre su inserción mesentérica, que obstruye la luz e infarta la pared. Es más frecuente en el colon sigmoide redundante, seguido del ciego.",
+      "palabra_clave": "retorsión mesentérica",
+      "trampa": "confundirlo con la invaginación: el vólvulo gira sobre el mesenterio y no telescopa.",
+      "subtema": "Vólvulo"
     },
     {
       "id": "ap-c2-460",
@@ -989,7 +1157,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 784"
+      "fuente": "Robbins 10e, p. 784",
+      "respuesta_modelo": "La deficiencia de lactasa produce diarrea osmótica: la lactosa no absorbida fermenta y arrastra agua, el líquido supera en más de 50 mOsm al plasma y la diarrea cede con el ayuno. La histología suele ser normal.",
+      "palabra_clave": "diarrea osmótica",
+      "trampa": "esperar lesión en la biopsia: el defecto es bioquímico y la mucosa se ve normal.",
+      "subtema": "Tipos de diarrea"
     },
     {
       "id": "ap-c2-461",
@@ -1012,7 +1184,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 793"
+      "fuente": "Robbins 10e, p. 793",
+      "respuesta_modelo": "La colitis seudomembranosa muestra exudado mucopurulento que surge de criptas dañadas en lesiones en volcán que se fusionan. Sus toxinas ribosilan GTPasas Rho y alteran el citoesqueleto.",
+      "palabra_clave": "lesión en volcán",
+      "trampa": "llamar patognomónicas a las seudomembranas: son inespecíficas; lo típico es la lesión en volcán con ese cuadro.",
+      "subtema": "Colitis seudomembranosa"
     },
     {
       "id": "ap-c2-462",
@@ -1035,7 +1211,11 @@
       ],
       "dificultad": "dificil",
       "prioridad": "P3",
-      "fuente": "Robbins 10e, p. 792"
+      "fuente": "Robbins 10e, p. 792",
+      "respuesta_modelo": "La fiebre tifoidea produce elevaciones en meseta de las placas de Peyer del íleon terminal y úlceras ovaladas a lo largo del eje del intestino, que pueden perforarse. También deja nódulos tifoideos de macrófagos en hígado, médula ósea y ganglios.",
+      "palabra_clave": "placas de Peyer en meseta",
+      "trampa": "llamar úlceras transversales a las tifoideas: siguen el eje del íleon y por eso perforan.",
+      "subtema": "Fiebre tifoidea"
     },
     {
       "id": "ap-c2-463",
@@ -1058,7 +1238,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 813"
+      "fuente": "Robbins 10e, p. 813",
+      "respuesta_modelo": "El CCRHNP o síndrome de Lynch se debe a mutaciones heredadas de MSH2 o MLH1, con inestabilidad de microsatélites y cánceres de colon derecho a edades tempranas. No forma pólipos múltiples como la PAF.",
+      "palabra_clave": "MSH2 y MLH1",
+      "trampa": "meterlo entre las poliposis: Lynch no es poliposo y no tiene cientos de adenomas.",
+      "subtema": "Síndrome de Lynch"
     },
     {
       "id": "ap-c2-464",
@@ -1081,7 +1265,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P3",
-      "fuente": "Robbins 10e, p. 805"
+      "fuente": "Robbins 10e, p. 805",
+      "respuesta_modelo": "La colitis colágena presenta una banda densa de colágeno subepitelial; la linfocítica tiene colágeno de grosor normal y más de un linfocito por cada cinco colonocitos, asociada a enfermedad celiaca. Ambas cursan con endoscopia normal y diarrea líquida no hemorrágica.",
+      "palabra_clave": "colágeno subepitelial",
+      "trampa": "buscar ulceración en la endoscopia: en la colitis microscópica la mucosa se ve normal.",
+      "subtema": "Colitis microscópica"
     }
   ]
 }

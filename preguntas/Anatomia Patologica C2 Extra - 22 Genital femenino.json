@@ -24,7 +24,11 @@
       "dificultad": "facil",
       "prioridad": "P2",
       "fuente": "Robbins 10e, p. 988",
-      "diapo": "Clase 22, diapo 4"
+      "diapo": "Clase 22, diapo 4",
+      "respuesta_modelo": "Pápula en cúpula con centro hundido y, en la biopsia, inclusiones víricas intracitoplásmicas. El agente es un poxvirus y en el adulto la transmisión es sexual.",
+      "palabra_clave": "inclusiones intracitoplásmicas",
+      "trampa": "Confundir las inclusiones del molusco con las del VHS: las del molusco son citoplásmicas, no intranucleares.",
+      "subtema": "Infecciones del aparato genital inferior"
     },
     {
       "id": "ap-c2e-273",
@@ -48,7 +52,11 @@
       "dificultad": "media",
       "prioridad": "P2",
       "fuente": "Robbins 10e, p. 993",
-      "diapo": "Clase 22, diapo 12"
+      "diapo": "Clase 22, diapo 12",
+      "respuesta_modelo": "Nódulo bien delimitado con proyecciones papilares de doble capa: epitelio cilíndrico secretor y células mioepiteliales subyacentes. La doble capa es lo que lo distingue del carcinoma papilar.",
+      "palabra_clave": "doble capa mioepitelial",
+      "trampa": "Llamarlo carcinoma papilar por su arquitectura: conserva la capa mioepitelial y es benigno.",
+      "subtema": "Lesiones glandulares de la vulva"
     },
     {
       "id": "ap-c2e-274",
@@ -72,7 +80,11 @@
       "dificultad": "media",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 992",
-      "diapo": "Clase 22, diapo 9"
+      "diapo": "Clase 22, diapo 9",
+      "respuesta_modelo": "Atipia nuclear y mitosis en todo el espesor, con pérdida de maduración y sin invasión de la membrana basal. Es la contraparte vulvar de la HSIL cervical y se asocia a VPH de alto riesgo.",
+      "palabra_clave": "todo el espesor",
+      "trampa": "Atribuir la falta de maduración a la VIN diferenciada: la diferenciada conserva la maduración superficial.",
+      "subtema": "Neoplasia intraepitelial vulvar"
     },
     {
       "id": "ap-c2e-275",
@@ -96,7 +108,11 @@
       "dificultad": "media",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 992",
-      "diapo": "Clase 22, diapo 9"
+      "diapo": "Clase 22, diapo 9",
+      "respuesta_modelo": "Basaloide: nidos de células pequeñas inmaduras, sin perlas, con necrosis y VPH positivo. Queratinizante: nidos invasores con perlas escamosas, VPH negativo y sobre líquen escleroso o hiperplasia escamosa.",
+      "palabra_clave": "perlas escamosas",
+      "trampa": "Invertir los precursores: la VIN clásica lleva al basaloide y la diferenciada al queratinizante.",
+      "subtema": "Carcinoma de vulva"
     },
     {
       "id": "ap-c2e-276",
@@ -120,7 +136,11 @@
       "dificultad": "media",
       "prioridad": "P3",
       "fuente": "Robbins 10e, p. 994",
-      "diapo": "Clase 22, diapo 15"
+      "diapo": "Clase 22, diapo 15",
+      "respuesta_modelo": "La altura del tumor define el drenaje: los dos tercios inferiores van a ganglios inguinales y la parte superior a iliacos. El carcinoma primario es epidermoide, VPH positivo y surge de neoplasia intraepitelial vaginal.",
+      "palabra_clave": "drenaje ganglionar",
+      "trampa": "Atribuir el drenaje al grado o al tamaño: la altura en la vagina es lo que define la vía.",
+      "subtema": "Neoplasia intraepitelial vaginal y carcinoma epidermoide"
     },
     {
       "id": "ap-c2e-277",
@@ -144,7 +164,11 @@
       "dificultad": "media",
       "prioridad": "P2",
       "fuente": "Robbins 10e, p. 998-999",
-      "diapo": "Clase 22, diapo 22"
+      "diapo": "Clase 22, diapo 22",
+      "respuesta_modelo": "Queratiniza con puentes intercelulares; el adenocarcinoma forma glándulas",
+      "palabra_clave": "epidermoide 80%",
+      "trampa": "Suponer que el adenocarcinoma igualó al epidermoide: sigue en torno al 15%.",
+      "subtema": "Carcinoma cervical"
     },
     {
       "id": "ap-c2e-278",
@@ -168,7 +192,11 @@
       "dificultad": "dificil",
       "prioridad": "P2",
       "fuente": "Robbins 10e, p. 997",
-      "diapo": "Clase 22, diapo 19"
+      "diapo": "Clase 22, diapo 19",
+      "respuesta_modelo": "E5, ubicada en las membranas del retículo endoplásmico, genera vacuolas perinucleares que se observan como halos. Con el agrandamiento e hipercromasia nuclear definen la atipia coilocítica.",
+      "palabra_clave": "E5",
+      "trampa": "Asignar el halo a E6 o E7: esas oncoproteínas explican la proliferación, no la vacuola.",
+      "subtema": "Patogenia de la infección por VPH"
     },
     {
       "id": "ap-c2e-279",
@@ -192,7 +220,11 @@
       "dificultad": "media",
       "prioridad": "P2",
       "fuente": "Robbins 10e, p. 995",
-      "diapo": "Clase 22, diapo 18"
+      "diapo": "Clase 22, diapo 18",
+      "respuesta_modelo": "Los lactobacilos fermentan el glucógeno epitelial a ácido láctico y producen peróxido de hidrógeno, con pH bajo 4,5. La hemorragia, el coito, las duchas o los antibióticos alcalinizan el medio y favorecen la cervicitis.",
+      "palabra_clave": "lactobacilos",
+      "trampa": "Atribuir la acidez a los estrógenos de forma directa: son los lactobacilos quienes acidifican el medio.",
+      "subtema": "Cervicitis"
     },
     {
       "id": "ap-c2e-280",
@@ -216,7 +248,11 @@
       "dificultad": "facil",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 1003",
-      "diapo": "Clase 22, diapo 29"
+      "diapo": "Clase 22, diapo 29",
+      "respuesta_modelo": "Posmenopausia: atrofia endometrial más lesiones anatómicas (carcinoma, hiperplasia, pólipos). El ciclo anovulatorio es propio de la adolescencia, la edad fértil y la perimenopausia.",
+      "palabra_clave": "atrofia endometrial",
+      "trampa": "Poner el ciclo anovulatorio en la posmenopausia: allí la causa funcional es la atrofia.",
+      "subtema": "Hemorragia uterina disfuncional"
     },
     {
       "id": "ap-c2e-281",
@@ -240,7 +276,11 @@
       "dificultad": "facil",
       "prioridad": "P2",
       "fuente": "Robbins 10e, p. 1004",
-      "diapo": "Clase 22, diapo 30"
+      "diapo": "Clase 22, diapo 30",
+      "respuesta_modelo": "Endometritis aguda: inflamación bacteriana inespecífica del estroma tras partos o abortos, con neutrófilos. Es infrecuente y responde al legrado con antibióticos.",
+      "palabra_clave": "posparto o aborto",
+      "trampa": "Diagnosticarla por células plasmáticas: esas definen la endometritis crónica.",
+      "subtema": "Endometritis"
     },
     {
       "id": "ap-c2e-282",
@@ -264,7 +304,11 @@
       "dificultad": "media",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 1005",
-      "diapo": "Clase 22, diapo 33"
+      "diapo": "Clase 22, diapo 33",
+      "respuesta_modelo": "Se vincula con el carcinoma endometrioide y el carcinoma de células claras, que comparten mutaciones con la endometriosis y se presentan una década antes.",
+      "palabra_clave": "células claras y endometrioide",
+      "trampa": "Extender la asociación al seroso de alto grado: ese se origina en la trompa.",
+      "subtema": "Endometriosis y adenomiosis"
     },
     {
       "id": "ap-c2e-283",
@@ -288,7 +332,11 @@
       "dificultad": "dificil",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 1009-1010",
-      "diapo": "Clase 22, diapo 38"
+      "diapo": "Clase 22, diapo 38",
+      "respuesta_modelo": "Pérdida de PTEN, PIK3CA activadora, KRAS y pérdida de ARID1A activan la vía PI3K/AKT y amplifican la respuesta a estrógenos. Es el sello molecular del carcinoma endometrioide.",
+      "palabra_clave": "PTEN y PIK3CA",
+      "trampa": "Poner TP53 en el tipo I: es el sello del seroso tipo II.",
+      "subtema": "Carcinoma de endometrio"
     },
     {
       "id": "ap-c2e-284",
@@ -312,7 +360,11 @@
       "dificultad": "media",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 1011",
-      "diapo": "Clase 22, diapo 40"
+      "diapo": "Clase 22, diapo 40",
+      "respuesta_modelo": "El carcinoma intraepitelial endometrial seroso, con p53 intensa y difusa por acumulación de proteína mutada. TP53 es evento temprano, a diferencia de lo que ocurre en el tipo I.",
+      "palabra_clave": "carcinoma intraepitelial seroso",
+      "trampa": "Buscar un precursor hiperplásico: el seroso no pasa por hiperplasia, sino por carcinoma intraepitelial.",
+      "subtema": "Carcinoma de endometrio"
     },
     {
       "id": "ap-c2e-285",
@@ -336,7 +388,11 @@
       "dificultad": "dificil",
       "prioridad": "P2",
       "fuente": "Robbins 10e, p. 1014",
-      "diapo": "Clase 22, diapo 44"
+      "diapo": "Clase 22, diapo 44",
+      "respuesta_modelo": "Mutación de MED12 con cariotipo simple en el leiomioma",
+      "palabra_clave": "MED12",
+      "trampa": "Leer el cariotipo complejo como propio del leiomioma: eso orienta al leiomiosarcoma.",
+      "subtema": "Leiomioma y leiomiosarcoma"
     },
     {
       "id": "ap-c2e-286",
@@ -360,7 +416,11 @@
       "dificultad": "facil",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 1017",
-      "diapo": "Clase 22, diapo 50"
+      "diapo": "Clase 22, diapo 50",
+      "respuesta_modelo": "Cuatro grupos por linaje: epitelio superficial y estroma, cordones sexuales y estroma, células germinales y metastásicos. Los epiteliales concentran la mayoría de las neoplasias malignas.",
+      "palabra_clave": "origen celular",
+      "trampa": "Confundir el grado (benigno, borderline, maligno) con el linaje celular.",
+      "subtema": "Clasificación de los tumores ováricos"
     },
     {
       "id": "ap-c2e-287",
@@ -384,7 +444,11 @@
       "dificultad": "media",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 1019",
-      "diapo": "Clase 22, diapo 52"
+      "diapo": "Clase 22, diapo 52",
+      "respuesta_modelo": "Mayor complejidad papilar, estratificación y atipia leve, sin invasión del estroma. La pared del benigno es lisa y brillante, con papilas mínimas.",
+      "palabra_clave": "sin invasión del estroma",
+      "trampa": "Exigir invasión para llamarlo borderline: justamente carece de ella.",
+      "subtema": "Tumores serosos"
     },
     {
       "id": "ap-c2e-288",
@@ -408,7 +472,11 @@
       "dificultad": "dificil",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 1019",
-      "diapo": "Clase 22, diapo 53"
+      "diapo": "Clase 22, diapo 53",
+      "respuesta_modelo": "Bajo grado: KRAS, BRAF o ERBB2 con TP53 nativo, desde un borderline. Alto grado: TP53 mutado en casi todos, con inestabilidad cromosómica.",
+      "palabra_clave": "TP53",
+      "trampa": "Intercambiar los perfiles: el TP53 mutado pertenece al alto grado.",
+      "subtema": "Tumores serosos"
     },
     {
       "id": "ap-c2e-289",
@@ -432,7 +500,11 @@
       "dificultad": "dificil",
       "prioridad": "P2",
       "fuente": "Robbins 10e, p. 1019-1020",
-      "diapo": "Clase 22, diapo 53"
+      "diapo": "Clase 22, diapo 53",
+      "respuesta_modelo": "El carcinoma micropapilar, un patrón de papilas frágiles y complejidad creciente, es el precursor del seroso de bajo grado. El CITS de las fimbrias corresponde a la vía de alto grado.",
+      "palabra_clave": "micropapilar",
+      "trampa": "Atribuir el micropapilar al alto grado: pertenece a la vía de bajo grado.",
+      "subtema": "Tumores serosos"
     },
     {
       "id": "ap-c2e-290",
@@ -456,7 +528,11 @@
       "dificultad": "dificil",
       "prioridad": "P2",
       "fuente": "Robbins 10e, p. 1020",
-      "diapo": "Clase 22, diapo 57"
+      "diapo": "Clase 22, diapo 57",
+      "respuesta_modelo": "KRAS, mutado en las áreas benignas, borderline y carcinomatosas con la misma alteración. Es el sello genético del grupo mucinoso y apoya la progresión secuencial.",
+      "palabra_clave": "KRAS",
+      "trampa": "Buscar TP53 en el mucinoso: el sello genético de este grupo es KRAS.",
+      "subtema": "Tumores mucinosos"
     },
     {
       "id": "ap-c2e-291",
@@ -480,7 +556,11 @@
       "dificultad": "media",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 1020",
-      "diapo": "Clase 22, diapo 57"
+      "diapo": "Clase 22, diapo 57",
+      "respuesta_modelo": "Bilateral, con implantes de superficie y patrón multinodular",
+      "palabra_clave": "bilateralidad",
+      "trampa": "Leer la bilateralidad como prueba de primario: en el mucinoso es una señal de alarma.",
+      "subtema": "Tumores mucinosos"
     },
     {
       "id": "ap-c2e-292",
@@ -504,7 +584,11 @@
       "dificultad": "media",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 1023-1024",
-      "diapo": "Clase 22, diapo 64"
+      "diapo": "Clase 22, diapo 64",
+      "respuesta_modelo": "Quiste con pelo y sebo, revestido por epitelio escamoso con anejos",
+      "palabra_clave": "quiste dermoide",
+      "trampa": "Asignarle la gradación por neuroepitelio: eso es del teratoma inmaduro.",
+      "subtema": "Tumores de células germinales"
     },
     {
       "id": "ap-c2e-293",
@@ -528,7 +612,11 @@
       "dificultad": "media",
       "prioridad": "P2",
       "fuente": "Robbins 10e, p. 1024",
-      "diapo": "Clase 22, diapo 68"
+      "diapo": "Clase 22, diapo 68",
+      "respuesta_modelo": "El grado I a III depende de la proporción de neuroepitelio inmaduro, que es el principal factor de riesgo de diseminación extraovárica.",
+      "palabra_clave": "neuroepitelio inmaduro",
+      "trampa": "Gradarlo por mitosis o por tamaño: el criterio es la proporción de neuroepitelio inmaduro.",
+      "subtema": "Tumores de células germinales"
     },
     {
       "id": "ap-c2e-294",
@@ -552,7 +640,11 @@
       "dificultad": "media",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 1024-1025",
-      "diapo": "Clase 22, diapo 70"
+      "diapo": "Clase 22, diapo 70",
+      "respuesta_modelo": "Células grandes vesiculosas de citoplasma claro y núcleos centrales en láminas, con estroma infiltrado por linfocitos. Es el homólogo ovárico del seminoma.",
+      "palabra_clave": "linfocitos en el estroma",
+      "trampa": "Confundirlo con el tumor de células de la granulosa: el disgerminoma no forma cuerpos de Call-Exner.",
+      "subtema": "Tumores de células germinales"
     },
     {
       "id": "ap-c2e-295",
@@ -576,7 +668,11 @@
       "dificultad": "media",
       "prioridad": "P2",
       "fuente": "Robbins 10e, p. 1027",
-      "diapo": "Clase 22, diapo 78"
+      "diapo": "Clase 22, diapo 78",
+      "respuesta_modelo": "El tumor de Sertoli-Leydig, con túbulos de Sertoli y células de Leydig eosinófilas, produce andrógenos y causa virilización. DICER1 está mutado en más del 50%.",
+      "palabra_clave": "virilización",
+      "trampa": "Atribuir la virilización al tumor de células de la granulosa: ese produce estrógenos.",
+      "subtema": "Tumores de los cordones sexuales y estroma"
     },
     {
       "id": "ap-c2e-296",
@@ -600,7 +696,11 @@
       "dificultad": "media",
       "prioridad": "P2",
       "fuente": "Robbins 10e, p. 1028-1030",
-      "diapo": "Clase 22, diapo 81"
+      "diapo": "Clase 22, diapo 81",
+      "respuesta_modelo": "Dos capas, sincitio y citotrofoblasto; al final el citotrofoblasto es ralo",
+      "palabra_clave": "citotrofoblasto ralo",
+      "trampa": "Invertir las capas: el sincitio es externo y el citotrofoblasto interno.",
+      "subtema": "Anatomía placentaria normal"
     },
     {
       "id": "ap-c2e-297",
@@ -624,7 +724,11 @@
       "dificultad": "media",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 1032-1033",
-      "diapo": "Clase 22, diapo 87"
+      "diapo": "Clase 22, diapo 87",
+      "respuesta_modelo": "Aterosis aguda: necrosis fibrinoide de la pared vascular y depósito de lípidos en la íntima con macrófagos subendoteliales, junto con ausencia de la conversión fisiológica.",
+      "palabra_clave": "aterosis aguda",
+      "trampa": "Describir la conversión fisiológica completa como hallazgo: en la preeclampsia no ocurre.",
+      "subtema": "Preeclampsia y eclampsia"
     },
     {
       "id": "ap-c2e-298",
@@ -648,7 +752,11 @@
       "dificultad": "dificil",
       "prioridad": "P2",
       "fuente": "Robbins 10e, p. 1031",
-      "diapo": "Clase 22, diapo 83"
+      "diapo": "Clase 22, diapo 83",
+      "respuesta_modelo": "Ascendente: corioamnionitis aguda neutrofílica con vasculitis umbilical. Hematógena: vellositis aguda o crónica, según el agente.",
+      "palabra_clave": "corioamnionitis aguda",
+      "trampa": "Invertir el patrón: la vellositis crónica es hematógena, no ascendente.",
+      "subtema": "Infecciones placentarias"
     },
     {
       "id": "ap-c2e-299",
@@ -672,7 +780,11 @@
       "dificultad": "dificil",
       "prioridad": "P3",
       "fuente": "Robbins 10e, p. 1035",
-      "diapo": "Clase 22, diapo 88"
+      "diapo": "Clase 22, diapo 88",
+      "respuesta_modelo": "Proliferación del trofoblasto intermedio extravelloso que produce lactógeno placentario humano, con hCG moderadamente elevada. Es la cuarta entidad de la enfermedad trofoblástica.",
+      "palabra_clave": "lactógeno placentario",
+      "trampa": "Buscarlo con hCG muy elevada: en el TTLP la hCG sube solo moderadamente.",
+      "subtema": "Enfermedad trofoblástica de la gestación"
     }
   ]
 }

@@ -23,7 +23,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 988-989"
+      "fuente": "Robbins 10e, p. 988-989",
+      "respuesta_modelo": "La cicatrización de los pliegues tubáricos crea espacios seudoglandulares y obstruye la captación del ovocito. El resultado es infertilidad o embarazo ectópico; la fusión de las fimbrias añade hidrosálpinx.",
+      "palabra_clave": "captación del ovocito",
+      "trampa": "Atribuir la infertilidad al piosalpinx agudo: la secuela que la explica es la fibrosis con obstrucción tubárica.",
+      "subtema": "Enfermedad inflamatoria pélvica"
     },
     {
       "id": "ap-c2-267",
@@ -46,7 +50,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 987"
+      "fuente": "Robbins 10e, p. 987",
+      "respuesta_modelo": "Las úlceras dolorosas con células multinucleadas e inclusiones en vidrio esmerilado corresponden a VHS-2. El virus queda latente en ganglios lumbosacros y reactiva con estrés, traumatismo o inmunodepresión.",
+      "palabra_clave": "vidrio esmerilado",
+      "trampa": "Confundir el vidrio esmerilado con la atipia coilocítica del VPH: el coilocito tiene halo perinuclear, no inclusión.",
+      "subtema": "VHS genital"
     },
     {
       "id": "ap-c2-268",
@@ -69,7 +77,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 990"
+      "fuente": "Robbins 10e, p. 990",
+      "respuesta_modelo": "Liquen escleroso: epidermis adelgazada, degeneración basal, hiperqueratosis y esclerosis de la dermis superficial, con infiltrado en banda. La hiperplasia escamosa, en cambio, muestra acantosis e hiperqueratosis sin atipia.",
+      "palabra_clave": "esclerosis dérmica",
+      "trampa": "Llamar premaligna al liquen escleroso: solo aumenta levemente el riesgo de carcinoma epidermoide.",
+      "subtema": "Trastornos epiteliales no neoplásicos"
     },
     {
       "id": "ap-c2-269",
@@ -92,7 +104,11 @@
       ],
       "dificultad": "facil",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 991"
+      "fuente": "Robbins 10e, p. 991",
+      "respuesta_modelo": "El condiloma acuminado se debe a VPH 6 y 11, de bajo riesgo. La biopsia muestra eje papilar ramificado y epitelio escamoso con atipia coilocítica: núcleo agrandado e hipercromático con halo perinuclear.",
+      "palabra_clave": "VPH 6 y 11",
+      "trampa": "Marcar el condiloma como lesión precancerosa: no lo es, aunque comparte morfología coilocítica con las SIL.",
+      "subtema": "Condiloma acuminado"
     },
     {
       "id": "ap-c2-270",
@@ -115,7 +131,11 @@
       ],
       "dificultad": "dificil",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 991"
+      "fuente": "Robbins 10e, p. 991",
+      "respuesta_modelo": "VPH-dependiente: 30%, carcinomas basaloides y verrugosos por VPH-16 en mujeres más jóvenes, sobre VIN clásica. VPH-independiente: 70%, carcinoma epidermoide queratinizante en mayores, sobre líquen escleroso o hiperplasia escamosa.",
+      "palabra_clave": "VIN clásica vs diferenciada",
+      "trampa": "Asignar el líquen escleroso a la vía VPH: es el terreno de la vía independiente.",
+      "subtema": "Neoplasia intraepitelial vulvar y carcinoma de vulva"
     },
     {
       "id": "ap-c2-271",
@@ -138,7 +158,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 993-994"
+      "fuente": "Robbins 10e, p. 993-994",
+      "respuesta_modelo": "El Paget vulvar se limita a la epidermis y normalmente no tiene carcinoma subyacente, mientras que el del pezón casi siempre acompaña a un carcinoma ductal. Las células vulvares son grandes, claras, PAS positivas y citoqueratina 7 positivas.",
+      "palabra_clave": "Paget extramamario",
+      "trampa": "Buscar un carcinoma ductal subyacente en la vulva por analogía con el pezón: allí no se asocia.",
+      "subtema": "Lesiones glandulares"
     },
     {
       "id": "ap-c2-272",
@@ -161,7 +185,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 995"
+      "fuente": "Robbins 10e, p. 995",
+      "respuesta_modelo": "Rabdomiosarcoma embrionario, variedad botrioideo: células pequeñas con citoplasma en raqueta de tenis, capa cambial subepitelial y estroma fibromixoide profundo.",
+      "palabra_clave": "raqueta de tenis",
+      "trampa": "Confundirlo con un pólipo benigno por su aspecto exofítico: la masa en racimo de uvas es maligna.",
+      "subtema": "Rabdomiosarcoma embrionario"
     },
     {
       "id": "ap-c2-273",
@@ -184,7 +212,11 @@
       ],
       "dificultad": "facil",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 995"
+      "fuente": "Robbins 10e, p. 995",
+      "respuesta_modelo": "La zona de transformación queda en la unión escamocolumnar, donde la metaplasia escamosa reemplaza el epitelio cilíndrico. Las células escamosas inmaduras de esa zona son el blanco del VPH y el sitio de origen de las SIL y del carcinoma.",
+      "palabra_clave": "unión escamocolumnar",
+      "trampa": "Ubicarla en el ectocérvix: allí el epitelio es escamoso maduro y mucho menos susceptible.",
+      "subtema": "Cuello uterino"
     },
     {
       "id": "ap-c2-274",
@@ -207,7 +239,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 996-997"
+      "fuente": "Robbins 10e, p. 996-997",
+      "respuesta_modelo": "E6 degrada p53 y E7 degrada RB, anulando los puntos de control del ciclo celular. E6 además aumenta la telomerasa, lo que contribuye a la inmortalidad celular y a la acumulación de mutaciones.",
+      "palabra_clave": "p53 y RB",
+      "trampa": "Recordar el par invertido: E6 va contra p53 y E7 contra RB, no al revés.",
+      "subtema": "Patogenia de la infección por VPH"
     },
     {
       "id": "ap-c2-275",
@@ -230,7 +266,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 997"
+      "fuente": "Robbins 10e, p. 997",
+      "respuesta_modelo": "LSIL: células inmaduras limitadas al tercio inferior del epitelio, con replicación vírica productiva. HSIL: células inmaduras en los dos tercios superiores o todo el espesor, con maduración detenida y alto riesgo de progresión.",
+      "palabra_clave": "tercio inferior",
+      "trampa": "Contar los tercios al revés: la HSIL ocupa los dos tercios superiores, no el inferior.",
+      "subtema": "Lesiones intraepiteliales escamosas"
     },
     {
       "id": "ap-c2-276",
@@ -253,7 +293,11 @@
       ],
       "dificultad": "dificil",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 997"
+      "fuente": "Robbins 10e, p. 997",
+      "respuesta_modelo": "p16 se sobreexpresa en infección por VPH de alto riesgo y Ki-67 demuestra proliferación expandida hacia las capas superficiales. Ambas apoyan el diagnóstico y la gradación cuando la morfología es dudosa.",
+      "palabra_clave": "p16 y Ki-67",
+      "trampa": "Usar p16 como marcador de VPH de bajo riesgo: su sobreexpresión indica alto riesgo.",
+      "subtema": "Lesiones intraepiteliales escamosas"
     },
     {
       "id": "ap-c2-277",
@@ -276,7 +320,11 @@
       ],
       "dificultad": "dificil",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 997"
+      "fuente": "Robbins 10e, p. 997",
+      "respuesta_modelo": "La LSIL es una infección productiva: alta replicación vírica y alteraciones leves del crecimiento, por lo que la mayoría regresa. La HSIL refleja falta de regulación progresiva del ciclo celular, con maduración detenida y menor replicación vírica.",
+      "palabra_clave": "replicación productiva",
+      "trampa": "Suponer que la HSIL produce más virus: replica menos y lo que pierde es el control del ciclo celular.",
+      "subtema": "Lesiones intraepiteliales escamosas"
     },
     {
       "id": "ap-c2-278",
@@ -299,7 +347,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 1012"
+      "fuente": "Robbins 10e, p. 1012",
+      "respuesta_modelo": "Ambos componentes comparten mutaciones conductoras (PTEN, TP53, PIK3CA), lo que demuestra un origen clonal común. El carcinosarcoma es un carcinoma con diferenciación mesenquimatosa, homóloga o heteróloga, y sus metástasis suelen contener solo el componente epitelial.",
+      "palabra_clave": "origen clonal",
+      "trampa": "Llamarlo tumor colisionador o sarcoma puro: el componente sarcomatoso es una diferenciación del mismo carcinoma.",
+      "subtema": "Carcinosarcoma"
     },
     {
       "id": "ap-c2-279",
@@ -322,7 +374,11 @@
       ],
       "dificultad": "dificil",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 1000"
+      "fuente": "Robbins 10e, p. 1000",
+      "respuesta_modelo": "Predomina la muerte por invasión local: el tumor obstruye los uréteres y produce hidronefrosis, pielonefritis y uremia. Las metástasis a distancia son menos determinantes que ese compromiso ureteral.",
+      "palabra_clave": "uremia por obstrucción",
+      "trampa": "Elegir metástasis pulmonares por ser el sitio frecuente de diseminación: la mortalidad se explica por el efecto local.",
+      "subtema": "Carcinoma cervical"
     },
     {
       "id": "ap-c2-280",
@@ -345,7 +401,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 1001-1002"
+      "fuente": "Robbins 10e, p. 1001-1002",
+      "respuesta_modelo": "La fase secretora se reconoce por vacuolas secretoras subnucleares, glándulas tortuosas en hoja de sierra y predecidualización del estroma, bajo progesterona del cuerpo lúteo. La proliferativa tiene glándulas rectas, mitosis y ausencia de secreción.",
+      "palabra_clave": "hoja de sierra",
+      "trampa": "Llamar secretora a un endometrio anovulatorio: la dilatación quística sin predecidualización no es fase secretora.",
+      "subtema": "Histología endometrial en el ciclo menstrual"
     },
     {
       "id": "ap-c2-281",
@@ -368,7 +428,11 @@
       ],
       "dificultad": "facil",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 1004"
+      "fuente": "Robbins 10e, p. 1004",
+      "respuesta_modelo": "Se requieren células plasmáticas en el estroma endometrial; su presencia distingue la inflamación crónica del endometrio normal. La causa puede ser EIP crónica, restos gestacionales, DIU o tuberculosis.",
+      "palabra_clave": "células plasmáticas",
+      "trampa": "Diagnosticar por neutrófilos: eso corresponde a endometritis aguda, no crónica.",
+      "subtema": "Endometritis"
     },
     {
       "id": "ap-c2-282",
@@ -391,7 +455,11 @@
       ],
       "dificultad": "dificil",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 1005"
+      "fuente": "Robbins 10e, p. 1005",
+      "respuesta_modelo": "La aromatasa del estroma ectópico convierte andrógenos en estrógenos, enzima ausente en el estroma endometrial normal, lo que mantiene el implante dependiente de estrógeno.",
+      "palabra_clave": "aromatasa",
+      "trampa": "Suponer que el estroma endometrial normal expresa aromatasa: es justamente lo que distingue al implante.",
+      "subtema": "Endometriosis y adenomiosis"
     },
     {
       "id": "ap-c2-283",
@@ -414,7 +482,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 1006"
+      "fuente": "Robbins 10e, p. 1006",
+      "respuesta_modelo": "Adenomiosis: glándulas y estroma endometrial dentro del miometrio, en continuidad con el endometrio, en el 20% de los úteros. Endometriosis: el mismo tejido fuera del útero, sobre todo en ovario y peritoneo pélvico.",
+      "palabra_clave": "dentro del miometrio",
+      "trampa": "Llamar endometriosis a los nidos intramiometriales: la ubicación define la entidad.",
+      "subtema": "Endometriosis y adenomiosis"
     },
     {
       "id": "ap-c2-284",
@@ -437,7 +509,11 @@
       ],
       "dificultad": "facil",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 1007-1008"
+      "fuente": "Robbins 10e, p. 1007-1008",
+      "respuesta_modelo": "La hiperplasia atípica tiene glándulas adosadas y ramificadas, complejas, con núcleos redondeados y vesiculosos, nucléolos prominentes y pérdida de polaridad, y poco estroma interpuesto. La típica mantiene glándulas de tamaño y forma variables con citología proliferativa.",
+      "palabra_clave": "pérdida de polaridad",
+      "trampa": "Quedarse con la arquitectura quística: la atipia nuclear, no el patrón arquitectural, define la lesión.",
+      "subtema": "Hiperplasia endometrial"
     },
     {
       "id": "ap-c2-285",
@@ -460,7 +536,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 1008"
+      "fuente": "Robbins 10e, p. 1008",
+      "respuesta_modelo": "Tipo II: carcinoma seroso sobre endometrio atrófico, en mujeres 10 años mayores, con TP53 mutado en más de 90%, aneuploidía y diseminación intraperitoneal agresiva.",
+      "palabra_clave": "TP53 y atrofia",
+      "trampa": "Asignar TP53 al tipo I: es el sello del seroso tipo II, mientras el tipo I se mueve por PTEN.",
+      "subtema": "Carcinoma de endometrio"
     },
     {
       "id": "ap-c2-286",
@@ -483,7 +563,11 @@
       ],
       "dificultad": "dificil",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 1015"
+      "fuente": "Robbins 10e, p. 1015",
+      "respuesta_modelo": "Se exigen 10 o más mitosis en 10 campos de gran aumento, o 5 o más cuando hay atipia o células epitelioides, junto con necrosis tumoral. El leiomiosarcoma surge de novo, no por transformación de un leiomioma.",
+      "palabra_clave": "10 mitosis",
+      "trampa": "Contar 5 mitosis como suficiente en todos los casos: se necesitan 10, salvo que haya atipia o células epitelioides.",
+      "subtema": "Leiomioma y leiomiosarcoma"
     },
     {
       "id": "ap-c2-287",
@@ -506,7 +590,11 @@
       ],
       "dificultad": "dificil",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 1018"
+      "fuente": "Robbins 10e, p. 1018",
+      "respuesta_modelo": "Surge del carcinoma intraepitelial tubárico seroso de las fimbrias o de quistes de inclusión serosos del ovario. Ese origen tubárico explica que en portadoras de BRCA1/2 se haga ovariosalpingectomía y no solo ovariectomía.",
+      "palabra_clave": "CITS",
+      "trampa": "Atribuirlo al epitelio ovárico superficial: el precursor está en la trompa.",
+      "subtema": "Tumores serosos"
     },
     {
       "id": "ap-c2-288",
@@ -529,7 +617,11 @@
       ],
       "dificultad": "dificil",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 1020"
+      "fuente": "Robbins 10e, p. 1020",
+      "respuesta_modelo": "El cistoadenoma mucinoso es una masa quística multiloculada con líquido gelatinoso rico en glucoproteínas, revestida por células cilíndricas altas con mucina apical, sin cilios y con diferenciación gástrica o intestinal. La superficie ovárica casi nunca está afectada.",
+      "palabra_clave": "mucina apical",
+      "trampa": "Llamarlo seroso por el aspecto quístico: el seroso muestra papilas y células ciliadas, no mucina apical.",
+      "subtema": "Tumores mucinosos"
     },
     {
       "id": "ap-c2-289",
@@ -552,7 +644,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 1025"
+      "fuente": "Robbins 10e, p. 1025",
+      "respuesta_modelo": "Produce alfa-fetoproteína y muestra el cuerpo de Schiller-Duval, con gotículas hialinas. Es el segundo tumor germinal maligno en frecuencia y responde a quimioterapia de combinación con supervivencia mayor de 80%.",
+      "palabra_clave": "Schiller-Duval",
+      "trampa": "Asociar alfa-fetoproteína con células en anillo de sello: ese es el patrón del Krukenberg gástrico.",
+      "subtema": "Tumores de células germinales"
     },
     {
       "id": "ap-c2-290",
@@ -575,7 +671,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 1033-1034"
+      "fuente": "Robbins 10e, p. 1033-1034",
+      "respuesta_modelo": "Completa: diploide, sin tejido fetal, todas las vellosidades hidrópicas, hCG muy elevada y riesgo de coriocarcinoma de 2,5%. Parcial: triploide, con tejido fetal, vellosidades focales y sin coriocarcinoma.",
+      "palabra_clave": "diploide sin feto",
+      "trampa": "Dar riesgo de coriocarcinoma a la mola parcial: solo la completa lo tiene, en 2,5%.",
+      "subtema": "Enfermedad trofoblástica de la gestación"
     },
     {
       "id": "ap-c2-291",
@@ -598,7 +698,11 @@
       ],
       "dificultad": "dificil",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 1031-1032"
+      "fuente": "Robbins 10e, p. 1031-1032",
+      "respuesta_modelo": "Falla la remodelación de las arterias espirales y la placenta isquémica libera sFlt1 y endoglina soluble. Estos antagonizan VEGF y TGF-β, reducen el óxido nítrico y producen vasoconstricción, proteinuria y disfunción endotelial sistémica.",
+      "palabra_clave": "sFlt1",
+      "trampa": "Pensar en exceso de VEGF: en la preeclampsia hay exceso de antagonistas, no del factor de crecimiento.",
+      "subtema": "Preeclampsia y eclampsia"
     },
     {
       "id": "ap-c2-494",
@@ -621,7 +725,11 @@
       ],
       "dificultad": "facil",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 990"
+      "fuente": "Robbins 10e, p. 990",
+      "respuesta_modelo": "El quiste del conducto de Bartholin resulta de la obstrucción inflamatoria del conducto excretor. Su pared se reviste de epitelio transicional o escamoso y alcanza 3 a 5 cm.",
+      "palabra_clave": "obstrucción del conducto",
+      "trampa": "Atribuirlo a una infección activa de la glándula: el quiste es la secuela obstructiva, y la adenitis o el absceso son la fase inflamatoria.",
+      "subtema": "Quiste de Bartholin"
     },
     {
       "id": "ap-c2-495",
@@ -644,7 +752,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 994"
+      "fuente": "Robbins 10e, p. 994",
+      "respuesta_modelo": "La adenosis vaginal consiste en lagunas de epitelio glandular cilíndrico mucinoso endocervical residuales en la vagina adulta. Se describió en expuestas in utero a dietilestilbestrol y sobre ella se documentaron carcinomas de células claros.",
+      "palabra_clave": "epitelio endocervical ectópico",
+      "trampa": "Confundirla con los quistes de Gartner: estos derivan de restos mesonéfricos y se ubican en las paredes laterales.",
+      "subtema": "Adenosis vaginal"
     },
     {
       "id": "ap-c2-496",
@@ -667,7 +779,11 @@
       ],
       "dificultad": "facil",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 996"
+      "fuente": "Robbins 10e, p. 996",
+      "respuesta_modelo": "El pólipo endocervical está formado por estroma fibroso con glándulas endocervicales mucosecretoras y grados variables de inflamación. Su interés es el sangrado irregular que simula una lesión más grave.",
+      "palabra_clave": "glándulas endocervicales",
+      "trampa": "Interpretarlo como lesión premaligna: es benigno, aunque su sangrado obliga a descartar otras lesiones.",
+      "subtema": "Cervicitis y pólipos"
     },
     {
       "id": "ap-c2-497",
@@ -690,7 +806,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 998-999"
+      "fuente": "Robbins 10e, p. 998-999",
+      "respuesta_modelo": "El adenocarcinoma cervical deriva de un adenocarcinoma in situ y muestra glándulas de células relativamente vacías de mucina con núcleos oscuros. A diferencia del epidermoide, no se origina en una SIL escamosa.",
+      "palabra_clave": "adenocarcinoma in situ",
+      "trampa": "Suponer que todo carcinoma cervical se origina en HSIL: el adenocarcinoma tiene su propio precursor glandular.",
+      "subtema": "Adenocarcinoma cervical"
     },
     {
       "id": "ap-c2-498",
@@ -713,7 +833,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 1003-1004"
+      "fuente": "Robbins 10e, p. 1003-1004",
+      "respuesta_modelo": "La anovulación crónica deja un endometrio con glándulas seudoestratificadas y dilatadas quísticamente, mitosis dispersas y sin cambios secretores ni predecidualización, por estimulación estrogénica sin oposición.",
+      "palabra_clave": "estrógeno sin oposición",
+      "trampa": "Leerlo como fase secretora incompleta: sin ovulación no hay cuerpo lúteo ni progesterona que induzca secreción.",
+      "subtema": "Hemorragia uterina disfuncional"
     },
     {
       "id": "ap-c2-499",
@@ -736,7 +860,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 1006"
+      "fuente": "Robbins 10e, p. 1006",
+      "respuesta_modelo": "El pólipo endometrial se considera una neoplasia porque sus células estromales muestran reordenamientos cromosómicos. Responde a estrógenos con escasa respuesta a progesterona y se asocia a tamoxifeno.",
+      "palabra_clave": "reordenamiento estromal",
+      "trampa": "Tomar el tamoxifeno como protector endometrial: ejerce un efecto proestrogénico débil y se asocia a pólipos.",
+      "subtema": "Pólipos endometriales"
     },
     {
       "id": "ap-c2-500",
@@ -759,7 +887,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 1013"
+      "fuente": "Robbins 10e, p. 1013",
+      "respuesta_modelo": "El adenosarcoma uterino es una masa polipoidea de base ancha con estroma maligno y glándulas benignas de arquitectura anómala. Es una neoplasia de bajo grado con recidivas pelvianas.",
+      "palabra_clave": "estroma maligno con glándulas benignas",
+      "trampa": "Confundirlo con carcinosarcoma: allí ambos componentes son malignos y derivan de una misma célula fundadora.",
+      "subtema": "Tumores del estroma endometrial"
     },
     {
       "id": "ap-c2-501",
@@ -782,7 +914,11 @@
       ],
       "dificultad": "dificil",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 1013-1014"
+      "fuente": "Robbins 10e, p. 1013-1014",
+      "respuesta_modelo": "El sarcoma del estroma endometrial de bajo grado infiltra el miometrio y presenta la fusión JAZF1 con genes polycomb, habitualmente SUZ12. El nódulo estromal es benigno, bien delimitado y sin infiltración.",
+      "palabra_clave": "JAZF1-SUZ12",
+      "trampa": "Exigir atipia marcada: el sarcoma de bajo grado puede parecerse al nódulo benigno y se reconoce por la infiltración.",
+      "subtema": "Sarcoma del estroma endometrial"
     },
     {
       "id": "ap-c2-502",
@@ -805,7 +941,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P3",
-      "fuente": "Robbins 10e, p. 1016"
+      "fuente": "Robbins 10e, p. 1016",
+      "respuesta_modelo": "Las hidátides de Morgagni son quistes paratubáricos translúcidos de 0,1 a 2 cm situados junto a las fimbrias. Derivan de restos müllerianos y carecen de importancia clínica.",
+      "palabra_clave": "restos müllerianos",
+      "trampa": "Atribuirlas a restos mesonéfricos: los de Wolff originan los quistes de Gartner vaginales.",
+      "subtema": "Trompas de Falopio"
     },
     {
       "id": "ap-c2-503",
@@ -828,7 +968,11 @@
       ],
       "dificultad": "facil",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 1016"
+      "fuente": "Robbins 10e, p. 1016",
+      "respuesta_modelo": "El quiste lúteo tiene revestimiento de tejido amarillo luteinizado y se rompe con facilidad, con reacción peritoneal. El quiste folicular procede de un folículo de Graaf no roto, mide hasta 2 cm y está revestido por células de la granulosa.",
+      "palabra_clave": "tejido luteinizado",
+      "trampa": "Llamar endometrioma a todo quiste ovárico hemorrágico: la hemorragia antigua de un quiste lúteo puede imitarlo.",
+      "subtema": "Quistes ováricos funcionales"
     },
     {
       "id": "ap-c2-504",
@@ -851,7 +995,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 1022"
+      "fuente": "Robbins 10e, p. 1022",
+      "respuesta_modelo": "El tumor de Brenner está formado por nidos bien delimitados de epitelio transicional en un estroma fibroso, a veces con glándulas mucinosas centrales. Es habitualmente benigno y unilateral.",
+      "palabra_clave": "epitelio transicional",
+      "trampa": "Confundir el tumor de Brenner maligno con el carcinoma de células transicionales: el primero conserva nidos benignos y equivale a un carcinoma de bajo grado.",
+      "subtema": "Tumores de Brenner"
     },
     {
       "id": "ap-c2-505",
@@ -874,7 +1022,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 1026"
+      "fuente": "Robbins 10e, p. 1026",
+      "respuesta_modelo": "El tumor de células de la granulosa muestra células en cordones o hileras con cuerpos de Call-Exner, rellenos de material acidófilo. La inhibina confirma el diagnóstico y sirve para vigilar recidivas.",
+      "palabra_clave": "Call-Exner",
+      "trampa": "Buscar alfa-fetoproteína: ese marcador pertenece al tumor del saco vitelino, no al tumor granuloso.",
+      "subtema": "Tumor de células de la granulosa"
     },
     {
       "id": "ap-c2-506",
@@ -897,7 +1049,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 1026-1027"
+      "fuente": "Robbins 10e, p. 1026-1027",
+      "respuesta_modelo": "El síndrome de Meigs asocia un fibroma ovárico, ascitis e hidrotórax, habitualmente derecho. Se presenta en una parte de los fibromas mayores de 6 cm.",
+      "palabra_clave": "ascitis e hidrotórax",
+      "trampa": "Atribuir la ascitis a malignidad: en el síndrome de Meigs el fibroma es benigno.",
+      "subtema": "Fibroma ovárico"
     },
     {
       "id": "ap-c2-507",
@@ -920,7 +1076,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 1028"
+      "fuente": "Robbins 10e, p. 1028",
+      "respuesta_modelo": "El tumor de Krukenberg corresponde a metástasis ováricas bilaterales de células en anillo de sello productoras de mucina. El origen más frecuente es el carcinoma gástrico.",
+      "palabra_clave": "anillo de sello",
+      "trampa": "Leer la bilateralidad como primario ovárico: en el ovario, la bilateralidad obliga a descartar metástasis.",
+      "subtema": "Tumores metastásicos"
     },
     {
       "id": "ap-c2-508",
@@ -943,7 +1103,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 1031"
+      "fuente": "Robbins 10e, p. 1031",
+      "respuesta_modelo": "La placenta accreta resulta de la ausencia parcial o total de decidua, con vellosidades adheridas de forma directa al miometrio. Impide el desprendimiento placentario y causa hemorragia posparto grave.",
+      "palabra_clave": "ausencia de decidua",
+      "trampa": "Confundirla con placenta previa: la previa es un problema de localización y la accreta de adherencia.",
+      "subtema": "Placenta accreta"
     },
     {
       "id": "ap-c2-509",
@@ -966,7 +1130,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 1034-1035"
+      "fuente": "Robbins 10e, p. 1034-1035",
+      "respuesta_modelo": "El coriocarcinoma gestacional muestra citotrofoblasto y sincitiotrofoblasto malignos sin vellosidades coriónicas. Invade el miometrio y los vasos y produce metástasis hematógenas tempranas, sobre todo al pulmón.",
+      "palabra_clave": "sin vellosidades",
+      "trampa": "Buscar vellosidades coriónicas: su ausencia es justamente lo que separa al coriocarcinoma de la mola invasiva.",
+      "subtema": "Coriocarcinoma gestacional"
     },
     {
       "id": "ap-c2-510",
@@ -989,7 +1157,11 @@
       ],
       "dificultad": "dificil",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 1034"
+      "fuente": "Robbins 10e, p. 1034",
+      "respuesta_modelo": "La mola invasiva presenta vellosidades hidrópicas y proliferación trofoblástica que invaden el miometrio y los vasos. Sus émbolos pulmonares o encefálicos pueden resolver sin quimioterapia y no equivalen a metástasis.",
+      "palabra_clave": "invasión del miometrio",
+      "trampa": "Interpretar los émbolos trofoblásticos como metástasis: la mola invasiva puede embolizar sin comportamiento metastásico verdadero.",
+      "subtema": "Mola invasiva"
     }
   ]
 }

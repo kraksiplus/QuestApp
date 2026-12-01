@@ -23,7 +23,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 1069-1072"
+      "fuente": "Robbins 10e, p. 1069-1072",
+      "respuesta_modelo": "Células poligonales monomorfas en láminas o cordones, con red de reticulina escasa o ausente. Esa monotonía y la pérdida de la arquitectura acinar separan el adenoma del parénquima normal.",
+      "palabra_clave": "reticulina ausente",
+      "trampa": "Buscar atipia o mitosis para llamarlo carcinoma: el adenoma puede tener atipia endocrina y el carcinoma hipofisario se define por metástasis.",
+      "subtema": "Adenomas hipofisarios e hiperpituitarismo"
     },
     {
       "id": "ap-c2-307",
@@ -46,7 +50,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 1066-1068"
+      "fuente": "Robbins 10e, p. 1066-1068",
+      "respuesta_modelo": "TPIT es el factor de transcripción de la estirpe corticótropa. PIT-1 cubre somatótropas, lactótropas y tirótropas, SF-1 con GATA-2 las gonadótropas, y las células nulas no expresan marcadores.",
+      "palabra_clave": "TPIT",
+      "trampa": "Asignar PIT-1 al corticótropo: PIT-1 marca somatótropas, lactótropas y tirótropas, no la línea ACTH.",
+      "subtema": "Adenomas hipofisarios e hiperpituitarismo"
     },
     {
       "id": "ap-c2-308",
@@ -69,7 +77,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 1074"
+      "fuente": "Robbins 10e, p. 1074",
+      "respuesta_modelo": "Queratina húmeda laminar, empalizada periférica, calcificaciones radiológicas y mutación de CTNNB1. Es la forma infantil, con quistes de líquido rico en colesterol.",
+      "palabra_clave": "CTNNB1 y calcificación",
+      "trampa": "Confundirlo con el papilar del adulto: ese no calcifica y se debe a BRAF V600E.",
+      "subtema": "Tumores supraselares hipotalámicos"
     },
     {
       "id": "ap-c2-309",
@@ -92,7 +104,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 1071"
+      "fuente": "Robbins 10e, p. 1071",
+      "respuesta_modelo": "GH que no se suprime tras la sobrecarga oral de glucosa, con IGF-1 elevada. La IGF-1 media el crecimiento somático y es el mejor marcador de actividad.",
+      "palabra_clave": "no supresión de GH",
+      "trampa": "Dar por buena una GH alta aislada: el diagnóstico exige demostrar que no baja con la sobrecarga de glucosa.",
+      "subtema": "Adenomas hipofisarios e hiperpituitarismo"
     },
     {
       "id": "ap-c2-310",
@@ -115,7 +131,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 1072"
+      "fuente": "Robbins 10e, p. 1072",
+      "respuesta_modelo": "Síndrome de Nelson: adenoma corticótropo invasivo tras suprarrenalectomía bilateral, con POMC y MSH altas, hiperpigmentación y ausencia de hipercortisolismo.",
+      "palabra_clave": "possuprarrenalectomía",
+      "trampa": "Confundirlo con Addison por la hiperpigmentación: en Nelson hay un adenoma hipofisario y no hay insuficiencia suprarrenal.",
+      "subtema": "Adenomas hipofisarios e hiperpituitarismo"
     },
     {
       "id": "ap-c2-311",
@@ -138,7 +158,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 1073"
+      "fuente": "Robbins 10e, p. 1073",
+      "respuesta_modelo": "La adenohipófisis duplica su tamaño en el embarazo sin aumento proporcional del flujo venoso de baja presión; la hemorragia o el shock la infartan. La neurohipófisis se conserva por su irrigación arterial directa.",
+      "palabra_clave": "flujo venoso insuficiente",
+      "trampa": "Atribuir el infarto solo a la hemorragia: el factor de riesgo es la incongruencia entre el tamaño gestacional y el flujo venoso.",
+      "subtema": "Hipopituitarismo"
     },
     {
       "id": "ap-c2-312",
@@ -161,7 +185,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 1073-1074"
+      "fuente": "Robbins 10e, p. 1073-1074",
+      "respuesta_modelo": "Central: falta ADH. Nefrógena: la ADH existe pero el túbulo distal es insensible. Ambas dan poliuria diluida, hipernatremia y sed.",
+      "palabra_clave": "respuesta a la ADH",
+      "trampa": "Pedir ADH sin interpretar la respuesta renal: el dato decisivo es si el túbulo responde o no.",
+      "subtema": "Síndromes hipofisarios posteriores"
     },
     {
       "id": "ap-c2-313",
@@ -184,7 +212,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 1075-1076"
+      "fuente": "Robbins 10e, p. 1075-1076",
+      "respuesta_modelo": "La tiroiditis subaguda produce tirotoxicosis por liberación de hormona preformada, con captación de yodo baja. La tirotoxicosis no equivale a hipertiroidismo.",
+      "palabra_clave": "sin hiperfunción",
+      "trampa": "Igualar tirotoxicosis con hipertiroidismo: la tiroiditis, el estruma ovárico y la tiroxina exógena dan tirotoxicosis sin glándula hiperfuncionante.",
+      "subtema": "Hipertiroidismo y tirotoxicosis"
     },
     {
       "id": "ap-c2-314",
@@ -207,7 +239,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 1081"
+      "fuente": "Robbins 10e, p. 1081",
+      "respuesta_modelo": "Linfocitos T CD4+ activan fibroblastos retroorbitarios y sintetizan glucosaminoglucanos (ácido hialurónico, condroitín sulfato), con edema muscular y aumento de adipocitos. La proptosis es exclusiva de Graves.",
+      "palabra_clave": "fibroblastos retroorbitarios",
+      "trampa": "Explicar la proptosis por el hipertiroidismo o por el simpático: solo Graves tiene oftalmopatía infiltrante.",
+      "subtema": "Enfermedad de Graves"
     },
     {
       "id": "ap-c2-315",
@@ -230,7 +266,11 @@
       ],
       "dificultad": "dificil",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 1081-1082"
+      "fuente": "Robbins 10e, p. 1081-1082",
+      "respuesta_modelo": "Graves: papilas sin eje fibrovascular, epitelio cilíndrico alto y coloide festoneado. El carcinoma papilar tiene papilas con tallo fibrovascular y núcleos en vidrio esmerilado.",
+      "palabra_clave": "papilas sin eje",
+      "trampa": "Llamar carcinoma papilar a un bocio de Graves por ver papilas: sin eje fibrovascular ni cambios nucleares, no es maligno.",
+      "subtema": "Enfermedad de Graves"
     },
     {
       "id": "ap-c2-316",
@@ -253,7 +293,11 @@
       ],
       "dificultad": "dificil",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 1077"
+      "fuente": "Robbins 10e, p. 1077",
+      "respuesta_modelo": "TSH baja, T4 libre normal y T3 elevada. Es la toxicosis T3, en la que medir solo T4 libre subestima el hipertiroidismo.",
+      "palabra_clave": "T3 predominante",
+      "trampa": "Descartar hipertiroidismo por una T4 libre normal: hay que pedir T3.",
+      "subtema": "Hipertiroidismo y tirotoxicosis"
     },
     {
       "id": "ap-c2-317",
@@ -276,7 +320,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 1077"
+      "fuente": "Robbins 10e, p. 1077",
+      "respuesta_modelo": "Captación baja y difusa con tirotoxicosis: la glándula inflamada no sintetiza hormona nueva, solo libera la almacenada.",
+      "palabra_clave": "captación baja",
+      "trampa": "Pedir captación esperando que sea alta por la tirotoxicosis: en la tiroiditis está baja y ese es el dato diferencial.",
+      "subtema": "Tiroiditis"
     },
     {
       "id": "ap-c2-318",
@@ -299,7 +347,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 1078-1080"
+      "fuente": "Robbins 10e, p. 1078-1080",
+      "respuesta_modelo": "Linfoma B de zona marginal. La tiroiditis de Hashimoto también se asocia a otras autoinmunidades: DT1, suprarrenalitis autoinmunitaria, lupus, miastenia y Sjögren.",
+      "palabra_clave": "linfoma B de zona marginal",
+      "trampa": "Relacionar Hashimoto con carcinoma papilar: la asociación es controvertida; la neoplasia clásica es el linfoma B.",
+      "subtema": "Tiroiditis"
     },
     {
       "id": "ap-c2-319",
@@ -322,7 +374,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 1088-1089"
+      "fuente": "Robbins 10e, p. 1088-1089",
+      "respuesta_modelo": "Núcleos en vidrio esmerilado (ojo de la huérfana Annie), seudoinclusiones y surcos nucleares. El diagnóstico es nuclear, incluso en la variante folicular sin papilas.",
+      "palabra_clave": "diagnóstico nuclear",
+      "trampa": "Exigir papilas para diagnosticar carcinoma papilar: la variante folicular encapsulada no las tiene y se reconoce por los núcleos.",
+      "subtema": "Neoplasias de la tiroides"
     },
     {
       "id": "ap-c2-320",
@@ -345,7 +401,11 @@
       ],
       "dificultad": "dificil",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 1089-1090"
+      "fuente": "Robbins 10e, p. 1089-1090",
+      "respuesta_modelo": "Solo la invasión capsular y/o vascular en la cápsula separa carcinoma folicular de adenoma. La diseminación es hematógena a hueso, pulmón e hígado, y el seguimiento usa tiroglobulina.",
+      "palabra_clave": "invasión capsular",
+      "trampa": "Contar tapones vasculares intratumorales como invasión: no son criterio, hay que verla en la cápsula.",
+      "subtema": "Neoplasias de la tiroides"
     },
     {
       "id": "ap-c2-321",
@@ -368,7 +428,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 1091-1092"
+      "fuente": "Robbins 10e, p. 1091-1092",
+      "respuesta_modelo": "Células C con calcitonina y CEA altos, amiloide estromal y gránulos electrodensos. El 30% es familiar por RET en MEN-2 y obliga a estudiar la línea germinal.",
+      "palabra_clave": "calcitonina y amiloide",
+      "trampa": "Esperar hipocalcemia por la calcitonina alta: pese a ella, la hipocalcemia es rara.",
+      "subtema": "Neoplasias de la tiroides"
     },
     {
       "id": "ap-c2-322",
@@ -391,7 +455,11 @@
       ],
       "dificultad": "dificil",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 1090-1091"
+      "fuente": "Robbins 10e, p. 1090-1091",
+      "respuesta_modelo": "Células gigantes pleomorfas o fusiformes, citoqueratina positiva pero tiroglobulina negativa, con necrosis y mortalidad cercana al 100% en menos de un año.",
+      "palabra_clave": "pérdida de tiroglobulina",
+      "trampa": "Confundirlo con el poco diferenciado: ese conserva un patrón insular o trabecular y puede mejorar con cirugía radical, radioterapia y yodo radiactivo.",
+      "subtema": "Neoplasias de la tiroides"
     },
     {
       "id": "ap-c2-323",
@@ -414,7 +482,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 1093-1095"
+      "fuente": "Robbins 10e, p. 1093-1095",
+      "respuesta_modelo": "Adenoma: nódulo solitario de células principales con reborde de paratiroides normal comprimida y el resto de las glándulas normal o atrófico. La hiperplasia compromete las cuatro, aunque sea asimétrica.",
+      "palabra_clave": "reborde comprimido",
+      "trampa": "Llamar hiperplasia al adenoma por ver una segunda glándula: en el adenoma solo una está aumentada y las demás se atrofian.",
+      "subtema": "Hiperparatiroidismo primario"
     },
     {
       "id": "ap-c2-324",
@@ -437,7 +509,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 1095"
+      "fuente": "Robbins 10e, p. 1095",
+      "respuesta_modelo": "Osteítis fibrosa quística generalizada (enfermedad ósea de Recklinghausen): osteítis disecante más tumores pardos. Hoy es infrecuente por el diagnóstico bioquímico precoz.",
+      "palabra_clave": "osteítis disecante",
+      "trampa": "Llamar tumor pardo a toda la lesión: el tumor pardo es un componente, el conjunto es la osteítis fibrosa quística.",
+      "subtema": "Hiperparatiroidismo primario"
     },
     {
       "id": "ap-c2-325",
@@ -460,7 +536,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 1096-1097"
+      "fuente": "Robbins 10e, p. 1096-1097",
+      "respuesta_modelo": "Hipocalcemia con PTH baja, tetania, Chvostek y Trousseau positivos, QT prolongado y riesgo de laringoespasmo y convulsiones.",
+      "palabra_clave": "PTH baja postquirúrgica",
+      "trampa": "Confundirla con seudohipoparatiroidismo: allí la PTH está normal o alta por resistencia.",
+      "subtema": "Hipoparatiroidismo y seudohipoparatiroidismo"
     },
     {
       "id": "ap-c2-326",
@@ -483,7 +563,11 @@
       ],
       "dificultad": "facil",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 1098-1099"
+      "fuente": "Robbins 10e, p. 1098-1099",
+      "respuesta_modelo": "Ayunas ≥126 mg/dl, al azar ≥200 mg/dl con síntomas, PTGO ≥200 mg/dl a las 2 horas o HbA1c ≥6,5%. Salvo la glucemia al azar sintomática, deben confirmarse.",
+      "palabra_clave": "HbA1c 6,5%",
+      "trampa": "Diagnosticar con una glucemia al azar de 180 mg/dl: sin síntomas no basta, y con síntomas el corte es 200 mg/dl.",
+      "subtema": "Diabetes mellitus"
     },
     {
       "id": "ap-c2-327",
@@ -506,7 +590,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 1099-1103"
+      "fuente": "Robbins 10e, p. 1099-1103",
+      "respuesta_modelo": "DT1: autoinmunidad con anti-GAD y anti-ICA512, HLA-DR3/DR4, insulitis y pérdida de células β. DT2: resistencia a la insulina más disfunción de célula β, sin autoanticuerpos.",
+      "palabra_clave": "autoanticuerpos e insulitis",
+      "trampa": "Llamar DT2 a un adulto con anti-GAD: la diabetes autoinmunitaria también aparece en el adulto y cambia el tratamiento.",
+      "subtema": "Diabetes mellitus"
     },
     {
       "id": "ap-c2-328",
@@ -529,7 +617,11 @@
       ],
       "dificultad": "dificil",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 1100-1101"
+      "fuente": "Robbins 10e, p. 1100-1101",
+      "respuesta_modelo": "Glucosa por GLUT-2, ATP, cierre del canal de K+ sensible a ATP, despolarización, entrada de calcio y exocitosis. La insulina se secreta equimolar con péptido C.",
+      "palabra_clave": "GLUT-2 y calcio",
+      "trampa": "Poner GLUT-4 en la célula β: GLUT-4 media la captación de glucosa en músculo y tejido adiposo.",
+      "subtema": "Diabetes mellitus"
     },
     {
       "id": "ap-c2-329",
@@ -552,7 +644,11 @@
       ],
       "dificultad": "dificil",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 1107"
+      "fuente": "Robbins 10e, p. 1107",
+      "respuesta_modelo": "La insulina portal residual frena la cetogénesis hepática. Sin cetosis, la glucemia sube a 600-1.200 mg/dl y domina la deshidratación por diuresis osmótica.",
+      "palabra_clave": "insulina portal residual",
+      "trampa": "Esperar cetonas en un anciano con glucemia de 1.000 mg/dl: su ausencia es típica del estado hiperosmolar.",
+      "subtema": "Diabetes mellitus"
     },
     {
       "id": "ap-c2-330",
@@ -575,7 +671,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 1108"
+      "fuente": "Robbins 10e, p. 1108",
+      "respuesta_modelo": "AGE-RAGE, PKC por DAG, polioles con sorbitol y hexosamina. La translocación de GLUT-4 es la acción fisiológica de la insulina, no una vía de daño.",
+      "palabra_clave": "vías del daño",
+      "trampa": "Sumar la vía de los polioles como si fuera la única: el daño es multifactorial y las cuatro vías convergen en estrés oxidativo y disfunción endotelial.",
+      "subtema": "Diabetes mellitus"
     },
     {
       "id": "ap-c2-331",
@@ -598,7 +698,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 1110-1112"
+      "fuente": "Robbins 10e, p. 1110-1112",
+      "respuesta_modelo": "Glomeruloesclerosis nodular de Kimmelstiel-Wilson: nódulos PAS positivos acelulares en el mesangio. La microalbuminuria es la primera manifestación clínica.",
+      "palabra_clave": "nódulos de Kimmelstiel-Wilson",
+      "trampa": "Buscar la lesión en la microscopía de luz inicial: el primer cambio es el engrosamiento de la membrana basal, mejor visto con microscopía electrónica.",
+      "subtema": "Diabetes mellitus"
     },
     {
       "id": "ap-c2-332",
@@ -621,7 +725,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 1113"
+      "fuente": "Robbins 10e, p. 1113",
+      "respuesta_modelo": "Hipoglucemia de ayuno con insulina y péptido C altos e índice insulina/glucosa elevado. Mayormente benigno, solitario, menor de 2 cm, con amiloide y cede con glucosa.",
+      "palabra_clave": "índice insulina/glucosa",
+      "trampa": "Confundirlo con hipoglucemia facticia: en la autoinyección de insulina el péptido C está bajo.",
+      "subtema": "Neoplasias endocrinas pancreáticas"
     },
     {
       "id": "ap-c2-333",
@@ -644,7 +752,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 1113-1114"
+      "fuente": "Robbins 10e, p. 1113-1114",
+      "respuesta_modelo": "Gastrinoma del triángulo del gastrinoma con úlceras múltiples yeyunales resistentes; más de 50% invasivo al diagnóstico y 25% en MEN-1. Se trata con inhibidores de la H+/K+-ATPasa y resección.",
+      "palabra_clave": "úlceras yeyunales",
+      "trampa": "Suponer enfermedad ulcerosa común: la úlcera yeyunal y resistente obliga a medir gastrina.",
+      "subtema": "Neoplasias endocrinas pancreáticas"
     },
     {
       "id": "ap-c2-334",
@@ -667,7 +779,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 1118"
+      "fuente": "Robbins 10e, p. 1118",
+      "respuesta_modelo": "Dexametasona en dosis alta: suprime en el hipofisario y no en el ectópico. El tumor suprarrenal tiene ACTH baja y tampoco se suprime.",
+      "palabra_clave": "dosis alta",
+      "trampa": "Usar la dosis baja para separar hipofisario de ectópico: esa dosis solo confirma el hipercortisolismo.",
+      "subtema": "Hipercortisolismo (síndrome de Cushing)"
     },
     {
       "id": "ap-c2-335",
@@ -690,7 +806,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 1118-1120"
+      "fuente": "Robbins 10e, p. 1118-1120",
+      "respuesta_modelo": "Aldosterona alta con renina suprimida y cociente elevado, con o sin hipopotasemia. El adenoma de Conn responde a cirugía y la hiperplasia bilateral, a espironolactona.",
+      "palabra_clave": "renina suprimida",
+      "trampa": "Exigir hipopotasemia: ya no es imprescindible y su ausencia no descarta el hiperaldosteronismo.",
+      "subtema": "Hiperaldosteronismo primario"
     },
     {
       "id": "ap-c2-336",
@@ -713,7 +833,11 @@
       ],
       "dificultad": "facil",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 1120-1121"
+      "fuente": "Robbins 10e, p. 1120-1121",
+      "respuesta_modelo": "Cortisol bajo por el bloqueo, ACTH alta por pérdida de la retroalimentación, hiperplasia suprarrenal y desvío de precursores hacia andrógenos. La forma clásica con pérdida de sal agrega déficit de mineralocorticoides.",
+      "palabra_clave": "desvío a andrógenos",
+      "trampa": "Atribuir la pérdida de sal a un exceso de mineralocorticoides: la forma clásica cursa con déficit, hiponatremia, hiperpotasemia y acidosis.",
+      "subtema": "Síndromes adrenogenitales"
     },
     {
       "id": "ap-c2-337",
@@ -736,7 +860,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 1123-1125"
+      "fuente": "Robbins 10e, p. 1123-1125",
+      "respuesta_modelo": "Primaria: hiperpigmentación por POMC y MSH, aldosterona baja e hiperpotasemia. Secundaria: sin pigmentación, aldosterona normal y cortisol que responde a la ACTH exógena.",
+      "palabra_clave": "hiperpigmentación",
+      "trampa": "Buscar hiperpigmentación en la insuficiencia secundaria: está ausente porque la ACTH y la MSH no suben.",
+      "subtema": "Insuficiencia corticosuprarrenal"
     },
     {
       "id": "ap-c2-338",
@@ -759,7 +887,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 1127-1128"
+      "fuente": "Robbins 10e, p. 1127-1128",
+      "respuesta_modelo": "Solo las metástasis definen malignidad. Los nidos zellballen con células sustentaculares S-100 positivas y la cromatina en sal y pimienta son datos de identidad, no de comportamiento.",
+      "palabra_clave": "solo metástasis",
+      "trampa": "Llamar maligno a un tumor pleomórfico: la atipia no es criterio; incluso la monotonía se asocia a mayor agresividad.",
+      "subtema": "Médula suprarrenal y feocromocitoma"
     },
     {
       "id": "ap-c2-339",
@@ -782,7 +914,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 1130"
+      "fuente": "Robbins 10e, p. 1130",
+      "respuesta_modelo": "MEN-2B: medular agresivo y multifocal, feocromocitoma, neuromas de piel y mucosas y hábito marfanoide, sin hiperparatiroidismo, por RET activador.",
+      "palabra_clave": "neuromas y sin paratiroides",
+      "trampa": "Meter hiperparatiroidismo en el MEN-2B: eso es MEN-2A; el 2B se reconoce por los neuromas y el fenotipo marfanoide.",
+      "subtema": "Síndromes poliglandulares"
     }
   ]
 }

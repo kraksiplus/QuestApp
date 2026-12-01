@@ -23,7 +23,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 584"
+      "fuente": "Robbins 10e, p. 584",
+      "respuesta_modelo": "Al 3er mes el hígado es el principal sitio hematopoyético fetal; al 4º mes las CMH se alojan en la médula ósea. Al nacer toda la médula es activa y después de la pubertad la hematopoyesis se limita al esqueleto axial.",
+      "palabra_clave": "hígado a médula",
+      "trampa": "Confundir el saco vitelino (3ª semana) con el sitio del 3er mes.",
+      "subtema": "Hematopoyesis normal"
     },
     {
       "id": "ap-c2-051",
@@ -46,7 +50,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 587"
+      "fuente": "Robbins 10e, p. 587",
+      "respuesta_modelo": "Con neutrófilos bajo 500/mm³ las infecciones graves son probables y pueden ser fulminantes. La lesión típica es la angina agranulocítica, con riesgo de infecciones profundas por Candida y Aspergillus.",
+      "palabra_clave": "500/mm³",
+      "trampa": "Creer que cualquier neutropenia produce angina agranulocítica; el riesgo alto aparece bajo 500/mm³.",
+      "subtema": "Trastornos de los leucocitos: leucopenia"
     },
     {
       "id": "ap-c2-052",
@@ -69,7 +77,11 @@
       ],
       "dificultad": "dificil",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 586"
+      "fuente": "Robbins 10e, p. 586",
+      "respuesta_modelo": "En las infecciones víricas agudas la linfopenia se debe a redistribución de linfocitos T activados hacia ganglios y endotelio, mediada por interferones tipo I, no a destrucción linfocitaria.",
+      "palabra_clave": "redistribución",
+      "trampa": "Atribuir la linfopenia viral a destrucción de linfocitos; el resumen insiste en redistribución.",
+      "subtema": "Trastornos de los leucocitos: leucopenia"
     },
     {
       "id": "ap-c2-053",
@@ -92,7 +104,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 588"
+      "fuente": "Robbins 10e, p. 588",
+      "respuesta_modelo": "La basofilia es rara y en un adulto debe hacer pensar en una neoplasia mieloproliferativa, sobre todo LMC. La alergia y los parásitos elevan eosinófilos.",
+      "palabra_clave": "basofilia aislada",
+      "trampa": "Leer basofilia como alergia; la alergia eleva eosinófilos.",
+      "subtema": "Leucocitosis"
     },
     {
       "id": "ap-c2-054",
@@ -115,7 +131,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 589"
+      "fuente": "Robbins 10e, p. 589",
+      "respuesta_modelo": "Favorecen lo reactivo la arquitectura conservada, folículos de tamaños variables, mitosis, macrófagos de cuerpos tingible y zonas claras y oscuras. El folículo neoplásico es monótono y BCL2 positivo.",
+      "palabra_clave": "cuerpos tingible",
+      "trampa": "Usar CD10 como discriminador; se expresa en el centro germinal normal y en el folicular.",
+      "subtema": "Linfoadenitis"
     },
     {
       "id": "ap-c2-055",
@@ -138,7 +158,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 590"
+      "fuente": "Robbins 10e, p. 590",
+      "respuesta_modelo": "LHH: activación de macrófagos y linfocitos T CD8+ con fagocitosis de elementos formes, citopenias, ferritina y receptor de IL-2 soluble muy altos. El desencadenante frecuente es EBV y también complica el linfoma T periférico.",
+      "palabra_clave": "ferritina alta",
+      "trampa": "Confundir la LHH con una mononucleosis por el EBV y no ver la activación macrofágica.",
+      "subtema": "Linfohistiocitosis hemofagocítica (LHH)"
     },
     {
       "id": "ap-c2-056",
@@ -161,7 +185,11 @@
       ],
       "dificultad": "dificil",
       "prioridad": "P3",
-      "fuente": "Robbins 10e, p. 593"
+      "fuente": "Robbins 10e, p. 593",
+      "respuesta_modelo": "El reordenamiento clonal de los genes de receptor de antígeno distingue proliferaciones malignas (monoclonales) de reactivas (policlonales). El 85-90% de las neoplasias linfoides son de linfocitos B.",
+      "palabra_clave": "clonalidad",
+      "trampa": "Creer que CD20 prueba malignidad; también marca linfocitos B normales.",
+      "subtema": "Neoplasias linfoides"
     },
     {
       "id": "ap-c2-057",
@@ -184,7 +212,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 596"
+      "fuente": "Robbins 10e, p. 596",
+      "respuesta_modelo": "Los linfoblastos son mieloperoxidasa negativos y a menudo PAS positivos; TdT es positiva en más del 95% y solo en pre-B y pre-T. Los mieloblastos son mieloperoxidasa positivos y pueden tener cuerpos de Auer.",
+      "palabra_clave": "MPO negativa, TdT positiva",
+      "trampa": "Confundir PAS positiva con mieloperoxidasa positiva; la LLA no tiene gránulos peroxidasa.",
+      "subtema": "Leucemia/linfoma linfoblástico agudo (LLA)"
     },
     {
       "id": "ap-c2-058",
@@ -207,7 +239,11 @@
       ],
       "dificultad": "dificil",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 596"
+      "fuente": "Robbins 10e, p. 596",
+      "respuesta_modelo": "En la LLA-B la hiperdiploidía sobre 50 cromosomas y la t(12;21) RUNX1-ETV6 son favorables; la hipodiploidía, la t(9;22), la translocación de KMT2A y blastos sobre 100.000/mm³ son desfavorables.",
+      "palabra_clave": "hiperdiploidía",
+      "trampa": "Invertir el eje: la hipodiploidía no es favorable.",
+      "subtema": "Leucemia/linfoma linfoblástico agudo (LLA)"
     },
     {
       "id": "ap-c2-059",
@@ -230,7 +266,11 @@
       ],
       "dificultad": "dificil",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 598"
+      "fuente": "Robbins 10e, p. 598",
+      "respuesta_modelo": "La LLC es CD5+ y CD23+; el linfoma del manto es CD5+ y CD23−, con ciclina D1 positiva por t(11;14).",
+      "palabra_clave": "CD23",
+      "trampa": "Decir que el manto es CD5 negativo; sí es CD5 positivo, lo que falta es CD23.",
+      "subtema": "Leucemia linfocítica crónica (LLC) / linfoma linfocítico pequeño (LLP)"
     },
     {
       "id": "ap-c2-060",
@@ -253,7 +293,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 599"
+      "fuente": "Robbins 10e, p. 599",
+      "respuesta_modelo": "El síndrome de Richter es la transformación de una LLC en LBDCG, ocurre en 5-10% y se anuncia por una masa de crecimiento rápido; la mayoría muere antes de 1 año.",
+      "palabra_clave": "Richter",
+      "trampa": "Olvidar que el Richter es a LBDCG, no a Hodgkin.",
+      "subtema": "Leucemia linfocítica crónica (LLC) / linfoma linfocítico pequeño (LLP)"
     },
     {
       "id": "ap-c2-061",
@@ -276,7 +320,11 @@
       ],
       "dificultad": "facil",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 599"
+      "fuente": "Robbins 10e, p. 599",
+      "respuesta_modelo": "El linfoma folicular se define por t(14;18) con sobreexpresión de BCL2 en hasta 90%. Los folículos neoplásicos son monótonos, BCL2 positivos y sin macrófagos de cuerpos tingible.",
+      "palabra_clave": "t(14;18) BCL2",
+      "trampa": "Confundir con t(11;14) del manto; allí el gen es la ciclina D1.",
+      "subtema": "Linfoma folicular"
     },
     {
       "id": "ap-c2-062",
@@ -299,7 +347,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 602"
+      "fuente": "Robbins 10e, p. 602",
+      "respuesta_modelo": "Linfoma de Burkitt endémico: masa mandibular en niños, VEB casi siempre, t(8;14)/MYC, células CD10+ BCL6+ y BCL2 negativas con patrón de cielo estrellado.",
+      "palabra_clave": "cielo estrellado",
+      "trampa": "Asignar el Burkitt esporádico a la mandíbula; el esporádico es ileocecal y el endémico mandibular.",
+      "subtema": "Linfoma de Burkitt"
     },
     {
       "id": "ap-c2-063",
@@ -322,7 +374,11 @@
       ],
       "dificultad": "dificil",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 604"
+      "fuente": "Robbins 10e, p. 604",
+      "respuesta_modelo": "Tricoleucemia: tricoleucocitos con proyecciones finas, infiltrado medular en reticulina que causa aspirado seco, esplenomegalia masiva y pancitopenia. Fenotipo CD11c+, CD25+, CD103+ y anexina A1+, con BRAF V600E en más del 90%.",
+      "palabra_clave": "aspirado seco",
+      "trampa": "Pedir otro aspirado medular; con aspirado seco el examen útil es la biopsia.",
+      "subtema": "Tricoleucemia"
     },
     {
       "id": "ap-c2-064",
@@ -345,7 +401,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 609"
+      "fuente": "Robbins 10e, p. 609",
+      "respuesta_modelo": "El mieloma se define por células plasmáticas clonales medulares más criterios CRAB: hipercalcemia, insuficiencia renal, anemia y lesiones óseas líticas.",
+      "palabra_clave": "CRAB",
+      "trampa": "Sumar IgM e hiperviscosidad al mieloma; ese perfil es del linfoplasmocítico.",
+      "subtema": "Mieloma múltiple"
     },
     {
       "id": "ap-c2-065",
@@ -368,7 +428,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 609"
+      "fuente": "Robbins 10e, p. 609",
+      "respuesta_modelo": "La proteinuria de Bence Jones (cadenas ligeras libres) es el factor aislado más importante de insuficiencia renal en el mieloma; produce el riñón del mieloma por toxicidad tubular.",
+      "palabra_clave": "Bence Jones",
+      "trampa": "Atribuir la falla renal solo a hipercalcemia; el factor aislado principal son las cadenas ligeras.",
+      "subtema": "Mieloma múltiple"
     },
     {
       "id": "ap-c2-066",
@@ -391,7 +455,11 @@
       ],
       "dificultad": "dificil",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 610"
+      "fuente": "Robbins 10e, p. 610",
+      "respuesta_modelo": "El linfoma linfoplasmocítico secreta IgM monoclonal, tiene MYD88 mutado en casi todos y puede dar hiperviscosidad (Waldenström); no produce lesiones óseas líticas como el mieloma.",
+      "palabra_clave": "IgM sin lesiones óseas",
+      "trampa": "Confundir Waldenström con mieloma IgM; el mieloma es IgG en 55%.",
+      "subtema": "Linfoma linfoplasmocítico"
     },
     {
       "id": "ap-c2-067",
@@ -414,7 +482,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 612"
+      "fuente": "Robbins 10e, p. 612",
+      "respuesta_modelo": "La célula de Reed-Sternberg clásica es PAX5+, CD15+, CD30+ y CD45−, con activación de NF-κB y expresión de PD-L1/PD-L2.",
+      "palabra_clave": "CD15 y CD30",
+      "trampa": "Esperar CD45 positivo por ser un linfoma; la Reed-Sternberg clásica lo pierde.",
+      "subtema": "Linfoma de Hodgkin"
     },
     {
       "id": "ap-c2-068",
@@ -437,7 +509,11 @@
       ],
       "dificultad": "dificil",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 612"
+      "fuente": "Robbins 10e, p. 612",
+      "respuesta_modelo": "La celularidad mixta borra el ganglio con un infiltrado polimorfo de linfocitos T, eosinófilos, células plasmáticas y macrófagos, con Reed-Sternberg diagnósticas y variantes mononucleares abundantes. El inmunofenotipo es CD15+ y CD30+, igual que en la esclerosis nodular.",
+      "palabra_clave": "infiltrado polimorfo",
+      "trampa": "Confundirla con la esclerosis nodular; allí predominan las células lagunares y las bandas de colágeno.",
+      "subtema": "Linfoma de Hodgkin"
     },
     {
       "id": "ap-c2-069",
@@ -460,7 +536,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 618"
+      "fuente": "Robbins 10e, p. 618",
+      "respuesta_modelo": "La LMA se diagnostica con 20% o más de blastos mieloides en médula. Los cuerpos de Auer son característicos y abundan en la t(15;17), curable en más del 90% con ácido retinoico y trióxido de arsénico.",
+      "palabra_clave": "20% de blastos",
+      "trampa": "Bajar el corte a 10%; con 10% o menos se piensa en SMD.",
+      "subtema": "Leucemia mieloide aguda (LMA)"
     },
     {
       "id": "ap-c2-070",
@@ -483,7 +563,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 621"
+      "fuente": "Robbins 10e, p. 621",
+      "respuesta_modelo": "El SMD muestra médula hipercelular (a veces normo o hipocelular) con displasia de las cuatro estirpes: sideroblastos en anillo, seudocélulas Pelger-Hüet y megacariocitos pawn ball, con blastos bajo 10% en sangre.",
+      "palabra_clave": "Pelger-Hüet",
+      "trampa": "Contar blastos altos; el SMD tiene blastos bajo 10% en sangre, no 20%.",
+      "subtema": "Síndrome mielodisplásico (SMD)"
     },
     {
       "id": "ap-c2-071",
@@ -506,7 +590,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 622"
+      "fuente": "Robbins 10e, p. 622",
+      "respuesta_modelo": "La LMC muestra médula hipercelular a base de precursores granulocíticos en maduración, con eosinófilos y basófilos aumentados, megacariocitos pequeños displásicos e histiocitos mar azul. En sangre hay leucocitosis con blastos bajo 10% y trombocitosis.",
+      "palabra_clave": "basofilia y mar azul",
+      "trampa": "Leer la leucocitosis como leucemia aguda; en la LMC predominan las formas maduras y los blastos son minoría.",
+      "subtema": "Neoplasias mieloproliferativas"
     },
     {
       "id": "ap-c2-072",
@@ -529,7 +617,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 627"
+      "fuente": "Robbins 10e, p. 627",
+      "respuesta_modelo": "Histiocitosis de células de Langerhans: BRAF V600E en 55-60%, gránulos de Birbeck (raqueta de tenis, langerina) y células CD1a+, S-100+ y HLA-DR+.",
+      "palabra_clave": "Birbeck y CD1a",
+      "trampa": "Asignar BRAF solo a melanoma; también está en la histiocitosis de Langerhans.",
+      "subtema": "Histiocitosis de células de Langerhans"
     },
     {
       "id": "ap-c2-073",
@@ -552,7 +644,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 629"
+      "fuente": "Robbins 10e, p. 629",
+      "respuesta_modelo": "En el hiperesplenismo las citopenias se deben al aumento del secuestro de elementos formes en la pulpa roja y a su mayor fagocitosis por los macrófagos. El bazo normal ya aloja un 30-40% de la masa plaquetaria.",
+      "palabra_clave": "secuestro esplénico",
+      "trampa": "Explicar la trombocitopenia por destrucción inmunitaria; en el hiperesplenismo predomina el secuestro.",
+      "subtema": "Bazo"
     },
     {
       "id": "ap-c2-074",
@@ -575,7 +671,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 629"
+      "fuente": "Robbins 10e, p. 629",
+      "respuesta_modelo": "La asplenia (esplenectomía o autoinfartos, como en la enfermedad falciforme) aumenta el riesgo de sepsis por bacterias encapsuladas: neumococo, meningococo y Haemophilus influenzae.",
+      "palabra_clave": "encapsuladas",
+      "trampa": "Pensar en anaerobios o CMV; el riesgo clásico es por encapsuladas.",
+      "subtema": "Bazo"
     },
     {
       "id": "ap-c2-075",
@@ -598,7 +698,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 633"
+      "fuente": "Robbins 10e, p. 633",
+      "respuesta_modelo": "Timoma: tumor de células epiteliales del timo, en adultos sobre 40 años, en el mediastino anterosuperior. Un 30-45% se detecta al estudiar una miastenia grave y también se asocia a hipogammaglobulinemia y aplasia eritrocítica pura.",
+      "palabra_clave": "timoma y miastenia",
+      "trampa": "Elegir hiperplasia tímica; da centros germinales y puede simular timoma, pero no es el tumor epitelial.",
+      "subtema": "Timo"
     },
     {
       "id": "ap-c2-406",
@@ -621,7 +725,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 601"
+      "fuente": "Robbins 10e, p. 601",
+      "respuesta_modelo": "El LBDCG muestra un infiltrado difuso de células grandes, 4 a 5 veces un linfocito pequeño, con núcleo vesicular, cromatina marginada y 2 o 3 nucléolos junto a la membrana. Es CD19 y CD20 positivo, con CD10 y BCL6 variables.",
+      "palabra_clave": "células grandes",
+      "trampa": "Confundirlo con el Burkitt por el cielo estrellado; allí las células son de tamaño intermedio y BCL2 negativas.",
+      "subtema": "Linfoma B difuso de células grandes"
     },
     {
       "id": "ap-c2-407",
@@ -644,7 +752,11 @@
       ],
       "dificultad": "dificil",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 603"
+      "fuente": "Robbins 10e, p. 603",
+      "respuesta_modelo": "Los linfomas de la zona marginal surgen sobre inflamación crónica por H. pylori, Sjögren o Hashimoto, y las translocaciones t(11;18), t(14;18) y t(1;14) activan BCL10 o MALT1 y NF-κB. Se mantienen localizados y el MALToma gástrico puede regresar al erradicar el antígeno.",
+      "palabra_clave": "BCL10 y MALT1",
+      "trampa": "Atribuirle solo t(14;18); esa define al linfoma folicular y aquí forma parte de un conjunto con BCL10 y MALT1.",
+      "subtema": "Linfomas de la zona marginal"
     },
     {
       "id": "ap-c2-408",
@@ -667,7 +779,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 602"
+      "fuente": "Robbins 10e, p. 602",
+      "respuesta_modelo": "El linfoma de células del manto es una población homogénea de linfocitos pequeños con núcleos irregulares, sin centroblastos ni centros de proliferación, que puede rodear centros germinales reactivos. Se define por t(11;14) con ciclina D1 y es CD5 positivo y CD23 negativo.",
+      "palabra_clave": "ciclina D1",
+      "trampa": "Llamarlo folicular por los folículos que rodea; esos centros germinales son reactivos y el tumor está en el manto.",
+      "subtema": "Linfoma de células del manto"
     },
     {
       "id": "ap-c2-409",
@@ -690,7 +806,11 @@
       ],
       "dificultad": "dificil",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 626"
+      "fuente": "Robbins 10e, p. 626",
+      "respuesta_modelo": "En la mielofibrosis primaria los megacariocitos neoplásicos liberan PDGF y TGF-β, que estimulan fibroblastos no clonales a depositar colágeno. La fibrosis oblitera la médula y expulsa las CMH al bazo y al hígado, con leucoeritroblastosis y dacriocitos en sangre.",
+      "palabra_clave": "fibroblastos no clonales",
+      "trampa": "Suponer que el fibroblasto es parte del clon; la fibrosis es reactiva y el clon está en la estirpe mieloide.",
+      "subtema": "Mielofibrosis primaria"
     },
     {
       "id": "ap-c2-410",
@@ -713,7 +833,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 624"
+      "fuente": "Robbins 10e, p. 624",
+      "respuesta_modelo": "La policitemia vera tiene JAK2 V617F en más del 97%, con eritropoyetina sérica baja por señalización constitutiva; las policitemias secundarias cursan con eritropoyetina alta. La médula es panmielósica y las plaquetas suelen estar aumentadas.",
+      "palabra_clave": "eritropoyetina baja",
+      "trampa": "Pedir eritropoyetina alta para confirmar la vera; el hallazgo útil es lo contrario.",
+      "subtema": "Policitemia vera"
     },
     {
       "id": "ap-c2-411",
@@ -736,7 +860,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 625"
+      "fuente": "Robbins 10e, p. 625",
+      "respuesta_modelo": "La trombocitosis esencial se define por plaquetas elevadas con megacariocitos grandes y numerosos, sin policitemia ni fibrosis medular, y se asocia a JAK2, CALR o MPL. La eritromelalgia es su síntoma característico.",
+      "palabra_clave": "eritromelalgia",
+      "trampa": "Diagnosticar mielofibrosis por los megacariocitos aumentados; allí hay fibrosis y dacriocitos.",
+      "subtema": "Trombocitosis esencial"
     },
     {
       "id": "ap-c2-412",
@@ -759,7 +887,11 @@
       ],
       "dificultad": "dificil",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 606"
+      "fuente": "Robbins 10e, p. 606",
+      "respuesta_modelo": "La leucemia linfocítica de gránulos grandes es una neoplasia de linfocitos T citotóxicos CD8+ o NK con gránulos azurófilos groseros, que produce neutropenia y anemia por supresión de la maduración mieloide. La forma T se asocia a artritis reumatoide, esplenomegalia y neutropenia (síndrome de Felty).",
+      "palabra_clave": "gránulos azurófilos",
+      "trampa": "Atribuir la neutropenia al tratamiento de la artritis; aquí la produce el clon de LGL.",
+      "subtema": "Leucemia linfocítica de gránulos grandes"
     },
     {
       "id": "ap-c2-413",
@@ -782,7 +914,11 @@
       ],
       "dificultad": "dificil",
       "prioridad": "P3",
-      "fuente": "Robbins 10e, p. 607"
+      "fuente": "Robbins 10e, p. 607",
+      "respuesta_modelo": "El linfoma NK/T extraganglionar es CD56 positivo, casi siempre CD3 negativo y VEB positivo, con angioinvasión y necrosis isquémica. La masa nasofaríngea destructiva es su presentación típica y responde a radioterapia, no a quimioterapia convencional.",
+      "palabra_clave": "CD56 y VEB",
+      "trampa": "Esperar CD3 positivo por ser de estirpe T; la mayoría de estos tumores es CD3 negativo.",
+      "subtema": "Linfoma NK/T extraganglionar"
     },
     {
       "id": "ap-c2-414",
@@ -805,7 +941,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 606"
+      "fuente": "Robbins 10e, p. 606",
+      "respuesta_modelo": "La micosis fungoide es un tumor de linfocitos T CD4+ de la piel, con células cerebriformes que infiltran epidermis y dermis superior, y evoluciona en fase premicótica, placas y tumores. El síndrome de Sézary añade eritrodermia exfoliativa y células de Sézary en sangre.",
+      "palabra_clave": "eritrodermia y células de Sézary",
+      "trampa": "Llamar Sézary a cualquier micosis fungoide; exige eritrodermia y células neoplásicas en sangre.",
+      "subtema": "Micosis fungoide y síndrome de Sézary"
     },
     {
       "id": "ap-c2-415",
@@ -828,7 +968,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 632"
+      "fuente": "Robbins 10e, p. 632",
+      "respuesta_modelo": "La hiperplasia tímica es la aparición de centros germinales de linfocitos B en el timo, asociada a miastenia grave, enfermedad de Graves, lupus, esclerodermia y artritis reumatoide. Puede simular un timoma en la imagen y llevar a cirugías innecesarias.",
+      "palabra_clave": "centros germinales en el timo",
+      "trampa": "Confundirla con timoma; el timoma es un tumor de células epiteliales y la hiperplasia solo agrega folículos B.",
+      "subtema": "Hiperplasia tímica"
     },
     {
       "id": "ap-c2-416",
@@ -851,7 +995,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 628"
+      "fuente": "Robbins 10e, p. 628",
+      "respuesta_modelo": "La tríada de defecto de bóveda craneal, diabetes insípida y exoftalmos define la histiocitosis de células de Langerhans multifocal unisistémica (Hand-Schüller-Christian). La diabetes insípida aparece por afectación del tallo hipofisiario posterior y la regresión espontánea es frecuente.",
+      "palabra_clave": "Hand-Schüller-Christian",
+      "trampa": "Etiquetarla como Letterer-Siwe; esa es multisistémica, antes de los 2 años y con lesiones seborreicas.",
+      "subtema": "Histiocitosis de células de Langerhans: formas clínicas"
     }
   ]
 }

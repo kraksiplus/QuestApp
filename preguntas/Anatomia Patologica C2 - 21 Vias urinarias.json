@@ -23,7 +23,11 @@
       ],
       "dificultad": "facil",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 953"
+      "fuente": "Robbins 10e, p. 953",
+      "respuesta_modelo": "Epitelio de transición de 5 a 6 capas, con núcleos ovalados, hendiduras nucleares lineales y una capa superficial de células paraguas. Protege la mucosa de la osmolaridad de la orina.",
+      "palabra_clave": "transición, 5 a 6 capas, paraguas.",
+      "trampa": "Llamarlo epitelio escamoso por su aspecto estratificado: el urotelio no queratiniza y su capa superficial es de células paraguas.",
+      "subtema": "Introducción: el urotelio"
     },
     {
       "id": "ap-c2-251",
@@ -46,7 +50,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 954"
+      "fuente": "Robbins 10e, p. 954",
+      "respuesta_modelo": "Organización anómala de los haces de músculo liso o exceso de colágeno en la unión pieloureteral; rara vez la comprime un vaso renal anómalo.",
+      "palabra_clave": "músculo liso, colágeno.",
+      "trampa": "Atribuirla al reflujo vesicoureteral: es otra malformación congénita y no el mecanismo de la obstrucción de la unión.",
+      "subtema": "Uréteres: anomalías congénitas y lesiones obstructivas"
     },
     {
       "id": "ap-c2-252",
@@ -69,7 +77,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 956"
+      "fuente": "Robbins 10e, p. 956",
+      "respuesta_modelo": "Descartar un carcinoma in situ, que imita clínicamente la cistitis intersticial. Es un diagnóstico de exclusión: la biopsia no lo confirma y el tratamiento es empírico.",
+      "palabra_clave": "exclusión, descartar CIS.",
+      "trampa": "Pedir la biopsia para confirmar mastocitos: la biopsia se hace para descartar CIS, no para certificar la cistitis intersticial.",
+      "subtema": "Inflamación: cistitis"
     },
     {
       "id": "ap-c2-253",
@@ -92,7 +104,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 957"
+      "fuente": "Robbins 10e, p. 957",
+      "respuesta_modelo": "La metaplasia intestinal extensa y multifocal precede al adenocarcinoma; la metaplasia escamosa queratinizante extensa precede a la displasia y al carcinoma epidermoide.",
+      "palabra_clave": "intestinal a adenocarcinoma, escamosa a epidermoide.",
+      "trampa": "Invertir las rutas: la metaplasia intestinal no lleva a carcinoma epidermoide ni la escamosa queratinizante a adenocarcinoma.",
+      "subtema": "Lesiones metaplásicas"
     },
     {
       "id": "ap-c2-254",
@@ -115,7 +131,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 958"
+      "fuente": "Robbins 10e, p. 958",
+      "respuesta_modelo": "Inflamación crónica por S. haematobium que induce metaplasia escamosa queratinizante, displasia y carcinoma epidermoide.",
+      "palabra_clave": "esquistosomiasis, metaplasia escamosa.",
+      "trampa": "Atribuirlo al VPH: en la vejiga la vía epidermoide endémica es la inflamación crónica por esquistosoma, no la infección viral.",
+      "subtema": "Neoplasias uroteliales: epidemiología y etiología"
     },
     {
       "id": "ap-c2-255",
@@ -138,7 +158,11 @@
       ],
       "dificultad": "dificil",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 958"
+      "fuente": "Robbins 10e, p. 958",
+      "respuesta_modelo": "Vía papilar: FGFR3 amplificado, RAS y PI3K, con recidiva frecuente e invasión muscular en ~20%. Vía plana o CIS: mutaciones tempranas de p53 y RB, origen de la mayoría de los cánceres infiltrantes.",
+      "palabra_clave": "FGFR3 papilar, p53 y RB plana.",
+      "trampa": "Invertir las vías: FGFR3 es de la papilar, no del CIS; p53 y RB son del CIS, no de la papilar.",
+      "subtema": "Neoplasias uroteliales: patogenia"
     },
     {
       "id": "ap-c2-256",
@@ -161,7 +185,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 958"
+      "fuente": "Robbins 10e, p. 958",
+      "respuesta_modelo": "La invasión de la muscular propia o detrusor. La lámina propia empeora el pronóstico, pero el punto de no retorno es el detrusor.",
+      "palabra_clave": "muscular propia, detrusor.",
+      "trampa": "Confundir lámina propia con muscular propia: la primera es un factor de riesgo; la segunda define el punto de no retorno.",
+      "subtema": "Neoplasias uroteliales: morfología y gradación"
     },
     {
       "id": "ap-c2-257",
@@ -184,7 +212,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 967"
+      "fuente": "Robbins 10e, p. 967",
+      "respuesta_modelo": "La persistencia del riesgo de cáncer tras la orquiopexia y el mayor riesgo del testículo contralateral. Apoyan un defecto gonadal intrauterino, no una simple mala posición.",
+      "palabra_clave": "riesgo persistente, contralateral.",
+      "trampa": "Creer que la orquiopexia elimina el riesgo: lo reduce, y el contralateral también está en riesgo.",
+      "subtema": "Testículo y epidídimo: criptorquidia"
     },
     {
       "id": "ap-c2-258",
@@ -207,7 +239,11 @@
       ],
       "dificultad": "dificil",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 970-971"
+      "fuente": "Robbins 10e, p. 970-971",
+      "respuesta_modelo": "El tumor espermatocítico: no deriva de GCNIS, no tiene isocromosoma 12p y se caracteriza por ganancia de 9q.",
+      "palabra_clave": "espermatocítico, 9q, sin 12p.",
+      "trampa": "Aplicar la regla del isocromosoma 12p a todos los tumores germinales: el espermatocítico es la excepción.",
+      "subtema": "Tumores testiculares: patogenia"
     },
     {
       "id": "ap-c2-259",
@@ -230,7 +266,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 971-972"
+      "fuente": "Robbins 10e, p. 971-972",
+      "respuesta_modelo": "Masa heterogénea y hemorrágica, con células anaplásicas en sábanas y glándulas mal formadas, OCT3/4 y citoqueratina positivos, KIT negativo. Es más agresivo que el seminoma.",
+      "palabra_clave": "hemorrágica, citoqueratina positiva, KIT negativo.",
+      "trampa": "Elegir seminoma por la edad: el seminoma es pálido y sin hemorragia, y es citoqueratina negativo; la masa hemorrágica con citoqueratina positiva es embrionaria.",
+      "subtema": "Tumores testiculares: tipos"
     },
     {
       "id": "ap-c2-260",
@@ -253,7 +293,11 @@
       ],
       "dificultad": "facil",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 973"
+      "fuente": "Robbins 10e, p. 973",
+      "respuesta_modelo": "AFP para el tumor del saco vitelino; hCG para el sincitiotrofoblasto (coriocarcinoma y 15% de los seminomas). La LDH refleja la carga tumoral.",
+      "palabra_clave": "AFP saco vitelino, hCG sincitiotrofoblasto.",
+      "trampa": "Cambiar AFP por hCG: la AFP es del saco vitelino, la hCG del sincitiotrofoblasto.",
+      "subtema": "Tumores testiculares: marcadores"
     },
     {
       "id": "ap-c2-261",
@@ -276,7 +320,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 965"
+      "fuente": "Robbins 10e, p. 965",
+      "respuesta_modelo": "Bowen: placa solitaria en mayores, VPH-16, con riesgo de carcinoma infiltrante. Papulosis bowenoide: pápulas múltiples en jóvenes, histología idéntica, sin invasión y con remisión espontánea.",
+      "palabra_clave": "solitaria con riesgo vs múltiple que remite.",
+      "trampa": "Separarlas por el VPH: ambas son VPH-16; el eje es solitaria con riesgo frente a múltiple autorresolutiva.",
+      "subtema": "Pene: PeIN y carcinoma epidermoide"
     },
     {
       "id": "ap-c2-262",
@@ -299,7 +347,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 975-976"
+      "fuente": "Robbins 10e, p. 975-976",
+      "respuesta_modelo": "De la zona de transición. La DHT se sintetiza por la 5-reductasa tipo 2 en el estroma y actúa de forma parácrina sobre el epitelio.",
+      "palabra_clave": "transición, 5-reductasa tipo 2 estromal.",
+      "trampa": "Ubicar la HBP en la zona periférica: esa es la zona del adenocarcinoma y la que se palpa al tacto rectal.",
+      "subtema": "Próstata: hiperplasia benigna"
     },
     {
       "id": "ap-c2-263",
@@ -322,7 +374,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 979-980"
+      "fuente": "Robbins 10e, p. 979-980",
+      "respuesta_modelo": "Pone ETS (ERG o ETV1) bajo el promotor andrógeno-dependiente de TMPRSS2. Las metástasis son osteoblásticas en los cuerpos vertebrales.",
+      "palabra_clave": "TMPRSS2-ETS, osteoblásticas vertebrales.",
+      "trampa": "Confundir el patrón osteoblástico con osteolítico: la próstata forma hueso nuevo en las vértebras.",
+      "subtema": "Próstata: adenocarcinoma"
     },
     {
       "id": "ap-c2-264",
@@ -345,7 +401,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 979-980"
+      "fuente": "Robbins 10e, p. 979-980",
+      "respuesta_modelo": "La PIN conserva al menos parcialmente la capa basal y la membrana basal. El adenocarcinoma las pierde, expresa AMACR y puede mostrar invasión perineural.",
+      "palabra_clave": "capa basal conservada.",
+      "trampa": "Diagnosticar carcinoma por los nucléolos: la PIN también los tiene; lo que la separa es la capa basal.",
+      "subtema": "Próstata: lesión precursora y diagnóstico"
     },
     {
       "id": "ap-c2-265",
@@ -368,7 +428,11 @@
       ],
       "dificultad": "facil",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 981"
+      "fuente": "Robbins 10e, p. 981",
+      "respuesta_modelo": "Suma del patrón primario (dominante) y del secundario; si hay un solo patrón, se duplica. El grupo 1 corresponde a 3+3=6, con glándulas bien formadas.",
+      "palabra_clave": "suma primario y secundario, 3+3 grupo 1.",
+      "trampa": "Promediar los patrones: Gleason suma; 3+3 no es un promedio sino la suma 6 del grupo 1.",
+      "subtema": "Próstata: gradación y estadificación"
     },
     {
       "id": "ap-c2-481",
@@ -391,7 +455,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 955"
+      "fuente": "Robbins 10e, p. 955",
+      "respuesta_modelo": "Congénito por falta focal de musculatura u obstrucción fetal; adquirido por hiperpresión intravesical secundaria a hiperplasia prostática.",
+      "palabra_clave": "falta de musculatura vs hiperpresión",
+      "trampa": "Invertir el origen: la hiperplasia prostática produce el divertículo adquirido, no el congénito.",
+      "subtema": "Vejiga: divertículos"
     },
     {
       "id": "ap-c2-482",
@@ -414,7 +482,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 955"
+      "fuente": "Robbins 10e, p. 955",
+      "respuesta_modelo": "Metaplasia glandular de tipo cólico de la mucosa expuesta, con infección crónica, que precede al adenocarcinoma del remanente vesical.",
+      "palabra_clave": "metaplasia glandular cólica",
+      "trampa": "Atribuirla a metaplasia escamosa: esa vía lleva a carcinoma epidermoide, no a adenocarcinoma.",
+      "subtema": "Vejiga: extrofia"
     },
     {
       "id": "ap-c2-483",
@@ -437,7 +509,11 @@
       ],
       "dificultad": "dificil",
       "prioridad": "P3",
-      "fuente": "Robbins 10e, p. 955"
+      "fuente": "Robbins 10e, p. 955",
+      "respuesta_modelo": "Fístula vesicoumbilical o quiste del uraco; el remanente da adenocarcinomas, con una fracción alta de los adenocarcinomas vesicales.",
+      "palabra_clave": "uraco, adenocarcinoma",
+      "trampa": "Esperar un carcinoma urotelial: el uraco tiene epitelio glandular y produce adenocarcinomas.",
+      "subtema": "Vejiga: anomalías del uraco"
     },
     {
       "id": "ap-c2-484",
@@ -460,7 +536,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 956"
+      "fuente": "Robbins 10e, p. 956",
+      "respuesta_modelo": "Macrófagos espumosos PAS positivos con cuerpos de Michaelis-Gutmann, por un defecto adquirido de la fagocitosis sobre infección por E. coli.",
+      "palabra_clave": "Michaelis-Gutmann, PAS positivo",
+      "trampa": "Llamarla granulomatosa: los cuerpos de Michaelis-Gutmann son concreciones lisosomales dentro de macrófagos, no granulomas caseosos.",
+      "subtema": "Cistitis: malacoplaquia"
     },
     {
       "id": "ap-c2-485",
@@ -483,7 +563,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 957"
+      "fuente": "Robbins 10e, p. 957",
+      "respuesta_modelo": "La cistitis polipoidea: edema e inflamación submucosa con proyecciones polipoideas que remedan el carcinoma urotelial papilar.",
+      "palabra_clave": "cistitis polipoidea",
+      "trampa": "Confundirla con una neoplasia papilar y tratarla como tumor: es una lesión inflamatoria benigna.",
+      "subtema": "Cistitis: cistitis polipoidea"
     },
     {
       "id": "ap-c2-486",
@@ -506,7 +590,11 @@
       ],
       "dificultad": "dificil",
       "prioridad": "P3",
-      "fuente": "Robbins 10e, p. 957"
+      "fuente": "Robbins 10e, p. 957",
+      "respuesta_modelo": "El adenoma nefrógeno: epitelio cúbico focal con patrón papilar, menor de 1 cm, atribuido a implantación de células tubulares renales.",
+      "palabra_clave": "adenoma nefrógeno",
+      "trampa": "Leerlo como carcinoma por su infiltración: puede alcanzar la lámina propia y el detrusor superficial sin ser maligno.",
+      "subtema": "Adenoma nefrógeno"
     },
     {
       "id": "ap-c2-487",
@@ -529,7 +617,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 959"
+      "fuente": "Robbins 10e, p. 959",
+      "respuesta_modelo": "Cordones interanastomosados de urotelio inocuo que se extienden a la lámina propia; benigno, aunque simula invasión.",
+      "palabra_clave": "cordones invertidos en lámina propia",
+      "trampa": "Diagnosticar invasión por los nidos en la lámina propia: el papiloma invertido es benigno y no invade.",
+      "subtema": "Neoplasias uroteliales: papiloma invertido"
     },
     {
       "id": "ap-c2-488",
@@ -552,7 +644,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 960"
+      "fuente": "Robbins 10e, p. 960",
+      "respuesta_modelo": "Lesión plana de alto grado: urotelio desorganizado con células de núcleos pleomorfos y muy agrandados.",
+      "palabra_clave": "plana, alto grado, sin papila",
+      "trampa": "Buscarlo como masa o papila: el CIS es plano y por eso se confunde con inflamación.",
+      "subtema": "Neoplasias uroteliales: carcinoma in situ"
     },
     {
       "id": "ap-c2-489",
@@ -575,7 +671,11 @@
       ],
       "dificultad": "facil",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 962"
+      "fuente": "Robbins 10e, p. 962",
+      "respuesta_modelo": "El rabdomiosarcoma embrionario, o sarcoma botrioideo: masa polipoidea en racimo de uvas en la vejiga del niño.",
+      "palabra_clave": "botrioideo, racimo de uvas",
+      "trampa": "Ubicarlo en el adulto: el leiomioma y el leiomiosarcoma son los mesenquimatosos del adulto; el botrioideo es del niño.",
+      "subtema": "Neoplasias uroteliales: tumores mesenquimatosos"
     },
     {
       "id": "ap-c2-490",
@@ -598,7 +698,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 963"
+      "fuente": "Robbins 10e, p. 963",
+      "respuesta_modelo": "Proximal con diferenciación urotelial, como los tumores vesicales; distal con carcinomas epidermoides asociados a VPH.",
+      "palabra_clave": "proximal urotelial, distal epidermoide",
+      "trampa": "Invertir la topografía: el epitelio urotelial es proximal y el escamoso VPH asociado, distal.",
+      "subtema": "Uretra: tumores"
     },
     {
       "id": "ap-c2-491",
@@ -621,7 +725,11 @@
       ],
       "dificultad": "facil",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 964"
+      "fuente": "Robbins 10e, p. 964",
+      "respuesta_modelo": "VPH 6, menos a menudo 11: papilomatosis con acantosis, maduración conservada y coilocitosis perinuclear.",
+      "palabra_clave": "VPH 6 y 11, coilocitosis",
+      "trampa": "Asignarle VPH 16: el condiloma acuminado es de bajo riesgo; el 16 corresponde a la PeIN y al carcinoma.",
+      "subtema": "Pene: condiloma acuminado"
     },
     {
       "id": "ap-c2-492",
@@ -644,7 +752,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 968"
+      "fuente": "Robbins 10e, p. 968",
+      "respuesta_modelo": "Interrupción del drenaje venoso con arterias permeables: congestión e infarto hemorrágico.",
+      "palabra_clave": "congestión venosa, infarto hemorrágico",
+      "trampa": "Explicarlo por oclusión arterial: la torsión deja las arterias permeables y por eso el infarto es hemorrágico.",
+      "subtema": "Testículo: torsión"
     },
     {
       "id": "ap-c2-493",
@@ -667,7 +779,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 976"
+      "fuente": "Robbins 10e, p. 976",
+      "respuesta_modelo": "La bacteriana crónica tiene cultivos positivos de la secreción prostática; la abacteriana tiene cultivos negativos y no produce infecciones urinarias recidivantes.",
+      "palabra_clave": "cultivo positivo vs negativo",
+      "trampa": "Separarlas por el dolor: la clínica es la misma; el eje es el cultivo y la recurrencia infecciosa.",
+      "subtema": "Próstata: prostatitis"
     }
   ]
 }

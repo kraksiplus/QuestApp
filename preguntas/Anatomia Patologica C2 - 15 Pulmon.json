@@ -23,7 +23,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 674"
+      "fuente": "Robbins 10e, p. 674",
+      "respuesta_modelo": "Secuestro pulmonar: tejido pulmonar delimitado que carece de conexión con las vías respiratorias y tiene irrigación anómala desde la aorta o sus ramas. El extralobular es externo y el intralobular está dentro del pulmón.",
+      "palabra_clave": "irrigación sistémica anómala",
+      "trampa": "Llamar secuestro a una bronquiectasia: la bronquiectasia dilata bronquios existentes, no es tejido pulmonar con irrigación sistémica anómala.",
+      "subtema": "Anomalías congénitas"
     },
     {
       "id": "ap-c2-096",
@@ -46,7 +50,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 675"
+      "fuente": "Robbins 10e, p. 675",
+      "respuesta_modelo": "En la atelectasia por compresión, el mediastino se aleja del pulmón afectado por el efecto de masa del líquido, tumor o aire pleural. En la atelectasia por reabsorción, en cambio, se desplaza hacia el pulmón colapsado.",
+      "palabra_clave": "mediastino alejado",
+      "trampa": "Invertir la dirección: en la reabsorción el mediastino va hacia el pulmón colapsado; en la compresión se aleja.",
+      "subtema": "Atelectasia"
     },
     {
       "id": "ap-c2-097",
@@ -69,7 +77,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 675"
+      "fuente": "Robbins 10e, p. 675",
+      "respuesta_modelo": "Las células de la insuficiencia cardiaca son macrófagos alveolares cargados de hemosiderina, por microhemorragias del edema hemodinámico crónico. Su acumulación puede acompañarse de fibrosis y dar la induración marrón del pulmón.",
+      "palabra_clave": "macrófagos con hemosiderina",
+      "trampa": "Confundirlas con neumocitos tipo II: estos reparan el alvéolo, no almacenan hemosiderina.",
+      "subtema": "Edema de pulmón"
     },
     {
       "id": "ap-c2-098",
@@ -92,7 +104,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 677"
+      "fuente": "Robbins 10e, p. 677",
+      "respuesta_modelo": "La fase exudativa aguda del DAD muestra membranas hialinas céreas, formadas por fibrina y restos epiteliales necróticos, tapizando los alvéolos. Es una morfología similar a la enfermedad de membrana hialina del recién nacido.",
+      "palabra_clave": "membranas hialinas",
+      "trampa": "Llamar membrana hialina a un tapón de moco del asma: el tapón contiene espirales de Curschmann y cristales, no fibrina organizada.",
+      "subtema": "Lesión pulmonar aguda y SDRA"
     },
     {
       "id": "ap-c2-099",
@@ -115,7 +131,11 @@
       ],
       "dificultad": "facil",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 678"
+      "fuente": "Robbins 10e, p. 678",
+      "respuesta_modelo": "En la enfermedad obstructiva, el VEMS/CVF es menor de 0,7 por descenso desproporcionado del VEMS. En las restrictivas, la capacidad pulmonar total baja y el cociente se mantiene normal porque VEMS y CVF descienden en paralelo.",
+      "palabra_clave": "VEMS/CVF menor de 0,7",
+      "trampa": "Usar solo el VEMS bajo: sin el cociente no se distingue obstrucción de restricción.",
+      "subtema": "Enfermedades obstructivas y restrictivas"
     },
     {
       "id": "ap-c2-100",
@@ -138,7 +158,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 679"
+      "fuente": "Robbins 10e, p. 679",
+      "respuesta_modelo": "El enfisema centroacinar afecta los bronquiolos respiratorios, predomina en lóbulos superiores y constituye más del 95% de los casos clínicamente significativos, sobre todo en grandes fumadores.",
+      "palabra_clave": "centroacinar, lóbulos superiores",
+      "trampa": "Elegir panacinar por el tabaco: el panacinar es el del déficit de alfa1-antitripsina y predomina en bases.",
+      "subtema": "Enfisema"
     },
     {
       "id": "ap-c2-101",
@@ -161,7 +185,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 679"
+      "fuente": "Robbins 10e, p. 679",
+      "respuesta_modelo": "El enfisema panacinar se asocia a deficiencia de alfa1-antitripsina: destrucción uniforme del ácino, predominio en lóbulos inferiores y bases, y agravamiento por tabaco. Los homocigotos ZZ tienen más de 80% de enfisema panacinar sintomático.",
+      "palabra_clave": "alfa1-antitripsina, bases",
+      "trampa": "Ubicarlo en lóbulos superiores: el panacinar va en bases; el centroacinar del fumador va arriba.",
+      "subtema": "Enfisema"
     },
     {
       "id": "ap-c2-102",
@@ -184,7 +212,11 @@
       ],
       "dificultad": "facil",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 681"
+      "fuente": "Robbins 10e, p. 681",
+      "respuesta_modelo": "Bronquitis crónica: tos persistente con expectoración durante al menos 3 meses al año, en 2 años consecutivos, sin otra causa identificable. Puede llevar a hipoxemia, hipertensión pulmonar y corazón pulmonar.",
+      "palabra_clave": "3 meses, 2 años",
+      "trampa": "Aceptar 3 meses seguidos una sola vez: deben ser 3 meses en cada uno de 2 años consecutivos.",
+      "subtema": "Bronquitis crónica"
     },
     {
       "id": "ap-c2-103",
@@ -207,7 +239,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 684"
+      "fuente": "Robbins 10e, p. 684",
+      "respuesta_modelo": "La IL-5 recluta y activa eosinófilos; por eso el asma grave con eosinofilia responde a antagonistas de la IL-5. La IL-4 induce IgE y la IL-13 estimula moco e IgE.",
+      "palabra_clave": "IL-5, eosinófilos",
+      "trampa": "Atribuir la eosinofilia a la IL-4: la IL-4 induce IgE; la que actúa sobre eosinófilos es la IL-5.",
+      "subtema": "Asma"
     },
     {
       "id": "ap-c2-104",
@@ -230,7 +266,11 @@
       ],
       "dificultad": "dificil",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 683"
+      "fuente": "Robbins 10e, p. 683",
+      "respuesta_modelo": "El asma sensible a aspirina se debe a inhibición de la ciclooxigenasa con caída de prostaglandina E2, lo que libera la producción de leucotrienos B4, C4, D4 y E4. Se presenta con rinitis, pólipos nasales y crisis de broncoconstricción.",
+      "palabra_clave": "ciclooxigenasa, leucotrienos",
+      "trampa": "Decir que la aspirina produce broncodilatación por bloquear prostaglandinas: el desvío aumenta leucotrienos y broncoconstriñe.",
+      "subtema": "Asma"
     },
     {
       "id": "ap-c2-105",
@@ -253,7 +293,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 687"
+      "fuente": "Robbins 10e, p. 687",
+      "respuesta_modelo": "Bronquiectasia: dilatación permanente de bronquios y bronquiolos por destrucción de músculo liso y tejido elástico, secundaria a infecciones persistentes o graves. Predomina en lóbulos inferiores y puede alcanzar 4 veces el calibre normal.",
+      "palabra_clave": "dilatación permanente",
+      "trampa": "Confundirla con enfisema: ambos dilatan espacios, pero la bronquiectasia afecta bronquios y el enfisema al ácino distal.",
+      "subtema": "Bronquiectasias"
     },
     {
       "id": "ap-c2-106",
@@ -276,7 +320,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 689"
+      "fuente": "Robbins 10e, p. 689",
+      "respuesta_modelo": "La fibrosis pulmonar idiopática tiene patrón de neumonía intersticial habitual: fibrosis parcheada, focos fibroblásticos precoces junto a cicatrices antiguas, panal de abeja subpleural y predominio en lóbulos inferiores.",
+      "palabra_clave": "neumonía intersticial habitual",
+      "trampa": "Confundirla con neumonía intersticial inespecífica: la inespecífica es uniforme y no tiene focos fibroblásticos ni panal.",
+      "subtema": "Fibrosis pulmonar idiopática"
     },
     {
       "id": "ap-c2-107",
@@ -299,7 +347,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 721"
+      "fuente": "Robbins 10e, p. 721",
+      "respuesta_modelo": "Los tumores apicales del surco superior (Pancoast) invaden los ganglios simpáticos cervicales y producen síndrome de Horner: ptosis, miosis y anhidrosis. También dan dolor por el nervio cubital.",
+      "palabra_clave": "Pancoast, Horner",
+      "trampa": "Atribuir la ptosis y la miosis a compresión de la vena cava: el síndrome de vena cava superior da congestión venosa, no Horner.",
+      "subtema": "Carcinoma de pulmón"
     },
     {
       "id": "ap-c2-108",
@@ -322,7 +374,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 693"
+      "fuente": "Robbins 10e, p. 693",
+      "respuesta_modelo": "La silicosis muestra nódulos con centro de fibras de colágeno arremolinadas y periferia de macrófagos cargados de polvo; en los ganglios hiliares es característica la calcificación en cáscara de huevo.",
+      "palabra_clave": "cáscara de huevo",
+      "trampa": "Atribuir las placas pleurales calcificadas a la silicosis: son la manifestación más frecuente de la exposición al amianto.",
+      "subtema": "Silicosis"
     },
     {
       "id": "ap-c2-109",
@@ -345,7 +401,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 695"
+      "fuente": "Robbins 10e, p. 695",
+      "respuesta_modelo": "La asbestosis es fibrosis intersticial difusa que comienza en lóbulos inferiores y subpleural, con cuerpos de amianto: bastones fusiformes marrón dorado con centro translúcido. Evoluciona a panal de abeja y puede dar hipertensión pulmonar.",
+      "palabra_clave": "lóbulos inferiores, cuerpos de amianto",
+      "trampa": "Ubicarla en lóbulos superiores como la silicosis: el amianto va abajo; sílice y carbón van arriba.",
+      "subtema": "Enfermedades por amianto"
     },
     {
       "id": "ap-c2-110",
@@ -368,7 +428,11 @@
       ],
       "dificultad": "dificil",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 693"
+      "fuente": "Robbins 10e, p. 693",
+      "respuesta_modelo": "La neumoconiosis del carbón no aumenta la susceptibilidad a tuberculosis ni al cáncer, a diferencia de la silicosis. Comparte la fibrosis masiva progresiva y el síndrome de Caplan, pero la cáscara de huevo y los nódulos de colágeno arremolinado son silicóticos.",
+      "palabra_clave": "sin aumento de tuberculosis",
+      "trampa": "Asumir que toda neumoconiosis favorece la tuberculosis: solo la silicosis lo hace de forma clara.",
+      "subtema": "Neumoconiosis de los mineros del carbón"
     },
     {
       "id": "ap-c2-111",
@@ -391,7 +455,11 @@
       ],
       "dificultad": "dificil",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 696"
+      "fuente": "Robbins 10e, p. 696",
+      "respuesta_modelo": "En la sarcoidosis, el lavado broncoalveolar muestra linfocitos T CD4+ con relación CD4/CD8 de 5:1 a 15:1, expansión oligoclonal y citocinas Th1. El TNF del lavado es marcador de actividad.",
+      "palabra_clave": "CD4/CD8 5:1 a 15:1",
+      "trampa": "Usar la relación como diagnóstico aislado: la sarcoidosis es diagnóstico de exclusión de micobacterias, hongos y beriliosis.",
+      "subtema": "Sarcoidosis"
     },
     {
       "id": "ap-c2-112",
@@ -414,7 +482,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 698"
+      "fuente": "Robbins 10e, p. 698",
+      "respuesta_modelo": "La neumonitis por hipersensibilidad aguda se desencadena 4 a 6 horas después de la exposición al antígeno, con fiebre, disnea, tos e infiltrados micronodulares. Ejemplos: pulmón del granjero y pulmón del criador de palomas.",
+      "palabra_clave": "4 a 6 horas",
+      "trampa": "Confundirla con asma: el asma atópica reacciona en minutos y la neumonitis por hipersensibilidad en horas.",
+      "subtema": "Neumonitis por hipersensibilidad"
     },
     {
       "id": "ap-c2-113",
@@ -437,7 +509,11 @@
       ],
       "dificultad": "dificil",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 699"
+      "fuente": "Robbins 10e, p. 699",
+      "respuesta_modelo": "La histiocitosis de células de Langerhans se confirma con S100, CD1a y CD207 (langerina) positivos y CD68 negativo. Más del 90% son adultos fumadores jóvenes o exfumadores.",
+      "palabra_clave": "CD1a, CD207, CD68 negativo",
+      "trampa": "Pedir CD68 como marcador positivo: el CD68 marca macrófagos y en Langerhans es negativo.",
+      "subtema": "Histiocitosis de células de Langerhans pulmonar"
     },
     {
       "id": "ap-c2-114",
@@ -460,7 +536,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 722"
+      "fuente": "Robbins 10e, p. 722",
+      "respuesta_modelo": "El carcinoma epidermoide produce hipercalcemia por PTHrP, prostaglandina E y citocinas. La ADH y la ACTH se asocian sobre todo al carcinoma de células pequeñas; la calcitonina da hipocalcemia.",
+      "palabra_clave": "PTHrP, hipercalcemia",
+      "trampa": "Asignar la hipercalcemia al microcítico: el microcítico da SIADH y Cushing; la hipercalcemia es del epidermoide.",
+      "subtema": "Síndromes paraneoplásicos"
     },
     {
       "id": "ap-c2-115",
@@ -483,7 +563,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 701"
+      "fuente": "Robbins 10e, p. 701",
+      "respuesta_modelo": "La mayoría de los émbolos no infarta porque la arteria bronquial conserva la perfusión del parénquima. El infarto aparece sobre todo si la función cardiovascular está comprometida; es cuneiforme con el vértice hacia el hilio y afecta los lóbulos inferiores.",
+      "palabra_clave": "circulación bronquial",
+      "trampa": "Atribuir la ausencia de infarto a la fibrinólisis: el factor decisivo es la doble circulación pulmonar y bronquial.",
+      "subtema": "Embolia e infarto de pulmón"
     },
     {
       "id": "ap-c2-116",
@@ -506,7 +590,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 701"
+      "fuente": "Robbins 10e, p. 701",
+      "respuesta_modelo": "El infarto pulmonar es cuneiforme, hemorrágico y con el vértice hacia el hilio; se aclara en 48 horas y deja una cicatriz retraída. Predomina en lóbulos inferiores y en más de la mitad de los casos es múltiple.",
+      "palabra_clave": "infarto cuneiforme",
+      "trampa": "Confundirlo con neumonía: la neumonía consolida el lóbulo y no respeta la forma cuneiforme de un territorio arterial.",
+      "subtema": "Embolia e infarto de pulmón"
     },
     {
       "id": "ap-c2-117",
@@ -529,7 +617,11 @@
       ],
       "dificultad": "facil",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 702"
+      "fuente": "Robbins 10e, p. 702",
+      "respuesta_modelo": "Hipertensión pulmonar: presión arterial pulmonar media de 25 mmHg o más en reposo. Se clasifica en cinco grupos de la OMS y la lesión plexiforme es característica de los grupos graves.",
+      "palabra_clave": "25 mmHg en reposo",
+      "trampa": "Usar la presión sistólica pulmonar o el valor de ejercicio: la definición emplea la media en reposo.",
+      "subtema": "Hipertensión pulmonar"
     },
     {
       "id": "ap-c2-118",
@@ -552,7 +644,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 708"
+      "fuente": "Robbins 10e, p. 708",
+      "respuesta_modelo": "La neumonía lobular presenta cuatro estadios: congestión, hepatización roja (exudado con neutrófilos, eritrocitos y fibrina), hepatización gris (desintegración de eritrocitos y exudado fibrinoso supurativo) y resolución.",
+      "palabra_clave": "hepatización roja y gris",
+      "trampa": "Saltarse la hepatización roja: en la roja el lóbulo está firme, rojo y sin aire; la gris viene después.",
+      "subtema": "Neumonía bacteriana"
     },
     {
       "id": "ap-c2-119",
@@ -575,7 +671,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 712"
+      "fuente": "Robbins 10e, p. 712",
+      "respuesta_modelo": "El absceso por aspiración es una cavidad única, más frecuente en el pulmón derecho porque el bronquio principal derecho es más vertical; los anaerobios orales son los gérmenes característicos. En el adulto mayor debe descartarse un carcinoma subyacente.",
+      "palabra_clave": "único, lado derecho",
+      "trampa": "Ubicarlo en el pulmón izquierdo por igual: la aspiración va al derecho por el trayecto vertical del bronquio principal.",
+      "subtema": "Absceso pulmonar"
     },
     {
       "id": "ap-c2-120",
@@ -598,7 +698,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 712"
+      "fuente": "Robbins 10e, p. 712",
+      "respuesta_modelo": "Histoplasma capsulatum se ve como levaduras intracelulares de 3 a 5 µm de pared fina en fagocitos. Produce granulomas necrosantes que se fibrosan y calcifican en corteza de árbol; en la forma diseminada fulminante hay fagocitos llenos de levaduras.",
+      "palabra_clave": "levaduras 3 a 5 µm",
+      "trampa": "Confundir las esférulas de Coccidioides con Histoplasma: las esférulas miden 20 a 60 µm y están llenas de endosporas.",
+      "subtema": "Neumonía crónica (granulomatosa micótica)"
     },
     {
       "id": "ap-c2-121",
@@ -621,7 +725,11 @@
       ],
       "dificultad": "facil",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 717"
+      "fuente": "Robbins 10e, p. 717",
+      "respuesta_modelo": "El adenocarcinoma pulmonar es periférico, con patrones acinar, lepidico, papilar, micropapilar o sólido, y expresa TTF-1 en la mayoría. Sus precursores son la hiperplasia adenomatosa atípica y el adenocarcinoma in situ.",
+      "palabra_clave": "TTF-1, patrón acinar",
+      "trampa": "Asignarle perlas escamosas: la queratinización y los puentes intercelulares son del carcinoma epidermoide.",
+      "subtema": "Carcinoma de pulmón"
     },
     {
       "id": "ap-c2-122",
@@ -644,7 +752,11 @@
       ],
       "dificultad": "dificil",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 718"
+      "fuente": "Robbins 10e, p. 718",
+      "respuesta_modelo": "El carcinoma de células pequeñas presenta inactivación casi universal de TP53 y RB, pérdida de 3p y amplificación de MYC. Es casi siempre tabáquico y suele estar avanzado al diagnóstico.",
+      "palabra_clave": "TP53 y RB",
+      "trampa": "Buscar EGFR en el microcítico: EGFR es diana del adenocarcinoma, no del microcítico.",
+      "subtema": "Carcinoma de células pequeñas"
     },
     {
       "id": "ap-c2-123",
@@ -667,7 +779,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 726"
+      "fuente": "Robbins 10e, p. 726",
+      "respuesta_modelo": "El mesotelioma se asocia a amianto hasta en el 90% de los casos, con latencia de 25 a 45 años, y el tabaquismo no aumenta su riesgo. Es una lesión pleural difusa, positiva para queratina, calretinina y WT-1, y negativa para claudina 4.",
+      "palabra_clave": "amianto sin tabaquismo",
+      "trampa": "Atribuirle la sinergia del carcinoma: amianto más tabaco multiplica por 55 el carcinoma de pulmón, no el mesotelioma.",
+      "subtema": "Mesotelioma maligno"
     },
     {
       "id": "ap-c2-431",
@@ -690,7 +806,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 674"
+      "fuente": "Robbins 10e, p. 674",
+      "respuesta_modelo": "El quiste broncógeno es un quiste del intestino embrionario anterior, en hilio y mediastino medio, con pared de epitelio cilíndrico ciliado seudoestratificado, glándulas bronquiales, cartílago y músculo liso.",
+      "palabra_clave": "cartílago y glándulas bronquiales",
+      "trampa": "Llamarlo quiste esofágico: el esofágico tiene epitelio escamoso y doble capa muscular, sin cartílago.",
+      "subtema": "Quistes del intestino embrionario anterior"
     },
     {
       "id": "ap-c2-432",
@@ -713,7 +833,11 @@
       ],
       "dificultad": "facil",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 674"
+      "fuente": "Robbins 10e, p. 674",
+      "respuesta_modelo": "El neumocito de tipo II sintetiza surfactante y regenera neumocitos de tipo I después del daño alveolar. Los de tipo I cubren el 95% de la superficie y los poros de Kohn comunican alvéolos vecinos.",
+      "palabra_clave": "surfactante y regeneración",
+      "trampa": "Asignarle el intercambio gaseoso: esa es función del neumocito de tipo I, que tapiza casi toda la superficie.",
+      "subtema": "Histología alveolar normal"
     },
     {
       "id": "ap-c2-433",
@@ -736,7 +860,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 708"
+      "fuente": "Robbins 10e, p. 708",
+      "respuesta_modelo": "La bronconeumonía es una consolidación parcheada, multilobular, bilateral y de predominio basal. Se distingue de la neumonía lobular, que consolida todo un lóbulo.",
+      "palabra_clave": "parcheada y basal",
+      "trampa": "Llamarla lobular: la lobular compromete un lóbulo entero y la bronconeumonía es lobulillar y parcheada.",
+      "subtema": "Bronconeumonía"
     },
     {
       "id": "ap-c2-434",
@@ -759,7 +887,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 690"
+      "fuente": "Robbins 10e, p. 690",
+      "respuesta_modelo": "La neumonía en organización criptógena se define por tapones polipoideos de tejido conjuntivo laxo (cuerpos de Masson) en conductos alveolares y bronquiolos, sin fibrosis intersticial ni panal de abeja.",
+      "palabra_clave": "cuerpos de Masson",
+      "trampa": "Confundirla con la neumonía intersticial habitual: la organización no tiene panal ni fibrosis intersticial.",
+      "subtema": "Neumonía en organización criptógena"
     },
     {
       "id": "ap-c2-435",
@@ -782,7 +914,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 690"
+      "fuente": "Robbins 10e, p. 690",
+      "respuesta_modelo": "La neumonía intersticial inespecífica muestra lesiones uniformes, sin focos fibroblásticos ni panal de abeja. La neumonía intersticial habitual combina focos fibroblásticos precoces con cicatrices antiguas y panal subpleural.",
+      "palabra_clave": "lesiones uniformes",
+      "trampa": "Invertir el par: los focos fibroblásticos y el panal son de la habitual.",
+      "subtema": "Neumonía intersticial inespecífica"
     },
     {
       "id": "ap-c2-436",
@@ -805,7 +941,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 699"
+      "fuente": "Robbins 10e, p. 699",
+      "respuesta_modelo": "La neumonía intersticial descamativa llena los espacios aéreos con macrófagos del fumador, de citoplasma amplio con pigmento marrón y cuerpos laminares de surfactante fagocitado, con fibrosis intersticial leve.",
+      "palabra_clave": "macrófagos del fumador",
+      "trampa": "Llamarla descamativa por neumocitos desprendidos: lo que llena el alvéolo son macrófagos.",
+      "subtema": "Neumonía intersticial descamativa"
     },
     {
       "id": "ap-c2-437",
@@ -828,7 +968,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 700"
+      "fuente": "Robbins 10e, p. 700",
+      "respuesta_modelo": "La proteinosis alveolar pulmonar llena los alvéolos con surfactante: precipitados rosados homogéneos, positivos con PAS, con hendiduras de colesterol y laminillas normales. Se debe a un defecto de la señalización del GM-CSF.",
+      "palabra_clave": "surfactante PAS positivo",
+      "trampa": "Confundirla con un trastorno hereditario del surfactante: en la proteinosis las laminillas son normales.",
+      "subtema": "Proteinosis alveolar pulmonar"
     },
     {
       "id": "ap-c2-438",
@@ -851,7 +995,11 @@
       ],
       "dificultad": "dificil",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 705"
+      "fuente": "Robbins 10e, p. 705",
+      "respuesta_modelo": "El síndrome de Goodpasture se define por depósitos lineales de inmunoglobulinas en las membranas basales alveolares y glomerulares, por anticuerpos contra la cadena α3 del colágeno IV.",
+      "palabra_clave": "depósitos lineales",
+      "trampa": "Buscar depósitos granulares: en el Goodpasture son lineales, porque el antígeno es fijo de la membrana basal.",
+      "subtema": "Síndromes de hemorragia pulmonar difusa"
     },
     {
       "id": "ap-c2-439",
@@ -874,7 +1022,11 @@
       ],
       "dificultad": "dificil",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 705"
+      "fuente": "Robbins 10e, p. 705",
+      "respuesta_modelo": "La poliangitis con granulomatosis muestra capilaritis y granulomas mal formados y dispersos; la biopsia transbronquial suele dar poco tejido, por lo que puede no mostrar necrosis ni vasculitis.",
+      "palabra_clave": "granulomas mal formados",
+      "trampa": "Pedir granulomas sarcoides: los de la poliangitis son desordenados y se acompañan de necrosis y vasculitis.",
+      "subtema": "Poliangitis con granulomatosis"
     },
     {
       "id": "ap-c2-440",
@@ -897,7 +1049,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 710"
+      "fuente": "Robbins 10e, p. 710",
+      "respuesta_modelo": "Las pandemias de gripe se deben al desplazamiento antigénico: reemplazo completo de la hemaglutinina y la neuraminidasa por recombinación con virus animales. Las epidemias dependen de mutaciones puntuales (desviación antigénica).",
+      "palabra_clave": "desplazamiento antigénico",
+      "trampa": "Llamar pandemia a la desviación antigénica: la desviación produce epidemias por cambios puntuales.",
+      "subtema": "Neumonía vírica"
     },
     {
       "id": "ap-c2-441",
@@ -920,7 +1076,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 723"
+      "fuente": "Robbins 10e, p. 723",
+      "respuesta_modelo": "El carcinoide típico tiene menos de 2 mitosis por 10 campos de gran aumento y no tiene necrosis; el atípico presenta 2 a 10 mitosis o focos de necrosis, mayor pleomorfismo e invasión linfática.",
+      "palabra_clave": "mitosis y necrosis",
+      "trampa": "Usar la inmunohistoquímica para separarlos: ambos expresan marcadores neuroendocrinos.",
+      "subtema": "Tumores carcinoides"
     },
     {
       "id": "ap-c2-442",
@@ -943,7 +1103,11 @@
       ],
       "dificultad": "dificil",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 724"
+      "fuente": "Robbins 10e, p. 724",
+      "respuesta_modelo": "La linfangioleiomiomatosis se debe a mutaciones del gen supresor TSC2, regulador negativo de mTOR; proliferan células epitelioides perivasculares y se forman quistes que pueden romperse y dar neumotórax espontáneo.",
+      "palabra_clave": "TSC2 y mTOR",
+      "trampa": "Confundirla con el tumor fibroso solitario: la fusión NAB2-STAT6 es de ese tumor pleural.",
+      "subtema": "Linfangioleiomiomatosis"
     },
     {
       "id": "ap-c2-443",
@@ -966,7 +1130,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 726"
+      "fuente": "Robbins 10e, p. 726",
+      "respuesta_modelo": "El tumor fibroso solitario pleural es positivo para CD34 y STAT6 y negativo para queratina, por la fusión NAB2-STAT6; es el fenotipo opuesto al mesotelioma.",
+      "palabra_clave": "CD34 y STAT6",
+      "trampa": "Confundirlo con el mesotelioma: la queratina y la calretinina son del mesotelioma.",
+      "subtema": "Tumor fibroso solitario"
     },
     {
       "id": "ap-c2-444",
@@ -989,7 +1157,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 724"
+      "fuente": "Robbins 10e, p. 724",
+      "respuesta_modelo": "Las metástasis pulmonares suelen dar nódulos delimitados múltiples y periféricos en todos los lóbulos (patrón en bola de cañón), aunque también pueden ser un nódulo solitario, endobronquial, pleural o una consolidación.",
+      "palabra_clave": "nódulos en bola de cañón",
+      "trampa": "Tomar los nódulos múltiples por primarios: el tumor primario suele ser una masa única.",
+      "subtema": "Metástasis pulmonares"
     },
     {
       "id": "ap-c2-445",
@@ -1012,7 +1184,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 726"
+      "fuente": "Robbins 10e, p. 726",
+      "respuesta_modelo": "El neumotórax a tensión se produce cuando el defecto pleural actúa como válvula antirretorno: el aire entra en cada inspiración y no sale, la presión pleural crece y comprime el mediastino y el pulmón contralateral.",
+      "palabra_clave": "válvula antirretorno",
+      "trampa": "Confundirlo con el neumotórax espontáneo simple: este se reabsorbe solo y no genera presión creciente.",
+      "subtema": "Neumotórax"
     }
   ]
 }

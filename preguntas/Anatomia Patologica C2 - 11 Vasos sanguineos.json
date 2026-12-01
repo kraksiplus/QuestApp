@@ -23,7 +23,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 486"
+      "fuente": "Robbins 10e, p. 486",
+      "respuesta_modelo": "Resistencia inversamente proporcional al diámetro elevado a 4. Si el diámetro cae a la mitad, la resistencia sube 2 elevado a 4, es decir 16 veces; por eso cambios mínimos del calibre arteriolar alteran mucho la presión arterial.",
+      "palabra_clave": "cuarta potencia del diámetro",
+      "trampa": "usar una relación lineal o cuadrática e ignorar que el exponente es 4.",
+      "subtema": "Estructura y función vasculares"
     },
     {
       "id": "ap-c2-002",
@@ -46,7 +50,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 488"
+      "fuente": "Robbins 10e, p. 488",
+      "respuesta_modelo": "La trombomodulina, junto con la prostaciclina, las moléculas tipo heparina y el activador del plasminógeno, mantiene la superficie endotelial no trombógena. El factor de von Willebrand y el factor tisular son protrombóticos.",
+      "palabra_clave": "trombomodulina",
+      "trampa": "elegir el factor de von Willebrand por ser el más mencionado en la coagulación: es procoagulante, no antitrombótico.",
+      "subtema": "Disfunción endotelial"
     },
     {
       "id": "ap-c2-003",
@@ -69,7 +77,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 487"
+      "fuente": "Robbins 10e, p. 487",
+      "respuesta_modelo": "Displasia fibromuscular: hiperplasia y fibrosis de media e íntima de arterias musculares (renales, carótidas, esplácnicas), con estenosis y dilataciones postestenóticas en collar de cuentas. En la renal causa hipertensión renovascular.",
+      "palabra_clave": "collar de cuentas",
+      "trampa": "atribuir el collar de cuentas a ateroesclerosis: la ateroesclerosis renal es ostial y no alterna dilataciones.",
+      "subtema": "Anomalías vasculares"
     },
     {
       "id": "ap-c2-004",
@@ -92,7 +104,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 492"
+      "fuente": "Robbins 10e, p. 492",
+      "respuesta_modelo": "En la hipertensión esencial, la excreción renal insuficiente de sodio eleva la volemia y el gasto cardíaco; la natriuresis por presión se reajusta a un nivel tensional más alto. Sobre esa base actúan los polimorfismos de efecto pequeño y el ambiente.",
+      "palabra_clave": "natriuresis por presión",
+      "trampa": "elegir el aumento de resistencia como causa inicial: la resistencia elevada acompaña y perpetúa, pero el riñón marca el punto de equilibrio.",
+      "subtema": "Enfermedad vascular hipertensiva"
     },
     {
       "id": "ap-c2-005",
@@ -115,7 +131,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 493"
+      "fuente": "Robbins 10e, p. 493",
+      "respuesta_modelo": "Hipertensión maligna: proliferación de células musculares lisas con membrana basal duplicada en capas concéntricas (piel de cebolla), sobre la que se añade necrosis fibrinoide o arteriolitis necrosante, sobre todo renal.",
+      "palabra_clave": "piel de cebolla",
+      "trampa": "confundirla con la hialina, que es un depósito homogéneo y propia de la hipertensión crónica leve o la diabetes.",
+      "subtema": "Enfermedad vascular hipertensiva"
     },
     {
       "id": "ap-c2-006",
@@ -138,7 +158,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 492-493"
+      "fuente": "Robbins 10e, p. 492-493",
+      "respuesta_modelo": "Hialina: engrosamiento homogéneo rosado por proteínas plasmáticas y matriz, en hipertensión crónica y diabetes. Hiperplásica: capas concéntricas en piel de cebolla, en hipertensión grave o maligna, con arteriolitis necrosante.",
+      "palabra_clave": "homogénea vs laminada",
+      "trampa": "asignar la necrosis fibrinoide a la hialina: la necrosis acompaña a la hiperplásica de la hipertensión maligna.",
+      "subtema": "Enfermedad vascular hipertensiva"
     },
     {
       "id": "ap-c2-007",
@@ -161,7 +185,11 @@
       ],
       "dificultad": "facil",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 493"
+      "fuente": "Robbins 10e, p. 493",
+      "respuesta_modelo": "Esclerosis de la media de Mönckeberg: calcificación medial de arterias musculares en mayores de 50 años, visible como riel calcificado. No ocluye la luz, no da síntomas y no requiere tratamiento.",
+      "palabra_clave": "calcificación de la media",
+      "trampa": "llamarla ateroesclerosis por la calcificación: Mönckeberg es medial, no intimal, y no ocluye.",
+      "subtema": "Arterioesclerosis"
     },
     {
       "id": "ap-c2-008",
@@ -184,7 +212,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 494, 501"
+      "fuente": "Robbins 10e, p. 494, 501",
+      "respuesta_modelo": "Placa de ateroma: lesión intimal elevada, amarillenta y excéntrica, con cubierta fibrosa de colágeno y células musculares lisas sobre un núcleo necrótico con lípidos, colesterol cristalino, fibrina y células espumosas.",
+      "palabra_clave": "cubierta fibrosa y núcleo necrótico",
+      "trampa": "elegir el engrosamiento circunferencial: la placa madura es excéntrica y tiene núcleo necrótico.",
+      "subtema": "Ateroesclerosis"
     },
     {
       "id": "ap-c2-009",
@@ -207,7 +239,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 499, 501"
+      "fuente": "Robbins 10e, p. 499, 501",
+      "respuesta_modelo": "Estría grasa: mácula amarilla plana de macrófagos espumosos, presente desde la adolescencia incluso sin factores de riesgo. Placa: lesión elevada con cubierta fibrosa, núcleo lipídico y calcificación tardía.",
+      "palabra_clave": "plana vs elevada",
+      "trampa": "creer que la estría grasa es la placa temprana elevada: es plana y no obstruye.",
+      "subtema": "Ateroesclerosis"
     },
     {
       "id": "ap-c2-010",
@@ -230,7 +266,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 497"
+      "fuente": "Robbins 10e, p. 497",
+      "respuesta_modelo": "Primer paso: lesión o disfunción endotelial con aumento de permeabilidad y adhesión de leucocitos. Luego se acumulan LDL oxidadas, se forman células espumosas, migran y proliferan células musculares lisas y se deposita matriz; la calcificación es tardía.",
+      "palabra_clave": "disfunción endotelial",
+      "trampa": "empezar por la acumulación de LDL: sin endotelio disfuncional la lipoproteína no penetra ni se retiene en la íntima.",
+      "subtema": "Ateroesclerosis"
     },
     {
       "id": "ap-c2-011",
@@ -253,7 +293,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 501"
+      "fuente": "Robbins 10e, p. 501",
+      "respuesta_modelo": "Aorta abdominal inferior e ilíacas > coronarias > poplíteas > carótidas internas y polígono de Willis. Las extremidades superiores y las arterias mesentérica y renal, salvo sus orígenes, se preservan.",
+      "palabra_clave": "aorta abdominal primero",
+      "trampa": "poner las coronarias en primer lugar: son el segundo lecho en frecuencia, después de la aorta abdominal e ilíacas.",
+      "subtema": "Ateroesclerosis"
     },
     {
       "id": "ap-c2-012",
@@ -276,7 +320,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 503"
+      "fuente": "Robbins 10e, p. 503",
+      "respuesta_modelo": "Placa vulnerable: cubierta fibrosa fina, núcleo lipídico grande e inflamación densa, con metaloproteinasas de macrófagos que degradan el colágeno. La estable tiene cubierta gruesa de colágeno denso y núcleo pequeño.",
+      "palabra_clave": "cubierta fina",
+      "trampa": "igualar gravedad con grado de estenosis: la placa que rompe suele ser no crítica y de cubierta fina.",
+      "subtema": "Ateroesclerosis"
     },
     {
       "id": "ap-c2-013",
@@ -299,7 +347,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 502"
+      "fuente": "Robbins 10e, p. 502",
+      "respuesta_modelo": "Estenosis crítica coronaria: 70-75% de reducción del área luminal. Aparece angina estable de esfuerzo y, con el tiempo, circulación colateral; por debajo de ese umbral el flujo aún alcanza en reposo.",
+      "palabra_clave": "70-75% del área",
+      "trampa": "usar 50% como umbral: la estenosis crítica se mide por área y corresponde a 70-75%.",
+      "subtema": "Ateroesclerosis"
     },
     {
       "id": "ap-c2-014",
@@ -322,7 +374,11 @@
       ],
       "dificultad": "dificil",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 503"
+      "fuente": "Robbins 10e, p. 503",
+      "respuesta_modelo": "La placa vulnerable suele ser una estenosis leve o moderada, excéntrica, que no reduce la luz lo suficiente para verse en la angiografía. La rotura y la trombosis, no el grado de estenosis, precipitan el infarto.",
+      "palabra_clave": "placa no crítica",
+      "trampa": "culpar a una estenosis crítica omitida: el infarto nace con frecuencia de lesiones que no eran críticas.",
+      "subtema": "Ateroesclerosis"
     },
     {
       "id": "ap-c2-015",
@@ -345,7 +401,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 504-505"
+      "fuente": "Robbins 10e, p. 504-505",
+      "respuesta_modelo": "Verdadero: dilatación con las tres capas presentes pero atenuadas. Seudoaneurisma: hematoma pulsátil extravascular comunicado con la luz. Disección: sangre que diseca la media y forma un conducto, sin ser un aneurisma de pared completa.",
+      "palabra_clave": "pared completa vs hematoma vs media",
+      "trampa": "llamar seudoaneurisma a cualquier rotura contenida y olvidar que el verdadero conserva las tres capas.",
+      "subtema": "Aneurismas y disección"
     },
     {
       "id": "ap-c2-016",
@@ -368,7 +428,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 506"
+      "fuente": "Robbins 10e, p. 506",
+      "respuesta_modelo": "AAA: dilatación infrarrenal, entre las arterias renales y la bifurcación aórtica, sacular o fusiforme, mayor de 3 cm, con trombo mural mal organizado y a menudo aneurismas ilíacos menores. Puede ocluir los orígenes de las arterias renales y mesentéricas.",
+      "palabra_clave": "infrarrenal con trombo mural",
+      "trampa": "asignarle un trombo bien organizado o localizarlo sobre las renales: el AAA típico es infrarrenal y de trombo mal organizado.",
+      "subtema": "Aneurismas y disección"
     },
     {
       "id": "ap-c2-017",
@@ -391,7 +455,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 505"
+      "fuente": "Robbins 10e, p. 505",
+      "respuesta_modelo": "En Marfan, la fibrilina defectuosa no secuestra TGF-β; la señalización excesiva de TGF-β degrada la matriz y debilita la media. Loeys-Dietz afecta los receptores de TGF-β o SMAD3 y puede romper con aneurismas pequeños.",
+      "palabra_clave": "TGF-β no secuestrado",
+      "trampa": "atribuir Marfan solo a un defecto mecánico de la fibrilina: la pérdida de secuestro de TGF-β es el eje patogénico.",
+      "subtema": "Aneurismas y disección"
     },
     {
       "id": "ap-c2-018",
@@ -414,7 +482,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 507"
+      "fuente": "Robbins 10e, p. 507",
+      "respuesta_modelo": "El desgarro intimal inicial de la disección aórtica se ubica en la aorta ascendente, a menos de 10 cm de la válvula aórtica; el hematoma diseca los planos laminares del tercio externo de la media o la unión media-adventicia.",
+      "palabra_clave": "desgarro intimal ascendente",
+      "trampa": "situar el desgarro en la descendente por el dolor dorsal: el punto de partida habitual es la ascendente, cerca de la válvula.",
+      "subtema": "Aneurismas y disección"
     },
     {
       "id": "ap-c2-019",
@@ -437,7 +509,11 @@
       ],
       "dificultad": "dificil",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 511-512"
+      "fuente": "Robbins 10e, p. 511-512",
+      "respuesta_modelo": "Arteritis de células gigantes: inflamación granulomatosa con linfocitos T y macrófagos centrada en la membrana elástica interna, fragmentación elástica y células gigantes en cerca del 75% de las biopsias adecuadas. Las lesiones son focales, con segmentos normales intercalados.",
+      "palabra_clave": "granuloma en la elástica interna",
+      "trampa": "exigir células gigantes para el diagnóstico: faltan en un cuarto de las biopsias adecuadas.",
+      "subtema": "Vasculitis"
     },
     {
       "id": "ap-c2-020",
@@ -460,7 +536,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 517"
+      "fuente": "Robbins 10e, p. 517",
+      "respuesta_modelo": "La trombosis superficial varicosa rara vez emboliza. La TVP de las venas profundas de la pierna es la fuente principal de tromboembolismo pulmonar y explica más del 90% de la enfermedad venosa clínica.",
+      "palabra_clave": "profunda emboliza",
+      "trampa": "temer embolia por una variz trombosada superficial: el riesgo real está en la TVP.",
+      "subtema": "Venas y vasos linfáticos"
     },
     {
       "id": "ap-c2-021",
@@ -483,7 +563,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P3",
-      "fuente": "Robbins 10e, p. 520"
+      "fuente": "Robbins 10e, p. 520",
+      "respuesta_modelo": "Tumor glómico: benigno, muy doloroso, bajo la uña; deriva de células musculares lisas modificadas de los cuerpos glómicos, no de células endoteliales. La resección es curativa.",
+      "palabra_clave": "células musculares lisas",
+      "trampa": "clasificarlo como tumor endotelial: el glómico viene de células musculares lisas modificadas.",
+      "subtema": "Tumores vasculares"
     },
     {
       "id": "ap-c2-382",
@@ -506,7 +590,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 486"
+      "fuente": "Robbins 10e, p. 486",
+      "respuesta_modelo": "Arterias elásticas: media laminar de elastina y CML, que amortigua el pulso. Arterias musculares: CML circunferenciales con vasoconstricción regulada por el sistema nervioso autónomo y factores metabólicos locales.",
+      "palabra_clave": "láminas de elastina",
+      "trampa": "igualar grosor y composición: la diferencia está en la organización laminar de la elastina, no en el número de capas.",
+      "subtema": "Estructura y función vasculares"
     },
     {
       "id": "ap-c2-383",
@@ -529,7 +617,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 491"
+      "fuente": "Robbins 10e, p. 491",
+      "respuesta_modelo": "Angiotensina II: contracción vascular, estímulo de la aldosterona y mayor reabsorción tubular de sodio. La ECA endotelial la genera desde la angiotensina I; los péptidos natriuréticos se oponen a sus efectos.",
+      "palabra_clave": "aldosterona y retención de sodio",
+      "trampa": "atribuirle natriuresis: la angiotensina II retiene sodio; los péptidos natriuréticos son los que lo eliminan.",
+      "subtema": "Regulación de la presión arterial"
     },
     {
       "id": "ap-c2-384",
@@ -552,7 +644,11 @@
       ],
       "dificultad": "dificil",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 492"
+      "fuente": "Robbins 10e, p. 492",
+      "respuesta_modelo": "Síndrome de Liddle: mutación activante del canal epitelial de sodio, con reabsorción distal aumentada e hipertensión sensible a la sal. Es una de las formas monogénicas de hipertensión secundaria.",
+      "palabra_clave": "canal ENaC activado",
+      "trampa": "confundirlo con hiperaldosteronismo: aquí el canal está activado de forma constitutiva y no hay adenoma.",
+      "subtema": "Regulación de la presión arterial"
     },
     {
       "id": "ap-c2-385",
@@ -575,7 +671,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 493"
+      "fuente": "Robbins 10e, p. 493",
+      "respuesta_modelo": "Hipertensión pulmonar: engrosamiento fibrótico de la íntima y, en casos avanzados, hiperplasia de la media de las arterias pulmonares, como respuesta a presión y flujo elevados.",
+      "palabra_clave": "fibrosis intimal e hiperplasia medial",
+      "trampa": "atribuirle la piel de cebolla: esa lesión es sistémica y propia de la hipertensión maligna.",
+      "subtema": "Enfermedad vascular hipertensiva"
     },
     {
       "id": "ap-c2-386",
@@ -598,7 +698,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 493"
+      "fuente": "Robbins 10e, p. 493",
+      "respuesta_modelo": "Hiperplasia fibromuscular de la íntima: cicatriz fibromuscular de CML y matriz en arterias musculares tras inflamación o lesión mecánica, responsable de la reestenosis de las endoprótesis.",
+      "palabra_clave": "respuesta reparativa intimal",
+      "trampa": "llamarla ateroesclerosis: aquí no hay núcleo lipídico ni cubierta, sino cicatriz fibromuscular.",
+      "subtema": "Arterioesclerosis"
     },
     {
       "id": "ap-c2-387",
@@ -621,7 +725,11 @@
       ],
       "dificultad": "dificil",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 498"
+      "fuente": "Robbins 10e, p. 498",
+      "respuesta_modelo": "El flujo laminar induce KLF2, que activa genes ateroprotectores; la turbulencia de bifurcaciones y orígenes favorece la placa. Las estatinas aumentan KLF2 y parte de su beneficio pasa por esa vía.",
+      "palabra_clave": "KLF2 y flujo laminar",
+      "trampa": "invertir el sentido: el flujo laminar protege y la turbulencia predispone.",
+      "subtema": "Ateroesclerosis"
     },
     {
       "id": "ap-c2-388",
@@ -644,7 +752,11 @@
       ],
       "dificultad": "dificil",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 498"
+      "fuente": "Robbins 10e, p. 498",
+      "respuesta_modelo": "La LDL oxidada se capta por receptores depuradores, que carecen de regulación negativa por colesterol; el macrófago se llena y se vuelve célula espumosa. El receptor de LDL no media esta captación.",
+      "palabra_clave": "receptores depuradores",
+      "trampa": "elegir el receptor de LDL: ese se regula a la baja con el colesterol; los depuradores no.",
+      "subtema": "Ateroesclerosis"
     },
     {
       "id": "ap-c2-389",
@@ -667,7 +779,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 502"
+      "fuente": "Robbins 10e, p. 502",
+      "respuesta_modelo": "Rotura: expone el núcleo lipídico y el material trombógeno, con trombosis frecuentemente oclusiva total. Erosión: expone la membrana basal subendotelial y trombosa menos a menudo de forma total.",
+      "palabra_clave": "núcleo vs membrana basal",
+      "trampa": "creer que la erosión trombosa más que la rotura: la rotura suele dar oclusión total.",
+      "subtema": "Ateroesclerosis"
     },
     {
       "id": "ap-c2-390",
@@ -690,7 +806,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 505"
+      "fuente": "Robbins 10e, p. 505",
+      "respuesta_modelo": "Ehlers-Danlos vascular: colágeno III defectuoso, pared de mala calidad intrínseca y predisposición a aneurisma y rotura. La degeneración quística de la media es el hallazgo común e inespecífico.",
+      "palabra_clave": "colágeno III defectuoso",
+      "trampa": "atribuirlo a TGF-β: esa vía explica Marfan y Loeys-Dietz, no el defecto del colágeno III.",
+      "subtema": "Aneurismas y disección"
     },
     {
       "id": "ap-c2-391",
@@ -713,7 +833,11 @@
       ],
       "dificultad": "dificil",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 505"
+      "fuente": "Robbins 10e, p. 505",
+      "respuesta_modelo": "Aneurisma sifilítico: endoarteritis obliterante de los vasa vasorum de la aorta torácica con isquemia de la media. Es una isquemia externa; el aneurisma micótico, en cambio, es una infección directa de la pared.",
+      "palabra_clave": "isquemia de los vasa vasorum",
+      "trampa": "confundirlo con el micótico: allí hay infección directa, aquí isquemia por oclusión de los vasa vasorum.",
+      "subtema": "Aneurismas y disección"
     },
     {
       "id": "ap-c2-392",
@@ -736,7 +860,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 512"
+      "fuente": "Robbins 10e, p. 512",
+      "respuesta_modelo": "Arteritis de Takayasu: vasculitis granulomatosa transmural fibrosante del cayado aórtico y sus grandes ramas en menores de 50 años, con estenosis, pulsos débiles e hipertensión por compromiso renal. Su histología es indistinguible de la de células gigantes.",
+      "palabra_clave": "cayado aórtico en menor de 50",
+      "trampa": "elegir células gigantes por la histología: comparten morfología y solo la edad y el territorio permiten separarlas.",
+      "subtema": "Vasculitis"
     },
     {
       "id": "ap-c2-393",
@@ -759,7 +887,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 513"
+      "fuente": "Robbins 10e, p. 513",
+      "respuesta_modelo": "PAN: necrosis fibrinoide transmural segmentaria de arterias musculares pequeñas y medianas, con lesiones de distintas edades, aneurismas y trombosis. Respeta el pulmón, carece de ANCA y un tercio tiene hepatitis B crónica.",
+      "palabra_clave": "lesiones de distintas edades",
+      "trampa": "asignarle ANCA: la PAN es la vasculitis necrosante clásica sin ANCA.",
+      "subtema": "Vasculitis"
     },
     {
       "id": "ap-c2-394",
@@ -782,7 +914,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 513"
+      "fuente": "Robbins 10e, p. 513",
+      "respuesta_modelo": "Enfermedad de Kawasaki: arteritis aguda de vasos grandes y medianos en lactantes, con compromiso mucocutáneo y ganglionar cervical. Los aneurismas coronarios que trombosan o rompen son su complicación principal.",
+      "palabra_clave": "síndrome mucocutáneo ganglionar",
+      "trampa": "quedarse con fiebre reumática: allí la lesión es valvular por estreptococo, no una arteritis coronaria aneurismática.",
+      "subtema": "Vasculitis"
     },
     {
       "id": "ap-c2-395",
@@ -805,7 +941,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 514"
+      "fuente": "Robbins 10e, p. 514",
+      "respuesta_modelo": "GPV: granulomas necrosantes respiratorios, vasculitis de vasos pequeños y medianos y glomerulonefritis necrosante con semilunas. ANCA-PR3 en hasta 95%, nódulos pulmonares cavitados y necrosis geográfica de la vía aérea superior.",
+      "palabra_clave": "triada respiratoria, vascular y renal",
+      "trampa": "confundirla con Churg-Strauss: esa suma asma, eosinofilia y granulomas extravasculares.",
+      "subtema": "Vasculitis"
     },
     {
       "id": "ap-c2-396",
@@ -828,7 +968,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 515"
+      "fuente": "Robbins 10e, p. 515",
+      "respuesta_modelo": "Tromboangitis obliterante: inflamación segmentaria trombosante de arterias tibiales y radiales en fumadores jóvenes, con microabscesos en el trombo e inflamación granulomatosa que envuelve venas y nervios contiguos.",
+      "palabra_clave": "microabscesos en el trombo",
+      "trampa": "descartarla por la edad si hay ateroesclerosis: en un fumador joven con tibiales y microabscesos el diagnóstico es Buerger.",
+      "subtema": "Vasculitis"
     },
     {
       "id": "ap-c2-397",
@@ -851,7 +995,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P2",
-      "fuente": "Robbins 10e, p. 516"
+      "fuente": "Robbins 10e, p. 516",
+      "respuesta_modelo": "Raynaud primario: simétrico, bilateral, benigno, por hiperreactividad de las CML, sin enfermedad asociada. Secundario: asimétrico, progresivo, con LES, esclerodermia, Buerger o ateroesclerosis de base.",
+      "palabra_clave": "simétrico benigno vs asimétrico",
+      "trampa": "creer que el primario progresa a necrosis: las úlceras y la gangrena son propias del secundario.",
+      "subtema": "Hiperreactividad vascular"
     },
     {
       "id": "ap-c2-398",
@@ -874,7 +1022,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 521"
+      "fuente": "Robbins 10e, p. 521",
+      "respuesta_modelo": "Sarcoma de Kaposi: neoplasia vascular por VHH-8, con fases de mácula, placa y nódulo. El nódulo muestra células fusiformes, hendiduras con eritrocitos y glóbulos hialinos de eritrocitos degenerados.",
+      "palabra_clave": "VHH-8",
+      "trampa": "atribuirlo al EBV por ser el otro herpesvirus linfotrópico clásico: el agente del Kaposi es el VHH-8.",
+      "subtema": "Tumores vasculares"
     }
   ]
 }

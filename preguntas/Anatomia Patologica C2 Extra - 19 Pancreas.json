@@ -24,7 +24,11 @@
       "dificultad": "media",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 883",
-      "diapo": "Clase 19, diapo 5"
+      "diapo": "Clase 19, diapo 5",
+      "respuesta_modelo": "Obstrucción ductal por cálculo, tumor o parásito, con aumento de la presión, edema intersticial, flujo sanguíneo alterado e isquemia; la lesión acinar resultante activa las enzimas y desencadena la pancreatitis aguda.",
+      "palabra_clave": "obstrucción ductal, isquemia acinar",
+      "trampa": "Atribuir el daño inicial a la activación enzimática directa por el cálculo, cuando la vía mecánica pasa primero por edema e isquemia.",
+      "subtema": "Pancreatitis aguda"
     },
     {
       "id": "ap-c2e-228",
@@ -48,7 +52,11 @@
       "dificultad": "dificil",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 884",
-      "diapo": "Clase 19, diapo 5"
+      "diapo": "Clase 19, diapo 5",
+      "respuesta_modelo": "Las proenzimas derivadas al compartimento lisosómico se activan por catepsinas y rompen el lisosoma; la vía está bien demostrada en modelos, pero su relevancia en la pancreatitis aguda humana no está aclarada.",
+      "palabra_clave": "transporte intracelular, catepsinas",
+      "trampa": "Confundirla con la lesión acinar primaria por calcio, que actúa sobre la autoactivación de la tripsina y no sobre el tráfico de proenzimas.",
+      "subtema": "Pancreatitis aguda"
     },
     {
       "id": "ap-c2e-229",
@@ -72,7 +80,11 @@
       "dificultad": "media",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 885",
-      "diapo": "Clase 19, diapo 6"
+      "diapo": "Clase 19, diapo 6",
+      "respuesta_modelo": "Cinco alteraciones: fuga microvascular y edema, necrosis grasa, inflamación aguda, autodigestión del parénquima y destrucción de vasos con hemorragia intersticial. Varían desde la pancreatitis intersticial leve hasta la necrosante hemorrágica.",
+      "palabra_clave": "alteraciones básicas, autodigestión",
+      "trampa": "Elegir solo necrosis y hemorragia, que definen la forma grave, y omitir el edema y la inflamación de las formas limitadas.",
+      "subtema": "Pancreatitis aguda"
     },
     {
       "id": "ap-c2e-230",
@@ -96,7 +108,11 @@
       "dificultad": "media",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 886",
-      "diapo": "Clase 19, diapo 10"
+      "diapo": "Clase 19, diapo 10",
+      "respuesta_modelo": "La atrofia y fibrosis destruyen el parénquima exocrino, pero los islotes quedan relativamente preservados dentro de la esclerosis y pueden fusionarse e hipertrofiarse; la pérdida endocrina se suma en fases avanzadas.",
+      "palabra_clave": "islotes conservados, esclerosis",
+      "trampa": "Suponer que la pancreatitis crónica destruye ambos parénquimas en paralelo, cuando el exocrino se pierde primero y el endocrino solo en etapas tardías.",
+      "subtema": "Pancreatitis crónica"
     },
     {
       "id": "ap-c2e-231",
@@ -120,7 +136,11 @@
       "dificultad": "media",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 886-887",
-      "diapo": "Clase 19, diapo 10"
+      "diapo": "Clase 19, diapo 10",
+      "respuesta_modelo": "Pancreatitis autoinmunitaria tipo 1: fibrosis estoriforme, flebitis obliterante y denso infiltrado linfoplasmocitario con células plasmáticas IgG4 positivas, en una enfermedad sistémica relacionada con IgG.",
+      "palabra_clave": "IgG4, fibrosis estoriforme",
+      "trampa": "Asignarle las lesiones epiteliales granulocíticas, que son el sello del tipo 2 y no del tipo 1.",
+      "subtema": "Pancreatitis autoinmunitaria"
     },
     {
       "id": "ap-c2e-232",
@@ -144,7 +164,11 @@
       "dificultad": "media",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 888",
-      "diapo": "Clase 19, diapo 12"
+      "diapo": "Clase 19, diapo 12",
+      "respuesta_modelo": "Quistes congénitos: uniloculares, de pared delgada, con epitelio cúbico uniforme y cápsula fibrosa, originados por desarrollo anómalo de los conductos; pueden asociarse a enfermedad renal poliquística autosómica dominante o a von Hippel-Lindau.",
+      "palabra_clave": "quiste congénito, epitelio cúbico",
+      "trampa": "Confundirlos con el seudoquiste, que carece de revestimiento epitelial y siempre sigue a necrosis grasa previa.",
+      "subtema": "Quistes no neoplásicos"
     },
     {
       "id": "ap-c2e-233",
@@ -168,7 +192,11 @@
       "dificultad": "media",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 889",
-      "diapo": "Clase 19, diapo 17"
+      "diapo": "Clase 19, diapo 17",
+      "respuesta_modelo": "Neoplasia quística mucinosa: quistes grandes con mucina firme, epitelio cilíndrico mucinoso y estroma denso de tipo ovárico, casi siempre en la cola de mujeres; es precursora de carcinoma. La serosa es microquística, con epitelio cúbico sin atipia y casi siempre benigna.",
+      "palabra_clave": "estroma ovárico, mucina firme",
+      "trampa": "Quedarse con el tamaño del quiste y no con el estroma de tipo ovárico, que es el criterio histológico discriminante.",
+      "subtema": "Neoplasias quísticas"
     },
     {
       "id": "ap-c2e-234",
@@ -192,7 +220,11 @@
       "dificultad": "dificil",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 889",
-      "diapo": "Clase 19, diapo 18"
+      "diapo": "Clase 19, diapo 18",
+      "respuesta_modelo": "Neoplasia mucinosa papilar intraductal: proliferación papilar mucinosa intraductal con dilatación del conducto principal, extensión a conductos menores y sin estroma de tipo ovárico; es una lesión precursora de carcinoma.",
+      "palabra_clave": "papilar intraductal, conducto principal",
+      "trampa": "Confundirla con la neoplasia quística mucinosa; ambas son mucinosas y precursoras, pero solo la intraductal carece de estroma ovárico y crece dentro de un conducto.",
+      "subtema": "Neoplasias quísticas"
     },
     {
       "id": "ap-c2e-235",
@@ -216,7 +248,11 @@
       "dificultad": "media",
       "prioridad": "P1",
       "fuente": "Robbins 10e, p. 890",
-      "diapo": "Clase 19, diapo 19"
+      "diapo": "Clase 19, diapo 19",
+      "respuesta_modelo": "Neoplasia intraepitelial pancreática: proliferación epitelial no infiltrante de los conductos pequeños, precursora de la mayoría de los adenocarcinomas pancreáticos. Sus células tienen telómeros muy acortados y acumulan KRAS, luego CDKN2A y al final TP53, SMAD4 y BRCA2.",
+      "palabra_clave": "PanIN, no infiltrante",
+      "trampa": "Llamarla carcinoma in situ infiltrante: la PanIN de alto grado equivale a carcinoma in situ, pero la membrana basal permanece intacta.",
+      "subtema": "Carcinoma pancreático"
     },
     {
       "id": "ap-c2e-236",
@@ -240,7 +276,11 @@
       "dificultad": "dificil",
       "prioridad": "P2",
       "fuente": "Robbins 10e, p. 893",
-      "diapo": "Clase 19, diapo 22"
+      "diapo": "Clase 19, diapo 22",
+      "respuesta_modelo": "La desmoplasia aporta colágeno denso que forma gran parte de la masa, por lo que la biopsia con aguja puede subestimar el tumor y cuesta separar un carcinoma bien diferenciado de glándulas benignas con atipia y fibrosis de la pancreatitis crónica.",
+      "palabra_clave": "desmoplasia, biopsia con aguja",
+      "trampa": "Creer que la fibrosis es solo un hallazgo estético: reduce la proporción de células tumorales en la muestra y genera falsos negativos.",
+      "subtema": "Carcinoma pancreático"
     }
   ]
 }
