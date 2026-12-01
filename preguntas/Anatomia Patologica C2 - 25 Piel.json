@@ -50,17 +50,17 @@
     },
     {
       "id": "ap-c2-342",
-      "enunciado": "¿Cómo se interpreta un nevo displásico aislado frente al síndrome de nevos displásicos múltiples?",
+      "enunciado": "En la biopsia de un nevo displásico, ¿qué conjunto de hallazgos sostiene el diagnóstico?",
       "alternativas": [
-        "Ambos son premalignos obligados y obligan a extirpar todas las lesiones.",
-        "El aislado ya es un melanoma in situ; el síndrome solo aumenta el número de lunares.",
-        "El síndrome depende de PTCH y el nevo aislado de TP53, con riesgo cercano al 5%.",
-        "El aislado se hereda de forma autosómica dominante; el síndrome es esporádico y benigno.",
-        "El aislado tiene riesgo muy bajo; el síndrome supera el 50% de melanoma a los 60 años."
+        "Nidos redondeados de células névicas en las puntas de las crestas interpapilares, sin atipia citológica.",
+        "Hiperplasia melanocítica lineal limitada a la capa sobre la membrana basal, sin formación de nidos.",
+        "Células névicas que descienden a la dermis y se neurotizan en la porción profunda.",
+        "Melanocitos de densidad normal con melanina aumentada dentro de los queratinocitos basales.",
+        "Atipia citológica con fibrosis laminar de la dermis y componente compuesto asimétrico."
       ],
       "respuesta": 4,
-      "pista": "La mayoría de los nevos displásicos nunca progresa.",
-      "argumento": "El nevo displásico aislado es sobre todo un marcador de riesgo y su transformación es muy baja; en el síndrome familiar autosómico dominante, con pérdida de CDKN2A, el riesgo de melanoma supera el 50% a los 60 años. Llamarlo premaligno obligado o melanoma in situ exagera el riesgo; PTCH y TP53 pertenecen a otros tumores; invertir la herencia confunde el síndrome con la forma esporádica.",
+      "pista": "El diagnóstico se arma con la constelación de hallazgos, no con un criterio aislado.",
+      "argumento": "El nevo displásico combina un componente compuesto central elevado, un anillo periférico plano y asimétrico, atipia citológica con núcleos oscuros irregulares y fibrosis lineal o laminar de la dermis subyacente. Los nidos en las crestas sin atipia son el nevo de la unión; la hiperplasia melanocítica lineal sin nidos es el lentigo; la neurotización en profundidad es del nevo intradérmico; la melanina aumentada con melanocitos normales define la peca.",
       "tipo": "directa",
       "tags": [
         "c2",
@@ -69,21 +69,21 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 1137-1138"
+      "fuente": "Robbins 10e, p. 1139"
     },
     {
       "id": "ap-c2-343",
-      "enunciado": "¿Cuál es el cáncer cutáneo más mortal y cuál es su factor de riesgo más importante?",
+      "enunciado": "En la porción profunda de un melanoma, ¿qué hallazgo celular lo separa de un nevo?",
       "alternativas": [
-        "El carcinoma basocelular; la exposición solar acumulada durante toda la vida.",
-        "El melanoma; las quemaduras intensas periódicas al inicio de la vida.",
-        "El carcinoma epidermoide; la inmunodepresión crónica por trasplante.",
-        "El melanoma; la exposición solar continua sin quemaduras previas.",
-        "El carcinoma basocelular; la radiación ionizante de origen ocupacional."
+        "Las células disminuyen de tamaño y se agrupan en nidos pequeños y profundos, con maduración.",
+        "Las células son grandes, sin maduración ni neurotización, con nucléolos eosinófilos.",
+        "Las células adoptan un patrón estoriforme y adelgazan la epidermis que las cubre.",
+        "Los melanocitos forman nidos en las crestas y dejan cuerpos coloides en la unión.",
+        "Las células se ordenan en empalizada periférica dentro de un estroma mucinoso."
       ],
       "respuesta": 1,
-      "pista": "El tumor que más muertes causa no es el más frecuente.",
-      "argumento": "El melanoma es el más mortal de los cánceres cutáneos y su factor de riesgo más importante son las quemaduras intensas periódicas en etapas tempranas, más que la exposición acumulada. El basocelular es el más frecuente pero casi nunca metastatiza; el epidermoide es el segundo solar y se asocia a inmunodepresión, no al melanoma; la exposición continua sin quemaduras describe mejor el riesgo del epidermoide.",
+      "pista": "La lesión maligna no imita lo que hace el nevo en la profundidad.",
+      "argumento": "El melanoma carece de maduración o neurotización en su porción profunda y sus células son grandes, con núcleos irregulares, cromatina periférica y nucléolos eosinófilos prominentes. La reducción de tamaño con nidos profundos es la maduración del nevo benigno; el patrón estoriforme con epidermis adelgazada es del dermatofibrosarcoma protuberante; los nidos en crestas con cuerpos coloides mezclan nevo de la unión con liquen plano; la empalizada periférica y el estroma mucinoso son del carcinoma basocelular.",
       "tipo": "directa",
       "tags": [
         "c2",
@@ -92,21 +92,21 @@
       ],
       "dificultad": "facil",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 1139"
+      "fuente": "Robbins 10e, p. 1141"
     },
     {
       "id": "ap-c2-344",
-      "enunciado": "¿Cuál es el gen mutado más frecuente en el melanoma esporádico y en qué proporción aparece?",
+      "enunciado": "En el melanoma familiar, ¿qué efecto tiene la pérdida de CDKN2A sobre el control del ciclo celular?",
       "alternativas": [
-        "BRAF, en cerca del 70% de los casos.",
-        "CDKN2A, en cerca del 70% de los casos.",
-        "RAS, en cerca del 70% de los casos.",
-        "TERT, en cerca del 70% de los casos.",
-        "PTEN, en cerca del 70% de los casos."
+        "Pierde PTCH y libera a SMO, que activa GLI1 y sostiene la proliferación del clon.",
+        "Pierde BRAF y deja la vía MAPK sin señal de crecimiento ni supervivencia.",
+        "Gana copias del promotor de TERT y acorta los telómeros de las células tumorales.",
+        "Pierde p16 y deja libre a CDK4/6 sobre RB; pierde ARF y MDM2 degrada p53.",
+        "Pierde COL1A1 y genera un asa autocrina de PDGFβ en las células fusiformes."
       ],
       "respuesta": 3,
-      "pista": "El gen más mutado no es una cinasa de la vía MAPK.",
-      "argumento": "El promotor de TERT aparece mutado en cerca del 70% de los melanomas esporádicos y es el gen más frecuente; BRAF va en 40-50%, RAS en 15-20%, CDKN2A en cerca del 40% de las familias y PTEN se pierde sobre todo en tumores con BRAF mutado. Las otras opciones asignan el 70% a genes con frecuencias menores.",
+      "pista": "El locus codifica dos productos que frenan el ciclo por vías distintas.",
+      "argumento": "CDKN2A codifica p16, que inhibe CDK4 y CDK6 y mantiene el freno sobre RB, y p14ARF, que retiene a MDM2 y deja actuar a p53; al perderse ambas vías, el melanocito prolifera sin control del ciclo y escapa de la senescencia. PTCH con SMO y GLI1 es la vía Hedgehog del basocelular; BRAF mutado es una ganancia de función, no una pérdida; las mutaciones de TERT están en el promotor y alargan los telómeros; COL1A1-PDGFβ es la translocación del dermatofibrosarcoma.",
       "tipo": "directa",
       "tags": [
         "c2",
@@ -115,7 +115,7 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 1140"
+      "fuente": "Robbins 10e, p. 1139-1140"
     },
     {
       "id": "ap-c2-345",

@@ -418,17 +418,17 @@
     },
     {
       "id": "ap-c2-068",
-      "enunciado": "¿Qué subtipo de linfoma de Hodgkin clásico se asocia a VEB en cerca del 70% y predomina en etapas avanzadas?",
+      "enunciado": "¿Qué hallazgo histológico caracteriza al subtipo de celularidad mixta del linfoma de Hodgkin?",
       "alternativas": [
-        "Esclerosis nodular con células lagunares",
-        "Rico en linfocitos con células mononucleares",
-        "Depleción linfocítica con abundantes Reed-Sternberg",
-        "Predominio linfocítico nodular con células en palomita de maíz",
-        "Celularidad mixta con infiltrado polimorfo"
+        "Bandas de colágeno que dividen el ganglio en nódulos",
+        "Nódulos de linfocitos B con células en palomita de maíz",
+        "Infiltrado polimorfo con Reed-Sternberg y mononucleares",
+        "Escasez de linfocitos con Reed-Sternberg pleomorfas",
+        "Folículos con centros germinales y macrófagos de cuerpos tingible"
       ],
-      "respuesta": 4,
-      "pista": "El subtipo más frecuente rara vez es VEB positivo; este no es el más frecuente.",
-      "argumento": "Celularidad mixta: VEB en 70%, más de la mitad en estadios III-IV y síntomas sistémicos. La esclerosis nodular es la más frecuente (65-70%) y rara vez VEB positiva. Rico en linfocitos tiene VEB en 40%. Depleción linfocítica supera el 90% de VEB, pero es menos del 5% y aparece en ancianos o VIH. Predominio linfocítico nodular es CD20+ y CD15−/CD30−.",
+      "respuesta": 2,
+      "pista": "Mire el fondo celular y cuente las Reed-Sternberg mononucleares.",
+      "argumento": "Celularidad mixta: infiltrado heterogéneo de linfocitos T, eosinófilos, células plasmáticas y macrófagos con Reed-Sternberg diagnósticas y mononucleares abundantes, sin bandas de colágeno. Las bandas de colágeno en nódulos son de la esclerosis nodular. Los nódulos de linfocitos B con células en palomita de maíz definen el predominio linfocítico nodular. La escasez de linfocitos con Reed-Sternberg pleomorfas es la depleción linfocítica. Los folículos con centros germinales y cuerpos tingible son de una hiperplasia folicular reactiva.",
       "tipo": "directa",
       "tags": [
         "c2",
@@ -487,17 +487,17 @@
     },
     {
       "id": "ap-c2-071",
-      "enunciado": "¿Qué define a la LMC y qué porcentaje de blastos suele tener en sangre?",
+      "enunciado": "¿Qué hallazgo medular y de sangre periférica caracteriza a la LMC?",
       "alternativas": [
-        "JAK2 V617F con más de 20% de blastos en sangre periférica",
-        "t(8;21) con más de 30% de blastos y cuerpos de Auer",
-        "PML-RARA con 15% de blastos y coagulación intravascular diseminada",
-        "BCR-ABL con 210 kDa y menos de 10% de blastos",
-        "CALR mutado con blastos entre 10 y 19%"
+        "Médula hipercelular con granulocitos maduros y basofilia",
+        "Médula hipocelular con fibrosis difusa y dacriocitos en sangre",
+        "Médula con displasia de cuatro estirpes y blastos sobre 20%",
+        "Médula con megacariocitos pawn ball y sideroblastos en anillo",
+        "Médula con linfocitos pequeños y centros de proliferación"
       ],
-      "respuesta": 3,
-      "pista": "El cromosoma Philadelphia y una cifra de blastos que aún no es crisis.",
-      "argumento": "LMC: BCR-ABL con tirosina cinasa de 210 kDa y blastos bajo 10%; la crisis blástica llega después. JAK2 V617F es de la policitemia vera. t(8;21) es una LMA. PML-RARA es la promielocítica. CALR corresponde a trombocitosis esencial o mielofibrosis.",
+      "respuesta": 0,
+      "pista": "Mire la serie granulocítica, los basófilos y los blastos escasos.",
+      "argumento": "LMC: médula intensamente hipercelular por precursores granulocíticos en maduración, con eosinófilos y basófilos aumentados, megacariocitos pequeños displásicos e histiocitos mar azul; en sangre, leucocitosis con blastos bajo 10%. La fibrosis difusa con dacriocitos es la mielofibrosis primaria. La displasia de cuatro estirpes con blastos sobre 20% apunta a un SMD en transformación o a una LMA. Los megacariocitos pawn ball y los sideroblastos en anillo son del SMD. Los linfocitos pequeños con centros de proliferación son de la LLC.",
       "tipo": "directa",
       "tags": [
         "c2",
@@ -533,17 +533,17 @@
     },
     {
       "id": "ap-c2-073",
-      "enunciado": "¿Qué proporción de plaquetas puede secuestrar un bazo con esplenomegalia y qué consecuencia produce?",
+      "enunciado": "¿Qué mecanismo explica las citopenias del hiperesplenismo?",
       "alternativas": [
-        "10-20%, sin cambios en el hemograma",
-        "30-40%, con trombocitosis reactiva",
-        "50-60%, con anemia hemolítica microangiopática",
-        "Más de 95%, con coagulación intravascular diseminada",
-        "80-90%, con trombocitopenia y leucopenia"
+        "Secuestro y fagocitosis aumentados en la pulpa roja",
+        "Autoanticuerpos contra los precursores medulares",
+        "Infiltración de la médula por células neoplásicas",
+        "Hemodilución por expansión del volumen plasmático",
+        "Déficit de factores de crecimiento por daño hepático"
       ],
-      "respuesta": 4,
-      "pista": "El bazo normal ya guarda un tercio de la masa plaquetaria.",
-      "argumento": "En la esplenomegalia el bazo puede secuestrar 80-90% de las plaquetas y producir trombocitopenia y leucopenia (hiperesplenismo). 10-20% no explica citopenias. 30-40% es lo normal, no lo patológico, y no produce trombocitosis. 50-60% con anemia microangiopática no es el patrón descrito. Más de 95% con CID no corresponde al hiperesplenismo.",
+      "respuesta": 0,
+      "pista": "El bazo retiene células y las expone más tiempo a los macrófagos.",
+      "argumento": "El hiperesplenismo produce anemia, leucopenia o trombocitopenia por aumento del secuestro de elementos formes y de la fagocitosis por los macrófagos esplénicos. Los autoanticuerpos explican citopenias autoinmunitarias, no el hiperesplenismo. La infiltración medular es otro mecanismo de citopenia. La hemodilución no es el mecanismo descrito. El déficit de factores de crecimiento por daño hepático tampoco lo explica.",
       "tipo": "directa",
       "tags": [
         "c2",

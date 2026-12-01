@@ -257,17 +257,17 @@
     },
     {
       "id": "ap-c2-277",
-      "enunciado": "En el seguimiento a 2 años de las lesiones cervicales por VPH, ¿qué combinación de regresión y progresión es correcta?",
+      "enunciado": "Además del criterio topográfico, ¿qué diferencia biológica separa la LSIL de la HSIL?",
       "alternativas": [
-        "LSIL: 30% regresa; HSIL: 60% progresa a carcinoma",
-        "LSIL: 10% regresa; HSIL: 30% progresa a carcinoma",
-        "LSIL: 60% regresa; HSIL: 10% progresa a carcinoma",
-        "LSIL: 60% regresa; HSIL: 60% progresa a carcinoma",
-        "LSIL: 90% regresa; HSIL: 20% progresa a carcinoma"
+        "La LSIL expresa E6 y E7 de forma constitutiva y la HSIL conserva el ADN vírico como episoma latente en las células basales",
+        "La LSIL carece de coilocitos y la HSIL los presenta de manera difusa en las capas superficiales del epitelio",
+        "La LSIL se limita a glándulas endocervicales y la HSIL compromete el epitelio escamoso maduro del ectocérvix",
+        "La LSIL mantiene replicación vírica abundante; la HSIL pierde el control del ciclo celular y madura menos",
+        "La LSIL requiere integración del ADN vírico y la HSIL se caracteriza por replicación episómica persistente"
       ],
-      "respuesta": 2,
-      "pista": "Separe la regresión de la LSIL de la persistencia de la HSIL.",
-      "argumento": "A 2 años la LSIL regresa en 60% de los casos y la HSIL progresa a carcinoma en 10%, con progresión que suele tardar entre 2 y 10 años. Las demás opciones alteran las cifras: 30% de regresión es la de HSIL, no la de LSIL, y 60% de progresión corresponde a persistencia de HSIL, no a carcinoma.",
+      "respuesta": 3,
+      "pista": "Piense en cuánto virus produce cada lesión y en el freno del ciclo celular.",
+      "argumento": "En la LSIL la infección es productiva, con replicación vírica abundante y alteraciones leves del crecimiento; en la HSIL predomina la pérdida de regulación del ciclo celular, con maduración reducida y menor replicación vírica. Atribuir E6 y E7 constitutivos a la LSIL y ADN episómico a la HSIL invierte los perfiles; negar los coilocitos en la LSIL contradice su morfología productiva; ubicar la LSIL en glándulas endocervicales confunde la biología con la topografía; y exigir integración en la LSIL desconoce que el ADN episómico predomina en las precursoras.",
       "tipo": "directa",
       "tags": [
         "c2",
@@ -276,21 +276,21 @@
       ],
       "dificultad": "dificil",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 999"
+      "fuente": "Robbins 10e, p. 997"
     },
     {
       "id": "ap-c2-278",
-      "enunciado": "¿Desde qué edad se recomienda agregar la prueba de ADN-VPH a la citología cervical y por qué?",
+      "enunciado": "En el carcinosarcoma uterino, ¿qué hecho sostiene que ambos componentes provienen de una misma célula fundadora?",
       "alternativas": [
-        "Desde los 21 años, porque la prueba de VPH reemplaza a la citología en todas las edades y en todo el cribado",
-        "Desde los 30 años, porque antes predominan infecciones transitorias que reducen la especificidad",
-        "Desde los 26 años, porque es el límite de la vacuna y coincide con el primer cribado",
-        "Desde los 40 años, porque la prevalencia de VPH de alto riesgo alcanza su máximo entonces",
-        "Desde la menarquia, porque la prueba detecta la infección antes de que aparezcan lesiones"
+        "Que ambos componentes comparten mutaciones de PTEN, TP53 y PIK3CA, lo que indica un origen clonal",
+        "Que el componente mesenquimatoso es heterólogo en todos los casos y el epitelial siempre es endometrioide",
+        "Que el tumor responde a progestágenos igual que un carcinoma endometrioide puro",
+        "Que las metástasis conservan los dos componentes en proporciones iguales",
+        "Que el componente mesenquimatoso aparece solo después de la radioterapia pélvica"
       ],
-      "respuesta": 1,
-      "pista": "La prueba viral es más sensible que específica y la prevalencia de infección cambia con la edad.",
-      "argumento": "La prueba de VPH se suma a la citología desde los 30 años; antes de esa edad hay muchas infecciones transitorias y la especificidad cae. La primera citología es a los 21 años o dentro de 3 años del inicio sexual, no la prueba viral; los 26 años corresponden al límite de la vacuna; la prevalencia máxima no está a los 40; y no se criba desde la menarquia.",
+      "respuesta": 0,
+      "pista": "Compare la genética del componente epitelial con la del sarcomatoso.",
+      "argumento": "El carcinosarcoma, o tumor múlleriano mixto maligno, muestra mutaciones compartidas de PTEN, TP53 y PIK3CA en ambos componentes, lo que indica un origen clonal común: es un carcinoma con diferenciación mesenquimatosa. Los componentes heterólogos existen pero no son obligatorios; el comportamiento hormonal no es el del carcinoma endometrioide; las metástasis suelen llevar solo el componente epitelial; y el componente sarcomatoso no es un efecto de la radioterapia.",
       "tipo": "directa",
       "tags": [
         "c2",
@@ -299,11 +299,11 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 1001"
+      "fuente": "Robbins 10e, p. 1012"
     },
     {
       "id": "ap-c2-279",
-      "enunciado": "¿Cuál es la causa más frecuente de muerte en el carcinoma cervical avanzado?",
+      "enunciado": "En el carcinoma cervical avanzado, ¿qué mecanismo lleva a la muerte?",
       "alternativas": [
         "Metástasis pulmonares múltiples con insuficiencia respiratoria",
         "Metástasis hepáticas con falla hepática aguda",
@@ -312,7 +312,7 @@
         "Tromboembolia pulmonar por estado de hipercoagulabilidad tumoral"
       ],
       "respuesta": 3,
-      "pista": "El tumor mata por vecindad antes que por diseminación a distancia.",
+      "pista": "El tumor mata por vecindad: piense en el trayecto ureteral y en el riñón.",
       "argumento": "La mayoría de las muertes por carcinoma cervical se debe a invasión local: obstrucción ureteral, hidronefrosis, pielonefritis y uremia. Las metástasis pulmonares, hepáticas y óseas existen, pero no son la causa predominante; la tromboembolia es una complicación posible y no la vía principal.",
       "tipo": "directa",
       "tags": [
@@ -418,17 +418,17 @@
     },
     {
       "id": "ap-c2-284",
-      "enunciado": "¿Qué riesgo de carcinoma tiene una paciente con hiperplasia endometrial atípica?",
+      "enunciado": "¿Qué rasgos histológicos distinguen la hiperplasia endometrial atípica de la típica?",
       "alternativas": [
-        "Alrededor de 1 a 3% en la histerectomía",
-        "Cerca de 10 a 15% en la histerectomía",
-        "Aproximadamente 20 a 25% en la histerectomía",
-        "Hasta 50% muestra carcinoma en la histerectomía",
-        "Más de 90% muestra carcinoma en la histerectomía"
+        "Glándulas de tamaño y forma variables, a veces quísticas, con estroma interpuesto y citología similar al endometrio proliferativo",
+        "Glándulas adosadas y ramificadas con núcleos redondeados y vesiculosos, nucléolos prominentes y pérdida de polaridad",
+        "Glándulas pequeñas y dispersas en un estroma denso, con células plasmáticas y fibrosis",
+        "Glándulas en hoja de sierra con vacuolas subnucleares y predecidualización del estroma",
+        "Nidos de células escamosas con perlas de queratina que infiltran el miometrio"
       ],
-      "respuesta": 3,
-      "pista": "La atipia cambia el manejo a histerectomía por el alto riesgo de carcinoma oculto.",
-      "argumento": "La hiperplasia atípica, equivalente a neoplasia intraepitelial endometrial, se acompaña de carcinoma en hasta 50% de las histerectomías. El 1 a 3% corresponde a la hiperplasia típica; las cifras intermedias no están descritas; y más de 90% es excesivo incluso para el carcinoma seroso.",
+      "respuesta": 1,
+      "pista": "Mire la arquitectura glandular y la citología nuclear, no el riesgo de progresión.",
+      "argumento": "La hiperplasia atípica, equivalente a neoplasia intraepitelial endometrial, muestra glándulas adosadas y ramificadas con núcleos redondeados y vesiculosos, nucléolos prominentes y pérdida de polaridad. La opción de glándulas de tamaño y forma variables con citología proliferativa describe la hiperplasia típica; la de glándulas pequeñas con células plasmáticas corresponde a un endometrio denso con inflamación crónica; la de hoja de sierra con vacuolas subnucleares es la fase secretora normal; y la de perlas de queratina es un carcinoma epidermoide.",
       "tipo": "directa",
       "tags": [
         "c2",
@@ -447,7 +447,7 @@
         "Endometrioide, en pacientes delgadas, con POLE mutado y peor pronóstico",
         "Seroso, en obesas jóvenes, con hiperplasia previa y diseminación linfática lenta",
         "Células claras, en endometrio proliferativo, con KRAS y pronóstico excelente",
-        "Seroso, en endometrio atrófico, con TP53 mutado en más del 90%"
+        "Seroso, en endometrio atrófico, con TP53 mutado"
       ],
       "respuesta": 4,
       "pista": "Asocie el tipo II con atrofia, edad avanzada y TP53.",
@@ -510,17 +510,17 @@
     },
     {
       "id": "ap-c2-288",
-      "enunciado": "¿Por qué un tumor mucinoso ovárico bilateral obliga a descartar una metástasis?",
+      "enunciado": "¿Qué rasgos morfológicos caracterizan al cistoadenoma mucinoso ovárico?",
       "alternativas": [
-        "Porque el 40% de los carcinomas mucinosos primarios son bilaterales",
-        "Porque solo el 5% de los tumores mucinosos primarios son bilaterales",
-        "Porque la bilateralidad descarta el origen apendicular del seudomixoma",
-        "Porque el carcinoma mucinoso primario es el 25% de los cánceres de ovario",
-        "Porque los tumores mucinosos bilaterales carecen de mutaciones de KRAS"
+        "Quiste unilocular con papilas finas, células ciliadas de tipo tubárico y cuerpos de psamoma",
+        "Masa sólida con nidos de células en anillo de sello y mucina extracelular abundante en el estroma ovárico",
+        "Quistes multiloculados con líquido gelatinoso y células cilíndricas altas, con mucina apical",
+        "Quistes con pelo, material sebáceo y epitelio epidermoide queratinizado con glándulas sebáceas",
+        "Nódulos sólidos de epitelio transicional con glándulas mucinosas centrales y estroma fibroso"
       ],
-      "respuesta": 1,
-      "pista": "La bilateralidad es excepcional en el mucinoso primario y frecuente en la metástasis.",
-      "argumento": "Solo 5% de los tumores mucinosos primarios son bilaterales, de modo que la bilateralidad hace sospechar metástasis, por ejemplo digestiva. El 40% corresponde a carcinomas endometrioides e indiferenciados; la bilateralidad no descarta el origen apendicular del seudomixoma; el mucinoso primario es cerca del 3% de los cánceres de ovario; y KRAS está mutado en la mayoría de estos tumores.",
+      "respuesta": 2,
+      "pista": "Piense en el contenido del quiste y en el tipo de célula que lo reviste.",
+      "argumento": "El mucinoso forma masas quísticas multiloculadas, a veces enormes, con líquido gelatinoso rico en glucoproteínas y revestimiento de células cilíndricas altas con mucina apical, sin cilios, con diferenciación gástrica o intestinal. La opción de quiste unilocular con células ciliadas y psamoma describe el tumor seroso; la de células en anillo de sello, la metástasis de tipo Krukenberg; la de pelo y material sebáceo, el teratoma maduro; y la de epitelio transicional con glándulas mucinosas centrales, el tumor de Brenner.",
       "tipo": "directa",
       "tags": [
         "c2",

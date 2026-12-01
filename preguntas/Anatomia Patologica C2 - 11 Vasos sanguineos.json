@@ -73,17 +73,17 @@
     },
     {
       "id": "ap-c2-004",
-      "enunciado": "Con los criterios actuales de hipertensión (sistólica >120 o diastólica >80 mmHg), ¿qué proporción de la población queda incluida y qué fracción corresponde a hipertensión esencial?",
+      "enunciado": "En la hipertensión esencial, ¿cuál se considera la vía final común del aumento sostenido de la presión?",
       "alternativas": [
-        "46% de la población; 10% es esencial",
-        "46% de la población; 90-95% es esencial",
-        "23% de la población; 90-95% es esencial",
-        "60% de la población; 70% es esencial",
-        "10% de la población; 50% es esencial"
+        "Aumento primario de la resistencia periférica por hiperplasia de la media arteriolar",
+        "Excreción renal insuficiente de sodio con reajuste de la natriuresis por presión",
+        "Exceso de renina por un adenoma yuxtaglomerular productor",
+        "Déficit de péptidos natriuréticos por falla auricular primaria",
+        "Vasodilatación arteriolar con aumento compensador del gasto cardíaco"
       ],
       "respuesta": 1,
-      "pista": "Separe la prevalencia con el umbral actual de la fracción idiopática.",
-      "argumento": "Con >120/>80 mmHg, 46% de la población resulta hipertensa y 90-95% tiene hipertensión esencial. Las opciones con 23%, 60% o 10% alteran la prevalencia; la que deja 10% de esencial confunde la proporción de secundarias con la de esenciales.",
+      "pista": "El riñón fija el punto de equilibrio entre volemia y presión, no solo el tono del vaso.",
+      "argumento": "La vía final común propuesta es la excreción renal insuficiente de sodio: la volemia y el gasto aumentan y la natriuresis se reajusta a expensas de una presión más alta. La hiperplasia de la media es consecuencia, no el punto de partida; el adenoma yuxtaglomerular produce renina y corresponde a una causa secundaria; el déficit de péptidos natriuréticos no es el mecanismo descrito; la vasodilatación arteriolar baja la presión.",
       "tipo": "directa",
       "tags": [
         "c2",
@@ -92,7 +92,7 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 489-490"
+      "fuente": "Robbins 10e, p. 492"
     },
     {
       "id": "ap-c2-005",
@@ -349,17 +349,17 @@
     },
     {
       "id": "ap-c2-016",
-      "enunciado": "Un aneurisma de aorta abdominal mide 6,5 cm. ¿Cuál es el riesgo aproximado de rotura al año y la conducta indicada?",
+      "enunciado": "¿Cuál es la localización y el contenido típicos del aneurisma de la aorta abdominal?",
       "alternativas": [
-        "1% anual; control ecográfico semestral",
-        "11% anual; endoprótesis solo si aparecen síntomas",
-        "25% anual; reparación con injerto o endoprótesis",
-        "50% anual; cirugía de urgencia inmediata",
-        "Cerca de 0%; observación anual sin intervención"
+        "Aorta torácica descendente, sin trombo mural, con calcificación circunferencial de la media",
+        "Aorta ascendente, con dilatación fusiforme y degeneración quística de la media",
+        "Entre las arterias renales y la bifurcación aórtica, con trombo mural mal organizado",
+        "Aorta abdominal supracelíaca, con trombo mural bien organizado y sin compromiso ilíaco",
+        "Arco aórtico y grandes ramas, con engrosamiento intimal y fibrosis transmural"
       ],
       "respuesta": 2,
-      "pista": "Sobre 6 cm el riesgo anual se acerca a uno de cada cuatro; el umbral de reparación es 5 cm.",
-      "argumento": "Con más de 6 cm el riesgo es 25% al año y la reparación está indicada desde 5 cm, con injerto o endoprótesis. La cifra de 1% corresponde a 4-5 cm; 11% a 5-6 cm; 50% es la mortalidad de la cirugía de urgencia por rotura, no el riesgo anual; cerca de 0% corresponde a aneurismas de 4 cm o menos.",
+      "pista": "El segmento comprometido queda por debajo de las arterias renales y el saco no está vacío.",
+      "argumento": "El AAA se ubica entre las arterias renales y la bifurcación aórtica, es sacular o fusiforme y contiene un trombo mural mal organizado, con aneurismas ilíacos menores asociados. El segmento torácico y el arco corresponden a otras aortopatías; la ascendente se asocia a hipertensión y a síndromes con mala calidad del tejido conjuntivo; el trombo del AAA no es bien organizado y el compromiso ilíaco es habitual.",
       "tipo": "directa",
       "tags": [
         "c2",
@@ -368,7 +368,7 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 506-507"
+      "fuente": "Robbins 10e, p. 506"
     },
     {
       "id": "ap-c2-017",

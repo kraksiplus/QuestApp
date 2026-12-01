@@ -27,17 +27,17 @@
     },
     {
       "id": "ap-c2-077",
-      "enunciado": "Tras una hemorragia aguda masiva, ¿qué secuencia de laboratorio es la esperada en la primera semana?",
+      "enunciado": "En una hemorragia aguda masiva, ¿por qué la hemoglobina desciende horas después y no en el momento de la pérdida?",
       "alternativas": [
-        "Hemoconcentración con reticulocitopenia y plaquetopenia por consumo",
-        "Hemodilución con reticulocitosis de 10-15% al séptimo día y leucocitosis reactiva",
-        "Anemia microcítica con ferritina baja desde el primer día y respuesta reticulocitaria nula",
-        "Reticulocitosis máxima a las 24 horas con VCM elevado y ferritina normal",
-        "Leucopenia y trombocitopenia por supresión medular transitoria"
+        "Porque los eritrocitos restantes se vuelven esferocitos y se hemolizan en el bazo",
+        "Porque el líquido intersticial restituye el volumen y diluye la sangre",
+        "Porque la hemorragia agota el hierro medular y frena la eritropoyesis",
+        "Porque el hematocrito sigue a la caída de la eritropoyetina",
+        "Porque la médula libera precursores nucleados que el bazo destruye"
       ],
       "respuesta": 1,
-      "pista": "La sangre perdida se reemplaza con líquido intersticial antes de que la médula responda.",
-      "argumento": "La pérdida aguda se domina por la caída del volumen intravascular: el líquido intersticial produce hemodilución, la eritropoyetina sube y los reticulocitos alcanzan 10-15% al séptimo día, con leucocitosis y trombocitosis reactivas. La hemoconcentración y la pancitopenia no son la respuesta esperada; la ferropenia con reticulocitopenia es de la pérdida crónica; y un pico reticulocitario a las 24 horas es demasiado precoz.",
+      "pista": "El volumen plasmático se restituye antes de que la médula alcance a responder.",
+      "argumento": "La pérdida aguda se domina por la caída del volumen intravascular: el líquido intersticial pasa al espacio vascular y produce hemodilución, por eso la Hb y el hematocrito descienden horas después, mientras la hipoxia eleva la eritropoyetina y la respuesta reticulocitaria aparece hacia el quinto día. Los esferocitos son de la esferocitosis o de la hemólisis inmunitaria; el agotamiento de hierro es de la pérdida crónica; la eritropoyetina sube, no baja; y los precursores nucleados circulantes son de la eritropoyesis ineficaz o la mieloptisis.",
       "tipo": "directa",
       "tags": [
         "c2",
@@ -349,17 +349,17 @@
     },
     {
       "id": "ap-c2-091",
-      "enunciado": "¿Cuál es el trastorno hemorrágico hereditario más frecuente y qué tipo predomina?",
+      "enunciado": "¿Qué dos funciones del factor von Willebrand explican la hemorragia mucosa y el TTPa prolongado?",
       "alternativas": [
-        "Enfermedad de von Willebrand, tipo 1 en el 70% de los casos",
-        "Hemofilia A, con el 70% de las mutaciones de novo y hemartrosis recurrentes",
-        "Trombastenia de Glanzmann, tipo 1 en el 70%",
-        "Síndrome de Bernard-Soulier, tipo 1 en el 70%",
-        "Hemofilia B, con el 70% de formas leves"
+        "Activa el factor X y convierte el fibrinógeno en fibrina",
+        "Media la adhesión plaquetaria y estabiliza el factor VIII",
+        "Agrega plaquetas por unión al fibrinógeno y sostiene la retracción del coágulo",
+        "Escinde los multímeros de alto peso y activa la vía extrínseca",
+        "Es el receptor de la trombina en la membrana plaquetaria"
       ],
-      "respuesta": 0,
-      "pista": "Piense en la proteína que une el factor VIII y media la adhesión plaquetaria.",
-      "argumento": "La enfermedad de von Willebrand afecta al 1% de los adultos y es la diátesis hereditaria más frecuente; el tipo 1 es cuantitativo leve, autosómico dominante, y representa el 70%. La hemofilia A es menos frecuente y ligada al X; la trombastenia de Glanzmann y el Bernard-Soulier son defectos plaquetarios raros sin subtipos 1, 2 y 3; y la hemofilia B es aún menos frecuente.",
+      "respuesta": 1,
+      "pista": "La misma proteína ancla la plaqueta al colágeno y protege un factor de la coagulación.",
+      "argumento": "El vWF une la GpIb-IX plaquetaria al colágeno subendotelial y estabiliza el factor VIII, cuya semivida pasa de ~2,4 a 12 h al unirse a él; su déficit da hemorragia de mucosas y TTPa prolongado en los tipos 1 y 3. La activación del factor X y la conversión del fibrinógeno son pasos de la cascada, no funciones del vWF; la agregación por fibrinógeno depende de GpIIb-IIIa; la escisión de los multímeros es función de ADAMTS13; y el receptor de la trombina es una proteína distinta.",
       "tipo": "directa",
       "tags": [
         "c2",
@@ -368,7 +368,7 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 668"
+      "fuente": "Robbins 10e, p. 667-668"
     },
     {
       "id": "ap-c2-092",

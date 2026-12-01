@@ -50,17 +50,17 @@
     },
     {
       "id": "ap-c2-126",
-      "enunciado": "En la periodontitis activa, ¿qué flora predomina y qué complicación a distancia se le atribuye?",
+      "enunciado": "En la periodontitis activa, ¿qué grupo bacteriano sustituye la flora de sitios sanos y qué complicación a distancia se le atribuye?",
       "alternativas": [
-        "Predominan grampositivos facultativos y cocos aerobios; se asocia solo a caries del esmalte y nunca a sepsis",
-        "Gramnegativos anaerobios; foco de endocarditis y abscesos pulmonares o cerebrales",
-        "Predominan hongos y espiroquetas; causa meningitis por contigüidad",
-        "Predominan gramnegativos aerobios; produce glomerulonefritis postestreptocócica",
-        "Predominan virus y Mycoplasma; se limita a la encía sin bacteriemia"
+        "Grampositivos facultativos y cocos aerobios; se asocia solo a caries del esmalte y nunca a sepsis",
+        "Gramnegativos anaerobios y microaerófilos; endocarditis y abscesos pulmonares o cerebrales",
+        "Hongos y espiroquetas; meningitis por contigüidad desde la encía",
+        "Gramnegativos aerobios; glomerulonefritis postestreptocócica",
+        "Virus y Mycoplasma; infección limitada a la encía, sin bacteriemia"
       ],
       "respuesta": 1,
-      "pista": "Separa la flora de un sitio sano de la de una bolsa periodontal activa.",
-      "argumento": "En la periodontitis activa predominan gramnegativos anaerobios y microaerófilos, y puede ser foco de endocarditis y de abscesos pulmonares y cerebrales. Los grampositivos facultativos son la flora de sitios sanos; los hongos y espiroquetas no definen la periodontitis; la glomerulonefritis postestreptocócica sigue a faringitis, no a periodontitis; y los virus no son el eje.",
+      "pista": "Separa la flora del surco sano de la de una bolsa periodontal activa y piensa en el foco séptico.",
+      "argumento": "En la periodontitis activa la flora cambia a gramnegativos anaerobios y microaerófilos (A. actinomycetemcomitans, P. gingivalis, P. intermedia), y ese foco se asocia a endocarditis infecciosa y a abscesos pulmonares y cerebrales. Los grampositivos facultativos son la flora de sitios sanos; los hongos y espiroquetas no definen la periodontitis; la glomerulonefritis postestreptocócica sigue a faringitis; y los virus no son el eje.",
       "tipo": "directa",
       "tags": [
         "c2",
@@ -96,17 +96,17 @@
     },
     {
       "id": "ap-c2-128",
-      "enunciado": "¿Qué lesión oral es más ominosa y qué proporción ya presenta displasia grave o carcinoma?",
+      "enunciado": "¿Cómo se reconoce la eritroplasia oral y qué hallazgo histológico la define?",
       "alternativas": [
-        "La leucoplasia, con 5 a 25% de premalignidad",
-        "El liquen plano, con lesiones reticuladas en encaje y más de 50% de transformación maligna",
-        "La eritroplasia, con cerca de 90% de displasia grave o carcinoma",
-        "La candidiasis crónica, con 90% de carcinoma in situ",
-        "El fibroma irritativo, con 15 a 20% de recidiva y displasia"
+        "Placa blanca adherente que no se desprende al raspado, con hiperqueratosis y células balonizadas",
+        "Área roja aterciopelada y deprimida, sin causa aparente, con displasia epitelial en la biopsia",
+        "Membrana gris-blanca que se raspa y deja una base eritematosa",
+        "Úlcera superficial con halo eritematoso que resuelve sola en 7 a 10 días",
+        "Nódulo submucoso indurado en la línea de mordida, de origen traumático"
       ],
-      "respuesta": 2,
-      "pista": "La lesión roja aterciopelada tiene peor pronóstico que la blanca.",
-      "argumento": "La eritroplasia es menos frecuente que la leucoplasia, pero cerca del 90% ya muestra displasia grave, carcinoma in situ o carcinoma mínimamente invasivo. La leucoplasia solo es premaligna en 5 a 25%; el liquen plano no alcanza esa cifra; la candidiasis no es lesión premaligna; el fibroma irritativo es reactivo y no transforma.",
+      "respuesta": 1,
+      "pista": "Fíjate en el color, en el relieve de la lesión y en lo que muestra la biopsia.",
+      "argumento": "La eritroplasia es un área roja aterciopelada y deprimida, sin causa aparente, y su biopsia muestra displasia epitelial grave, carcinoma in situ o carcinoma mínimamente invasivo; la forma mixta con leucoplasia se llama leucoeritroplasia moteada. La placa blanca no desprendible con células balonizadas es la leucoplasia vellosa; la membrana que se raspa es la candidiasis seudomembranosa; la úlcera con halo que resuelve sola es la afta; y el nódulo en la línea de mordida es el fibroma por irritación.",
       "tipo": "directa",
       "tags": [
         "c2",
@@ -257,17 +257,17 @@
     },
     {
       "id": "ap-c2-135",
-      "enunciado": "¿Cómo varía el riesgo de malignidad de los tumores de glándulas salivales según el tamaño de la glándula?",
+      "enunciado": "¿Qué patrón histológico caracteriza al carcinoma adenoideo quístico y qué rasgo define su comportamiento?",
       "alternativas": [
-        "Es inverso al tamaño: la sublingual tiene 70 a 90% de malignos",
-        "Es directo al tamaño: a mayor glándula, mayor malignidad",
-        "Es igual en todas las glándulas, cerca de 50%",
-        "Solo las glándulas menores desarrollan carcinomas",
-        "La parótida concentra la mayoría de los malignos, con 70 a 90% de carcinomas"
+        "Nidos zellballen de células principales con células sustentaculares S-100 positivas",
+        "Doble capa de células oncocíticas eosinófilas sobre estroma linfoide con centros germinales",
+        "Patrón cribiforme en queso suizo con material hialino; infiltración perineural",
+        "Mezcla de células escamosas, mucosas e intermedias con t(11;19)",
+        "Células semejantes a acinos serosos con gránulos de cimógeno púrpura"
       ],
-      "respuesta": 0,
-      "pista": "Mientras más pequeña la glándula, peor el potencial de malignidad.",
-      "argumento": "El potencial de malignidad es inversamente proporcional al tamaño de la glándula: la parótida es mayoritariamente benigna, la submandibular tiene 40% maligno, las menores 50% y la sublingual 70 a 90%. Decir que es directo al tamaño o cercano a 50% en todas invierte el eje; las glándulas menores sí desarrollan carcinomas y la parótida, aunque alberga la mayoría de los tumores, tiene predominio benigno.",
+      "respuesta": 2,
+      "pista": "Piensa en un patrón en queso suizo y en la diseminación por nervios.",
+      "argumento": "El carcinoma adenoideo quístico muestra patrón cribiforme con espacios en queso suizo llenos de material hialino, infiltra nervios y da metástasis tardías a hueso, hígado y encéfalo; su fusión es MYB-NFIB. Los nidos zellballen con células sustentaculares S-100+ son del paraganglioma; la doble capa oncocítica sobre estroma linfoide es el tumor de Warthin; la mezcla de células escamosas, mucosas e intermedias con t(11;19) es el carcinoma mucoepidermoide; y los gránulos de cimógeno púrpura definen al carcinoma de células acinares.",
       "tipo": "directa",
       "tags": [
         "c2",
@@ -276,7 +276,7 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 748"
+      "fuente": "Robbins 10e, p. 751"
     }
   ]
 }

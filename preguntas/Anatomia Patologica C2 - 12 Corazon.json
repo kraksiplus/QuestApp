@@ -4,17 +4,17 @@
   "preguntas": [
     {
       "id": "ap-c2-022",
-      "enunciado": "¿Qué pesos cardiacos se consideran normales en el adulto y qué significa cardiomegalia?",
+      "enunciado": "¿Qué distingue la hipertrofia de la dilatación y qué significa cardiomegalia?",
       "alternativas": [
-        "Mujer 200-250 g y hombre 250-300 g; cardiomegalia es solo hipertrofia ventricular izquierda",
-        "Mujer 300-360 g y hombre 250-320 g; cardiomegalia es solo dilatación de las cuatro cavidades",
-        "Mujer 250-320 g y hombre 300-360 g; cardiomegalia es hipertrofia, dilatación o ambas",
-        "Mujer 250-320 g y hombre 300-360 g; cardiomegalia es aumento del pericardio y de la grasa epicárdica",
-        "Mujer 350-400 g y hombre 400-450 g; cardiomegalia es hipertrofia auricular aislada"
+        "La hipertrofia engruesa la pared y la dilatación reduce el peso; cardiomegalia es el derrame pericárdico",
+        "La hipertrofia y la dilatación son sinónimos; cardiomegalia es el aumento de la grasa epicárdica",
+        "La hipertrofia aumenta el peso y la dilatación la cavidad; cardiomegalia suma ambas",
+        "La hipertrofia dilata la cavidad y la dilatación engruesa la pared; cardiomegalia es la suma de ambas",
+        "La hipertrofia aumenta el peso sin cambiar la cavidad; cardiomegalia equivale a hipertrofia ventricular"
       ],
       "respuesta": 2,
-      "pista": "Compare el peso entre sexos y recuerde que el aumento de tamaño tiene dos componentes.",
-      "argumento": "Mujer 250-320 g y hombre 300-360 g; la cardiomegalia suma hipertrofia y dilatación. Las cifras de 200-250 y 250-300 g subestiman el peso normal y además reducen la cardiomegalia a hipertrofia. Invertir los rangos entre sexos desconoce que el hombre pesa más. Atribuirla al pericardio o a la grasa epicárdica confunde el aumento miocárdico con el derrame. Los 350-450 g exceden el rango normal y dejan fuera la dilatación.",
+      "pista": "Separe el aumento de pared del aumento de cavidad y recuerde que el corazón puede tener los dos.",
+      "argumento": "La hipertrofia es aumento de peso y engrosamiento de la pared; la dilatación es aumento de la cavidad, y la cardiomegalia suma ambas. Invertir los efectos deja a la hipertrofia dilatando y a la dilatación engrosando. Igualar hipertrofia y dilatación borra la diferencia entre sobrecarga de presión y de volumen. Reducir la cardiomegalia a derrame pericárdico o a grasa epicárdica confunde el aumento miocárdico con el saco. Negar el cambio de cavidad en la hipertrofia describe solo la forma concéntrica.",
       "tipo": "directa",
       "tags": [
         "c2",
@@ -165,17 +165,17 @@
     },
     {
       "id": "ap-c2-029",
-      "enunciado": "¿Cuál es la causa más frecuente de insuficiencia cardiaca derecha?",
+      "enunciado": "¿Qué diferencia morfológica separa el corazón pulmonar agudo del crónico?",
       "alternativas": [
-        "La hipertensión pulmonar primaria",
-        "La tromboembolia pulmonar de repetición",
-        "La apnea obstructiva del sueño",
-        "La estenosis pulmonar congénita",
-        "La insuficiencia cardiaca izquierda"
+        "Agudo: hipertrofia del ventrículo derecho; crónico: dilatación del ventrículo derecho sin hipertrofia",
+        "Agudo: dilatación del ventrículo derecho sin hipertrofia; crónico: pared del ventrículo derecho delgada y flácida",
+        "Agudo: pared del ventrículo derecho de 1,0 cm o más; crónico: dilatación del ventrículo derecho sin hipertrofia",
+        "Agudo: hipertrofia del ventrículo derecho sin dilatación; crónico: fibrosis aislada de la aurícula derecha",
+        "Agudo: dilatación del ventrículo derecho sin hipertrofia; crónico: pared del ventrículo derecho de 1,0 cm o más"
       ],
       "respuesta": 4,
-      "pista": "Piense en la causa que eleva la presión pulmonar con más frecuencia.",
-      "argumento": "La causa más frecuente de insuficiencia cardiaca derecha es la insuficiencia izquierda, que eleva la presión pulmonar. La hipertensión pulmonar primaria, la tromboembolia de repetición y la apnea obstructiva del sueño son causas aisladas menos frecuentes. La estenosis pulmonar congénita también produce corazón pulmonar, pero no encabeza la lista.",
+      "pista": "La embolia masiva distiende el ventrículo derecho antes de que tenga tiempo de hipertrofiarse.",
+      "argumento": "El corazón pulmonar agudo es una dilatación del ventrículo derecho sin hipertrofia, propia de la embolia pulmonar masiva; el crónico agrega hipertrofia, con pared de 1,0 cm o más. Invertir ambos patrones deja al agudo hipertrofiado y al crónico dilatado. Ubicar la hipertrofia en el agudo supone una sobrecarga de semanas, que la embolia masiva no permite. La fibrosis auricular aislada no define el corazón pulmonar. Decir que el crónico tiene pared delgada niega justamente la hipertrofia que lo caracteriza.",
       "tipo": "directa",
       "tags": [
         "c2",
@@ -184,7 +184,7 @@
       ],
       "dificultad": "facil",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 533"
+      "fuente": "Robbins 10e, p. 556"
     },
     {
       "id": "ap-c2-030",
@@ -211,17 +211,17 @@
     },
     {
       "id": "ap-c2-031",
-      "enunciado": "¿En qué periodo de la gestación se originan las cardiopatías congénitas y cuál es su causa genética conocida más frecuente?",
+      "enunciado": "¿Qué aportan las células de la cresta neural al desarrollo del corazón?",
       "alternativas": [
-        "Semanas 8 a 12, con la trisomía 18 como causa genética conocida más frecuente",
-        "Semanas 15 a 20, con la deleción 22q11.2 como causa genética conocida más frecuente",
-        "Semanas 1 a 3, con la trisomía 21 como causa genética conocida más frecuente",
-        "Semanas 3 a 8, con la trisomía 21 como causa genética conocida más frecuente",
-        "Semanas 3 a 8, con la trisomía 13 como causa genética conocida más frecuente"
+        "Forman los cojinetes endocárdicos que dividen los canales auriculoventriculares y los tractos de salida",
+        "Tabican los tractos de salida aórtico y pulmonar y contribuyen al cayado aórtico",
+        "Pueblan el ventrículo izquierdo en la primera oleada del mesodermo lateral",
+        "Originan el septo segundo que cubre el orificio secundum de la aurícula derecha",
+        "Dan origen al nódulo sinusal y a la red de Purkinje ventricular"
       ],
-      "respuesta": 3,
-      "pista": "La ventana crítica es la tabicación temprana y la trisomía más frecuente en la consulta.",
-      "argumento": "Las CPC se producen por errores de embriogenia entre las semanas 3 y 8, y la trisomía 21 es la causa genética conocida más frecuente. Las semanas 8 a 12 y 15 a 20 quedan fuera de la ventana crítica. Las semanas 1 a 3 son demasiado precoces para la tabicación. La trisomía 18 y la trisomía 13 no son la causa genética más frecuente; la deleción 22q11.2 se asocia a DiGeorge, pero no encabeza la frecuencia.",
+      "respuesta": 1,
+      "pista": "Piense en la población celular que llega desde los bordes del tubo neural.",
+      "argumento": "Las células de la cresta neural tabican los tractos de salida aórtico y pulmonar y contribuyen a formar el cayado. Los cojinetes endocárdicos son otra población y dan los canales auriculoventriculares y los tractos de salida. El ventrículo izquierdo se puebla en la primera oleada del mesodermo lateral. El septo segundo es una estructura del tabique interauricular. El nódulo sinusal y la red de Purkinje derivan del miocardio especializado del tubo cardiaco.",
       "tipo": "directa",
       "tags": [
         "c2",
@@ -230,7 +230,7 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 535"
+      "fuente": "Robbins 10e, p. 534"
     },
     {
       "id": "ap-c2-032",
@@ -280,17 +280,17 @@
     },
     {
       "id": "ap-c2-034",
-      "enunciado": "¿Cuál es la cardiopatía congénita más frecuente y cuál es el tipo predominante de CIV?",
+      "enunciado": "¿Dónde se ubica la comunicación interventricular membranosa y qué tamaño suele tener?",
       "alternativas": [
-        "La CIA, con 42% de los casos, y 90% de ellas son del tipo ostium secundum",
-        "La CIV, con 42% de los casos, y 90% de ellas son musculares",
-        "La CIV, con 30% de los casos, y 90% de ellas son infundibulares",
-        "La CIA, con 30% de los casos, y 90% de ellas son del tipo seno venoso",
-        "La CIV, con 42% de los casos, y 90% de ellas son membranosas"
+        "Bajo la válvula pulmonar, en el infundíbulo, de 2 a 3 cm",
+        "En el músculo trabeculado del vértice, múltiple y de 1 cm",
+        "Junto a la desembocadura de la vena cava superior, de 2 a 3 cm",
+        "En la porción membranosa del tabique, bajo la válvula tricúspide, de 5 a 6 cm de diámetro",
+        "En el tabique membranoso, inmediatamente proximal a la válvula aórtica, de 2 a 3 cm"
       ],
       "respuesta": 4,
-      "pista": "Distinga la más frecuente al nacer de la más diagnosticada en el adulto.",
-      "argumento": "La CIV es la CPC más frecuente, con 42%, y 90% son membranosas. La CIA es la más frecuente diagnosticada en el adulto, no al nacer, y su subtipo más común es el ostium secundum. Decir que 90% de las CIV son musculares o infundibulares invierte la distribución. Dar 30% a la CIV y atribuir el otro 30% a la CIA altera las cifras de la tabla.",
+      "pista": "La variedad membranosa queda pegada a la válvula aórtica, no bajo la pulmonar.",
+      "argumento": "La CIV membranosa se ubica en el tabique membranoso, inmediatamente proximal a la válvula aórtica, y mide 2 a 3 cm. La ubicación bajo la válvula pulmonar corresponde a la infundibular. El músculo trabeculado del vértice alberga las musculares, a menudo múltiples y pequeñas. La desembocadura de la cava superior es el sitio de la CIA tipo seno venoso. Un defecto de 5 a 6 cm bajo la tricúspide describe una CIV enorme y mal localizada, no la membranosa habitual.",
       "tipo": "directa",
       "tags": [
         "c2",
@@ -303,17 +303,17 @@
     },
     {
       "id": "ap-c2-035",
-      "enunciado": "¿Qué fármaco mantiene abierto el conducto arterioso y en qué cardiopatía salva la vida?",
+      "enunciado": "¿Qué mecanismo invierte un cortocircuito izquierda-derecha y qué consecuencia tiene?",
       "alternativas": [
-        "Inhibidores de prostaglandinas, en la atresia de válvula pulmonar o aórtica",
-        "Prostaglandina E, para mantener el conducto en la atresia pulmonar",
-        "Prostaglandina E, en la comunicación interventricular grande sintomática",
-        "Inhibidores de prostaglandinas, en la coartación de aorta posductal del adulto",
-        "Oxígeno al 100%, en la tetralogía de Fallot con estenosis subpulmonar grave"
+        "La hipertrofia del ventrículo derecho sin enfermedad vascular pulmonar; el defecto sigue siendo operable",
+        "La enfermedad vascular pulmonar con hipertensión pulmonar; el defecto se vuelve inoperable",
+        "La dilatación de la aurícula izquierda; el cortocircuito permanece izquierda-derecha",
+        "La fibrosis del tabique interventricular; el cortocircuito se cierra espontáneamente",
+        "La estenosis de la válvula pulmonar; la sangre pasa de la aorta a la arteria pulmonar"
       ],
       "respuesta": 1,
-      "pista": "Recuerde qué hace la prostaglandina sobre el músculo liso del conducto.",
-      "argumento": "La prostaglandina E mantiene abierto el conducto arterioso y salva la vida en la atresia de válvula pulmonar o aórtica. Los inhibidores de prostaglandinas hacen lo contrario: cierran el conducto. Usar prostaglandina E en una CIV grande no tiene ese objetivo. Los inhibidores no se emplean para mantener el flujo en la coartación posductal. El oxígeno no reemplaza la prostaglandina en la tetralogía con estenosis grave.",
+      "pista": "El cortocircuito cambia de sentido cuando la presión derecha supera la izquierda.",
+      "argumento": "La enfermedad vascular pulmonar progresiva eleva la resistencia y la presión derecha hasta superar la izquierda, e invierte el cortocircuito (síndrome de Eisenmenger); desde ese punto el defecto es inoperable. La hipertrofia del ventrículo derecho sin daño vascular no invierte el flujo. La dilatación auricular izquierda no cambia el sentido del cortocircuito. La fibrosis septal no cierra un defecto establecido. La estenosis pulmonar reduce el flujo pulmonar, pero no explica el paso de aorta a pulmonar.",
       "tipo": "directa",
       "tags": [
         "c2",
@@ -322,7 +322,7 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 538"
+      "fuente": "Robbins 10e, p. 536"
     },
     {
       "id": "ap-c2-036",
@@ -579,17 +579,17 @@
     },
     {
       "id": "ap-c2-047",
-      "enunciado": "¿Cuál es el tumor cardiaco primario más frecuente en el adulto y cuál en el niño?",
+      "enunciado": "¿Qué caracteriza al mixoma cardiaco en su ubicación y su morfología?",
       "alternativas": [
-        "Mixoma en el adulto y rabdomioma en el niño",
-        "Rabdomioma en el adulto y mixoma en el niño",
-        "Fibroelastoma papilar en el adulto y fibroma en el niño",
-        "Lipoma en el adulto y mixoma en el niño",
-        "Mixoma en el adulto y fibroelastoma papilar en el niño"
+        "Aurícula izquierda en la fosa oval, masa gelatinosa pediculada que obstruye el orificio AV",
+        "Ventrículo derecho, masa muscular sólida de miocardiocitos gigantes cargados de glucógeno que infiltra la pared",
+        "Válvula aórtica, proyecciones capilares sobre un centro mixoide",
+        "Aurícula derecha en el seno coronario, placa fibrosa calcificada",
+        "Pericardio visceral, nódulo de células gigantes con glucógeno"
       ],
       "respuesta": 0,
-      "pista": "Uno crece en la aurícula del adulto y el otro en el ventrículo del niño.",
-      "argumento": "El mixoma es el tumor primario más frecuente del adulto y el rabdomioma el más frecuente en pediatría. Invertirlos es el error típico. El fibroelastoma papilar y el fibroma son menos frecuentes en ambos grupos. El lipoma no encabeza la lista del adulto. Un fibroelastoma papilar en el niño tampoco es la respuesta correcta.",
+      "pista": "Es un tumor auricular izquierdo, blando y móvil, no una masa muscular.",
+      "argumento": "El mixoma es una masa gelatinosa y a menudo pediculada en la fosa oval de la aurícula izquierda; su movilidad obstruye de forma intermitente el orificio AV. La masa muscular de miocardiocitos gigantes con glucógeno corresponde al rabdomioma, ventricular y pediátrico. Las proyecciones capilares sobre un centro mixoide describen el fibroelastoma papilar valvular. La placa fibrosa calcificada en la aurícula derecha no es un mixoma. El nódulo de células gigantes en el pericardio no corresponde a ningún tumor cardiaco primario frecuente.",
       "tipo": "directa",
       "tags": [
         "c2",
@@ -602,17 +602,17 @@
     },
     {
       "id": "ap-c2-048",
-      "enunciado": "¿Cuál es la prevalencia de la miocardiopatía hipertrófica y cuál es su base genética?",
+      "enunciado": "¿Qué hallazgos morfológicos definen la miocardiopatía hipertrófica?",
       "alternativas": [
-        "1 en 5.000 y 50% genética, autosómica recesiva, por proteínas del citoesqueleto",
-        "1 en 500 y 100% genética, ligada al X, por distrofina",
-        "1 en 500 y 100% genética, autosómica dominante, por proteínas sarcoméricas",
-        "1 en 2.500 y 20% genética, autosómica dominante, por titina truncante",
-        "1 en 500 y 100% genética, autosómica dominante, por proteínas desmosómicas"
+        "Dilatación de las cuatro cavidades con paredes adelgazadas y trombos apicales",
+        "Hipertrofia concéntrica simétrica con fibrosis pericárdica difusa y cavidad ventricular normal",
+        "Hipertrofia septal asimétrica, desorganización de miofibrillas y fibrosis intersticial",
+        "Adelgazamiento del ventrículo derecho con sustitución grasa y fibrosis",
+        "Ventrículos de tamaño normal con dilatación biauricular y fibrosis parcheada"
       ],
       "respuesta": 2,
-      "pista": "Es la miocardiopatía con más carga genética y menor prevalencia.",
-      "argumento": "La miocardiopatía hipertrófica tiene prevalencia de 1 en 500 y es 100% genética, autosómica dominante, por proteínas sarcoméricas. La cifra 1 en 5.000 con herencia recesiva y citoesqueleto describe mal la MCD. La herencia ligada al X por distrofina corresponde a una forma de MCD. La titina truncante explica 10 a 20% de las MCD, no la MCH. Las proteínas desmosómicas definen la miocardiopatía arritmógena.",
+      "pista": "El septo crece más que la pared libre y las miofibrillas pierden su alineación.",
+      "argumento": "La MCH muestra hipertrofia septal asimétrica, cavidad del VI en plátano, desorganización de las miofibrillas y fibrosis intersticial. La dilatación de las cuatro cavidades con paredes adelgazadas corresponde a la miocardiopatía dilatada. La hipertrofia concéntrica simétrica sin desorganización orienta a cardiopatía hipertensiva. El adelgazamiento del ventrículo derecho con grasa define la miocardiopatía arritmógena. Los ventrículos normales con dilatación biauricular y fibrosis parcheada describen la miocardiopatía restrictiva.",
       "tipo": "directa",
       "tags": [
         "c2",
@@ -621,7 +621,7 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 572"
+      "fuente": "Robbins 10e, p. 573"
     },
     {
       "id": "ap-c2-049",

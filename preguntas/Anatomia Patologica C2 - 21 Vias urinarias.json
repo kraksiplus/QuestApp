@@ -27,17 +27,17 @@
     },
     {
       "id": "ap-c2-251",
-      "enunciado": "¿Cuál es la causa más frecuente de hidronefrosis en lactantes y niños?",
+      "enunciado": "¿Qué mecanismo produce la obstrucción de la unión pieloureteral en el lactante?",
       "alternativas": [
-        "Obstrucción de la unión pieloureteral por músculo liso anómalo o exceso de colágeno",
-        "Reflujo vesicoureteral congénito de alto grado, con pielonefritis ascendente de repetición y cicatrices renales",
-        "Válvulas de la uretra posterior con retención urinaria e hiperpresión vesical",
-        "Cálculos de estruvita infectados alojados en la pelvis renal",
-        "Fibrosis retroperitoneal esclerosante idiopática que comprime el uréter"
+        "Organización anómala del músculo liso o exceso de colágeno en la unión",
+        "Reflujo vesicoureteral por incompetencia de la unión, con pielonefritis ascendente",
+        "Válvulas mucosas de la uretra posterior con hiperpresión vesical",
+        "Impactación de cálculos de estruvita infectados en la pelvis renal",
+        "Compresión extrínseca por fibrosis retroperitoneal esclerosante"
       ],
       "respuesta": 0,
-      "pista": "Piense en la unión entre la pelvis y el uréter, no en la vejiga.",
-      "argumento": "La obstrucción de la unión pieloureteral (UPU) es la causa más común de hidronefrosis infantil; en lactantes predomina en hombres, es bilateral en 20% y se debe a organización anómala del músculo liso o exceso de colágeno. El reflujo vesicoureteral es la malformación congénita más común y grave, pero no la primera causa de hidronefrosis; las válvulas de uretra posterior, los cálculos y la fibrosis retroperitoneal son causas de obstrucción ureteral o vesical, no de la UPU.",
+      "pista": "El defecto está en la pared de la unión, no en una válvula ni en un cálculo.",
+      "argumento": "La obstrucción de la unión pieloureteral se debe a organización anómala de los haces de músculo liso o a depósito excesivo de colágeno en la unión; rara vez la comprime un vaso renal anómalo. El reflujo vesicoureteral es una malformación congénita distinta, que predispone a pielonefritis ascendente; las válvulas de uretra posterior obstruyen la vía distal; los cálculos impactados y la fibrosis retroperitoneal son causas adquiridas de obstrucción ureteral, no el defecto congénito de la unión.",
       "tipo": "directa",
       "tags": [
         "c2",
@@ -96,17 +96,17 @@
     },
     {
       "id": "ap-c2-254",
-      "enunciado": "¿Qué magnitud tiene el riesgo de cáncer vesical atribuido al tabaquismo?",
+      "enunciado": "En zonas endémicas de esquistosomiasis, ¿qué mecanismo lleva al carcinoma epidermoide vesical?",
       "alternativas": [
-        "2 a 3 veces; explica cerca del 30% de los cánceres vesicales diagnosticados en hombres",
-        "10 a 15 veces; explica el 90% de los cánceres vesicales en hombres",
-        "3 a 7 veces; explica el 50 a 80% de los cánceres vesicales masculinos",
-        "5 a 10 veces; explica el 40% de los cánceres vesicales en hombres",
-        "3 a 7 veces; explica solo el 10% de los cánceres vesicales masculinos"
+        "Integración de VPH de alto riesgo en el urotelio, con degradación de p53 y RB y bloqueo de la apoptosis",
+        "Exposición a arilaminas, con mutaciones de FGFR3 y RAS en el urotelio",
+        "La inflamación crónica induce metaplasia escamosa queratinizante, displasia y carcinoma epidermoide",
+        "Inflamación crónica por BCG intravesical, con metaplasia intestinal extensa",
+        "Cistitis quística y glandular con células caliciformes y adenocarcinoma"
       ],
       "respuesta": 2,
-      "pista": "Es el factor de riesgo dominante en hombres, con una fracción atribuible muy alta.",
-      "argumento": "El tabaquismo aumenta el riesgo de cáncer vesical entre 3 y 7 veces y explica del 50 al 80% de los cánceres en hombres. Las cifras 2 a 3 veces y 5 a 10 veces subestiman o sobreestiman el rango; la opción con 3 a 7 veces pero 10% de fracción atribuible confunde el riesgo relativo con la fracción atribuible; la de 10 a 15 veces corresponde a otros carcinógenos o excede lo descrito.",
+      "pista": "La irritación crónica cambia el epitelio antes de que aparezca el tumor.",
+      "argumento": "La esquistosomiasis vesical produce inflamación crónica, metaplasia escamosa queratinizante, displasia y carcinoma epidermoide. El VPH de alto riesgo es el mecanismo del carcinoma epidermoide de pene y cuello uterino, no el de la esquistosomiasis; las arilaminas se asocian a carcinoma urotelial papilar con FGFR3 y RAS; el BCG intravesical genera inflamación granulomatosa terapéutica y no carcinoma; la cistitis glandular con células caliciformes precede al adenocarcinoma, no al epidermoide.",
       "tipo": "directa",
       "tags": [
         "c2",
@@ -142,17 +142,17 @@
     },
     {
       "id": "ap-c2-256",
-      "enunciado": "¿Qué hecho pronóstico marca la gran caída de supervivencia en el carcinoma urotelial?",
+      "enunciado": "¿Cuál es la variable pronóstica que marca el punto de no retorno del carcinoma urotelial?",
       "alternativas": [
-        "El grado citológico alto, con mortalidad de 10% a 5 años",
-        "La multifocalidad al debut, con mortalidad de 50% a 5 años",
-        "La invasión de la muscular propia (detrusor), con mortalidad de 30% a 5 años",
-        "La invasión de la lámina propia, con mortalidad de 45% a 5 años y recidiva casi inevitable",
-        "El tamaño mayor de 3 cm, con mortalidad de 25% a 5 años"
+        "El grado citológico alto en la biopsia inicial",
+        "La multifocalidad de las lesiones al momento del debut",
+        "La invasión de la muscular propia, es decir, el detrusor",
+        "La invasión de la lámina propia, por debajo del urotelio",
+        "El tamaño tumoral mayor de 3 cm en la cistoscopia"
       ],
       "respuesta": 2,
-      "pista": "Hay una capa de la pared vesical cuya invasión cambia el estadio y el pronóstico.",
-      "argumento": "La invasión de la muscular propia (detrusor) es la variable pronóstica clave: una vez producida, la mortalidad es del 30% a 5 años. La invasión de la lámina propia empeora el pronóstico, pero no produce esa caída; el grado alto, la multifocalidad y el tamaño son factores de riesgo de progresión y recidiva, no el corte que define la supervivencia. El CIS aislado progresa a invasión muscular en 28%, frente al 59% del CIS asociado a carcinoma infiltrante.",
+      "pista": "Hay una capa de la pared vesical cuya invasión cambia el estadio.",
+      "argumento": "La invasión de la muscular propia, es decir, el detrusor, es la variable pronóstica clave y define el punto de no retorno del carcinoma urotelial; la invasión de la lámina propia empeora el pronóstico, pero no marca esa caída. El grado alto, la multifocalidad y el tamaño son factores de riesgo de recidiva y progresión, no el corte que define la supervivencia.",
       "tipo": "directa",
       "tags": [
         "c2",
@@ -165,17 +165,17 @@
     },
     {
       "id": "ap-c2-257",
-      "enunciado": "¿Qué efecto tiene la orquiopexia entre los 6 y 12 meses sobre el riesgo de cáncer en la criptorquidia?",
+      "enunciado": "¿Qué hallazgo apoya que la criptorquidia sea un defecto gonadal intrauterino y no solo una mala posición del testículo?",
       "alternativas": [
-        "Lo elimina por completo si se realiza antes del año de edad",
-        "No lo modifica en absoluto, porque el testículo ya es displásico al momento de nacer",
-        "Lo aumenta por el traumatismo quirúrgico sobre el testículo",
-        "Lo reduce, pero no lo elimina; el testículo contralateral también está en riesgo",
-        "Lo elimina solo en la forma unilateral; en la bilateral no cambia"
+        "La atrofia tubular con células de Sertoli sin espermatogenia y membranas basales engrosadas",
+        "La persistencia del riesgo tras la orquiopexia y el mayor riesgo contralateral",
+        "La presencia de hernia inguinal asociada en una minoría de los casos",
+        "El descenso espontáneo del testículo durante el primer año de vida",
+        "La asociación con hipospadias y otras malformaciones urogenitales"
       ],
-      "respuesta": 3,
-      "pista": "La cirugía corrige la posición, no el defecto gonadal de origen intrauterino.",
-      "argumento": "La orquiopexia entre los 6 y 12 meses reduce el riesgo de cáncer testicular, pero no lo elimina, y el testículo contralateral también tiene mayor riesgo; esto apoya un defecto del desarrollo gonadal intrauterino (síndrome de disgenesia testicular) y no una simple mala posición. La opción que la considera curativa es falsa; decir que no lo modifica exagera el determinismo; el traumatismo quirúrgico no es un carcinógeno relevante y la distinción unilateral/bilateral no cambia el efecto parcial de la cirugía.",
+      "respuesta": 1,
+      "pista": "Mire el testículo que sí descendió y lo que pasa después de corregir la posición.",
+      "argumento": "El riesgo de cáncer persiste después de la orquiopexia y el testículo contralateral también tiene mayor riesgo, lo que respalda un defecto del desarrollo gonadal intrauterino, el síndrome de disgenesia testicular. La atrofia tubular con células de Sertoli sin espermatogenia es el patrón histológico, idéntico al de otras atrofias, y no distingue origen congénito de adquirido; la hernia inguinal, el descenso espontáneo y las malformaciones asociadas acompañan al cuadro pero no prueban el defecto gonadal.",
       "tipo": "directa",
       "tags": [
         "c2",
@@ -261,13 +261,13 @@
       "alternativas": [
         "Bowen es múltiple en jóvenes y remite; la papulosis es solitaria en mayores",
         "Bowen no se asocia a VPH; la papulosis sí, por VPH-16, y ambas son idénticas histológicamente",
-        "Bowen es benigna y la papulosis tiene 10% de invasión",
+        "Bowen es benigna y la papulosis progresa a carcinoma infiltrante",
         "Ambas son idénticas y solo difieren por el sexo del paciente",
-        "Bowen es solitaria en mayores y invade en 10%; la papulosis es múltiple en jóvenes y remite"
+        "Bowen es solitaria en mayores y puede progresar; la papulosis es múltiple en jóvenes y remite"
       ],
       "respuesta": 4,
       "pista": "Una es solitaria y con riesgo; la otra es múltiple y autorresolutiva.",
-      "argumento": "La enfermedad de Bowen es una placa solitaria, opaca, en hombres mayores, asociada a VPH-16, con 10% de progresión a carcinoma infiltrante. La papulosis bowenoide es histológicamente idéntica pero se presenta como pápulas múltiples pardo rojizas en adultos jóvenes sexualmente activos, prácticamente no invade y remite espontáneamente. Invertir solitaria y múltiple es el error clásico; ambas se asocian a VPH-16, y la diferencia no es el sexo.",
+      "argumento": "La enfermedad de Bowen es una placa solitaria, opaca, en hombres mayores, asociada a VPH-16, que puede progresar a carcinoma infiltrante. La papulosis bowenoide es histológicamente idéntica pero se presenta como pápulas múltiples pardo rojizas en adultos jóvenes sexualmente activos, casi no invade y remite espontáneamente. Invertir solitaria y múltiple es el error clásico; ambas se asocian a VPH-16 y la diferencia no es el sexo.",
       "tipo": "directa",
       "tags": [
         "c2",
@@ -303,17 +303,17 @@
     },
     {
       "id": "ap-c2-263",
-      "enunciado": "¿Cuál es la alteración genética más frecuente del adenocarcinoma de próstata y qué patrón de metástasis ósea produce?",
+      "enunciado": "¿Qué efecto molecular tiene la fusión TMPRSS2-ETS y qué patrón de metástasis ósea caracteriza al adenocarcinoma de próstata?",
       "alternativas": [
-        "Mutación de VHL en ~50%; metástasis osteoblásticas de costillas y cráneo",
-        "Fusión TMPRSS2-ETS (ERG) en ~50%; metástasis osteoblásticas vertebrales",
-        "Fusión EWS-FLI1 en ~50%; metástasis osteolíticas vertebrales",
-        "Amplificación de FGFR3 en ~50%; metástasis osteolíticas pélvicas",
-        "Pérdida de PTEN en ~50%; metástasis osteoblásticas craneales"
+        "Inactiva p53 y RB en fases tardías; metástasis osteolíticas vertebrales",
+        "Pone ETS bajo el promotor de TMPRSS2; metástasis osteoblásticas vertebrales",
+        "Amplifica el receptor de andrógenos; metástasis osteolíticas de costillas y pelvis",
+        "Silencia PTEN y activa PI3K; metástasis osteoblásticas de cráneo y costillas",
+        "Hipermetila el promotor de GSTP1; metástasis osteolíticas difusas de costillas"
       ],
       "respuesta": 1,
-      "pista": "Piense en un gen regulado por andrógenos y en un hueso nuevo que se forma.",
-      "argumento": "La fusión TMPRSS2-ETS, sobre todo ERG, aparece en cerca del 50% y pone el oncogén ETS bajo el promotor andrógeno-dependiente de TMPRSS2; las metástasis clásicas son osteoblásticas en los cuerpos vertebrales. VHL corresponde al carcinoma renal de células claras; EWS-FLI1 al sarcoma de Ewing; FGFR3 al carcinoma urotelial papilar; PTEN se pierde en próstata, pero no es la alteración más frecuente ni define el patrón óseo. La pérdida de PTEN se asocia a resistencia al bloqueo androgénico.",
+      "pista": "Una fusión pone un oncogén bajo un promotor dependiente de andrógenos; el hueso metastásico se esclerosa.",
+      "argumento": "La fusión TMPRSS2-ETS, sobre todo ERG o ETV1, pone el oncogén ETS bajo el promotor andrógeno-dependiente de TMPRSS2; las metástasis clásicas son osteoblásticas en los cuerpos vertebrales. La pérdida de p53 y RB ocurre en fases tardías y no define el patrón óseo; la amplificación del receptor de andrógenos es un mecanismo de escape al bloqueo androgénico; la pérdida de PTEN se asocia a resistencia al bloqueo; la hipermetilación de GSTP1 es un evento epigenético temprano. Ninguna de ellas produce el patrón osteoblástico vertebral.",
       "tipo": "directa",
       "tags": [
         "c2",

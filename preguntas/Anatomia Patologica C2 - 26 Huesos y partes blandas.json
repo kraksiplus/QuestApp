@@ -123,7 +123,7 @@
       "alternativas": [
         "EWSR1-FLI1 en más del 90% de los casos y TP53 mutado en algunos",
         "EXT1 o EXT2 germinales con pérdida del alelo restante en el osteocondroma hereditario",
-        "RB mutado hasta en 70%, TP53, CDKN2A y amplificación de MDM2/CDK4",
+        "RB mutado, TP53, CDKN2A y amplificación de MDM2/CDK4",
         "IDH1 o IDH2 heterocigotos y producción de 2-hidroxiglutarato",
         "GNAS1 con ganancia de función y mosaicismo somático"
       ],
@@ -165,17 +165,17 @@
     },
     {
       "id": "ap-c2-366",
-      "enunciado": "¿Cómo se relaciona el grado histológico del condrosarcoma convencional con el pronóstico?",
+      "enunciado": "¿Qué hallazgos morfológicos definen al condrosarcoma convencional?",
       "alternativas": [
-        "El grado no influye; solo cuentan el tamaño y la profundidad",
-        "Grado 1: 80-90% de supervivencia a 5 años; grado 3: 43% y 70% metastatiza",
-        "Grado 1: 43% de supervivencia; grado 3: 80-90% y rara vez metastatiza",
-        "Grado 1: 60%; grado 3: 20%, con metástasis solo linfáticas",
-        "Grado 1: 90% de supervivencia a 5 años; grado 3: 70%, que metastatiza sobre todo por vía linfática a ganglios"
+        "Sábanas de células pequeñas redondas con rosetas de Homer-Wright, glucógeno abundante y necrosis geográfica",
+        "Nódulos de cartílago translúcido con matriz mixoide que infiltran la médula y rodean trabéculas preexistentes",
+        "Trabéculas de hueso trenzado revestidas por osteoblastos prominentes dentro de un nido cortical menor de 2 cm",
+        "Espacios hemorrágicos multiloculados con tabiques de células fusiformes, células gigantes y hueso azul metaplásico",
+        "Células mononucleares ovales uniformes con células gigantes tipo osteoclasto de 100 o más núcleos y sin matriz"
       ],
       "respuesta": 1,
-      "pista": "A mayor grado, más metástasis hematógenas y menor supervivencia.",
-      "argumento": "El grado 1 rara vez metastatiza y tiene 80-90% de supervivencia a 5 años; el grado 3 metastatiza en 70% por vía hematógena a pulmones y baja a 43%. Las opciones que invierten las cifras, que niegan el valor del grado o que cambian la vía de diseminación contradicen la correlación directa del capítulo.",
+      "pista": "El tumor maligno produce cartílago y crece entre las trabéculas del hueso.",
+      "argumento": "El condrosarcoma convencional forma nódulos de cartílago translúcido blancogrisáceo con matriz gelatinosa o mixoide, calcificación irregular y necrosis central quística; el cartílago neoplásico infiltra la médula y rodea trabéculas preexistentes. Las sábanas de células redondas con rosetas de Homer-Wright son del Ewing, las trabéculas en nido cortical menor de 2 cm del osteoma osteoide, los espacios hemorrágicos tabicados del quiste óseo aneurismático y las células mononucleares con osteoclastos gigantes del tumor de células gigantes.",
       "tipo": "directa",
       "tags": [
         "c2",
@@ -184,13 +184,13 @@
       ],
       "dificultad": "dificil",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 1192"
+      "fuente": "Robbins 10e, p. 1191-1192"
     },
     {
       "id": "ap-c2-367",
       "enunciado": "Niño de 12 años con dolor, fiebre y leucocitosis; radiografía lítica diafisaria con reacción perióstica en piel de cebolla. ¿Diagnóstico y base molecular?",
       "alternativas": [
-        "Sarcoma de Ewing; fusión EWSR1-FLI1 por t(11;22) en más del 90%",
+        "Sarcoma de Ewing; fusión EWSR1-FLI1 por t(11;22)",
         "Osteosarcoma; fusión EWSR1-FLI1, células productoras de osteoide y localización metafisaria",
         "Osteomielitis aguda; cultivo positivo y ausencia de translocación",
         "Condrosarcoma mesenquimatoso; fusión SS18-SSX por t(X;18)",
@@ -198,7 +198,7 @@
       ],
       "respuesta": 0,
       "pista": "El cuadro simula infección, pero la translocación define el tumor.",
-      "argumento": "El sarcoma de Ewing es diafisario, de células pequeñas redondas, con fiebre y leucocitosis que simulan osteomielitis, reacción en piel de cebolla y fusión EWSR1-FLI1 en más del 90%. El osteosarcoma es metafisario y productor de osteoide; la osteomielitis no tiene translocación; el condrosarcoma mesenquimatoso produce cartílago y el tumor de células gigantes es epifisario y benigno.",
+      "argumento": "El sarcoma de Ewing es diafisario, de células pequeñas redondas, con fiebre y leucocitosis que simulan osteomielitis, reacción en piel de cebolla y fusión EWSR1-FLI1. El osteosarcoma es metafisario y productor de osteoide; la osteomielitis no tiene translocación; el condrosarcoma mesenquimatoso produce cartílago y el tumor de células gigantes es epifisario y benigno.",
       "tipo": "directa",
       "tags": [
         "c2",
@@ -257,17 +257,17 @@
     },
     {
       "id": "ap-c2-370",
-      "enunciado": "¿Cuál es el tumor óseo benigno más frecuente y qué rasgo lo define?",
+      "enunciado": "¿Qué hallazgo morfológico explica que el osteocondroma imite una placa de crecimiento y cese con su cierre?",
       "alternativas": [
-        "Condroma: nódulo intramedular de cartílago hialino en huesos pequeños de manos y pies, con calcificaciones centrales",
-        "Osteocondroma: excrecencia metafisaria con casquete de cartílago y médula continua",
-        "Osteoma osteoide: nido cortical menor de 2 cm con dolor nocturno",
-        "Fibroma no osificante: lesión excéntrica con borde esclerótico",
-        "Quiste óseo aneurismático: espacios hemorrágicos con tabiques"
+        "Nódulo intramedular de cartílago hialino con calcificaciones centrales, corteza intacta y riesgo de transformación sarcomatosa",
+        "Casquete de cartílago hialino que imita una placa de crecimiento desorganizada, con corteza y médula continuas",
+        "Nido cortical de hueso trenzado con osteoblastos prominentes, dolor nocturno y menos de 2 cm de diámetro",
+        "Masa de cartílago que atraviesa la corteza, destruye el hueso y forma una masa de tejidos blandos",
+        "Espacios hemorrágicos tabicados con células fusiformes, células gigantes y niveles hidroaéreos"
       ],
       "respuesta": 1,
-      "pista": "Su casquete cartilaginoso se parece a una placa de crecimiento desorganizada.",
-      "argumento": "El osteocondroma es el tumor óseo benigno más común (40%), surge en la metáfisis de huesos de origen endocondral, con casquete de cartílago hialino, corteza y médula continuas con el hueso huésped. El condroma es intramedular, el osteoma osteoide es un nido cortical, el fibroma no osificante es una lesión del desarrollo y el quiste óseo aneurismático es seudotumoral.",
+      "pista": "Piense en una excrecencia que reproduce una placa de crecimiento desorganizada.",
+      "argumento": "El osteocondroma es una excrecencia metafisaria sésil o pediculada con casquete de cartílago hialino que imita una placa de crecimiento desorganizada; la corteza del tallo se fusiona con la del hueso huésped y la cavidad medular es continua, por eso cesa cuando la placa se cierra. El nódulo intramedular es un condroma, el nido cortical menor de 2 cm un osteoma osteoide, la masa que destruye la corteza un condrosarcoma y los espacios hemorrágicos tabicados un quiste óseo aneurismático.",
       "tipo": "directa",
       "tags": [
         "c2",
@@ -303,17 +303,17 @@
     },
     {
       "id": "ap-c2-372",
-      "enunciado": "¿Cuál es el origen más frecuente de las metástasis óseas del adulto y qué vía explica la siembra vertebral?",
+      "enunciado": "¿Qué mecanismo explica la siembra de metástasis en el esqueleto axial?",
       "alternativas": [
-        "Pulmón, colon, páncreas y estómago; por vía linfática regional",
-        "Tiroides, riñón, melanoma y ovario; por extensión directa",
-        "Mama, ovario, útero y tiroides; por vía arterial sistémica",
-        "Próstata, mama, riñón y pulmón; por el plexo venoso de Batson",
-        "Próstata, mama, pulmón y colon; por siembra linfática intramedular y diseminación a distancia"
+        "Diseminación linfática regional hacia ganglios paravertebrales, con lesiones siempre escleróticas",
+        "Extensión directa desde el pulmón a las costillas, con lesiones quísticas multiloculadas",
+        "Siembra intramedular por el plexo de Batson, sin válvulas, y médula axial con red capilar rica",
+        "Vía arterial sistémica exclusiva, con lesiones líticas en las extremidades distales",
+        "Implantes periósticos por contigüidad desde la sinovial, con reacción perióstica en piel de cebolla"
       ],
-      "respuesta": 3,
-      "pista": "Cuatro carcinomas suman más del 75% y el plexo vertebral no tiene válvulas.",
-      "argumento": "Más del 75% de las metástasis esqueléticas del adulto proviene de próstata, mama, riñón y pulmón; se diseminan por extensión directa, vía linfática o hematógena y por siembra intramedular a través del plexo venoso de Batson. Las listas con colon, páncreas, estómago, ovario o útero no son las del capítulo, y la siembra vertebral no es linfática.",
+      "respuesta": 2,
+      "pista": "Piense en un plexo venoso vertebral que carece de válvulas.",
+      "argumento": "El plexo venoso de Batson no tiene válvulas y permite la siembra intramedular retrógrada; la médula del esqueleto axial posee una red capilar rica, por eso columna, pelvis, costillas y cráneo concentran las metástasis. La vía linfática regional no explica el predominio axial, la extensión directa solo alcanza huesos contiguos, la vía arterial no produce ese patrón y los implantes periósticos en piel de cebolla son del Ewing.",
       "tipo": "directa",
       "tags": [
         "c2",
@@ -418,17 +418,17 @@
     },
     {
       "id": "ap-c2-377",
-      "enunciado": "¿Qué microorganismo predomina en la artritis supurativa según la edad del paciente?",
+      "enunciado": "¿Qué mecanismo explica la destrucción rápida y permanente del cartílago en la artritis supurativa?",
       "alternativas": [
-        "S. aureus bajo 2 años, H. influenzae en adultos y Salmonella en jóvenes",
-        "Gonococo bajo 2 años, H. influenzae en adultos y S. aureus en jóvenes",
-        "Salmonella en todos los grupos etarios, sobre todo en pacientes con prótesis articular y diabetes mellitus",
-        "H. influenzae bajo 2 años, S. aureus después y gonococo en jóvenes",
-        "Borrelia en niños, S. aureus en adultos y gonococo en ancianos"
+        "Cristales de urato que activan el inflamasoma y liberan IL-1 en los neutrófilos",
+        "Complejos inmunes con ACPA que fijan complemento sobre la sinovial",
+        "Proliferación de un pannus inflamatorio que erosiona el cartílago desde los bordes, anquilosa la articulación y deja secuelas",
+        "Bacterias por vía hematógena, inoculación directa o extensión contigua, sobre un cartílago que regenera mal",
+        "Depósito de pirofosfato cálcico que degrada los proteoglucanos de la matriz"
       ],
       "respuesta": 3,
-      "pista": "Ordene por edad: lactante, niño mayor y adulto, adolescente.",
-      "argumento": "En la artritis supurativa aguda, H. influenzae predomina bajo 2 años, S. aureus en niños mayores y adultos, y gonococo en la adolescencia tardía y adultez temprana; Salmonella se asocia a drepanocitosis a cualquier edad. Las opciones que rotan estos gérmenes o que ponen Borrelia en niños fallan en ese orden.",
+      "pista": "Piense en bacterias, en las vías de llegada y en un tejido con capacidad regenerativa limitada.",
+      "argumento": "Las bacterias alcanzan la articulación por diseminación hematógena desde sitios distantes, por inoculación directa o por extensión contigua de un absceso o de un foco de osteomielitis; como el cartílago, a diferencia del hueso, regenera mal, la destrucción rápida deja deformidades permanentes. Los cristales de urato son de la gota, los complejos con ACPA de la artritis reumatoide, el pannus de la artritis reumatoide y el pirofosfato de la seudogota.",
       "tipo": "directa",
       "tags": [
         "c2",
@@ -487,17 +487,17 @@
     },
     {
       "id": "ap-c2-380",
-      "enunciado": "¿Cómo se distribuyen los subtipos de rabdomiosarcoma y cuál tiene mejor pronóstico?",
+      "enunciado": "¿Qué distingue al rabdomiosarcoma alveolar del embrionario en morfología y genética?",
       "alternativas": [
-        "Embrionario 20%, alveolar 50%, pleomorfo 20% y fusiforme 10%; el pleomorfo es el mejor",
-        "Embrionario 50%, alveolar 20%, pleomorfo 20% y fusiforme 10%; el botrioideo es el mejor",
-        "Alveolar 50%, embrionario 20%, pleomorfo 20% y fusiforme 10%; el alveolar es el mejor",
-        "Pleomorfo 50%, alveolar 20%, embrionario 20% y fusiforme 10%; el embrionario, propio de niños, es el mejor",
-        "Fusiforme 50%, alveolar 20%, pleomorfo 20% y embrionario 10%; el fusiforme es el mejor"
+        "Alveolar: células redondas uniformes entre septos con FOXO1-PAX3 o PAX7; embrionario: células primitivas en estroma mixoide",
+        "Alveolar: células fusiformes eosinófilas en fascículos; embrionario: células gigantes multinucleadas tipo osteoclasto",
+        "Alveolar: sábanas de células pequeñas redondas con rosetas de Homer-Wright y EWSR1-FLI1; embrionario: matriz mixoide con lipoblastos y capilares",
+        "Alveolar: matriz mixoide con vasos en malla de gallinero; embrionario: nidos de células claras positivas para queratinas",
+        "Alveolar: fascículos de células fusiformes con SS18-SSX; embrionario: células epitelioides con estructuras seudoglandulares"
       ],
-      "respuesta": 1,
-      "pista": "El subtipo más frecuente es el embrionario y el botrioideo es su variante de mejor pronóstico.",
-      "argumento": "El rabdomiosarcoma se reparte en embrionario 50%, alveolar 20%, pleomorfo 20% y fusiforme/esclerosante 10%; el botrioideo, variante del embrionario en estructuras huecas, tiene el mejor pronóstico, y el pleomorfo del adulto suele ser mortal. Las opciones que cambian los porcentajes o que otorgan el mejor pronóstico al pleomorfo, al alveolar o al fusiforme fallan.",
+      "respuesta": 0,
+      "pista": "Compare los septos alveolares y la fusión FOXO1 con el estroma mixoide embrionario.",
+      "argumento": "El alveolar muestra células redondas uniformes separadas por septos fibrosos y porta las fusiones FOXO1-PAX3 o FOXO1-PAX7 por t(2;13) o t(1;13), que interfieren en la diferenciación muscular; el embrionario tiene células primitivas redondas y fusiformes en estroma mixoide, con rabdomioblastos a veces estriados, y su variante botrioidea aparece en estructuras huecas. Las rosetas de Homer-Wright con EWSR1-FLI1 son del Ewing, la malla de gallinero y los lipoblastos del liposarcoma mixoide, y SS18-SSX con queratinas del sarcoma sinovial.",
       "tipo": "directa",
       "tags": [
         "c2",

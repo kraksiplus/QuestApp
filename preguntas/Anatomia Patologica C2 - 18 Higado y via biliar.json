@@ -73,7 +73,7 @@
     },
     {
       "id": "ap-c2-173",
-      "enunciado": "¿Qué tríada define la insuficiencia hepática aguda?",
+      "enunciado": "¿Qué criterios definen la insuficiencia hepática aguda?",
       "alternativas": [
         "Encefalopatía, coagulopatía e ictericia que aparecen en menos de 26 semanas",
         "Ascitis, varices esofágicas y encefalopatía en un paciente cirrótico conocido",
@@ -142,17 +142,17 @@
     },
     {
       "id": "ap-c2-176",
-      "enunciado": "¿Cuál afirmación distingue correctamente cirrosis de insuficiencia hepática crónica?",
+      "enunciado": "¿Qué distingue la cirrosis de la insuficiencia hepática crónica?",
       "alternativas": [
-        "Toda cirrosis descompensa y toda hepatopatía terminal es cirrótica",
-        "La cirrosis siempre cursa con encefalopatía; la insuficiencia crónica no",
-        "40% de los cirróticos está asintomático; hay fallos terminales sin cirrosis",
-        "La cirrosis se define por hipertensión portal; el fallo crónico por ictericia",
-        "La cirrosis es reversible; la insuficiencia hepática crónica es irreversible"
+        "La cirrosis es nódulos con fibrosis; hay fallo terminal sin cirrosis",
+        "La cirrosis exige encefalopatía y ascitis; el fallo crónico no las tiene",
+        "La cirrosis se define por hipertensión portal; el fallo por ictericia",
+        "La cirrosis siempre descompensa; el fallo crónico nunca progresa",
+        "La cirrosis es reversible; el fallo crónico es irreversible"
       ],
-      "respuesta": 2,
+      "respuesta": 0,
       "pista": "Cirrosis es un patrón histológico; insuficiencia es un estado funcional.",
-      "argumento": "La cirrosis no equivale a insuficiencia: cerca de 40% de los cirróticos está asintomático y la hepatopatía terminal puede ocurrir sin cirrosis (CBP, CEP, hiperplasia nodular regenerativa, esquistosomiasis). La primera opción invierte ambas ideas. La segunda exige encefalopatía en toda cirrosis. La cuarta reduce la cirrosis a hipertensión portal. La quinta niega la regresión de la fibrosis y la posibilidad de trasplante.",
+      "argumento": "La cirrosis es un patrón morfológico de nódulos rodeados de bandas fibrosas; la insuficiencia hepática es un estado funcional que puede aparecer sin cirrosis, como en la CBP, la CEP, la hiperplasia nodular regenerativa y la esquistosomiasis. Exigir encefalopatía o ascitis confunde cirrosis con descompensación. Reducirla a hipertensión portal olvida el patrón histológico. La cirrosis no siempre descompensa y el fallo crónico puede progresar. La fibrosis puede regresar, aunque la hipertensión portal persista.",
       "tipo": "directa",
       "tags": [
         "c2",
@@ -257,17 +257,17 @@
     },
     {
       "id": "ap-c2-181",
-      "enunciado": "¿Qué conjunto de datos corresponde al VHC?",
+      "enunciado": "¿Qué características virológicas y moleculares corresponden al VHC?",
       "alternativas": [
-        "ADN parcialmente bicatenario, cronificación en 5-10% y diana NTCP",
-        "ARN defectuoso dependiente del HBsAg y cronificación en 90%",
-        "ARN sin envoltura, transmisión fecal-oral y mortalidad de 20% en embarazadas",
-        "ADN circular cerrado que se integra al genoma y cura con interferón",
-        "ARN monocatenario, cronificación en 80-90% y dianas NS3/4A, NS5A y NS5B"
+        "ADN parcialmente bicatenario con cccDNA y entrada por el receptor NTCP",
+        "ARN circular defectuoso que depende del HBsAg para su envoltura",
+        "ARN sin envoltura de transmisión fecal-oral, con un solo genotipo",
+        "Retrovirus que integra su genoma y carece de ARN polimerasa propia",
+        "ARN monocatenario con envoltura y proteínas NS3/4A, NS5A y NS5B"
       ],
       "respuesta": 4,
       "pista": "El VHC es un flavivirus con envoltura y su polimerasa de baja fidelidad genera cuasiespecies.",
-      "argumento": "El VHC es un ARN monocatenario con envoltura que cronifica en 80-90%; los antivirales de acción directa atacan NS3/4A, NS5A y NS5B. El ADN parcialmente bicatenario con NTCP es el VHB. El ARN defectuoso dependiente de HBsAg es el VHD. El ARN sin envoltura fecal-oral con 20% de mortalidad en embarazadas es el VHE. El VHC no se integra al genoma.",
+      "argumento": "El VHC es un ARN monocatenario con envoltura; su genoma codifica NS3/4A (proteasa), NS5A (replicación) y NS5B (ARN polimerasa), y la baja fidelidad de la polimerasa genera cuasiespecies. El ADN parcialmente bicatenario con NTCP es el VHB. El ARN circular defectuoso dependiente de HBsAg es el VHD. El ARN sin envoltura fecal-oral es el VHE. El VHC no es retrovirus ni integra su genoma.",
       "tipo": "directa",
       "tags": [
         "c2",
@@ -285,7 +285,7 @@
         "La coinfección cronifica en más de 80% de los casos; la superinfección se autolimita",
         "Ambas cursan igual y solo se distinguen por el título de HBsAg",
         "La superinfección requiere vacuna anti-VHD previa y la coinfección no",
-        "La superinfección cae sobre un portador de VHB y cronifica en más de 80%",
+        "La superinfección cae sobre un portador de VHB y tiende a cronificar",
         "La coinfección exige HDAg positivo y la superinfección anti-HDAg IgM"
       ],
       "respuesta": 3,
@@ -418,17 +418,17 @@
     },
     {
       "id": "ap-c2-188",
-      "enunciado": "¿Cuál es el patrón de depósito y el gen más frecuente en la hemocromatosis hereditaria?",
+      "enunciado": "¿Cuál es el patrón de depósito y el defecto genético clásico de la hemocromatosis hereditaria?",
       "alternativas": [
         "Hierro en hepatocitos periportales, sin inflamación, con HFE C282Y",
-        "Hierro en células de Kupffer centrolobulillares, con inflamación y H63D",
-        "Cobre en hepatocitos periportales, sin inflamación, con ATP7B",
-        "Hierro en conductos biliares con colestasis y mutación de HAMP",
-        "Hierro en páncreas primero, con fibrosis y mutación de TFR2"
+        "Hierro en células de Kupffer centrolobulillares, con inflamación y HFE H63D",
+        "Cobre en hepatocitos periportales, sin inflamación, con mutación de ATP7B",
+        "Hierro en epitelio biliar con colestasis y mutación de HAMP",
+        "Hierro en páncreas y miocardio primero, con fibrosis y mutación de TFR2"
       ],
       "respuesta": 0,
       "pista": "El hierro entra por el intestino sin regulación y se deposita donde primero llega.",
-      "argumento": "La hemocromatosis hereditaria deposita hemosiderina primero en hepatocitos periportales, sin inflamación, y la mutación más frecuente es HFE C282Y. Las células de Kupffer con inflamación corresponden a sobrecarga secundaria. El cobre con ATP7B es Wilson. HAMP es una causa rara. El páncreas se afecta después del hígado.",
+      "argumento": "La hemocromatosis hereditaria deposita hemosiderina primero en hepatocitos periportales, sin inflamación, y el defecto clásico es HFE C282Y, que reduce la hepcidina y deja activa la ferroportina. Las células de Kupffer con inflamación corresponden a sobrecarga secundaria. El cobre con ATP7B es Wilson. HAMP es una causa rara y el depósito biliar con colestasis no es el patrón. El páncreas se afecta después del hígado.",
       "tipo": "directa",
       "tags": [
         "c2",
@@ -533,17 +533,17 @@
     },
     {
       "id": "ap-c2-193",
-      "enunciado": "Lactante de 2 meses con ictericia persistente, heces acólicas y vesícula pequeña en ecografía. ¿Qué cuadro y qué primera cirugía corresponden?",
+      "enunciado": "En una vesícula con pared engrosada y fibrosis, ¿qué hallazgo confirma la colecistitis crónica?",
       "alternativas": [
-        "Atresia biliar extrahepática; portoenterostomía de Kasai",
-        "Colestasis por Alagille; derivación portosistémica",
-        "Quiste de colédoco; resección con hepaticoyeyunostomía",
-        "Hepatitis neonatal idiopática; tratamiento con ursodesoxicolato",
-        "Enfermedad de Caroli; lobectomía hepática"
+        "Senos de Rokitansky-Aschoff, invaginaciones de la mucosa",
+        "Neutrófilos en la luz y edema de la pared, sin fibrosis",
+        "Macrófagos espumosos en la lámina propia, sin inflamación mural",
+        "Granulomas epitelioides con necrosis caseosa en la pared vesicular",
+        "Epitelio con atipia severa, mitosis atípicas e invasión de la pared"
       ],
       "respuesta": 0,
-      "pista": "La ictericia que pasa de 14 a 21 días con heces sin pigmento obliga a descartar obstrucción anatómica.",
-      "argumento": "El cuadro es atresia biliar extrahepática: ictericia persistente, heces acólicas, vesícula pequeña o ausente y HIDA sin secreción; la primera cirugía es la portoenterostomía de Kasai. Alagille es no obstructiva, con escasez de conductos y dismorfia. El quiste de colédoco da dilatación quística. La hepatitis neonatal idiopática no deja vesícula ausente. Caroli es dilatación quística intrahepática.",
+      "pista": "La mucosa crónicamente inflamada deja huellas en la pared muscular.",
+      "argumento": "La colecistitis crónica muestra pared engrosada y fibrosa, infiltrado linfoplasmocitario, proliferación mucosa y senos de Rokitansky-Aschoff, que son invaginaciones de la mucosa en la pared. Los neutrófilos con edema corresponden a la forma aguda. Los macrófagos espumosos definen colesterolosis. Los granulomas caseosos sugieren tuberculosis. La atipia severa con invasión es carcinoma.",
       "tipo": "directa",
       "tags": [
         "c2",
@@ -552,7 +552,7 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 856"
+      "fuente": "Robbins 10e, p. 876"
     },
     {
       "id": "ap-c2-194",
@@ -602,17 +602,17 @@
     },
     {
       "id": "ap-c2-196",
-      "enunciado": "¿Qué combinación de mutaciones y marcador corresponde al carcinoma hepatocelular?",
+      "enunciado": "¿Qué patrón histológico y de imagen caracteriza al carcinoma hepatocelular?",
       "alternativas": [
-        "KRAS e IDH1/2 con α-fetoproteína normal en todo estadio",
-        "TP53 ausente, HFE C282Y y ferritina baja",
-        "APC y CDKN1C con α-fetoproteína elevada en etapas tempranas",
-        "FGFR2 y BAP1 con alfafetoproteína útil para tamizaje",
-        "CTNNB1 40%, TERT 50-60% y AFP elevada en etapa avanzada"
+        "Glándulas en estroma desmoplásico, con invasión perineural y linfovascular",
+        "Canales vasculares dilatados de pared delgada, sin atipia celular",
+        "Placas de hepatocitos sin espacios porta, con arterias grandes",
+        "Células fetales y embrionarias con osteoide, cartílago y músculo",
+        "Trabéculas y seudoacinos, con realce arterial y lavado venoso precoz"
       ],
       "respuesta": 4,
-      "pista": "La AFP no sirve para detección temprana y es negativa en la variante fibrolaminar.",
-      "argumento": "El CHC acumula CTNNB1 (40%), mutación del promotor de TERT (50-60%) y TP53 (hasta 60%); la AFP se eleva en enfermedad avanzada. KRAS e IDH1/2 son del colangiocarcinoma intrahepático. HFE y ferritina corresponden a hemocromatosis. APC y CDKN1C son del hepatoblastoma. FGFR2 y BAP1 también son del colangiocarcinoma.",
+      "pista": "El tumor conserva rasgos del hepatocito y muestra un comportamiento vascular peculiar en la tomografía.",
+      "argumento": "El CHC forma trabéculas y seudoacinos de hepatocitos atípicos y en TC o RM muestra realce arterial con lavado venoso precoz. Las glándulas en estroma desmoplásico con invasión perineural son del colangiocarcinoma. Los canales vasculares de pared delgada son del hemangioma. Las placas de hepatocitos sin espacios porta con arterias gruesas son del adenoma. Las células fetales con osteoide y cartílago son del hepatoblastoma.",
       "tipo": "directa",
       "tags": [
         "c2",
@@ -625,17 +625,17 @@
     },
     {
       "id": "ap-c2-197",
-      "enunciado": "¿Qué tipo de cálculo predomina en EE. UU. y Europa occidental y qué lo favorece?",
+      "enunciado": "¿Qué características morfológicas y de composición definen el cálculo de colesterol?",
       "alternativas": [
-        "Pigmentario negro, favorecido por anemia hemolítica crónica",
-        "Pigmentario marrón, favorecido por infección biliar por E. coli",
-        "De bilirrubinato de calcio, favorecido por hepatolitiasis",
-        "Colesterol en 90%, con edad, mujer, estrógenos y obesidad",
-        "Mixto de carbonato, favorecido por fibrosis quística"
+        "Negro, espiculado y numeroso, radiopaco en 50-75% de los casos",
+        "Marrón, laminado y blando, formado en conductos biliares infectados",
+        "De bilirrubinato de calcio, intrahepático y asociado a hepatolitiasis",
+        "Amarillo pálido, corte cristalino radiante y solo en la vesícula",
+        "Mixto de carbonato, radiopaco y asociado a fibrosis quística"
       ],
       "respuesta": 3,
-      "pista": "El cálculo amarillo, granular y radiotransparente en la mayoría no es el pigmentario.",
-      "argumento": "Los cálculos de colesterol son 90% en EE. UU. y Europa occidental y se favorecen por edad, mujer, estrógenos, obesidad y estasis. Los pigmentarios negros se asocian a hemólisis; los marrones, a infección biliar. El bilirrubinato de calcio intrahepático es la hepatolitiasis primaria. La fibrosis quística predispone a pigmentarios, no a un cálculo mixto de carbonato.",
+      "pista": "Se forma por sobresaturación y nucleación de colesterol monohidrato en la vesícula.",
+      "argumento": "El cálculo de colesterol es amarillo pálido, de superficie finamente granular, corte cristalino radiante y se forma solo en la vesícula; 10-20% son radiopacos. Los negros son espiculados y radiopacos en 50-75%, propios de la hemólisis. Los marrones son laminados y blandos, de conductos infectados. El bilirrubinato de calcio define la hepatolitiasis primaria. El mixto de carbonato no es una categoría del texto.",
       "tipo": "directa",
       "tags": [
         "c2",
@@ -648,17 +648,17 @@
     },
     {
       "id": "ap-c2-198",
-      "enunciado": "¿Qué dato epidemiológico y patogénico corresponde al carcinoma de vesícula biliar?",
+      "enunciado": "¿Qué tipo histológico y qué rasgo de invasión caracterizan al carcinoma de vesícula biliar?",
       "alternativas": [
-        "Predomina en Chile y Bolivia, con cálculos en 95% de los casos",
-        "Es más frecuente en Japón, sin relación con cálculos biliares",
-        "Predomina en hombres y se asocia a colangitis esclerosante primaria",
-        "Su incidencia máxima está en África subsahariana y se asocia a VHB",
-        "Deriva de adenomas y no de displasia plana in situ"
+        "Adenocarcinoma con estroma desmoplásico e invasión perineural",
+        "Carcinoma epidermoide queratinizante, sin desmoplasia ni invasión",
+        "Tumor neuroendocrino con nidos celulares y gránulos, sin invasión",
+        "Sarcoma fusocelular con atipia pleomórfica y necrosis extensa",
+        "Adenoma tubular con atipia leve, cápsula íntegra y sin invasión"
       ],
       "respuesta": 0,
-      "pista": "El país con las tasas más altas está en Sudamérica y la inflamación crónica por cálculos es el motor.",
-      "argumento": "El carcinoma de vesícula es la neoplasia maligna más frecuente de la vía biliar extrahepática, con máximo en Chile, Bolivia y norte de la India; los cálculos están en 95% de los casos. Japón no es el máximo. Predomina en mujeres. El VHB no es el factor principal. Sus precursoras incluyen displasia plana in situ y neoplasia tubular papilar.",
+      "pista": "El tumor típico infiltra la pared de forma difusa y puede confundirse con una colecistitis crónica.",
+      "argumento": "El carcinoma de vesícula es un adenocarcinoma, casi siempre en el fondo, con estroma desmoplásico; la invasión perineural y vascular ayuda al diagnóstico y puede simular colecistitis crónica cuando infiltra difusamente. Los tipos epidermoide, neuroendocrino y sarcoma existen pero son minoritarios. El adenoma tubular es benigno. La displasia plana in situ y la neoplasia tubular papilar intracolecística son precursoras.",
       "tipo": "directa",
       "tags": [
         "c2",

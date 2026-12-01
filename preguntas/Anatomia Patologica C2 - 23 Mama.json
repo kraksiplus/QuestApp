@@ -27,17 +27,17 @@
     },
     {
       "id": "ap-c2-293",
-      "enunciado": "Una mujer de 60 años consulta por una masa mamaria palpable. ¿Qué probabilidad aproximada tiene de ser maligna?",
+      "enunciado": "Mujer de 60 años con masa mamaria palpable. ¿Qué conjunto de rasgos orienta a malignidad?",
       "alternativas": [
-        "Alrededor de 10% en menores de 40 años",
-        "Alrededor de 60% en mayores de 50 años",
-        "Alrededor de 95% en todas las edades y ambos sexos",
-        "Alrededor de 5% en mayores de 50 años",
-        "Alrededor de 30% en menores de 40 años"
+        "Redondeada, elástica, móvil y de bordes netos, sin infiltrar los planos",
+        "Blanda y fluctuante, que se colapsa por completo con la punción con aguja fina",
+        "Múltiple y bilateral, con crecimiento cíclico que sigue al ciclo menstrual",
+        "Subareolar, con secreción lechosa bilateral y sin masa definida",
+        "Dura, irregular, fija a planos y con retracción cutánea"
       ],
-      "respuesta": 1,
-      "pista": "La edad cambia la probabilidad y el examen físico separa benigno de maligno.",
-      "argumento": "La probabilidad de malignidad de una masa palpable sube con la edad: 10% en menores de 40 años y 60% en mayores de 50. El 95% corresponde a la proporción global de masas benignas, no a esta paciente; 5% y 30% no son los cortes descritos; y el 10% es la cifra de las menores de 40, no de una mujer de 60.",
+      "respuesta": 4,
+      "pista": "Compare consistencia, movilidad y bordes, no el tamaño.",
+      "argumento": "La masa maligna es dura y escirrosa por reacción desmoplásica, de bordes irregulares, fija a los planos y con retracción de piel o pezón. La redondeada, elástica y móvil de bordes netos es el patrón benigno del fibroadenoma y del quiste; la que se colapsa con la punción es un quiste simple; la múltiple, bilateral y cíclica corresponde a cambios fibroquísticos; y la subareolar con secreción lechosa es galactorrea.",
       "tipo": "directa",
       "tags": [
         "c2",
@@ -73,17 +73,17 @@
     },
     {
       "id": "ap-c2-295",
-      "enunciado": "Según el riesgo relativo de carcinoma infiltrante posterior, ¿en qué grupo se clasifica la hiperplasia ductal atípica?",
+      "enunciado": "¿Qué hallazgo histológico separa la hiperplasia ductal atípica del carcinoma ductal in situ?",
       "alternativas": [
-        "No proliferativa, riesgo relativo 1,0",
-        "Proliferativa con atipia, riesgo relativo 4-5",
-        "Proliferativa sin atipia, riesgo relativo 1,5-2",
-        "Carcinoma in situ, riesgo relativo 8-10",
-        "Proliferativa con atipia, riesgo relativo 8-10"
+        "Proliferación monomorfa con espacios cribiformes que ocupa solo parte del conducto",
+        "Necrosis central con calcificaciones lineales y ramificadas en la pieza",
+        "Ocupación completa y distensión de los conductos por células clonales",
+        "Ausencia total de células mioepiteliales entre el epitelio neoplásico y la membrana basal",
+        "Diseminación pagetoide de células tumorales a través de los conductos"
       ],
-      "respuesta": 1,
-      "pista": "La atipia sube el riesgo de la proliferación simple, pero no llega al carcinoma in situ.",
-      "argumento": "La hiperplasia ductal atípica integra el grupo proliferativo con atipia, con riesgo relativo 4-5. La no proliferativa es 1,0 y la proliferativa sin atipia 1,5-2: ambas se quedan cortas. El 8-10 corresponde al carcinoma in situ, y la opción con el mismo nombre pero 8-10 confunde el grupo con el carcinoma in situ, que llena y distiende los conductos.",
+      "respuesta": 0,
+      "pista": "El criterio es cuánto del conducto ocupa la proliferación, no la atipia.",
+      "argumento": "La hiperplasia ductal atípica comparte con el CDIS la proliferación monomorfa y los espacios cribiformes, pero llena solo parcialmente los conductos. La ocupación completa y la distensión de los conductos definen el CDIS, igual que la pérdida de la capa mioepitelial; la necrosis central con calcificaciones lineales es del CDIS comedoniano; y la diseminación pagetoide por los conductos es del carcinoma lobulillar in situ.",
       "tipo": "directa",
       "tags": [
         "c2",
@@ -92,7 +92,7 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 1045"
+      "fuente": "Robbins 10e, p. 1044-1045"
     },
     {
       "id": "ap-c2-296",
@@ -144,11 +144,11 @@
       "id": "ap-c2-298",
       "enunciado": "¿Qué caracteriza al grupo molecular HER2 del carcinoma de mama?",
       "alternativas": [
-        "Amplificación de HER2 en 17q en más del 95%",
-        "Mutación de TP53 en el 70-80% con origen en BRCA1",
-        "PIK3CA mutado en 45% con pérdidas de 16q",
+        "Amplificación de HER2 en 17q con sobreexpresión",
+        "Mutación de TP53 con origen en BRCA1",
+        "PIK3CA mutado con pérdidas de 16q",
         "Receptores de estrógeno positivos y recidiva tardía",
-        "Respuesta completa a quimioterapia en menos del 10%"
+        "Respuesta completa a quimioterapia excepcional"
       ],
       "respuesta": 0,
       "pista": "Piense en el gen amplificado y en el fármaco que lo bloquea.",
@@ -167,9 +167,9 @@
       "id": "ap-c2-299",
       "enunciado": "¿Cuál es el perfil genético y de recidiva del carcinoma triple negativo?",
       "alternativas": [
-        "PIK3CA mutado en 45% con pérdidas de 16q y ganancias de 1q",
+        "PIK3CA mutado con pérdidas de 16q y ganancias de 1q",
         "Amplificación de HER2 en 17q con respuesta a anticuerpos",
-        "TP53 mutado en 70-80% y asociado a BRCA1",
+        "TP53 mutado y asociado a BRCA1, con alta recidiva",
         "Receptores de estrógeno y progesterona positivos con recidiva tardía",
         "CDH1 bialélico perdido con metástasis a peritoneo y ovario"
       ],
@@ -303,17 +303,17 @@
     },
     {
       "id": "ap-c2-305",
-      "enunciado": "¿Cuál es el perfil más frecuente del cáncer de mama masculino?",
+      "enunciado": "¿Cuál es la presentación morfológica típica del cáncer de mama masculino?",
       "alternativas": [
-        "Triple negativo en más del 50% de los casos",
-        "HER2 amplificado con respuesta a anticuerpos en la mayoría",
-        "Luminal, con receptores de estrógeno, en más del 90%",
-        "Lobulillar con pérdida bialélica de CDH1",
-        "Medular con infiltrado linfoplasmocitario denso"
+        "Botón subareolar blando, bilateral y sin masa definida",
+        "Masa subareolar firme que invade temprano piel y pared torácica",
+        "Masa quística móvil del cuadrante superoexterno",
+        "Tumor voluminoso con protuberancias bulbosas y hendiduras quísticas",
+        "Secreción lechosa bilateral sin masa palpable"
       ],
-      "respuesta": 2,
-      "pista": "El receptor hormonal manda, igual que en la mujer posmenopáusica.",
-      "argumento": "En el hombre más del 90% de los carcinomas son luminales, con TNBC y HER2 bajo 5%, y BRCA2 es el gen familiar principal. Triple negativo en más de la mitad y HER2 amplificado en la mayoría describen el patrón femenino joven, no el masculino; lobulillar con CDH1 perdido es raro porque la mama masculina casi no tiene lobulillos; y el patrón medular con linfocitos es del triple negativo femenino.",
+      "respuesta": 1,
+      "pista": "La escasez de tejido explica la invasión precoz, no el tamaño.",
+      "argumento": "En el hombre la masa es subareolar, firme y de 2-3 cm, y por la escasez de tejido invade pronto la piel y la pared torácica. El botón subareolar blando y bilateral sin masa es la ginecomastia; la masa quística móvil del cuadrante superoexterno es benigna; el tumor con protuberancias bulbosas y hendiduras es el filodes; y la secreción lechosa bilateral sin masa es galactorrea.",
       "tipo": "directa",
       "tags": [
         "c2",

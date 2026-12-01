@@ -50,17 +50,17 @@
     },
     {
       "id": "ap-c2-308",
-      "enunciado": "Mujer de 28 años con amenorrea, galactorrea y prolactina elevada por un microadenoma hipofisario. ¿Cuál es la primera medida farmacológica y su fundamento?",
+      "enunciado": "Niño con masa supraselar quística y calcificada. ¿Qué hallazgo histológico y molecular corresponde al craneofaringioma adamantinomatoso?",
       "alternativas": [
-        "Bromocriptina, agonista dopaminérgico que reduce prolactina y tumor",
-        "Un análogo de somatostatina que bloquea la secreción de GH",
-        "Un antagonista del receptor de GH que baja la IGF-1",
-        "Metimazol, que inhibe la peroxidasa tiroidea y frena la síntesis hormonal",
-        "Dexametasona en dosis alta para suprimir el eje corticótropo"
+        "Ausencia de calcificación, BRAF V600E y presentación en el adulto",
+        "Células monomorfas en láminas con reticulina ausente y Ki-67 bajo",
+        "Queratina húmeda laminar, empalizada periférica, calcificaciones y CTNNB1",
+        "Células gigantes multinucleadas con coloide y captación de yodo baja",
+        "Células de Hürthle con centros germinales y fibrosis que no cruza la cápsula"
       ],
-      "respuesta": 0,
-      "pista": "El fármaco imita el freno dopaminérgico fisiológico sobre la lactótropa.",
-      "argumento": "La bromocriptina es un agonista dopaminérgico que frena la prolactina y reduce el tamaño del adenoma lactótropo. Los análogos de somatostatina y los antagonistas del receptor de GH se usan en el adenoma somatótropo; el metimazol es un antitiroideo; y la dexametasona suprime el eje corticótropo, sin efecto sobre la prolactina.",
+      "respuesta": 2,
+      "pista": "El subtipo infantil conserva queratina laminar y calcifica en la radiografía.",
+      "argumento": "El adamantinomatoso muestra queratina húmeda laminar, empalizada periférica, calcificaciones y mutación de CTNNB1, y predomina en la infancia. La ausencia de calcificación con BRAF V600E es del papilar del adulto; las células monomorfas con reticulina ausente son del adenoma hipofisario; las células gigantes con coloide son de la tiroiditis granulomatosa; y las células de Hürthle con centros germinales son de Hashimoto.",
       "tipo": "directa",
       "tags": [
         "c2",
@@ -69,7 +69,7 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 1070-1071"
+      "fuente": "Robbins 10e, p. 1074"
     },
     {
       "id": "ap-c2-309",
@@ -395,17 +395,17 @@
     },
     {
       "id": "ap-c2-323",
-      "enunciado": "¿Cuál es la causa más frecuente de hipercalcemia asintomática detectada en un examen de rutina?",
+      "enunciado": "En la pieza de paratiroidectomía por hiperparatiroidismo primario, ¿qué hallazgo apoya adenoma y no hiperplasia?",
       "alternativas": [
-        "Adenoma paratiroideo solitario",
-        "Carcinoma pulmonar con secreción de PTHrP",
-        "Metástasis osteolíticas múltiples",
-        "Hiperplasia paratiroidea de las cuatro glándulas",
-        "Intoxicación por vitamina D"
+        "Un adenoma único con reborde de paratiroides comprimida y el resto atrófico",
+        "Cuatro glándulas aumentadas de tamaño, de forma asimétrica y con escasa grasa estromal",
+        "Cuatro glándulas hiperplásicas de células claras en la insuficiencia renal crónica",
+        "Glándulas de tamaño normal con grasa estromal conservada y sin nódulo",
+        "Una glándula que invade los tejidos vecinos, con mitosis y atipia marcada"
       ],
       "respuesta": 0,
-      "pista": "Piense en la glándula que produce PTH, no en el tumor que la imita.",
-      "argumento": "El adenoma paratiroideo solitario causa el 85-95% del hiperparatiroidismo primario, la causa más frecuente de hipercalcemia asintomática. El carcinoma con PTHrP y las metástasis osteolíticas producen hipercalcemia sintomática con PTH baja; la hiperplasia de las cuatro glándulas es el 5-10% de los casos; y la intoxicación por vitamina D es una causa no paratiroidea.",
+      "pista": "Compare cuántas glándulas están aumentadas y cómo se ve el parénquima vecino.",
+      "argumento": "El adenoma es un nódulo único de células principales con reborde de paratiroides normal comprimida, mientras las demás glándulas quedan normales o atróficas. Las cuatro glándulas aumentadas de forma asimétrica con escasa grasa estromal corresponden a hiperplasia primaria; las cuatro hiperplásicas de células claras son del hiperparatiroidismo secundario renal; las glándulas de tamaño normal sin nódulo son la glándula sana; y la invasión de tejidos vecinos con mitosis define el carcinoma, no el adenoma.",
       "tipo": "directa",
       "tags": [
         "c2",
@@ -694,17 +694,17 @@
     },
     {
       "id": "ap-c2-336",
-      "enunciado": "¿Qué enzima deficitaria causa más del 90% de la hiperplasia suprarrenal congénita?",
+      "enunciado": "En la hiperplasia suprarrenal congénita por deficiencia de 21-hidroxilasa, ¿qué secuencia hormonal explica la virilización?",
       "alternativas": [
-        "17-alfa-hidroxilasa (CYP17A1)",
-        "21-hidroxilasa (CYP21A2) suprarrenal",
-        "11-beta-hidroxilasa (CYP11B1)",
-        "Aldosterona sintasa (CYP11B2)",
-        "3-beta-hidroxiesteroide deshidrogenasa"
+        "Cortisol alto, ACTH suprimida y exceso de androstenediona periférica",
+        "Déficit aislado de aldosterona con cortisol y ACTH normales",
+        "Resistencia del receptor de ACTH con glándulas de tamaño normal",
+        "Cortisol bajo, ACTH alta y desvío de precursores a andrógenos",
+        "Exceso de 21-hidroxilasa con hipercortisolismo e hipopotasemia"
       ],
-      "respuesta": 1,
-      "pista": "Es el bloqueo más frecuente de la esteroidogenia suprarrenal.",
-      "argumento": "La deficiencia de 21-hidroxilasa (CYP21A2) causa más del 90% de la HSC, con cortisol bajo, ACTH alta, hiperplasia y desvío hacia andrógenos. La 17-alfa-hidroxilasa y la 11-beta-hidroxilasa producen formas menos frecuentes; la aldosterona sintasa no es el defecto de la HSC; y la 3-beta-hidroxiesteroide deshidrogenasa causa una forma rara y grave.",
+      "respuesta": 3,
+      "pista": "El bloqueo deja cortisol bajo y la ACTH sube; los precursores buscan otra salida.",
+      "argumento": "El bloqueo enzimático baja el cortisol, libera la ACTH por pérdida de la retroalimentación y desvía los precursores hacia la vía androgénica, lo que viriliza y produce hiperplasia bilateral. El cortisol alto con ACTH suprimida no es una HSC; el déficit aislado de aldosterona no explica la virilización; la resistencia al receptor de ACTH no genera hiperplasia; y no existe un exceso de la enzima.",
       "tipo": "directa",
       "tags": [
         "c2",

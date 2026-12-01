@@ -119,7 +119,7 @@
     },
     {
       "id": "ap-c2-100",
-      "enunciado": "¿Qué tipo de enfisema predomina en los lóbulos superiores de grandes fumadores?",
+      "enunciado": "¿Qué tipo de enfisema destruye los bronquiolos respiratorios y se ubica en los lóbulos superiores de grandes fumadores?",
       "alternativas": [
         "Centroacinar, con bronquiolos respiratorios afectados",
         "Panacinar, con destrucción uniforme de todo el ácino",
@@ -464,17 +464,17 @@
     },
     {
       "id": "ap-c2-115",
-      "enunciado": "¿Qué proporción de los émbolos pulmonares produce infarto?",
+      "enunciado": "¿Por qué la mayoría de los émbolos pulmonares no produce infarto?",
       "alternativas": [
-        "Solo 10%, sobre todo con función cardiovascular comprometida",
-        "Casi todos, porque la arteria bronquial no suple el parénquima",
-        "50%, con igual frecuencia en todos los lóbulos",
-        "30%, siempre en lóbulos superiores",
-        "75%, exclusivamente en el pulmón derecho"
+        "Porque el émbolo se disuelve por fibrinólisis antes de ocluir la arteria lobar",
+        "Porque las venas pulmonares drenan con rapidez el territorio afectado",
+        "Porque los poros de Kohn ventilan de inmediato el territorio ocluido",
+        "Porque la arteria bronquial conserva la perfusión del parénquima",
+        "Porque el surfactante alveolar impide la necrosis isquémica del alvéolo"
       ],
-      "respuesta": 0,
-      "pista": "La circulación bronquial suele rescatar el parénquima.",
-      "argumento": "Solo alrededor del 10% de los émbolos causan infarto, sobre todo cuando la función cardiovascular ya está comprometida; la arteria bronquial mantiene el parénquima en la mayoría. La opción de casi todos invierte ese hecho; 50%, 30% y 75% no corresponden a la proporción de infartos, aunque 75% de los infartos sí afecta lóbulos inferiores.",
+      "respuesta": 3,
+      "pista": "Existe una segunda circulación que llega al parénquima.",
+      "argumento": "La mayoría de los émbolos no infarta porque la arteria bronquial mantiene la perfusión del parénquima cuando la función cardiovascular es adecuada; el infarto aparece sobre todo si esa función ya está comprometida. La fibrinólisis reduce el trombo, pero no es la razón anatómica; las venas pulmonares drenan y no aportan sangre; los poros de Kohn comunican alvéolos vecinos y no compensan una oclusión arterial; y el surfactante no evita la necrosis isquémica.",
       "tipo": "directa",
       "tags": [
         "c2",
@@ -487,17 +487,17 @@
     },
     {
       "id": "ap-c2-116",
-      "enunciado": "En un paciente estable de riesgo bajo o moderado, ¿qué resultado descarta embolia pulmonar sin más imágenes?",
+      "enunciado": "¿Qué morfología tiene el infarto pulmonar establecido?",
       "alternativas": [
-        "Dímero D elevado",
-        "Angio-TC con defecto de repleción",
-        "Dímero D normal, con alta sensibilidad",
-        "Radiografía con infiltrado en cuna",
-        "Ecocardiograma con corazón pulmonar agudo"
+        "Área cuneiforme, hemorrágica, con el vértice hacia el hilio",
+        "Área redondeada y pálida, con el vértice hacia la pleura",
+        "Cavidad única de pared fibrosa en el lóbulo inferior derecho",
+        "Nódulo solitario periférico con calcificación central",
+        "Consolidación lobar gris con hepatización y exudado fibrinoso"
       ],
-      "respuesta": 2,
-      "pista": "El valor negativo tiene alta capacidad de descarte en ese grupo.",
-      "argumento": "Un dímero D normal descarta la embolia en pacientes estables de riesgo bajo o moderado. Un dímero D elevado es inespecífico; la angio-TC con defecto de repleción confirma; la radiografía con infiltrado en cuna sugiere infarto; y el ecocardiograma con corazón pulmonar agudo indica compromiso hemodinámico.",
+      "respuesta": 0,
+      "pista": "La forma reproduce el territorio de una arteria que se ocluye.",
+      "argumento": "El infarto pulmonar es un área cuneiforme con el vértice hacia el hilio, hemorrágica y rojo-azulada, que se aclara a las 48 horas y termina en cicatriz retraída; predomina en lóbulos inferiores y suele ser múltiple. El área pálida con vértice pleural invierte la orientación; la cavidad fibrosa describe un absceso crónico; el nódulo calcificado sugiere un granuloma; y la consolidación gris con hepatización es neumonía lobular.",
       "tipo": "directa",
       "tags": [
         "c2",
@@ -506,7 +506,7 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 702"
+      "fuente": "Robbins 10e, p. 701"
     },
     {
       "id": "ap-c2-117",
@@ -556,17 +556,17 @@
     },
     {
       "id": "ap-c2-119",
-      "enunciado": "¿Cuál es la vía de entrada más frecuente del absceso pulmonar y su germen predominante?",
+      "enunciado": "¿Qué localización y morfología tiene el absceso pulmonar por aspiración?",
       "alternativas": [
-        "Embolia séptica, con S. aureus en 60% de los casos",
-        "Neoplasia, con Klebsiella en 60% de los casos",
-        "Penetración traumática, con Pseudomonas en 60%",
-        "Aspiración, con anaerobios orales frecuentes",
-        "Diseminación hematógena, con neumococo en 60%"
+        "Cavidades múltiples y basales por siembra broncógena",
+        "Cavidades múltiples diseminadas por émbolos sépticos",
+        "Cavidad única derecha por bronquio principal vertical",
+        "Cavidad única izquierda por bronquio principal horizontal",
+        "Cavidad multiloculada fétida con necrosis difusa"
       ],
-      "respuesta": 3,
-      "pista": "El paciente suele tener reflejos de deglución alterados.",
-      "argumento": "La aspiración es la vía más frecuente, y los anaerobios orales se aíslan solos en el 60% de los casos. La embolia séptica, la neoplasia, la penetración traumática y la diseminación hematógena son vías posibles pero menos frecuentes; los gérmenes propuestos en ellas no son los predominantes del absceso por aspiración.",
+      "respuesta": 2,
+      "pista": "El material aspirado sigue el trayecto más recto de la vía aérea.",
+      "argumento": "El absceso por aspiración suele ser una cavidad única del lado derecho, porque el bronquio principal derecho es más vertical y continúa la tráquea; los anaerobios orales predominan en el cultivo. Las cavidades múltiples y basales acompañan a la neumonía o las bronquiectasias; las múltiples diseminadas son sépticas; el lado izquierdo es menos frecuente por el trayecto más horizontal del bronquio; y la cavidad multiloculada fétida con necrosis difusa corresponde a gangrena pulmonar.",
       "tipo": "directa",
       "tags": [
         "c2",
@@ -575,7 +575,7 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 711"
+      "fuente": "Robbins 10e, p. 712"
     },
     {
       "id": "ap-c2-120",
@@ -602,17 +602,17 @@
     },
     {
       "id": "ap-c2-121",
-      "enunciado": "¿Cuál es el subtipo histológico más frecuente de carcinoma pulmonar y su localización típica?",
+      "enunciado": "¿Qué patrón histológico y marcador definen el adenocarcinoma pulmonar?",
       "alternativas": [
-        "Carcinoma epidermoide, central, con perlas escamosas",
-        "Carcinoma de células pequeñas, central, con amoldamiento nuclear",
-        "Adenocarcinoma, periférico, con TTF-1 y Napsina A positivos",
-        "Carcinoma de células grandes, periférico, sin marcadores",
-        "Carcinoide típico, central, con menos de 2 mitosis"
+        "Queratinización con perlas escamosas y puentes intercelulares",
+        "Células pequeñas con amoldamiento nuclear y cromogranina",
+        "Patrón acinar o lepidico periférico, con TTF-1 positivo",
+        "Células grandes sin TTF-1, napsina A ni p40",
+        "Patrón organoide con menos de 2 mitosis por 10 campos"
       ],
       "respuesta": 2,
-      "pista": "Es el más frecuente en ambos sexos y suele expresar TTF-1.",
-      "argumento": "El adenocarcinoma representa cerca del 50% de los carcinomas pulmonares, suele ser periférico y expresa TTF-1. El epidermoide es central y queratinizado; el microcítico es central y neuroendocrino; el de células grandes es un diagnóstico de exclusión; y el carcinoide típico es un tumor neuroendocrino de baja malignidad, no el carcinoma más frecuente.",
+      "pista": "El marcador es un factor de transcripción que también se expresa en el tiroides.",
+      "argumento": "El adenocarcinoma es periférico, muestra patrones acinar, lepidico, papilar, micropapilar o sólido y expresa TTF-1 en la mayoría. La queratinización con perlas escamosas y puentes intercelulares es del epidermoide; las células pequeñas con amoldamiento nuclear y cromogranina son del microcítico; el tumor sin TTF-1, napsina A ni p40 es de células grandes, diagnóstico de exclusión; y el patrón organoide con menos de 2 mitosis es un carcinoide típico.",
       "tipo": "directa",
       "tags": [
         "c2",

@@ -4,17 +4,17 @@
   "preguntas": [
     {
       "id": "ap-c2-136",
-      "enunciado": "¿Cuál es la forma más frecuente de atresia esofágica y con qué malformación se asocia?",
+      "enunciado": "En la variedad clásica de atresia esofágica, ¿cómo se disponen el segmento superior, el segmento inferior y la fístula?",
       "alternativas": [
-        "Fístula traqueoesofágica aislada, sin atresia ni cordón fibroso",
+        "Fístula aislada entre tráquea y esófago, sin atresia ni cordón fibroso",
         "Segmento inferior ciego con fístula del segmento superior al árbol respiratorio",
         "Segmento superior ciego con fístula del segmento inferior a la tráquea",
         "Estenosis fibrosa del esófago distal por reflujo crónico",
         "Duplicación esofágica completa con canal paralelo y fístula única"
       ],
       "respuesta": 2,
-      "pista": "Piense en el muñón proximal que termina en fondo de saco y el distal que se comunica con la vía aérea.",
-      "argumento": "La forma más frecuente es el segmento superior ciego con fístula entre el segmento inferior y la tráquea, asociada a VACTERL. La fístula aislada sin atresia existe, pero no es la variedad más frecuente. Invertir los segmentos, con el inferior ciego, no corresponde a la descripción clásica. La estenosis fibrosa es una forma incompleta de atresia, no la variedad principal. La duplicación es otra anomalía congénita del tubo digestivo, no la atresia con fístula.",
+      "pista": "El muñón proximal termina en fondo de saco y el distal se comunica con la vía aérea.",
+      "argumento": "El segmento superior queda ciego y el inferior se comunica con la tráquea mediante una fístula, disposición que obliga a buscar malformaciones VACTERL. La fístula aislada sin atresia existe, pero no describe esta variedad. Invertir los segmentos, con el inferior ciego, no corresponde. La estenosis fibrosa es una forma incompleta de atresia. La duplicación es otra anomalía congénita del tubo digestivo.",
       "tipo": "directa",
       "tags": [
         "c2",
@@ -50,17 +50,17 @@
     },
     {
       "id": "ap-c2-138",
-      "enunciado": "Lactante de 5 semanas con vómitos no biliosos en escopetazo y masa ovoide en epigastrio. ¿Cuál es el diagnóstico y el tratamiento curativo?",
+      "enunciado": "Paciente con disentería y úlceras de cuello estrecho y base ancha en el ciego. ¿Qué agente las produce y qué hallazgo lo confirma?",
       "alternativas": [
-        "Atresia duodenal; duodenostomía",
-        "Enfermedad de Hirschsprung; resección del segmento aganglionar",
-        "Acalasia; miotomía",
-        "Estenosis hipertrófica del píloro; resección intestinal con anastomosis término-terminal",
-        "Estenosis hipertrófica del píloro; miotomía"
+        "Shigella; úlceras aftosas con seudomembranas en el colon descendente que imitan Crohn",
+        "Entamoeba histolytica; granulomas no necrosantes en la submucosa",
+        "Yersinia; hiperplasia de placas de Peyer con granulomas",
+        "Entamoeba histolytica; trofozoítos que invaden la mucosa y dejan úlcera en matraz",
+        "Cryptosporidium; ovoquistes adheridos al borde en cepillo del enterocito"
       ],
-      "respuesta": 4,
-      "pista": "Vómito no bilioso, masa epigástrica y edad de 3 a 6 semanas.",
-      "argumento": "El cuadro es una estenosis hipertrófica del píloro y la miotomía cura sin resecar intestino. La atresia duodenal da vómitos biliosos y no una masa pilórica. Hirschsprung es una aganglionosis colónica con fallo de meconio, no vómitos en escopetazo. La acalasia produce disfagia y regurgitación, no masa epigástrica en un lactante. La resección intestinal con anastomosis es un tratamiento excesivo para una estrechez que se resuelve con miotomía.",
+      "respuesta": 3,
+      "pista": "El trofozoíto invade la mucosa y deja un cuello estrecho con base ancha.",
+      "argumento": "La úlcera en matraz es de Entamoeba histolytica, con trofozoítos que invaden la mucosa del ciego y colon ascendente y pueden confundirse con macrófagos. Shigella produce úlceras aftosas y seudomembranas en el colon descendente. Yersinia da hiperplasia de placas de Peyer y granulomas que imitan Crohn. Cryptosporidium se adhiere al borde en cepillo y causa diarrea acuosa, sin úlceras en matraz.",
       "tipo": "directa",
       "tags": [
         "c2",
@@ -69,7 +69,7 @@
       ],
       "dificultad": "media",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 755"
+      "fuente": "Robbins 10e, p. 797"
     },
     {
       "id": "ap-c2-139",
@@ -211,17 +211,17 @@
     },
     {
       "id": "ap-c2-145",
-      "enunciado": "¿Cuál es la segunda causa más frecuente de varices esofágicas en el mundo y qué mortalidad tiene cada episodio hemorrágico?",
+      "enunciado": "¿Qué mecanismo produce las varices esofágicas y qué cambio morfológico aparece en el esófago distal?",
       "alternativas": [
-        "Cirrosis compensada; 5-10% por episodio",
-        "Esquistosomiasis hepática; 30-40% por episodio",
-        "Trombosis portal; 15-20% por episodio",
-        "Esquistosomiasis hepática; 15-20% por episodio",
-        "Cirrosis alcohólica; 30-40% por episodio, con recidiva en la mitad de los sobrevivientes"
+        "Trombosis de la vena porta; necrosis isquémica de la mucosa esofágica distal",
+        "Hipertensión portal; hipertrofia de la muscular propia del esófago distal",
+        "Aumento de la presión intratorácica; telangiectasias subepiteliales difusas",
+        "Hipertensión portal; venas dilatadas por canales colaterales porta-cava",
+        "Reflujo gastroesofágico crónico; metaplasia intestinal con células caliciformes"
       ],
       "respuesta": 3,
-      "pista": "La primera causa es la cirrosis; la segunda tiene distribución geográfica.",
-      "argumento": "La esquistosomiasis hepática es la segunda causa y la mortalidad por episodio es 15-20%. La cirrosis alcohólica es la primera causa, no la segunda, y la cifra 30-40% no corresponde. La cirrosis compensada tampoco es la segunda causa. Cambiar la mortalidad a 30-40% en la esquistosomiasis altera la cifra. La trombosis portal no es la segunda causa del resumen.",
+      "pista": "El obstáculo al flujo portal desvía sangre por colaterales de la submucosa esofágica.",
+      "argumento": "La hipertensión portal abre canales colaterales porta-cava y congestiona los plexos venosos subepitelial y submucoso, con venas dilatadas en el esófago distal. La trombosis portal aislada no es el mecanismo descrito y la necrosis no es el rasgo. La hipertrofia muscular no corresponde a una variz. La presión intratorácica no genera varices. El reflujo produce esofagitis y Barrett, no varices.",
       "tipo": "directa",
       "tags": [
         "c2",
@@ -230,21 +230,21 @@
       ],
       "dificultad": "dificil",
       "prioridad": "P3",
-      "fuente": "Robbins 10e, p. 761"
+      "fuente": "Robbins 10e, p. 760"
     },
     {
       "id": "ap-c2-146",
-      "enunciado": "¿Qué criterio microscópico define el esófago de Barrett y qué segmento confiere mayor riesgo?",
+      "enunciado": "¿Qué hallazgo microscópico define el esófago de Barrett y cómo se ve la mucosa afectada?",
       "alternativas": [
-        "Células caliciformes; segmento corto de menos de 3 cm",
-        "Hiperplasia de la zona basal; cualquier longitud del segmento",
-        "Células caliciformes; segmento largo de 3 cm o más",
-        "Displasia grave; solo el segmento corto",
-        "Células foveolares gástricas sin caliciformes; segmento corto de menos de 3 cm"
+        "Hiperplasia de la zona basal; mucosa pálida y adelgazada",
+        "Células foveolares gástricas sin caliciformes; mucosa de aspecto endoscópico normal",
+        "Células caliciformes; lengüetas rojas aterciopeladas que ascienden desde la unión",
+        "Displasia grave; úlceras profundas en el esófago distal",
+        "Células en anillo de sello; placas blanco-grisáceas"
       ],
       "respuesta": 2,
       "pista": "La metaplasia intestinal se reconoce por una célula con forma de copa de vino.",
-      "argumento": "El criterio es la célula caliciforme y el segmento largo de 3 cm o más confiere mayor riesgo. Células foveolares gástricas sin caliciformes no se aceptan como Barrett. Un segmento corto con caliciformes es Barrett, pero de menor riesgo. La hiperplasia basal y la displasia grave no definen la metaplasia. Limitar la displasia al segmento corto invierte el riesgo.",
+      "argumento": "El criterio es la célula caliciforme, con vacuolas de moco azul pálido, y en endoscopia se ven lengüetas de mucosa roja aterciopelada que ascienden desde la unión gastroesofágica. Las células foveolares sin caliciformes no se aceptan como Barrett. La hiperplasia basal es un rasgo de reflujo. La displasia es una complicación, no la definición. El anillo de sello pertenece al adenocarcinoma gástrico difuso.",
       "tipo": "directa",
       "tags": [
         "c2",
@@ -280,17 +280,17 @@
     },
     {
       "id": "ap-c2-148",
-      "enunciado": "¿Qué factor de riesgo y qué localización caracterizan al carcinoma epidermoide esofágico?",
+      "enunciado": "¿Dónde se localiza el carcinoma epidermoide esofágico y cómo comienza en la mucosa?",
       "alternativas": [
-        "VPH; tercio distal",
-        "Barrett; tercio distal",
-        "Obesidad y ERGE; tercio inferior",
-        "Acalasia y Plummer-Vinson; tercio superior",
-        "Alcohol y tabaco; tercio medio"
+        "Tercio distal; adenoma con displasia glandular sobre esófago de Barrett",
+        "Tercio superior; úlcera en sacabocados con inclusiones virales",
+        "Tercio inferior; metaplasia intestinal con células caliciformes y displasia",
+        "Tercio medio; masa polipoidea exofítica sin lesión precursora",
+        "Tercio medio; displasia escamosa que corresponde a carcinoma in situ"
       ],
       "respuesta": 4,
-      "pista": "Distinga el tumor que nace del epitelio escamoso del que nace en Barrett.",
-      "argumento": "Alcohol y tabaco son los factores clásicos del epidermoide, con localización en el tercio medio. El VPH se implica solo en regiones de alto riesgo y no define la localización distal. Barrett y el tercio distal pertenecen al adenocarcinoma. Obesidad y ERGE también apuntan al adenocarcinoma. Acalasia y Plummer-Vinson son factores del epidermoide, pero no lo ubican en el tercio superior.",
+      "pista": "El epitelio escamoso primero se vuelve displásico antes de formar una masa.",
+      "argumento": "La mitad de los carcinomas epidermoides se ubica en el tercio medio y comienza como displasia escamosa, es decir, carcinoma in situ, que luego forma placas y masas. El tercio distal con Barrett y displasia glandular corresponde al adenocarcinoma. La úlcera con inclusiones virales es una esofagitis por VHS. La masa sin lesión precursora omite la fase in situ. La metaplasia intestinal es del adenocarcinoma.",
       "tipo": "directa",
       "tags": [
         "c2",
@@ -326,7 +326,7 @@
     },
     {
       "id": "ap-c2-150",
-      "enunciado": "¿Qué úlceras de estrés se asocian a enfermedad intracraneal y cuál es su riesgo característico?",
+      "enunciado": "¿Qué úlceras de estrés se asocian a enfermedad intracraneal y qué comportamiento las caracteriza?",
       "alternativas": [
         "Úlceras de Curling; bajo riesgo de perforación y curación espontánea",
         "Úlceras de Cushing; bajo riesgo de perforación y curación espontánea",
@@ -395,17 +395,17 @@
     },
     {
       "id": "ap-c2-153",
-      "enunciado": "¿Cuál es la complicación más frecuente de la úlcera péptica y cuál concentra la mayor mortalidad?",
+      "enunciado": "¿Cómo se describe la úlcera péptica en la endoscopia y qué hallazgo de su base explica el sangrado?",
       "alternativas": [
-        "Obstrucción; la hemorragia causa el 25% de las muertes",
-        "Hemorragia; la obstrucción concentra dos tercios de las muertes",
-        "Perforación; la obstrucción es la complicación más frecuente",
-        "Perforación; la hemorragia concentra dos tercios de las muertes y aparece hasta en el 5%",
-        "Hemorragia; la perforación concentra dos tercios de las muertes"
+        "Múltiples, menores de 1 cm, con base pardo-negra por digestión ácida",
+        "Márgenes sobreelevados e irregulares, propios de una lesión maligna",
+        "Única, en sacabocados, sin tejido de granulación ni vasos visibles",
+        "Múltiples, de bordes elevados, distribuidas en cualquier parte del estómago",
+        "Única, en sacabocados, con vasos engrosados y trombosados en la base"
       ],
       "respuesta": 4,
-      "pista": "La que más aparece no es la que más mata.",
-      "argumento": "La hemorragia es la complicación más frecuente y la perforación concentra dos tercios de las muertes. La obstrucción ocurre en cerca del 2% y no causa el 25% de las muertes. Decir que la obstrucción concentra dos tercios es falso. Invertir frecuencia y letalidad lleva a la respuesta equivocada.",
+      "pista": "La úlcera péptica suele ser solitaria y su base limpia esconde vasos alterados.",
+      "argumento": "La úlcera péptica es solitaria en más del 80%, redondeada o en sacabocados, con márgenes al nivel de la mucosa y base de tejido de granulación con vasos engrosados y trombosados que pueden sangrar. Las múltiples menores de 1 cm con base negra son las úlceras de estrés. Los márgenes sobreelevados sugieren cáncer, no úlcera benigna. La úlcera sin vasos ni granulación no corresponde. La distribución múltiple por todo el estómago es de las úlceras de estrés.",
       "tipo": "directa",
       "tags": [
         "c2",
@@ -441,17 +441,17 @@
     },
     {
       "id": "ap-c2-155",
-      "enunciado": "¿Dónde se localizan los gastrinomas y qué proporción se asocia a MEN-1?",
+      "enunciado": "¿Qué mecanismo produce el síndrome de Zollinger-Ellison y qué cambio morfológico muestra la mucosa oxíntica?",
       "alternativas": [
-        "Páncreas o estómago; 25% con MEN-1",
-        "Intestino delgado o páncreas; 75% con MEN-1",
-        "Duodeno o colon; 25% con MEN-1 y tumores múltiples",
-        "Intestino delgado o páncreas; 25% con MEN-1",
-        "Estómago o esófago; 75% con MEN-1, en pacientes de mayor edad y tumores únicos"
+        "Déficit de gastrina; atrofia de células parietales y aclorhidria",
+        "Exceso de somatostatina; hiperplasia de células G del antro",
+        "Gastrina ectópica en el antro; metaplasia intestinal del cuerpo",
+        "Gastrina de un gastrinoma; hiperplasia de células parietales",
+        "Gastrina de un gastrinoma; atrofia de células parietales con anemia perniciosa"
       ],
       "respuesta": 3,
-      "pista": "Tres de cada cuatro son esporádicos y solitarios.",
-      "argumento": "Los gastrinomas están en intestino delgado o páncreas y el 25% se asocia a MEN-1. Páncreas o estómago cambia la localización habitual. Setenta y cinco por ciento con MEN-1 invierte la proporción. Duodeno o colon y tumores múltiples no corresponden a la descripción. La mayoría esporádica es solitaria.",
+      "pista": "La gastrina estimula la célula parietal y engruesa la mucosa oxíntica.",
+      "argumento": "El síndrome se debe a gastrinomas, casi siempre en intestino delgado o páncreas, cuya gastrina produce hiperplasia de células parietales y engrosamiento de la mucosa oxíntica. El déficit de gastrina con atrofia y aclorhidria corresponde a la gastritis autoinmunitaria. El exceso de somatostatina frena la secreción ácida. La gastrina ectópica antral y la metaplasia intestinal no definen el síndrome. La atrofia con anemia perniciosa mezcla la enfermedad autoinmunitaria.",
       "tipo": "directa",
       "tags": [
         "c2",
@@ -556,17 +556,17 @@
     },
     {
       "id": "ap-c2-160",
-      "enunciado": "¿Qué cuatro causas reúnen el 80% de las obstrucciones mecánicas y cuál predomina en niños menores de 2 años?",
+      "enunciado": "¿Qué mecanismo produce la invaginación intestinal y qué lesión actúa como frente de avance en los niños?",
       "alternativas": [
-        "Hernias, adherencias, invaginación y vólvulo; la hernia en niños",
-        "Adherencias, tumores, estenosis y vólvulo; la invaginación en niños",
-        "Hernias, adherencias, diverticulitis y vólvulo; el vólvulo en niños",
-        "Hernias, adherencias, invaginación y vólvulo; la invaginación en niños",
-        "Hernias, adherencias, tumores e infarto; la invaginación en adultos mayores de 60 años"
+        "Un asa se retuerce sobre su inserción mesentérica; la adherencia fibrosa actúa como frente",
+        "Un segmento se hernia por un defecto de la pared; el fecalito es el frente de avance",
+        "Una banda fibrosa comprime el asa; la adherencia peritoneal es el frente de avance",
+        "El segmento proximal se pliega en el distal y arrastra el mesenterio; las placas de Peyer hiperplásicas son el frente",
+        "El colon se dilata por aganglionosis del segmento distal; el meconio retenido actúa como masa que tracciona la pared abdominal"
       ],
       "respuesta": 3,
-      "pista": "Cuatro causas clásicas y una que se pliega dentro de otra.",
-      "argumento": "Las cuatro causas son hernias, adherencias, invaginación y vólvulo, y en menores de 2 años manda la invaginación. Poner la hernia como causa pediátrica es incorrecto. Reemplazar la invaginación por tumores o estenosis rompe la lista del 80%. Sustituirla por diverticulitis también. El vólvulo predomina en el sigmoide del adulto, no en el niño pequeño.",
+      "pista": "Un segmento se introduce en el siguiente y el peristaltismo tira del mesenterio.",
+      "argumento": "En la invaginación un segmento se pliega en el inmediatamente distal y el peristaltismo lo impulsa tirando del mesenterio, con obstrucción y compresión vascular. En niños la hiperplasia de placas de Peyer suele ser el frente de avance, a veces tras infección vírica. La retorsión sobre el mesenterio es el vólvulo. La herniación por un defecto de pared es una hernia. La banda fibrosa es una adherencia. La aganglionosis con meconio retenido es Hirschsprung.",
       "tipo": "directa",
       "tags": [
         "c2",
@@ -575,7 +575,7 @@
       ],
       "dificultad": "facil",
       "prioridad": "P1",
-      "fuente": "Robbins 10e, p. 780"
+      "fuente": "Robbins 10e, p. 781"
     },
     {
       "id": "ap-c2-161",
