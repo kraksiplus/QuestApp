@@ -1,0 +1,846 @@
+{
+  "version": 1,
+  "titulo": "Anatomía Patológica C2 Clase: 13 Leucocitos, ganglios, bazo y timo",
+  "preguntas": [
+    {
+      "id": "ap-c2c-056",
+      "enunciado": "De los mecanismos que producen leucocitosis, ¿cuál explica el aumento de neutrófilos circulantes inducido por glucocorticoides?",
+      "alternativas": [
+        "Aumento de la producción medular de granulocitos",
+        "Aumento de la liberación desde las reservas medulares",
+        "Descenso de la extravasación de neutrófilos a los tejidos",
+        "Descenso de la migración desde la médula hacia la sangre",
+        "Aumento de la destrucción periférica de neutrófilos circulantes"
+      ],
+      "respuesta": 2,
+      "pista": "Piense en el paso del neutrófilo desde el interior del vaso hacia el tejido.",
+      "argumento": "Los glucocorticoides reducen la salida de neutrófilos del compartimiento vascular hacia los tejidos, de modo que se acumulan en sangre: es el mecanismo de descenso de la extravasación. El aumento de producción medular corresponde a infecciones crónicas, procesos paraneoplásicos y neoplasias mieloproliferativas. El aumento de liberación desde las reservas medulares se ve en la inflamación aguda y crónica. El descenso de la migración se debe a ejercicio y catecolaminas. El aumento de la destrucción periférica no produce leucocitosis, sino neutropenia.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap13",
+        "leucocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Clase 13, diapo 5 (ENFERMEDADES DE LOS LEUCOCITOS, GANGLIOS LINFATICOS,.pptx)",
+      "diapo": "Clase 13, diapo 5",
+      "respuesta_modelo": "Los glucocorticoides impiden la extravasación de los neutrófilos hacia los tejidos y así los acumulan en la sangre.",
+      "palabra_clave": "leucocitosis, extravasación, glucocorticoides",
+      "trampa": "Confundir el secuestro vascular por glucocorticoides con una mayor producción medular.",
+      "subtema": "leucocitosis reactiva"
+    },
+    {
+      "id": "ap-c2c-057",
+      "enunciado": "¿Qué tipo de leucocitosis produce la necrosis tisular estéril, como la del infarto de miocardio o las quemaduras extensas?",
+      "alternativas": [
+        "Neutrofilia, por liberación de reservas medulares",
+        "Eosinofilia, por respuesta alérgica secundaria",
+        "Basofilia, por neoplasia mieloproliferativa oculta",
+        "Monocitosis, por inflamación crónica persistente",
+        "Linfocitosis, por activación de linfocitos T"
+      ],
+      "respuesta": 0,
+      "pista": "La necrosis tisular actúa como inflamación estéril aguda, sin microorganismos.",
+      "argumento": "La necrosis tisular estéril desencadena una respuesta inflamatoria aguda que libera neutrófilos desde las reservas medulares, igual que una infección piógena, y por eso produce neutrofilia. La eosinofilia se asocia a alergia, parásitos, fármacos y Hodgkin, no a necrosis estéril. La basofilia es rara y sugiere neoplasia mieloproliferativa, sobre todo leucemia mieloide crónica. La monocitosis acompaña infecciones crónicas, endocarditis y lupus. La linfocitosis se debe a virus, pertussis o estimulación inmunitaria crónica.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap13",
+        "leucocitos"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P1",
+      "fuente": "Clase 13, diapo 6 (ENFERMEDADES DE LOS LEUCOCITOS, GANGLIOS LINFATICOS,.pptx)",
+      "diapo": "Clase 13, diapo 6",
+      "respuesta_modelo": "La necrosis tisular estéril produce neutrofilia por liberación de las reservas medulares.",
+      "palabra_clave": "neutrofilia, necrosis, reservas medulares",
+      "trampa": "Buscar una causa infecciosa y descartar la neutrofilia por no haber bacterias.",
+      "subtema": "leucocitosis reactiva"
+    },
+    {
+      "id": "ap-c2c-058",
+      "enunciado": "¿Cuál de estos procesos se asocia a leucocitosis eosinófila?",
+      "alternativas": [
+        "Infección bacteriana aguda por microorganismos piógenos",
+        "Linfoma de Hodgkin, asma y algunas parasitosis",
+        "Infarto de miocardio reciente con necrosis tisular",
+        "Tratamiento con glucocorticoides en dosis altas",
+        "Leucemia mieloide crónica con basofilia marcada"
+      ],
+      "respuesta": 1,
+      "pista": "La eosinofilia se vincula con alergia, parásitos y algunos tumores linfoides.",
+      "argumento": "La leucocitosis eosinófila aparece en trastornos alérgicos como asma y fiebre del heno, infestaciones parasitarias, reacciones medicamentosas, linfoma de Hodgkin y algunos linfomas no hodgkinianos, enfermedades autoinmunitarias y vasculitis. La infección bacteriana aguda piógena produce neutrofilia. El infarto y la necrosis tisular producen neutrofilia por inflamación estéril. Los glucocorticoides producen neutrofilia por menor extravasación. La leucemia mieloide crónica se asocia a basofilia, no a eosinofilia predominante.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap13",
+        "leucocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 13, diapo 6 (ENFERMEDADES DE LOS LEUCOCITOS, GANGLIOS LINFATICOS,.pptx)",
+      "diapo": "Clase 13, diapo 6",
+      "respuesta_modelo": "El linfoma de Hodgkin, el asma y las parasitosis son causas de leucocitosis eosinófila.",
+      "palabra_clave": "eosinofilia, Hodgkin, parásitos",
+      "trampa": "Atribuir toda eosinofilia a alergia y olvidar el Hodgkin y los parásitos.",
+      "subtema": "leucocitosis reactiva"
+    },
+    {
+      "id": "ap-c2c-059",
+      "enunciado": "En la agranulocitosis producida por fármacos que destruyen los precursores granulocíticos, ¿qué hallazgo medular se espera?",
+      "alternativas": [
+        "Médula hipercelular por aumento compensador",
+        "Médula hipercelular con maduración megaloblástica",
+        "Médula normocelular con desviación izquierda",
+        "Médula hipocelular con escasos precursores",
+        "Médula hipocelular con fibrosis difusa"
+      ],
+      "respuesta": 3,
+      "pista": "Distinga la neutropenia por destrucción periférica de la causada por toxicidad directa sobre el precursor.",
+      "argumento": "Si el fármaco suprime o destruye los precursores granulocíticos, la médula queda hipocelular, con escasos precursores. La médula hipercelular por aumento compensador ocurre cuando hay destrucción excesiva de neutrófilos en la periferia. La hipercelularidad con maduración megaloblástica corresponde a granulocitopoyesis ineficaz, como en anemia megaloblástica o síndrome mielodisplásico. La médula normocelular con desviación izquierda no es el patrón descrito. La fibrosis difusa no forma parte del cuadro, que es de hipocelularidad por pérdida de precursores.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap13",
+        "leucocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Clase 13, diapo 4 (ENFERMEDADES DE LOS LEUCOCITOS, GANGLIOS LINFATICOS,.pptx)",
+      "diapo": "Clase 13, diapo 4",
+      "respuesta_modelo": "La agranulocitosis por fármacos que destruyen precursores cursa con médula hipocelular.",
+      "palabra_clave": "agranulocitosis, hipocelularidad, precursores",
+      "trampa": "Suponer que toda neutropenia grave tiene médula hipercelular compensadora.",
+      "subtema": "leucopenias"
+    },
+    {
+      "id": "ap-c2c-060",
+      "enunciado": "Sobre la clasificación de la OMS de las neoplasias linfoides, señale cuál(es) de estas afirmaciones es/son correcta(s).  I) Agrupa las neoplasias en cinco bloques, desde los precursores B hasta el linfoma de Hodgkin.  II) El linfoma de Hodgkin constituye un bloque separado de las neoplasias no hodgkinianas.  III) El subtipo de predominio linfocítico nodular se incluye entre los Hodgkin clásicos.  IV) Las neoplasias de linfocitos T y de linfocitos NK periféricos comparten un mismo bloque.",
+      "alternativas": [
+        "I y II solamente",
+        "II y IV solamente",
+        "I y III solamente",
+        "I, II y III",
+        "I, II y IV"
+      ],
+      "respuesta": 4,
+      "pista": "Revise si el predominio linfocítico nodular comparte los marcadores clásicos CD15 y CD30.",
+      "argumento": "I es verdadera: la clasificación tiene cinco bloques, precursores B, linfocitos B periféricos, precursores T, linfocitos T y NK periféricos, y linfoma de Hodgkin. II es verdadera: el Hodgkin es un bloque aparte. III es falsa: el de predominio linfocítico nodular se lista en el bloque del Hodgkin, pero fuera de los subtipos clásicos, y tiene fenotipo B con CD15 y CD30 negativos. IV es verdadera: las neoplasias T y NK periféricas comparten el cuarto bloque. Por eso la respuesta es I, II y IV.",
+      "tipo": "suficiencia",
+      "tags": [
+        "c2c",
+        "cap13",
+        "leucocitos"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P1",
+      "fuente": "Clase 13, diapo 17 (ENFERMEDADES DE LOS LEUCOCITOS, GANGLIOS LINFATICOS,.pptx)",
+      "diapo": "Clase 13, diapo 17",
+      "respuesta_modelo": "Son correctas I, II y IV; el predominio linfocítico nodular no es un Hodgkin clásico.",
+      "palabra_clave": "clasificación OMS, bloques, Hodgkin",
+      "trampa": "Contar el predominio linfocítico nodular como un quinto subtipo clásico.",
+      "subtema": "clasificación OMS"
+    },
+    {
+      "id": "ap-c2c-061",
+      "enunciado": "¿Qué distribución celular corresponde al CD5?",
+      "alternativas": [
+        "Timocitos y linfocitos T maduros",
+        "Prelinfocitos B y linfocitos B del centro germinal",
+        "Linfocitos T y una pequeña subpoblación de B",
+        "Todos los leucocitos, incluido el linfocito T",
+        "Progenitores mieloides y monocitos maduros"
+      ],
+      "respuesta": 2,
+      "pista": "Es un marcador principalmente T que también se encuentra en un grupo pequeño de linfomas B.",
+      "argumento": "El CD5 se expresa en linfocitos T y en una pequeña subpoblación de linfocitos B, dato que explica su utilidad en LLC y linfoma de células del manto. Timocitos y linfocitos T maduros es la distribución del CD3. Prelinfocitos B y B del centro germinal corresponde al CD10. Todos los leucocitos corresponde al CD45, antígeno leucocítico común. Progenitores mieloides y monocitos corresponde al CD33.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap13",
+        "leucocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 13, diapo 18 (ENFERMEDADES DE LOS LEUCOCITOS, GANGLIOS LINFATICOS,.pptx)",
+      "diapo": "Clase 13, diapo 18",
+      "respuesta_modelo": "El CD5 está en linfocitos T y en una pequeña subpoblación de linfocitos B.",
+      "palabra_clave": "CD5, marcador T, subpoblación B",
+      "trampa": "Asignarle al CD5 una distribución exclusivamente T y descartar su uso en linfomas B.",
+      "subtema": "marcadores CD"
+    },
+    {
+      "id": "ap-c2c-062",
+      "enunciado": "Según la tabla de marcadores CD, ¿qué población celular no expresa CD19 ni CD20?",
+      "alternativas": [
+        "Los linfocitos B maduros de sangre periférica",
+        "Las células plasmáticas productoras de Ig",
+        "Los prelinfocitos B de la médula ósea",
+        "Los linfocitos B del centro germinal",
+        "Los linfocitos B de la zona del manto"
+      ],
+      "respuesta": 1,
+      "pista": "El mismo linaje puede perder marcadores de superficie al completar su diferenciación.",
+      "argumento": "El CD19 y el CD20 se expresan en prelinfocitos B y en linfocitos B maduros, pero no en células plasmáticas. Por eso el mieloma y el plasmocitoma suelen ser negativos para estos marcadores y se reconocen por CD138 y por la inmunoglobulina citoplásmica. Los linfocitos B maduros de sangre periférica, los del centro germinal y los de la zona del manto sí los expresan. Los prelinfocitos B también, ya que el CD19 aparece antes que el CD20 en la maduración.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap13",
+        "leucocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 13, diapo 18 (ENFERMEDADES DE LOS LEUCOCITOS, GANGLIOS LINFATICOS,.pptx)",
+      "diapo": "Clase 13, diapo 18",
+      "respuesta_modelo": "Las células plasmáticas no expresan CD19 ni CD20, aunque deriven de linfocitos B.",
+      "palabra_clave": "CD19, CD20, células plasmáticas",
+      "trampa": "Asumir que todo derivado de linfocito B conserva los marcadores B de superficie.",
+      "subtema": "marcadores CD"
+    },
+    {
+      "id": "ap-c2c-063",
+      "enunciado": "En el frotis de sangre periférica de la leucemia linfocítica crónica, ¿qué son las células de frotis?",
+      "alternativas": [
+        "Células tumorales rotas durante la extensión",
+        "Linfocitos grandes con nucléolo central visible",
+        "Prolinfocitos circulantes de mayor tamaño",
+        "Macrófagos que fagocitan restos nucleares",
+        "Eritrocitos nucleados liberados por la médula"
+      ],
+      "respuesta": 0,
+      "pista": "Son un artefacto de la preparación del frotis, no una célula distinta del tumor.",
+      "argumento": "Las células de frotis son linfocitos tumorales que se rompen al extender la sangre, y su presencia es un signo característico de la LLC. Los linfocitos grandes con nucléolo central corresponden a prolinfocitos, propios de la leucemia prolinfocítica. Los macrófagos con restos nucleares son los macrófagos de cuerpo tingible de los centros germinales. Los eritrocitos nucleados reflejan liberación medular prematura o infiltración tumoral, no células de frotis.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap13",
+        "leucocitos"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P2",
+      "fuente": "Clase 13, diapo 30 (ENFERMEDADES DE LOS LEUCOCITOS, GANGLIOS LINFATICOS,.pptx)",
+      "diapo": "Clase 13, diapo 30",
+      "respuesta_modelo": "Las células de frotis son linfocitos tumorales rotos por el trauma de la extensión del frotis.",
+      "palabra_clave": "células de frotis, LLC, frotis",
+      "trampa": "Interpretarlas como una población celular propia o como prolinfocitos.",
+      "subtema": "linfomas B periféricos"
+    },
+    {
+      "id": "ap-c2c-064",
+      "enunciado": "En el linfoma folicular, ¿qué dos poblaciones celulares componen el tumor y cuál de ellas predomina?",
+      "alternativas": [
+        "Centroblastos grandes, predominantes, y centrocitos residuales",
+        "Linfocitos del manto pequeños y células plasmáticas",
+        "Células lagunares grandes y linfocitos T reactivos",
+        "Centrocitos hendidos, predominantes, y centroblastos dispersos",
+        "Blastos de cromatina fina y macrófagos de cuerpo tingible"
+      ],
+      "respuesta": 3,
+      "pista": "Los centrocitos son las células pequeñas de núcleo hendido; los centroblastos son mayores y con nucléolos.",
+      "argumento": "El linfoma folicular combina centrocitos, células pequeñas con núcleos irregulares o hendidos y citoplasma escaso, que son la mayoría, con centroblastos, células mayores de cromatina abierta y varios nucléolos. Invertir la proporción es el error clásico. Los linfocitos del manto y las células plasmáticas no definen este tumor. Las células lagunares pertenecen al Hodgkin de esclerosis nodular. Los macrófagos de cuerpo tingible son células reactivas de los centros germinales, no la población neoplásica.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap13",
+        "leucocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 13, diapo 32 (ENFERMEDADES DE LOS LEUCOCITOS, GANGLIOS LINFATICOS,.pptx)",
+      "diapo": "Clase 13, diapo 32",
+      "respuesta_modelo": "Predominan los centrocitos hendidos, mezclados con centroblastos mayores.",
+      "palabra_clave": "centrocitos, centroblastos, linfoma folicular",
+      "trampa": "Creer que las células grandes, por ser más llamativas, son las predominantes.",
+      "subtema": "linfomas B periféricos"
+    },
+    {
+      "id": "ap-c2c-065",
+      "enunciado": "En el linfoma B difuso de células grandes, ¿qué dos subtipos moleculares distingue la clase?",
+      "alternativas": [
+        "Tipo folicular y tipo de la zona marginal esplénica",
+        "Tipo de células del manto y tipo Burkitt",
+        "Tipo linfocítico pequeño y tipo plasmocítico",
+        "Tipo T cooperador y tipo T citotóxico",
+        "Tipo centro germinal y tipo poscentro germinal"
+      ],
+      "respuesta": 4,
+      "pista": "Los subtipos se nombran según el estadio de diferenciación del linfocito B de origen.",
+      "argumento": "El linfoma B difuso de células grandes se divide en un tipo de centro germinal y un tipo poscentro germinal, que corresponden a distintos estadios de diferenciación del linfocito B. Los tipos folicular y de zona marginal son neoplasias B periféricas separadas. El de células del manto y el Burkitt también son entidades independientes. El linfocítico pequeño y el plasmocítico no son los subtipos descritos para este linfoma. Los tipos T cooperador y T citotóxico pertenecen a los linfomas T.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap13",
+        "leucocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 13, diapo 37 (ENFERMEDADES DE LOS LEUCOCITOS, GANGLIOS LINFATICOS,.pptx)",
+      "diapo": "Clase 13, diapo 37",
+      "respuesta_modelo": "El linfoma B difuso de células grandes se divide en tipo centro germinal y poscentro germinal.",
+      "palabra_clave": "linfoma difuso, centro germinal, poscentro germinal",
+      "trampa": "Confundir los subtipos moleculares con las entidades de la clasificación general.",
+      "subtema": "linfomas B periféricos"
+    },
+    {
+      "id": "ap-c2c-066",
+      "enunciado": "El linfoma B difuso de células grandes con morfología anaplásica puede confundirse con un linfoma de Hodgkin porque sus células multinucleadas se parecen a:",
+      "alternativas": [
+        "los centroblastos del linfoma folicular",
+        "los centrocitos hendidos del manto",
+        "las células de Reed-Sternberg",
+        "los linfoblastos T del timo",
+        "las células de Mott del mieloma"
+      ],
+      "respuesta": 2,
+      "pista": "La trampa está en una célula gigante con nucléolos prominentes que también aparece en el Hodgkin.",
+      "argumento": "En los tumores más anaplásicos del linfoma B difuso de células grandes hay células multinucleadas con nucléolos grandes similares a inclusiones, que imitan a las células de Reed-Sternberg, célula maligna del Hodgkin. Los centroblastos son grandes pero mononucleados y propios del centro germinal. Los centrocitos son pequeños y hendidos. Los linfoblastos T son células pequeñas de cromatina fina. Las células de Mott son plasmocitos con gotículas de inmunoglobulina.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap13",
+        "leucocitos"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Clase 13, diapo 38 (ENFERMEDADES DE LOS LEUCOCITOS, GANGLIOS LINFATICOS,.pptx)",
+      "diapo": "Clase 13, diapo 38",
+      "respuesta_modelo": "Las células multinucleadas del linfoma difuso anaplásico imitan a las células de Reed-Sternberg.",
+      "palabra_clave": "linfoma difuso, anaplásico, Reed-Sternberg",
+      "trampa": "Diagnosticar Hodgkin solo por ver una célula gigante multinucleada.",
+      "subtema": "linfomas B periféricos"
+    },
+    {
+      "id": "ap-c2c-067",
+      "enunciado": "¿Qué forma del linfoma de Burkitt se asocia de manera característica a infección latente por el virus de Epstein-Barr?",
+      "alternativas": [
+        "La forma esporádica de adultos",
+        "La forma endémica africana",
+        "La forma asociada al VIH",
+        "La forma que debuta como leucemia",
+        "La forma con poliposis intestinal"
+      ],
+      "respuesta": 1,
+      "pista": "La clase separa tres formas clínicas y solo una tiene el VEB como rasgo constante.",
+      "argumento": "El linfoma de Burkitt endémico o africano se asocia a infección latente por VEB. La forma esporádica o no endémica no tiene esa asociación constante y predomina en otras localizaciones. La forma asociada al VIH comparte el contexto de inmunodeficiencia, pero no es la que se define por el VEB. La presentación leucémica es una variante de evolución, no una forma etiológica. La poliposis intestinal es propia del linfoma de células del manto.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap13",
+        "leucocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 13, diapo 40 (ENFERMEDADES DE LOS LEUCOCITOS, GANGLIOS LINFATICOS,.pptx)",
+      "diapo": "Clase 13, diapo 40",
+      "respuesta_modelo": "El linfoma de Burkitt endémico africano se asocia característicamente al VEB.",
+      "palabra_clave": "Burkitt, VEB, forma endémica",
+      "trampa": "Generalizar la asociación con VEB a todas las formas de Burkitt.",
+      "subtema": "linfomas B periféricos"
+    },
+    {
+      "id": "ap-c2c-068",
+      "enunciado": "¿Qué alteración genética caracteriza al linfoma de células del manto?",
+      "alternativas": [
+        "t(11;14) con ciclina D1 sobreexpresada",
+        "t(14;18) con sobreexpresión intensa de BCL2",
+        "t(8;14) con activación de MYC",
+        "t(15;17) con fusión PML-RARA",
+        "t(11;18) con fusión MALT1-IAP2"
+      ],
+      "respuesta": 0,
+      "pista": "El gen implicado regula el paso de la fase G1 del ciclo celular.",
+      "argumento": "Casi todos los linfomas de células del manto tienen la translocación t(11;14), que yuxtapone el gen de la ciclina D1 con la cadena pesada de la inmunoglobulina y sobreexpresa la ciclina D1. La t(14;18) con BCL2 define al linfoma folicular. La t(8;14) con MYC define al Burkitt. La t(15;17) con PML-RARA corresponde a la leucemia promielocítica aguda. La t(11;18) con MALT1-IAP2 se describe en linfomas de zona marginal.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap13",
+        "leucocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 13, diapo 43 (ENFERMEDADES DE LOS LEUCOCITOS, GANGLIOS LINFATICOS,.pptx)",
+      "diapo": "Clase 13, diapo 43",
+      "respuesta_modelo": "El linfoma de células del manto se asocia a t(11;14) con sobreexpresión de ciclina D1.",
+      "palabra_clave": "linfoma del manto, t(11;14), ciclina D1",
+      "trampa": "Cambiar la ciclina D1 por BCL2, que pertenece al linfoma folicular.",
+      "subtema": "linfomas B periféricos"
+    },
+    {
+      "id": "ap-c2c-069",
+      "enunciado": "Un linfoma de la zona marginal gástrico crece sobre una gastritis crónica por Helicobacter pylori. ¿Qué puede ocurrir si se erradica el agente causal?",
+      "alternativas": [
+        "El tumor progresa con rapidez a linfoma difuso",
+        "El tumor adquiere la translocación t(11;14)",
+        "El tumor se transforma en leucemia plasmática",
+        "El tumor puede experimentar regresión parcial",
+        "El tumor pierde la expresión de CD20 y CD19"
+      ],
+      "respuesta": 3,
+      "pista": "Recuerde que estos tumores dependen de la estimulación antigénica crónica que los originó.",
+      "argumento": "Los linfomas de la zona marginal surgen en tejidos con inflamación crónica de causa autoinmunitaria o infecciosa y pueden regresar si se erradica el agente causal, como Helicobacter pylori en el estómago. La progresión rápida a linfoma difuso es propia de tumores agresivos, no del comportamiento indolente de este linfoma. La t(11;14) corresponde al linfoma del manto. La transformación en leucemia plasmática es del mieloma. La pérdida de CD20 y CD19 es característica de las células plasmáticas.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap13",
+        "leucocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 13, diapo 46 (ENFERMEDADES DE LOS LEUCOCITOS, GANGLIOS LINFATICOS,.pptx)",
+      "diapo": "Clase 13, diapo 46",
+      "respuesta_modelo": "Al erradicar Helicobacter pylori el linfoma de zona marginal gástrico puede regresar.",
+      "palabra_clave": "zona marginal, Helicobacter pylori, regresión",
+      "trampa": "Tratarlo como una neoplasia autónoma que no depende del estímulo antigénico.",
+      "subtema": "linfomas B periféricos"
+    },
+    {
+      "id": "ap-c2c-070",
+      "enunciado": "En el ganglio del linfoma folicular, ¿qué rasgo distingue a los nódulos neoplásicos de los folículos reactivos?",
+      "alternativas": [
+        "Conservan la zona del manto y la polarización clara y oscura",
+        "Muestran centros germinales con macrófagos de cuerpo tingible",
+        "Presentan senos linfoides dilatados y endotelio activado",
+        "Conservan la arquitectura ganglionar con zonas interfoliculares",
+        "Pierden la zona del manto y la polarización del centro germinal"
+      ],
+      "respuesta": 4,
+      "pista": "Compare un folículo reactivo, que tiene collar de linfocitos vírgenes y dos zonas, con el neoplásico.",
+      "argumento": "Los nódulos del linfoma folicular son monótonos, sin zona del manto ni polarización en zona clara y oscura, y tampoco muestran macrófagos de cuerpo tingible. El folículo reactivo conserva la zona del manto, la polarización y los macrófagos con cuerpos tingibles, además de la arquitectura ganglionar con senos y zonas interfoliculares. Por eso las opciones que describen conservación de manto, polarización, senos dilatados o arquitectura interfolicular corresponden a hiperplasia reactiva.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap13",
+        "leucocitos"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Clase 13, diapo 33 (ENFERMEDADES DE LOS LEUCOCITOS, GANGLIOS LINFATICOS,.pptx)",
+      "diapo": "Clase 13, diapo 33",
+      "respuesta_modelo": "Los nódulos neoplásicos pierden la zona del manto y la polarización del centro germinal.",
+      "palabra_clave": "linfoma folicular, zona del manto, polarización",
+      "trampa": "Confundir la monotonía del folículo neoplásico con la hiperplasia folicular reactiva.",
+      "subtema": "linfomas B periféricos"
+    },
+    {
+      "id": "ap-c2c-071",
+      "enunciado": "Las neoplasias de células plasmáticas segregan casi siempre inmunoglobulina monoclonal. ¿Por qué ese dato sirve como marcador tumoral?",
+      "alternativas": [
+        "Porque es idéntica a la de los plasmocitos normales",
+        "Porque desaparece con el tratamiento antibiótico",
+        "Porque su nivel refleja la masa de células tumorales",
+        "Porque antecede a la aparición de lesiones óseas",
+        "Porque distingue el mieloma de la gammapatía monoclonal"
+      ],
+      "respuesta": 2,
+      "pista": "Piense en qué ocurre con la concentración de la proteína cuando cambia la cantidad de tumor.",
+      "argumento": "La inmunoglobulina monoclonal y las cadenas ligeras libres son producto de las células tumorales, de modo que su concentración sigue a la masa tumoral y sirve para monitorizarla. No es idéntica a la de los plasmocitos normales, que producen inmunoglobulinas policlonales diversas. No responde a antibióticos. No siempre antecede a las lesiones óseas. Tampoco distingue el mieloma de la gammapatía monoclonal de significado incierto, porque ambas cursan con proteína monoclonal.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap13",
+        "leucocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 13, diapo 57 (ENFERMEDADES DE LOS LEUCOCITOS, GANGLIOS LINFATICOS,.pptx)",
+      "diapo": "Clase 13, diapo 57",
+      "respuesta_modelo": "La inmunoglobulina monoclonal refleja la masa tumoral y por eso funciona como marcador.",
+      "palabra_clave": "proteína M, marcador tumoral, mieloma",
+      "trampa": "Atribuir a la proteína M un valor diagnóstico absoluto frente a la GMSI.",
+      "subtema": "células plasmáticas y mieloma"
+    },
+    {
+      "id": "ap-c2c-072",
+      "enunciado": "¿Qué proporción de células plasmáticas en la médula ósea describe la clase en el mieloma múltiple?",
+      "alternativas": [
+        "Más del 10% de la celularidad medular",
+        "Más del 30% de la celularidad medular",
+        "Más del 20% de la celularidad medular",
+        "Más del 50% de la celularidad medular",
+        "Más del 70% de la celularidad medular"
+      ],
+      "respuesta": 1,
+      "pista": "El corte es más alto que el que se exige para blastos en la leucemia mieloide aguda.",
+      "argumento": "En el mieloma múltiple la médula contiene un número elevado de células plasmáticas, que normalmente constituyen más del 30% de la celularidad, incluso lejos de las masas tumorales. Los valores de 10%, 20%, 50% y 70% no corresponden al corte descrito en la clase. El 20% es el umbral de blastos mieloides de la leucemia mieloide aguda, dato que suele confundirse con este.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap13",
+        "leucocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 13, diapo 60 (ENFERMEDADES DE LOS LEUCOCITOS, GANGLIOS LINFATICOS,.pptx)",
+      "diapo": "Clase 13, diapo 60",
+      "respuesta_modelo": "En el mieloma múltiple las células plasmáticas superan el 30% de la celularidad medular.",
+      "palabra_clave": "mieloma, células plasmáticas, 30%",
+      "trampa": "Trasladar al mieloma el corte del 20% de blastos de la leucemia mieloide aguda.",
+      "subtema": "células plasmáticas y mieloma"
+    },
+    {
+      "id": "ap-c2c-073",
+      "enunciado": "En el mieloma múltiple, ¿qué son las células flámeas?",
+      "alternativas": [
+        "Plasmocitos con citoplasma rojo brillante y homogéneo",
+        "Plasmocitos con gotículas citoplásmicas en racimo de uvas",
+        "Plasmocitos con inclusiones nucleares de Dutcher",
+        "Plasmoblastos con nucléolo único prominente",
+        "Células multinucleadas con nucléolos grandes"
+      ],
+      "respuesta": 0,
+      "pista": "El nombre alude a un color intenso del citoplasma por acumulación de inmunoglobulina.",
+      "argumento": "Las células flámeas son plasmocitos con citoplasma rojo brillante por acumulación de inmunoglobulina. Las gotículas en racimo de uvas corresponden a las células de Mott. Las inclusiones nucleares son los cuerpos de Dutcher, y las citoplásmicas son los cuerpos de Russell. Los plasmoblastos tienen cromatina vesicular y un nucléolo único prominente, pero no el citoplasma rojo. Las células multinucleadas de aspecto extraño son otra variante citológica del mieloma.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap13",
+        "leucocitos"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Clase 13, diapo 61 (ENFERMEDADES DE LOS LEUCOCITOS, GANGLIOS LINFATICOS,.pptx)",
+      "diapo": "Clase 13, diapo 61",
+      "respuesta_modelo": "Las células flámeas son plasmocitos de citoplasma rojo brillante por inmunoglobulina acumulada.",
+      "palabra_clave": "célula flámea, mieloma, inmunoglobulina",
+      "trampa": "Confundir la célula flámea con la célula de Mott o con los cuerpos de Russell.",
+      "subtema": "células plasmáticas y mieloma"
+    },
+    {
+      "id": "ap-c2c-074",
+      "enunciado": "En el subtipo de esclerosis nodular del linfoma de Hodgkin, ¿qué combinación de hallazgos describe la clase?",
+      "alternativas": [
+        "Células en palomitas de maíz y CD20 positivo",
+        "Variante reticular, escasez de células reactivas y VEB positivo",
+        "Abundantes células de Reed-Sternberg y 70% VEB positivo",
+        "Bandas fibrosas, células lagunares y VEB negativo",
+        "Fondo rico en linfocitos T y CD15 negativo"
+      ],
+      "respuesta": 3,
+      "pista": "Es el subtipo más frecuente, con mediastino comprometido y colágeno que divide el tumor en nódulos.",
+      "argumento": "La esclerosis nodular muestra bandas fibrosas que dividen las áreas celulares en nódulos, células lagunares frecuentes y células de Reed-Sternberg CD15 positivas y CD30 positivas, habitualmente VEB negativas. Es el subtipo más frecuente, en adultos jóvenes y con afectación mediastínica. Las células en palomitas de maíz corresponden al predominio linfocítico nodular. La variante reticular con escasez de células reactivas es la depleción linfocítica. Las células de Reed-Sternberg abundantes con 70% VEB positivo son de celularidad mixta. El fondo rico en linfocitos T con CD15 negativo no describe este subtipo.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap13",
+        "leucocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 13, diapo 72 (ENFERMEDADES DE LOS LEUCOCITOS, GANGLIOS LINFATICOS,.pptx)",
+      "diapo": "Clase 13, diapo 72",
+      "respuesta_modelo": "La esclerosis nodular combina bandas fibrosas, células lagunares y negatividad para VEB.",
+      "palabra_clave": "esclerosis nodular, células lagunares, bandas fibrosas",
+      "trampa": "Cambiar el VEB negativo de la esclerosis nodular por el 70% positivo de la celularidad mixta.",
+      "subtema": "linfoma de Hodgkin"
+    },
+    {
+      "id": "ap-c2c-075",
+      "enunciado": "En el subtipo rico en linfocitos del linfoma de Hodgkin, ¿qué proporción de casos es VEB positivo y en qué grupo de edad predomina?",
+      "alternativas": [
+        "10% VEB positivo, en adolescentes",
+        "70% VEB positivo, en adultos jóvenes",
+        "100% VEB positivo, en niños",
+        "0% VEB positivo, en adultos mayores",
+        "40% VEB positivo, en adultos mayores"
+      ],
+      "respuesta": 4,
+      "pista": "Es un subtipo infrecuente, propio de personas mayores, con una positividad viral intermedia.",
+      "argumento": "El subtipo rico en linfocitos es infrecuente, predomina en hombres y tiende a aparecer en adultos mayores, con un 40% de casos VEB positivos. El 70% corresponde a la celularidad mixta. El 100% no se describe en la tabla. El 0% corresponde al predominio linfocítico nodular y a la esclerosis nodular. El 10% en adolescentes no coincide con ningún subtipo de la clase.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap13",
+        "leucocitos"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Clase 13, diapo 72 (ENFERMEDADES DE LOS LEUCOCITOS, GANGLIOS LINFATICOS,.pptx)",
+      "diapo": "Clase 13, diapo 72",
+      "respuesta_modelo": "El Hodgkin rico en linfocitos es 40% VEB positivo y predomina en adultos mayores.",
+      "palabra_clave": "rico en linfocitos, VEB, adultos mayores",
+      "trampa": "Asignarle el 70% de VEB de la celularidad mixta.",
+      "subtema": "linfoma de Hodgkin"
+    },
+    {
+      "id": "ap-c2c-076",
+      "enunciado": "En el linfoma de Hodgkin de predominio linfocítico nodular, ¿qué fondo celular rodea a las células en palomitas de maíz?",
+      "alternativas": [
+        "Linfocitos T, eosinófilos y células plasmáticas",
+        "Macrófagos con cuerpos tingibles y neutrófilos",
+        "Células dendríticas foliculares y linfocitos B reactivos",
+        "Fibroblastos y bandas de colágeno acelular",
+        "Células epiteliales reticulares y timocitos"
+      ],
+      "respuesta": 2,
+      "pista": "Este subtipo conserva un ambiente de centro germinal, a diferencia de los Hodgkin clásicos.",
+      "argumento": "El predominio linfocítico nodular tiene variantes L-H, las células en palomitas de maíz, sobre un fondo de células dendríticas foliculares y linfocitos B reactivos. Los linfocitos T, eosinófilos y células plasmáticas forman el fondo de los Hodgkin clásicos, sobre todo de la celularidad mixta. Los macrófagos con cuerpos tingibles y neutrófilos no son el fondo descrito. Los fibroblastos con bandas de colágeno corresponden a la esclerosis nodular. Las células epiteliales reticulares y los timocitos pertenecen al timo.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap13",
+        "leucocitos"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Clase 13, diapo 72 (ENFERMEDADES DE LOS LEUCOCITOS, GANGLIOS LINFATICOS,.pptx)",
+      "diapo": "Clase 13, diapo 72",
+      "respuesta_modelo": "Las células en palomitas de maíz se asientan sobre células dendríticas foliculares y linfocitos B reactivos.",
+      "palabra_clave": "predominio linfocítico nodular, palomitas de maíz, células dendríticas",
+      "trampa": "Suponer que todos los Hodgkin comparten el fondo inflamatorio mixto de los clásicos.",
+      "subtema": "linfoma de Hodgkin"
+    },
+    {
+      "id": "ap-c2c-077",
+      "enunciado": "En el linfoma de Hodgkin clásico, ¿qué vía de transcripción se activa por mutaciones adquiridas y qué virus se asocia con frecuencia?",
+      "alternativas": [
+        "NOTCH1 y citomegalovirus",
+        "NF-κB y virus de Epstein-Barr",
+        "STAT3 y virus linfotrópico T humano",
+        "MYD88 y virus de la hepatitis B",
+        "JAK2 y virus del herpes simple"
+      ],
+      "respuesta": 1,
+      "pista": "La vía activada sostiene la supervivencia de las células de Reed-Sternberg y el virus es el mismo del Burkitt endémico.",
+      "argumento": "Las formas clásicas del Hodgkin se asocian a mutaciones adquiridas que activan el factor de transcripción NF-κB y a infección por VEB. NOTCH1 se describe en la LLA-T y en la LLC. STAT3 se asocia a la leucemia linfocítica de gránulos grandes. MYD88 es característico del linfoma linfoplasmocítico. JAK2 se asocia a policitemia vera y mielofibrosis primaria. Ninguno de esos cuatro marcadores corresponde al Hodgkin clásico.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap13",
+        "leucocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 13, diapo 76 (ENFERMEDADES DE LOS LEUCOCITOS, GANGLIOS LINFATICOS,.pptx)",
+      "diapo": "Clase 13, diapo 76",
+      "respuesta_modelo": "El Hodgkin clásico activa NF-κB y se asocia con frecuencia a VEB.",
+      "palabra_clave": "NF-κB, VEB, Hodgkin clásico",
+      "trampa": "Mezclar vías de linfomas T o de neoplasias mieloproliferativas con el Hodgkin.",
+      "subtema": "linfoma de Hodgkin"
+    },
+    {
+      "id": "ap-c2c-078",
+      "enunciado": "¿Qué es la leucemia aleucémica en el contexto de la leucemia mieloide aguda?",
+      "alternativas": [
+        "LMA con blastos ausentes en sangre periférica",
+        "LMA con menos de 20% de blastos medulares",
+        "LMA con recuento de leucocitos mayor de 100.000",
+        "LMA que solo expresa marcadores linfoides",
+        "LMA con fibrosis medular y aspirado seco"
+      ],
+      "respuesta": 0,
+      "pista": "El nombre indica ausencia de células leucémicas en la sangre, no ausencia de enfermedad medular.",
+      "argumento": "En la leucemia aleucémica los blastos están totalmente ausentes de la sangre, por lo que el estudio de la médula ósea es esencial para excluir leucemia aguda en un paciente pancitopénico. Menos de 20% de blastos medulares no permite el diagnóstico de LMA. Un recuento mayor de 100.000 corresponde a una leucemia hiperleucocítica, el extremo opuesto. La expresión exclusiva de marcadores linfoides sugeriría una LLA. La fibrosis con aspirado seco es propia de la tricoleucemia o de algunas LMA megacariocíticas, no la definición de aleucémica.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap13",
+        "leucocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 13, diapo 80 (ENFERMEDADES DE LOS LEUCOCITOS, GANGLIOS LINFATICOS,.pptx)",
+      "diapo": "Clase 13, diapo 80",
+      "respuesta_modelo": "La leucemia aleucémica es una LMA sin blastos detectables en sangre periférica.",
+      "palabra_clave": "leucemia aleucémica, blastos, médula ósea",
+      "trampa": "Interpretar aleucémica como ausencia de blastos en la médula.",
+      "subtema": "neoplasias mieloides"
+    },
+    {
+      "id": "ap-c2c-079",
+      "enunciado": "En la citometría de flujo de una LMA sin maduración, los blastos son CD34 positivo, CD33 positivo y CD64 negativo. Señale cuál(es) de las siguientes afirmaciones es/son correcta(s).  I) El CD34 marca células progenitoras.  II) El CD33 es un marcador de células mieloides inmaduras.  III) El CD64 negativo confirma una maduración mieloide completa.  IV) El fenotipo indica una maduración mieloide limitada.",
+      "alternativas": [
+        "Solo I y II",
+        "Solo II y III",
+        "Solo I y IV",
+        "Solo I, II y IV",
+        "Todas son correctas"
+      ],
+      "respuesta": 3,
+      "pista": "El CD64 se expresa en células mieloides maduras; su ausencia indica lo contrario de maduración completa.",
+      "argumento": "I es verdadera: el CD34 marca células progenitoras. II es verdadera: el CD33 corresponde a células mieloides inmaduras. III es falsa: el CD64 es un marcador de células mieloides maduras, de modo que su negatividad no confirma maduración completa. IV es verdadera: el conjunto CD34 positivo, CD33 positivo y CD64 negativo indica una célula mieloide con maduración limitada. Por eso la respuesta es I, II y IV.",
+      "tipo": "suficiencia",
+      "tags": [
+        "c2c",
+        "cap13",
+        "leucocitos"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P1",
+      "fuente": "Clase 13, diapo 81 (ENFERMEDADES DE LOS LEUCOCITOS, GANGLIOS LINFATICOS,.pptx)",
+      "diapo": "Clase 13, diapo 81",
+      "respuesta_modelo": "Son correctas I, II y IV; el CD64 negativo descarta la maduración completa.",
+      "palabra_clave": "CD34, CD33, CD64",
+      "trampa": "Leer el CD64 negativo como prueba de maduración en lugar de su ausencia.",
+      "subtema": "neoplasias mieloides"
+    },
+    {
+      "id": "ap-c2c-080",
+      "enunciado": "¿Qué define al síndrome mielodisplásico?",
+      "alternativas": [
+        "Acumulación de blastos superior al 20% de la celularidad medular",
+        "Proliferación de precursores granulocíticos sin maduración",
+        "Fibrosis medular con hematopoyesis extramedular",
+        "Mutación JAK2 con aumento de eritrocitos y plaquetas",
+        "Defectos de maduración con hematopoyesis ineficaz"
+      ],
+      "respuesta": 4,
+      "pista": "El trastorno es clonal y afecta la célula germinativa, pero su rasgo es la maduración defectuosa, no la acumulación masiva de blastos.",
+      "argumento": "El síndrome mielodisplásico es un grupo de trastornos clonales de la célula germinativa con defectos de maduración, hematopoyesis ineficaz y alto riesgo de transformación a LMA. Superar el 20% de blastos medulares define la LMA, no el SMD, que se mantiene por debajo de ese corte. La proliferación de precursores sin maduración describe la LMA. La fibrosis con hematopoyesis extramedular corresponde a la mielofibrosis primaria. La mutación JAK2 con aumento de eritrocitos y plaquetas corresponde a la policitemia vera o a la trombocitemia esencial.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap13",
+        "leucocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 13, diapo 83 (ENFERMEDADES DE LOS LEUCOCITOS, GANGLIOS LINFATICOS,.pptx)",
+      "diapo": "Clase 13, diapo 83",
+      "respuesta_modelo": "El SMD se define por defectos de maduración con hematopoyesis ineficaz y riesgo de LMA.",
+      "palabra_clave": "mielodisplasia, maduración, hematopoyesis ineficaz",
+      "trampa": "Usar el corte del 20% de blastos, que separa el SMD de la LMA, como definición del SMD.",
+      "subtema": "neoplasias mieloides"
+    },
+    {
+      "id": "ap-c2c-081",
+      "enunciado": "En la médula de la leucemia mieloide crónica, ¿qué son los histiocitos mar azul?",
+      "alternativas": [
+        "Neutrófilos con gránulos tóxicos y cuerpos de Döhle",
+        "Megacariocitos pequeños con núcleos displásicos",
+        "Macrófagos con citoplasma verde o azul y volumen reducido",
+        "Precursores eritroides con mitocondrias cargadas de hierro",
+        "Blastos mieloides con bastones de Auer numerosos"
+      ],
+      "respuesta": 2,
+      "pista": "Son macrófagos que han fagocitado material derivado de la alta rotación celular.",
+      "argumento": "Los histiocitos mar azul son macrófagos dispersos con abundante citoplasma verde o azul y volumen reducido, un hallazgo característico de la LMC. Los neutrófilos con gránulos tóxicos y cuerpos de Döhle aparecen en infecciones y en la displasia. Los megacariocitos pequeños displásicos también se ven en la LMC, pero no son histiocitos mar azul. Los precursores eritroides con mitocondrias cargadas de hierro son los sideroblastos en anillo del SMD. Los bastones de Auer son de la LMA, sobre todo promielocítica.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap13",
+        "leucocitos"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Clase 13, diapo 88 (ENFERMEDADES DE LOS LEUCOCITOS, GANGLIOS LINFATICOS,.pptx)",
+      "diapo": "Clase 13, diapo 88",
+      "respuesta_modelo": "Los histiocitos mar azul son macrófagos con citoplasma verde o azul y volumen reducido.",
+      "palabra_clave": "histiocitos mar azul, LMC, macrófagos",
+      "trampa": "Confundirlos con los sideroblastos en anillo o con neutrófilos displásicos.",
+      "subtema": "neoplasias mieloides"
+    },
+    {
+      "id": "ap-c2c-082",
+      "enunciado": "¿Qué cinasa patogénica se asocia a la leucemia mieloide crónica y cuál a la policitemia vera?",
+      "alternativas": [
+        "JAK2 mutada en la LMC y BCR-ABL en la policitemia",
+        "BCR-ABL en la LMC y JAK2 mutada en la policitemia",
+        "BCR-ABL mutada en ambas neoplasias mieloides",
+        "JAK2 mutada en ambas neoplasias mieloides",
+        "NOTCH1 en la LMC y STAT3 en la policitemia"
+      ],
+      "respuesta": 1,
+      "pista": "Una cinasa es un producto de translocación y la otra una mutación puntual de una vía de señalización.",
+      "argumento": "La LMC se asocia a BCR-ABL, mientras que la policitemia vera y la mielofibrosis primaria se asocian a JAK2 mutada. Invertirlas es el error más frecuente. BCR-ABL no define la policitemia y JAK2 no define la LMC. Ninguna de las dos cinasas es común a ambas entidades. NOTCH1 pertenece a neoplasias linfoides T y STAT3 a la leucemia de gránulos grandes.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap13",
+        "leucocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 13, diapo 93 (ENFERMEDADES DE LOS LEUCOCITOS, GANGLIOS LINFATICOS,.pptx)",
+      "diapo": "Clase 13, diapo 93",
+      "respuesta_modelo": "La LMC se asocia a BCR-ABL y la policitemia vera a JAK2 mutada.",
+      "palabra_clave": "BCR-ABL, JAK2, mieloproliferativas",
+      "trampa": "Intercambiar las cinasas de la LMC y de la policitemia vera.",
+      "subtema": "neoplasias mieloides"
+    },
+    {
+      "id": "ap-c2c-083",
+      "enunciado": "En la citometría de flujo de la LLA-B, ¿qué marcadores expresan los linfoblastos?",
+      "alternativas": [
+        "TdT, CD19, CD22 y CD10, de estirpe B",
+        "TdT, CD3, CD4 y CD8, de estirpe T",
+        "CD20, CD5 y ciclina D1, de estirpe B madura",
+        "CD34, CD117 y mieloperoxidasa, de estirpe mieloide",
+        "CD138 y CD38, de estirpe plasmática"
+      ],
+      "respuesta": 0,
+      "pista": "La TdT marca inmadurez y los otros tres son propios del linfoblasto pre-B.",
+      "argumento": "Los linfoblastos de la LLA-B son TdT positivos y expresan CD19, CD22 y CD10, el fenotipo de pre-B de la figura 13.6. Un perfil T sería CD3, CD4 y CD8; CD20 con CD5 y ciclina D1 corresponde al linfoma del manto; CD34, CD117 y mieloperoxidasa orientan a estirpe mieloide, y CD138 con CD38 a células plasmáticas.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap13",
+        "leucocitos"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P1",
+      "fuente": "Clase 13, diapo 22 (ENFERMEDADES DE LOS LEUCOCITOS, GANGLIOS LINFATICOS,.pptx)",
+      "diapo": "Clase 13, diapo 22",
+      "respuesta_modelo": "TdT positiva con CD19, CD22 y CD10 positivos: fenotipo de LLA de pre-B.",
+      "palabra_clave": "TdT, CD19, CD10, LLA-B",
+      "trampa": "Confundir el fenotipo pre-B con el de linfocitos T maduros o con el mieloide.",
+      "subtema": "LLA"
+    },
+    {
+      "id": "ap-c2c-084",
+      "enunciado": "La leucemia/linfoma de linfocitos T del adulto se asocia de manera constante a:",
+      "alternativas": [
+        "VEB, con masas nasales destructivas",
+        "VIH, con linfoadenopatías generalizadas",
+        "Helicobacter pylori, con compromiso gástrico",
+        "HTLV-1, con lesiones cutáneas e hipercalcemia",
+        "HHV-8, con derrame pleural y fiebre"
+      ],
+      "respuesta": 3,
+      "pista": "El agente es un retrovirus endémico de Japón, África occidental y el Caribe.",
+      "argumento": "La leucemia/linfoma de linfocitos T del adulto se asocia siempre a HTLV-1 y se presenta con lesiones cutáneas, afectación medular e hipercalcemia. El VEB con masas nasales destructivas corresponde al linfoma NK/T extraganglionar. El VIH se asocia al linfoma de Burkitt y a otros linfomas, pero no define esta entidad. Helicobacter pylori se vincula al linfoma gástrico de la zona marginal. El HHV-8 se asocia al sarcoma de Kaposi y a linfomas de cavidades, no a esta leucemia.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap13",
+        "leucocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 13, diapo 55 (ENFERMEDADES DE LOS LEUCOCITOS, GANGLIOS LINFATICOS,.pptx)",
+      "diapo": "Clase 13, diapo 55",
+      "respuesta_modelo": "La leucemia/linfoma de linfocitos T del adulto se asocia de manera constante a HTLV-1.",
+      "palabra_clave": "HTLV-1, linfoma T del adulto, hipercalcemia",
+      "trampa": "Atribuirla al VEB, que corresponde al linfoma NK/T extraganglionar.",
+      "subtema": "linfocitos T y NK"
+    },
+    {
+      "id": "ap-c2c-085",
+      "enunciado": "¿Cómo clasifica la clase a los timomas según su comportamiento?",
+      "alternativas": [
+        "Corticales, medulares y mixtos según su citología",
+        "Estadio I, estadio II y estadio III según extensión",
+        "Epiteliales, linfocíticos y mixtos según composición",
+        "Encapsulados, infiltrantes y metastásicos según tamaño",
+        "Benignos no invasivos, benignos invasivos y carcinoma"
+      ],
+      "respuesta": 4,
+      "pista": "El grupo intermedio tiene citología benigna, pero invade o metastatiza.",
+      "argumento": "La clasificación combina el aspecto citológico con el comportamiento: tumores citológicamente benignos y no invasivos, tumores citológicamente benignos pero invasivos o metastásicos, y tumores citológicamente malignos o carcinoma del timo. Los tipos cortical, medular y mixto describen la citología, no los tres grupos de comportamiento. Los estadios I a III son una estadificación por extensión. La división por composición epitelial o linfocítica no es la clasificación de la clase. La clasificación por tamaño y encapsulamiento no corresponde.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap13",
+        "leucocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 13, diapo 98 (ENFERMEDADES DE LOS LEUCOCITOS, GANGLIOS LINFATICOS,.pptx)",
+      "diapo": "Clase 13, diapo 98",
+      "respuesta_modelo": "Se dividen en benignos no invasivos, benignos invasivos y carcinoma del timo.",
+      "palabra_clave": "timoma, comportamiento, carcinoma del timo",
+      "trampa": "Quedarse con la citología y olvidar que un timoma citológicamente benigno puede ser invasivo.",
+      "subtema": "timo"
+    }
+  ]
+}

@@ -1,0 +1,510 @@
+{
+  "version": 1,
+  "titulo": "Anatomía Patológica C2 Clase: 20 Riñón",
+  "preguntas": [
+    {
+      "id": "ap-c2c-237",
+      "enunciado": "¿Qué glomerulonefritis presentan de forma típica el síndrome nefrítico?",
+      "alternativas": [
+        "Glomeruloesclerosis focal y segmentaria",
+        "Nefropatía membranosa con espículas de plata",
+        "GN postinfecciosa, con semilunas y lúpica",
+        "Enfermedad renal por cambios mínimos",
+        "Amiloidosis renal y nefropatía diabética"
+      ],
+      "respuesta": 2,
+      "pista": "Piense en las glomerulopatías que cursan con inflamación y proliferación del ovillo.",
+      "argumento": "El síndrome nefrítico es la presentación clínica típica de la mayoría de las glomerulonefritis proliferativas: postinfecciosa, con semilunas y lúpica proliferativa, todas con inflamación glomerular. La glomeruloesclerosis focal y segmentaria y la enfermedad por cambios mínimos se presentan con síndrome nefrótico; la nefropatía membranosa también es nefrótica, con espículas subepiteliales; la amiloidosis y la nefropatía diabética son causas sistémicas de proteinuria nefrótica.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap20",
+        "rinon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 20, diapo 6 (RIÑON.pptx)",
+      "diapo": "Clase 20, diapo 6",
+      "respuesta_modelo": "Las glomerulonefritis proliferativas: la postinfecciosa, la glomerulonefritis con semilunas y la lúpica proliferativa.",
+      "palabra_clave": "proliferativas, nefrítico, semilunas",
+      "trampa": "elegir una glomerulopatía nefrótica como la membranosa o los cambios mínimos porque también afectan el glomérulo.",
+      "subtema": "Síndromes glomerulares"
+    },
+    {
+      "id": "ap-c2c-238",
+      "enunciado": "La glomerulonefritis aguda proliferativa se define histológicamente por la proliferación difusa de las células del glomérulo junto con:",
+      "alternativas": [
+        "la entrada de leucocitos por inmunocomplejos",
+        "el depósito lineal de IgG en la membrana basal",
+        "el engrosamiento de la pared sin hipercelularidad",
+        "la necrosis fibrinoide de las arteriolas aferentes",
+        "la esclerosis segmentaria del ovillo glomerular"
+      ],
+      "respuesta": 0,
+      "pista": "El infiltrado que acompaña a la proliferación está formado por células que llegan por la sangre.",
+      "argumento": "La definición de la clase es proliferación difusa de las células glomerulares más entrada, es decir exudado, de leucocitos, atribuida normalmente a inmunocomplejos; en la postestreptocócica los complejos contienen antígenos estreptocócicos y anticuerpos específicos. El depósito lineal de IgG corresponde a la lesión anti-MBG; el engrosamiento de la pared sin hipercelularidad es la glomerulopatía membranosa; la necrosis fibrinoide arteriolar es una lesión vascular, no la definición de esta GN; la esclerosis segmentaria define la GEFS.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap20",
+        "rinon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 20, diapo 7 (RIÑON.pptx)",
+      "diapo": "Clase 20, diapo 7",
+      "respuesta_modelo": "Proliferación difusa de las células del glomérulo más entrada de leucocitos como exudado, producida por inmunocomplejos.",
+      "palabra_clave": "proliferación difusa, exudado leucocitario",
+      "trampa": "descartar el exudado leucocitario y quedarse solo con la proliferación de células intrínsecas.",
+      "subtema": "Glomerulonefritis aguda proliferativa"
+    },
+    {
+      "id": "ap-c2c-239",
+      "enunciado": "En la microscopía electrónica de la glomerulonefritis postinfecciosa, las jorobas electrodensas se ubican en:",
+      "alternativas": [
+        "el mesangio, junto a la mácula densa",
+        "la luz del capilar glomerular",
+        "el espacio de Bowman, junto a la cápsula",
+        "la vertiente epitelial de la membrana basal",
+        "la lámina densa de la membrana basal glomerular"
+      ],
+      "respuesta": 3,
+      "pista": "Mire el lado de la membrana basal que da hacia el podocito.",
+      "argumento": "Los depósitos amorfos y electrodensos característicos se ubican en la vertiente epitelial de la membrana, con aspecto de jorobas, y se presume que representan complejos antígeno-anticuerpo en la superficie de la célula subepitelial. También hay depósitos subendoteliales al inicio y mesangiales e intramembranosos. El mesangio es otro compartimento; la luz capilar es donde se ve el neutrófilo de la figura; el espacio de Bowman junto a la cápsula no es el sitio de la joroba; la lámina densa corresponde a un depósito intramembranoso.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap20",
+        "rinon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Clase 20, diapo 8 (RIÑON.pptx)",
+      "diapo": "Clase 20, diapo 8",
+      "respuesta_modelo": "En la vertiente epitelial de la membrana basal glomerular, como jorobas electrodensas subepiteliales.",
+      "palabra_clave": "joroba, subepitelial, electrodensa",
+      "trampa": "ubicar la joroba en el mesangio o en la lámina densa por confundirla con un depósito intramembranoso.",
+      "subtema": "Glomerulonefritis aguda proliferativa"
+    },
+    {
+      "id": "ap-c2c-240",
+      "enunciado": "¿Qué segmentos de la nefrona son más vulnerables en la lesión tubular aguda isquémica?",
+      "alternativas": [
+        "El túbulo contorneado distal y el conducto colector",
+        "La porción recta proximal y la rama ascendente gruesa",
+        "El glomérulo y la mácula densa del túbulo distal",
+        "El túbulo contorneado proximal y el asa delgada",
+        "El conducto colector medular, la papila y la pelvis renal"
+      ],
+      "respuesta": 1,
+      "pista": "Los dos segmentos que reciben más carga de transporte y viven en la médula.",
+      "argumento": "En la LTA isquémica la necrosis es parcheada y afecta tramos cortos; los más vulnerables son la porción recta del túbulo proximal y la rama ascendente gruesa de la médula, con tubulorrexis y cilindros. El túbulo contorneado distal y los conductos colectores contienen cilindros pero no son el blanco principal; el glomérulo y la mácula densa no son el sitio de la necrosis tubular; el asa delgada no se menciona como vulnerable; la papila y la pelvis corresponden a otras lesiones, como la necrosis papilar o la hidronefrosis.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap20",
+        "rinon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 20, diapo 12 (RIÑON.pptx)",
+      "diapo": "Clase 20, diapo 12",
+      "respuesta_modelo": "La porción recta del túbulo proximal y la rama ascendente gruesa del asa de Henle en la médula.",
+      "palabra_clave": "pars recta, rama ascendente gruesa",
+      "trampa": "contestar el túbulo contorneado distal porque en la figura aparece lleno de cilindros: tener cilindros no equivale a ser el segmento más vulnerable.",
+      "subtema": "Lesión tubular aguda"
+    },
+    {
+      "id": "ap-c2c-241",
+      "enunciado": "En la lesión tubular aguda tóxica por cloruro mercúrico, las células epiteliales gravemente dañadas contienen:",
+      "alternativas": [
+        "cristales de oxalato cálcico",
+        "vacuolas por degeneración hidrópica",
+        "cilindros coloides tiroideos",
+        "depósitos hialinos subepiteliales",
+        "grandes inclusiones acidófilas"
+      ],
+      "respuesta": 4,
+      "pista": "Distinga el veneno del mercurio del que produce cristales en la luz tubular.",
+      "argumento": "Con el cloruro mercúrico las células gravemente dañadas contienen grandes inclusiones acidófilas; luego se vuelven necróticas, se descaman a la luz y pueden calcificarse. Los cristales de oxalato cálcico y el balonamiento con degeneración hidrópica o vacuolar corresponden al envenenamiento con etilenglicol; los cilindros coloides con tiroidización son de la pielonefritis crónica; los depósitos hialinos subepiteliales son propios de la arterioloesclerosis hialina.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap20",
+        "rinon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Clase 20, diapo 11 (RIÑON.pptx)",
+      "diapo": "Clase 20, diapo 11",
+      "respuesta_modelo": "Grandes inclusiones acidófilas, que después se vuelven necróticas y se descaman hacia la luz.",
+      "palabra_clave": "inclusiones acidófilas, mercurio",
+      "trampa": "atribuir los cristales de oxalato cálcico al mercurio: esos cristales son del etilenglicol.",
+      "subtema": "Lesión tubular aguda"
+    },
+    {
+      "id": "ap-c2c-242",
+      "enunciado": "En la pielonefritis aguda, la infección se extiende por las luces tubulares. ¿Qué estructura se conserva relativamente?",
+      "alternativas": [
+        "La papila, que necrosa primero",
+        "El intersticio medular, que se abscesifica",
+        "El glomérulo, que resiste a la infección",
+        "El túbulo contorneado distal",
+        "La pelvis renal y los cálices"
+      ],
+      "respuesta": 2,
+      "pista": "El infiltrado neutrófilo se limita primero a los túbulos y desde ahí avanza.",
+      "argumento": "Es característico que los glomérulos sean relativamente resistentes a la infección, aunque la afectación extensa termina por destruirlos. La papila necrosa en la necrosis papilar, complicación descrita en diabéticos, drepanocitosis y obstrucción; el intersticio es justamente donde se forman los abscesos; el túbulo distal sirve de conducto a la infección, no se conserva; la pelvis y los cálices forman parte de la definición misma de pielonefritis.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap20",
+        "rinon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Clase 20, diapo 18 (RIÑON.pptx)",
+      "diapo": "Clase 20, diapo 18",
+      "respuesta_modelo": "El glomérulo, que es relativamente resistente a la infección y solo se destruye en la afectación extensa.",
+      "palabra_clave": "glomérulo resistente, supuración intersticial",
+      "trampa": "suponer que el glomérulo se destruye desde el inicio, cuando la lesión comienza y predomina en túbulos e intersticio.",
+      "subtema": "Pielonefritis aguda"
+    },
+    {
+      "id": "ap-c2c-243",
+      "enunciado": "En la nefritis intersticial por fármacos, ¿qué excepción se describe para los antiinflamatorios no esteroideos?",
+      "alternativas": [
+        "Producen cambios mínimos con síndrome nefrótico",
+        "Producen necrosis papilar con hematuria",
+        "Producen granulomas no necrosantes",
+        "Producen tiroidización de los túbulos",
+        "Producen semilunas con hematuria e insuficiencia"
+      ],
+      "respuesta": 0,
+      "pista": "En esos casos el glomérulo deja de ser normal y aparece proteinuria masiva.",
+      "argumento": "Los glomérulos suelen ser normales en la nefritis intersticial medicamentosa, excepto en algunos casos por AINE, en los que se desarrollan juntos la enfermedad con cambios mínimos y el síndrome nefrótico. La necrosis papilar no es la excepción descrita para los AINE; los granulomas intersticiales no necrosantes se ven con meticilina y tiacidas; la tiroidización es de la pielonefritis crónica; las semilunas pertenecen a la glomerulonefritis rápidamente progresiva.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap20",
+        "rinon"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P1",
+      "fuente": "Clase 20, diapo 30 (RIÑON.pptx)",
+      "diapo": "Clase 20, diapo 30",
+      "respuesta_modelo": "En algunos casos por AINE se desarrollan conjuntamente la enfermedad con cambios mínimos y el síndrome nefrótico.",
+      "palabra_clave": "AINE, cambios mínimos, nefrótico",
+      "trampa": "dejar el glomérulo como normal en todos los casos: la excepción de los AINE es la que produce proteinuria nefrótica.",
+      "subtema": "Nefritis tubulointersticial por fármacos"
+    },
+    {
+      "id": "ap-c2c-244",
+      "enunciado": "En la nefroesclerosis benigna, ¿qué peso y qué aspecto tiene la superficie cortical del riñón?",
+      "alternativas": [
+        "150 a 180 g, con superficie lisa y pálida",
+        "60 a 80 g, con cicatrices en cuña y retracción",
+        "Normal, con quistes de 3 a 4 cm en la corteza",
+        "110 a 130 g, con granularidad fina y correosa",
+        "110 a 130 g, con superficie totalmente quística"
+      ],
+      "respuesta": 3,
+      "pista": "El riñón pierde poca masa y la superficie recuerda al cuero áspero.",
+      "argumento": "Los riñones son normales o de tamaño moderadamente reducido, con peso medio entre 110 y 130 g, y la superficie cortical muestra una granularidad fina y homogénea parecida al cuero áspero; la pérdida de masa se debe a cicatrización y pérdida de volumen cortical. Las cifras de 150 a 180 g y de 60 a 80 g no corresponden a la clase; los quistes de 3 a 4 cm son de la poliquistosis del adulto; una superficie totalmente quística corresponde a la hidronefrosis avanzada o a una enfermedad poliquística.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap20",
+        "rinon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 20, diapo 33 (RIÑON.pptx)",
+      "diapo": "Clase 20, diapo 33",
+      "respuesta_modelo": "Peso medio de 110 a 130 g, con superficie cortical de granularidad fina y homogénea, similar al cuero áspero.",
+      "palabra_clave": "110 a 130 g, granularidad fina",
+      "trampa": "elegir una superficie quística: la nefroesclerosis deja granulaciones finas, no quistes.",
+      "subtema": "Nefroesclerosis"
+    },
+    {
+      "id": "ap-c2c-245",
+      "enunciado": "La granularidad fina de la superficie cortical en la nefroesclerosis benigna corresponde, al microscopio, a:",
+      "alternativas": [
+        "quistes medulares con epitelio cúbico aplanado",
+        "cicatrices subcapsulares con glomérulos esclerosados",
+        "abscesos corticales con neutrófilos",
+        "cicatrices en cuña con necrosis coagulativa",
+        "infiltrado linfocitario con tiroidización de los túbulos"
+      ],
+      "respuesta": 1,
+      "pista": "Cada grano de la superficie es una pequeña cicatriz con su glomérulo quemado.",
+      "argumento": "Coincidiendo con las granulaciones superficiales finas se ven cicatrices subcapsulares microscópicas con glomérulos escleróticos y pérdida tubular, alternando con parénquima mejor conservado. Los quistes medulares son del riñón esponjoso medular o de la nefronoptisis; los abscesos corticales con neutrófilos son de la pielonefritis aguda; las cicatrices en cuña con necrosis coagulativa corresponden a infartos; el infiltrado con tiroidización es de la pielonefritis crónica.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap20",
+        "rinon"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Clase 20, diapo 33 (RIÑON.pptx)",
+      "diapo": "Clase 20, diapo 33",
+      "respuesta_modelo": "Cicatrices subcapsulares microscópicas con glomérulos escleróticos y pérdida tubular, alternando con parénquima conservado.",
+      "palabra_clave": "cicatriz subcapsular, glomérulo esclerosado",
+      "trampa": "confundir la granulación con quistes medulares o con abscesos corticales de otra enfermedad.",
+      "subtema": "Nefroesclerosis"
+    },
+    {
+      "id": "ap-c2c-246",
+      "enunciado": "Entre las nefropatías quísticas, el riñón esponjoso medular se caracteriza por:",
+      "alternativas": [
+        "quistes corticomedulares con pérdida de sal",
+        "riñones irregulares con quistes variables",
+        "degeneración quística en una nefropatía terminal",
+        "quistes simples múltiples en riñones normales",
+        "quistes medulares en la urografía excretora"
+      ],
+      "respuesta": 4,
+      "pista": "El nombre indica el territorio y el examen que los muestra.",
+      "argumento": "El riñón esponjoso medular no tiene herencia, muestra quistes medulares en la urografía excretora, cursa con hematuria, infección urinaria y litiasis recurrente, y es benigno. Los quistes corticomedulares con pérdida de sal y disminución del volumen renal son de la nefronoptisis; los riñones irregulares con quistes de tamaño variable son de la displasia renal multiquística; la degeneración quística en una nefropatía terminal es la enfermedad quística adquirida; los quistes simples aparecen en riñones de tamaño normal y son otra entidad de la tabla.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap20",
+        "rinon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 20, diapo 39 (RIÑON.pptx)",
+      "diapo": "Clase 20, diapo 39",
+      "respuesta_modelo": "Quistes medulares visibles en la urografía excretora, con hematuria, infección urinaria y litiasis recurrente, de evolución benigna.",
+      "palabra_clave": "quistes medulares, urografía, benigna",
+      "trampa": "asignarle herencia o pérdida de sal, que pertenecen a la nefronoptisis juvenil familiar.",
+      "subtema": "Nefropatías quísticas"
+    },
+    {
+      "id": "ap-c2c-247",
+      "enunciado": "La nefropatía poliquística autosómica recesiva se divide en variantes perinatal, neonatal, del lactante y juvenil según:",
+      "alternativas": [
+        "el tamaño de los quistes y su revestimiento",
+        "el grado de fibrosis intersticial y tubular",
+        "el momento de presentación y las lesiones hepáticas",
+        "la presencia de aneurismas saculares y quistes hepáticos",
+        "el número de nefronas conservadas y la edad"
+      ],
+      "respuesta": 2,
+      "pista": "Dos variables: cuándo aparece y qué pasa en el hígado.",
+      "argumento": "Las variantes se definen por el momento de presentación y por la presencia de lesiones hepáticas asociadas, y las dos primeras son las más frecuentes; las manifestaciones graves suelen estar al nacer. El tamaño y el revestimiento de los quistes describen morfología, no variantes; el grado de fibrosis es un hallazgo histológico; los aneurismas saculares y los quistes hepáticos simples pertenecen a la poliquistosis autosómica dominante del adulto; el número de nefronas conservadas no define las variantes.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap20",
+        "rinon"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Clase 20, diapo 42 (RIÑON.pptx)",
+      "diapo": "Clase 20, diapo 42",
+      "respuesta_modelo": "Según el momento de presentación y la presencia de lesiones hepáticas asociadas; las variantes perinatal y neonatal son las más frecuentes.",
+      "palabra_clave": "perinatal, neonatal, lesión hepática",
+      "trampa": "atribuir los aneurismas saculares a la forma recesiva: son de la poliquistosis dominante del adulto.",
+      "subtema": "Nefropatías quísticas"
+    },
+    {
+      "id": "ap-c2c-248",
+      "enunciado": "¿Qué describe la morfología macroscópica de la poliquistosis autosómica dominante del adulto?",
+      "alternativas": [
+        "Riñones de hasta 4 kg con quistes de 3 a 4 cm",
+        "Riñones de tamaño normal con quistes de 2 mm",
+        "Riñones aumentados con superficie externa normal",
+        "Un riñón irregular con quistes de tamaño variable",
+        "Riñones pequeños con quistes corticomedulares"
+      ],
+      "respuesta": 0,
+      "pista": "Piense en el peso extremo que pueden alcanzar y en el diámetro de los quistes.",
+      "argumento": "Los riñones están aumentados de tamaño bilateralmente y pueden alcanzar pesos de hasta 4 kg cada uno, con una superficie externa formada por quistes de hasta 3 a 4 cm y nefronas funcionantes dispersas entre ellos. Un tamaño normal con quistes de 2 mm no corresponde; los riñones aumentados con superficie externa normal son de la forma recesiva de la infancia; el riñón irregular con quistes variables es la displasia multiquística; los riñones pequeños con quistes corticomedulares son de la nefronoptisis.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap20",
+        "rinon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 20, diapo 41 (RIÑON.pptx)",
+      "diapo": "Clase 20, diapo 41",
+      "respuesta_modelo": "Riñones aumentados de tamaño en forma bilateral, de hasta 4 kg cada uno, con quistes de hasta 3 a 4 cm que reemplazan la superficie.",
+      "palabra_clave": "4 kg, quistes de 3 a 4 cm",
+      "trampa": "elegir la superficie externa normal, que es el rasgo de la poliquistosis recesiva y no de la dominante.",
+      "subtema": "Nefropatías quísticas"
+    },
+    {
+      "id": "ap-c2c-249",
+      "enunciado": "¿Qué consecuencias tiene una obstrucción urinaria no resuelta?",
+      "alternativas": [
+        "Mayor riesgo de neoplasia y quistes corticales",
+        "Menor riesgo de infección, con hipertrofia compensadora",
+        "Nefrosis con proteinuria masiva e hipoalbuminemia",
+        "Mayor riesgo de infección y cálculos, y atrofia renal",
+        "Amiloidosis renal con proteinuria y edema"
+      ],
+      "respuesta": 3,
+      "pista": "La orina detenida favorece dos complicaciones y el parénquima pierde volumen.",
+      "argumento": "Las lesiones obstructivas aumentan la susceptibilidad a la infección y a la formación de cálculos, y una obstrucción no solucionada casi siempre provoca atrofia renal permanente en forma de hidronefrosis. El riesgo de neoplasia y de quistes corticales no es la consecuencia descrita; el riesgo de infección aumenta, no disminuye, y la hipertrofia compensadora no reemplaza la atrofia; el síndrome nefrótico es glomerular; la amiloidosis renal es una glomerulopatía por depósito, no una consecuencia de la obstrucción.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap20",
+        "rinon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 20, diapo 45 (RIÑON.pptx)",
+      "diapo": "Clase 20, diapo 45",
+      "respuesta_modelo": "Aumenta la susceptibilidad a la infección y a los cálculos, y la obstrucción no resuelta casi siempre deja atrofia renal permanente, la hidronefrosis.",
+      "palabra_clave": "infección, cálculos, atrofia",
+      "trampa": "contestar una nefrosis o una amiloidosis por la pérdida de parénquima: la consecuencia es atrofia con hidronefrosis.",
+      "subtema": "Uropatía obstructiva"
+    },
+    {
+      "id": "ap-c2c-250",
+      "enunciado": "En las lesiones obstructivas de las vías urinarias, ¿cuáles actúan desde el exterior del uréter?",
+      "alternativas": [
+        "Cálculos, coágulos, papilas desprendidas e inflamación",
+        "Embarazo, tumores pélvicos y fibrosis retroperitoneal",
+        "Hiperplasia prostática, carcinoma y prostatitis",
+        "Cálculos vesicales y vejiga neurógena funcional",
+        "Estenosis de la válvula posterior y tumores uretrales"
+      ],
+      "respuesta": 1,
+      "pista": "Extrínseco significa que la causa no está dentro de la luz ni en la pared ureteral.",
+      "argumento": "En el uréter las causas extrínsecas son el embarazo, los tumores pélvicos como el de cérvix, la fibrosis retroperitoneal y el reflujo vesicoureteral. Los cálculos, coágulos, papilas desprendidas, tumores uroteliales e inflamación son causas intrínsecas del uréter; la hiperplasia prostática, el carcinoma y la prostatitis obstruyen a nivel prostático; los cálculos vesicales y la vejiga neurógena actúan en la vejiga; la estenosis de válvula posterior y los tumores uretrales lo hacen en la uretra.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap20",
+        "rinon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Clase 20, diapo 46 (RIÑON.pptx)",
+      "diapo": "Clase 20, diapo 46",
+      "respuesta_modelo": "El embarazo, los tumores pélvicos como el de cérvix, la fibrosis retroperitoneal y el reflujo vesicoureteral.",
+      "palabra_clave": "extrínsecas, embarazo, fibrosis retroperitoneal",
+      "trampa": "incluir el reflujo vesicoureteral entre las causas intrínsecas: la clase lo ubica entre las extrínsecas del uréter.",
+      "subtema": "Uropatía obstructiva"
+    },
+    {
+      "id": "ap-c2c-251",
+      "enunciado": "¿Cuál es el tipo de cálculo renal más frecuente y qué porcentaje del total representa?",
+      "alternativas": [
+        "Estruvita, 5 a 10%",
+        "Ácido úrico, 5 a 10%",
+        "Cistina, 1 a 2%",
+        "Otros o desconocidos, cerca del 5%",
+        "Oxalato y fosfato cálcico, 70%"
+      ],
+      "respuesta": 4,
+      "pista": "El grupo dominante incluye la hipercalciuria idiopática y la hiperoxaluria.",
+      "argumento": "Los cálculos de oxalato y fosfato cálcico representan el 70% del total, con subtipos por hipercalciuria idiopática, hipercalciuria con hipercalcemia, hiperoxaluria, causa entérica y primaria. El fosfato de amonio y magnesio o estruvita representa 5 a 10%, el ácido úrico 5 a 10%, la cistina 1 a 2% y los cálculos de causa desconocida cerca de 5%, todos muy por debajo del grupo cálcico.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap20",
+        "rinon"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P1",
+      "fuente": "Clase 20, diapo 50 (RIÑON.pptx)",
+      "diapo": "Clase 20, diapo 50",
+      "respuesta_modelo": "Los de oxalato y fosfato cálcico, con el 70% del total.",
+      "palabra_clave": "oxalato cálcico, 70%",
+      "trampa": "elegir el ácido úrico por ser el más comentado en la clínica; en prevalencia queda en 5 a 10%.",
+      "subtema": "Litiasis renal"
+    },
+    {
+      "id": "ap-c2c-252",
+      "enunciado": "Según la clasificación de las neoplasias del riñón, ¿cuál de estas es benigna?",
+      "alternativas": [
+        "Carcinoma cromófobo",
+        "Carcinoma papilar",
+        "Oncocitoma renal",
+        "Carcinoma de células claras",
+        "Carcinoma urotelial pelviano"
+      ],
+      "respuesta": 2,
+      "pista": "Solo una de las opciones no lleva la palabra carcinoma.",
+      "argumento": "Entre las neoplasias benignas la clase enumera el adenoma papilar renal, el angiomiolipoma y el oncocitoma. El carcinoma cromófobo, el papilar y el de células claras son subtipos del carcinoma de células renales, y el carcinoma urotelial de la pelvis renal es la neoplasia maligna del urotelio pelviano.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap20",
+        "rinon"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P1",
+      "fuente": "Clase 20, diapo 53 (RIÑON.pptx)",
+      "diapo": "Clase 20, diapo 53",
+      "respuesta_modelo": "El oncocitoma, junto con el adenoma papilar renal y el angiomiolipoma.",
+      "palabra_clave": "oncocitoma, benignas",
+      "trampa": "elegir el cromófobo por su aspecto pálido y de buen pronóstico: sigue siendo un carcinoma.",
+      "subtema": "Neoplasias renales"
+    },
+    {
+      "id": "ap-c2c-253",
+      "enunciado": "En el carcinoma de células renales, los cambios sarcomatoides:",
+      "alternativas": [
+        "son infrecuentes en todos los tipos y fatales",
+        "definen el subtipo papilar y son de buen pronóstico",
+        "aparecen solo en el carcinoma cromófobo y son benignos",
+        "son frecuentes y no modifican el pronóstico",
+        "aparecen solo en el carcinoma urotelial pelviano"
+      ],
+      "respuesta": 0,
+      "pista": "Piense en un cambio poco habitual que anuncia un desenlace muy malo.",
+      "argumento": "Los cambios sarcomatoides son infrecuentes en todos los tipos de carcinoma de células renales, pero representan una característica claramente fatídica. No definen el subtipo papilar ni son de buen pronóstico; no se limitan al carcinoma cromófobo ni son benignos; su rareza contradice que sean frecuentes e inocuos; y el carcinoma urotelial pelviano es otra neoplasia, no el lugar exclusivo de este cambio.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap20",
+        "rinon"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Clase 20, diapo 55 (RIÑON.pptx)",
+      "diapo": "Clase 20, diapo 55",
+      "respuesta_modelo": "Son infrecuentes en todos los tipos de carcinoma de células renales, pero marcan un pronóstico claramente fatal.",
+      "palabra_clave": "sarcomatoide, mal pronóstico",
+      "trampa": "leerlos como un subtipo más: no definen un tipo, sino un cambio de mal pronóstico que puede aparecer en cualquiera.",
+      "subtema": "Neoplasias renales"
+    },
+    {
+      "id": "ap-c2c-254",
+      "enunciado": "¿Qué distribución tienen habitualmente los carcinomas de células claras en cuanto a número, lateralidad y localización?",
+      "alternativas": [
+        "Múltiples y bilaterales, en la médula renal",
+        "Difusos y bilaterales, en la corteza renal",
+        "Solitarios pero bilaterales, en la pelvis renal",
+        "Solitarios y unilaterales, en los polos renales",
+        "Múltiples y unilaterales, subcapsulares"
+      ],
+      "respuesta": 3,
+      "pista": "Se parecen a la poliquistosis en el color, pero no en el número de lesiones.",
+      "argumento": "Los carcinomas de células claras se presentan normalmente como lesiones solitarias y unilaterales, y los carcinomas de células renales en general son más frecuentes en los polos. Las formas múltiples y bilaterales son propias del carcinoma papilar. La médula y la pelvis no son su localización habitual; el crecimiento difuso bilateral y las lesiones subcapsulares múltiples no corresponden a la descripción de la clase.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap20",
+        "rinon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 20, diapo 54 (RIÑON.pptx)",
+      "diapo": "Clase 20, diapo 54",
+      "respuesta_modelo": "Lesiones solitarias y unilaterales, más frecuentes en los polos del riñón.",
+      "palabra_clave": "solitario, unilateral, polos",
+      "trampa": "trasladar la multifocalidad y bilateralidad del carcinoma papilar al de células claras.",
+      "subtema": "Neoplasias renales"
+    }
+  ]
+}

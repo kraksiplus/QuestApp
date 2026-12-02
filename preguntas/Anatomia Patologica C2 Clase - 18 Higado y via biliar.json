@@ -1,0 +1,986 @@
+{
+  "version": 1,
+  "titulo": "Anatomía Patológica C2 Clase: 18 Hígado y vía biliar",
+  "preguntas": [
+    {
+      "id": "ap-c2c-192",
+      "enunciado": "En la insuficiencia hepática aguda por sobredosis de paracetamol, ¿por qué el hígado no muestra cicatriz ni regeneración?",
+      "alternativas": [
+        "Porque la necrosis ocurre en horas o días, sin tiempo para reparar",
+        "Porque el tóxico bloquea la mitosis de los hepatocitos que sobreviven",
+        "Porque la apoptosis es tan rápida que no alcanza a inflamar",
+        "Porque el paracetamol impide la síntesis de colágeno en el espacio de Disse",
+        "Porque la lesión es solo canalicular y respeta el hepatocito"
+      ],
+      "respuesta": 0,
+      "pista": "Compare la duración de una lesión tóxica con la de una hepatitis vírica.",
+      "argumento": "La necrosis por paracetamol se instala en horas o días, un período demasiado breve para que se forme cicatriz o regeneración; las infecciones víricas agudas tardan semanas o meses y por eso sí muestran regeneración junto con cicatrización. No existe bloqueo de la mitosis ni de la síntesis de colágeno: el factor es el tiempo. La apoptosis aislada no explica la necrosis confluente de la zona 3, y la lesión es hepatocelular, no canalicular.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 18, diapo 3 (HIGADO Y VIAS BILIARES.pptx)",
+      "diapo": "Clase 18, diapo 3",
+      "respuesta_modelo": "El daño por paracetamol ocurre en horas o días, tiempo insuficiente para que se deposite colágeno o se regenere el parénquima; por eso el hígado muestra necrosis masiva sin cicatriz.",
+      "palabra_clave": "horas o días, necrosis masiva",
+      "trampa": "Atribuir la falta de cicatriz a un bloqueo de la fibrosis: el factor es la velocidad de la lesión.",
+      "subtema": "Insuficiencia hepática aguda"
+    },
+    {
+      "id": "ap-c2c-193",
+      "enunciado": "¿Cuáles son las principales causas de cirrosis que enumera la clase?",
+      "alternativas": [
+        "Hemocromatosis, Wilson, déficit de α1-antitripsina y colangitis biliar",
+        "Hepatitis B, hepatitis C, hígado graso no alcohólico y alcohol",
+        "Hepatitis A, hepatitis E, colestasis neonatal y sepsis bacteriana",
+        "Trombosis portal, Budd-Chiari, pericarditis constrictiva y fallo derecho",
+        "CBP, CEP, hiperplasia nodular focal y adenoma hepático"
+      ],
+      "respuesta": 1,
+      "pista": "Piense en las hepatopatías crónicas más prevalentes en Occidente.",
+      "argumento": "La diapositiva enumera cuatro causas principales: hepatitis B crónica, hepatitis C crónica, hígado graso no alcohólico y hepatopatía alcohólica. Las enfermedades metabólicas hereditarias y las colangiopatías son causas reconocidas pero no encabezan la lista; las hepatitis A y E no cronifican; las causas vasculares producen hipertensión portal sin ser las causas principales de cirrosis; y la hiperplasia nodular focal y el adenoma son lesiones focales benignas.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P1",
+      "fuente": "Clase 18, diapo 5 (HIGADO Y VIAS BILIARES.pptx)",
+      "diapo": "Clase 18, diapo 5",
+      "respuesta_modelo": "Cirrosis: hepatitis B crónica, hepatitis C crónica, hígado graso no alcohólico y hepatopatía alcohólica son las causas principales.",
+      "palabra_clave": "cuatro causas principales",
+      "trampa": "Sumar las hepatitis A y E: ninguna cronifica, por lo que no llevan a cirrosis.",
+      "subtema": "Cirrosis"
+    },
+    {
+      "id": "ap-c2c-194",
+      "enunciado": "¿Cuáles son las cuatro consecuencias principales de la hipertensión portal?",
+      "alternativas": [
+        "Ascitis, ictericia, coagulopatía y síndrome hepatorrenal",
+        "Varices esofágicas, hematemesis, melena y anemia ferropénica intensa",
+        "Encefalopatía, ascitis, derivaciones portales y esplenomegalia",
+        "Encefalopatía, asterixis, coma y edema cerebral difuso",
+        "Esplenomegalia, pancitopenia, hemólisis y trombosis portal"
+      ],
+      "respuesta": 2,
+      "pista": "Distinga las consecuencias de la hipertensión de los signos de fallo hepatocelular.",
+      "argumento": "La clase fija cuatro consecuencias principales de la hipertensión portal: encefalopatía hepática, ascitis, formación de derivaciones venosas portosistémicas y esplenomegalia congestiva. La ictericia y la coagulopatía son manifestaciones de fallo hepatocelular; la hematemesis y la melena son complicaciones de las varices, no consecuencias enumeradas; la asterixis y el coma son componentes de la encefalopatía; y la pancitopenia es consecuencia del hiperesplenismo, no una consecuencia principal independiente.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 18, diapo 10 (HIGADO Y VIAS BILIARES.pptx)",
+      "diapo": "Clase 18, diapo 10",
+      "respuesta_modelo": "Las cuatro consecuencias principales de la hipertensión portal son encefalopatía, ascitis, derivaciones portosistémicas y esplenomegalia congestiva.",
+      "palabra_clave": "cuatro consecuencias",
+      "trampa": "Contar las varices sangrantes como consecuencia principal: son una complicación de las derivaciones, no una de las cuatro.",
+      "subtema": "Hipertensión portal"
+    },
+    {
+      "id": "ap-c2c-195",
+      "enunciado": "En la cirrosis con hipertensión portal, ¿qué alteraciones gonadales se describen?",
+      "alternativas": [
+        "Hipertrofia testicular y menarquia precoz por hiperestrogenismo",
+        "Atrofia ovárica con amenorrea, esterilidad y ginecomastia en la mujer joven",
+        "Hipotiroidismo con bocio y atrofia suprarrenal bilateral",
+        "Atrofia testicular en el hombre y amenorrea con esterilidad en la mujer",
+        "Síndrome de Cushing por hiperplasia suprarrenal bilateral"
+      ],
+      "respuesta": 3,
+      "pista": "El hiperestrogenismo relativo explica los hallazgos en ambos sexos.",
+      "argumento": "La figura de la clase muestra atrofia testicular en el hombre; en la mujer son frecuentes la oligomenorrea, la amenorrea y la esterilidad por hipogonadismo. La primera opción invierte el hallazgo testicular; la segunda atribuye a la mujer una ginecomastia que no corresponde; y las dos últimas describen enfermedades endocrinas independientes de la cirrosis.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Clase 18, diapo 11 (HIGADO Y VIAS BILIARES.pptx)",
+      "diapo": "Clase 18, diapo 11",
+      "respuesta_modelo": "En la cirrosis con hipertensión portal hay atrofia testicular en el hombre y, en la mujer, oligomenorrea, amenorrea y esterilidad por hipogonadismo.",
+      "palabra_clave": "atrofia testicular, hipogonadismo",
+      "trampa": "Esperar hipertrofia gonadal: el hallazgo es atrofia por hipogonadismo.",
+      "subtema": "Hipertensión portal"
+    },
+    {
+      "id": "ap-c2c-196",
+      "enunciado": "Tras un año de abstinencia en la cirrosis alcohólica, ¿qué muestra la histología?",
+      "alternativas": [
+        "Las bandas de colágeno se engrosan y la fibrosis es irreversible",
+        "Los nódulos aumentan de tamaño y la grasa se acumula de nuevo",
+        "Se desarrolla cirrosis biliar con nódulos irregulares",
+        "Aparecen conductos biliares interlobulillares nuevos",
+        "La mayoría de las cicatrices desaparecen y quedan septos finos"
+      ],
+      "respuesta": 4,
+      "pista": "La fibrosis hepática no es un depósito inerte: puede remodelarse.",
+      "argumento": "La figura con tinción tricrómica de Masson compara la cirrosis alcohólica activa con la de un año de abstinencia: la mayoría de las cicatrices desaparecen y quedan septos delgados e incompletos. La regresión completa de la cirrosis está publicada pero es infrecuente, de modo que la fibrosis no es inevitablemente progresiva. Las demás opciones describen progresión, redistribución de la grasa o cirrosis biliar, que no es el fenómeno ilustrado.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Clase 18, diapo 8 (HIGADO Y VIAS BILIARES.pptx)",
+      "diapo": "Clase 18, diapo 8",
+      "respuesta_modelo": "Tras un año de abstinencia, la mayoría de las cicatrices de la cirrosis alcohólica desaparecen y quedan septos delgados.",
+      "palabra_clave": "regresión de la fibrosis",
+      "trampa": "Suponer que toda cirrosis es irreversible: la abstinencia prolongada permite regresión parcial.",
+      "subtema": "Hepatopatía alcohólica"
+    },
+    {
+      "id": "ap-c2c-197",
+      "enunciado": "¿Qué hallazgo histológico es característico de la hepatitis C crónica?",
+      "alternativas": [
+        "Hepatocitos en vidrio deslustrado por HBsAg retenido",
+        "Agregados linfoides o folículos en los espacios porta",
+        "Granulomas epitelioides mal formados en los espacios porta",
+        "Cuerpos de Councilman dispersos en la zona periportales",
+        "Inclusiones PAS positivas resistentes a la diastasa"
+      ],
+      "respuesta": 1,
+      "pista": "El VHC organiza estructuras linfoides completas en el espacio porta.",
+      "argumento": "La hepatitis C crónica muestra de forma característica agregados linfoides prominentes o folículos linfoides completamente formados en los espacios porta, con esteatosis frecuente, sobre todo en el genotipo 3. El vidrio deslustrado es de la hepatitis B; los granulomas mal formados centrados en conductos son de la colangitis biliar primaria; los cuerpos acidófilos son un hallazgo inespecífico de apoptosis; y las inclusiones PAS resistentes a la diastasa son de la deficiencia de α1-antitripsina.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Clase 18, diapo 17 (HIGADO Y VIAS BILIARES.pptx)",
+      "diapo": "Clase 18, diapo 17",
+      "respuesta_modelo": "Hepatitis C crónica: agregados linfoides o folículos completamente formados en los espacios porta, con esteatosis frecuente en el genotipo 3.",
+      "palabra_clave": "folículos linfoides portales",
+      "trampa": "Confundirla con la hepatitis B: el vidrio deslustrado es HBsAg, no un folículo linfoide.",
+      "subtema": "Hepatitis vírica"
+    },
+    {
+      "id": "ap-c2c-198",
+      "enunciado": "¿Qué tres formas de lesión hepática produce el consumo excesivo de alcohol?",
+      "alternativas": [
+        "Colestasis, granulomas y peliosis hepática con quistes",
+        "Necrosis masiva, hepatitis crónica y carcinoma hepatocelular",
+        "Esteatosis, esteatohepatitis y fibrosis que lleva a cirrosis",
+        "Esteatosis microvesicular, colestasis y ductopenia",
+        "Amiloidosis, hemocromatosis y fibrosis portal idiopática"
+      ],
+      "respuesta": 2,
+      "pista": "Las tres se superponen y una conduce a la siguiente.",
+      "argumento": "La clase distingue tres formas, superpuestas entre sí: esteatosis o cambio graso, esteatohepatitis alcohólica y fibrosis, que conduce a la cirrosis. La colestasis, los granulomas y la peliosis no son las formas descritas; la necrosis masiva y el carcinoma son desenlaces posibles pero no las tres formas de lesión; la esteatosis microvesicular es una excepción infrecuente y no una categoría propia; y la amiloidosis y la hemocromatosis son enfermedades de otro origen.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P1",
+      "fuente": "Clase 18, diapo 30 (HIGADO Y VIAS BILIARES.pptx)",
+      "diapo": "Clase 18, diapo 30",
+      "respuesta_modelo": "Las tres formas de lesión por alcohol son esteatosis, esteatohepatitis alcohólica y fibrosis que lleva a cirrosis.",
+      "palabra_clave": "tres formas del alcohol",
+      "trampa": "Contar la cirrosis como cuarta forma: la fibrosis es la que conduce a ella.",
+      "subtema": "Hepatopatía alcohólica"
+    },
+    {
+      "id": "ap-c2c-199",
+      "enunciado": "¿Qué caracteriza a la esteatosis hepática alcohólica?",
+      "alternativas": [
+        "Es macrovesicular, centrolobulillar y reversible con la abstinencia",
+        "Es microvesicular, periportal y siempre progresiva a cirrosis",
+        "Es macrovesicular, periportal y casi siempre acompañada de neutrófilos",
+        "Es microvesicular, difusa y por disfunción mitocondrial",
+        "Es macrovesicular, difusa y no depende de la dosis ingerida"
+      ],
+      "respuesta": 0,
+      "pista": "El alcohol acumula gotas grandes que desplazan el núcleo del hepatocito.",
+      "argumento": "La esteatosis alcohólica es macrovesicular y predomina en la zona centrolobulillar 3, desde donde se extiende hacia los espacios porta con la gravedad; es un efecto temprano y predecible, y es completamente reversible si se evita el alcohol. La forma microvesicular difusa corresponde a otras entidades, como el hígado graso agudo del embarazo o los fármacos; la degeneración espumosa alcohólica es la excepción microvesicular; y los neutrófilos acompañan a la esteatohepatitis, no a la esteatosis simple.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 18, diapo 31 (HIGADO Y VIAS BILIARES.pptx)",
+      "diapo": "Clase 18, diapo 31",
+      "respuesta_modelo": "La esteatosis alcohólica es macrovesicular, comienza en la zona 3 y es reversible con la abstinencia.",
+      "palabra_clave": "macrovesicular, reversible",
+      "trampa": "Marcarla como irreversible: la esteatosis simple regresa al suspender el alcohol.",
+      "subtema": "Hepatopatía alcohólica"
+    },
+    {
+      "id": "ap-c2c-200",
+      "enunciado": "Sobre los hepatocitos balonizados de la esteatohepatitis, señale qué afirmaciones son correctas.  I) Son esenciales para el diagnóstico de la esteatohepatitis alcohólica.  II) También aparecen en la esteatohepatitis no alcohólica y en la enfermedad de Wilson.  III) Son exclusivos de la hepatopatía alcohólica.",
+      "alternativas": [
+        "II y III",
+        "I solamente",
+        "I, II y III",
+        "I y II",
+        "Ninguna es correcta"
+      ],
+      "respuesta": 3,
+      "pista": "Un hallazgo puede ser necesario para el diagnóstico sin ser exclusivo de la enfermedad.",
+      "argumento": "I es verdadera: los hepatocitos balonizados no son del todo específicos, pero son esenciales para el diagnóstico de esteatohepatitis alcohólica. II es verdadera: también se identifican en la esteatohepatitis no alcohólica, en la enfermedad de Wilson y en las enfermedades crónicas de las vías biliares. III es falsa: precisamente por aparecer en esas otras entidades, no son exclusivos del alcohol. Por eso la combinación correcta es I y II.",
+      "tipo": "suficiencia",
+      "tags": [
+        "c2c",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Clase 18, diapo 32 (HIGADO Y VIAS BILIARES.pptx)",
+      "diapo": "Clase 18, diapo 32",
+      "respuesta_modelo": "Los hepatocitos balonizados son esenciales para diagnosticar la esteatohepatitis alcohólica, pero no exclusivos: también se ven en la esteatohepatitis no alcohólica, en Wilson y en las enfermedades biliares crónicas.",
+      "palabra_clave": "balonización, no exclusiva",
+      "trampa": "Leer la balonización como patognomónica del alcohol: es necesaria, no exclusiva.",
+      "subtema": "Hepatopatía alcohólica"
+    },
+    {
+      "id": "ap-c2c-201",
+      "enunciado": "¿Con qué se asocia la esteatosis no alcohólica?",
+      "alternativas": [
+        "Desnutrición, cirugía bariátrica y déficit de vitamina A",
+        "Consumo de alcohol bajo 20 g al día y tabaquismo activo",
+        "Hepatitis C genotipo 3, enfermedad de Wilson y fármacos esteatogénicos",
+        "Hipotiroidismo, síndrome de Cushing e hiperaldosteronismo",
+        "Síndrome metabólico, obesidad, diabetes tipo 2 e hiperlipidemia"
+      ],
+      "respuesta": 4,
+      "pista": "Piense en el fenotipo que comparten obesidad, diabetes e hiperlipidemia.",
+      "argumento": "La esteatosis no alcohólica es el trastorno hepático metabólico más común y se asocia a síndrome metabólico, obesidad, diabetes mellitus tipo 2 e hiperlipidemia. La desnutrición y la cirugía bariátrica no son el marco típico; el alcohol y la hepatitis C, Wilson o los fármacos son causas de acumulación secundaria de grasa que la definición excluye; y las endocrinopatías enumeradas no son las asociaciones descritas.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P1",
+      "fuente": "Clase 18, diapo 41 (HIGADO Y VIAS BILIARES.pptx)",
+      "diapo": "Clase 18, diapo 41",
+      "respuesta_modelo": "La esteatosis no alcohólica se asocia a síndrome metabólico, obesidad, diabetes tipo 2 e hiperlipidemia.",
+      "palabra_clave": "síndrome metabólico",
+      "trampa": "Incluir la hepatitis C: es una causa secundaria de grasa y queda fuera de la definición.",
+      "subtema": "Esteatosis no alcohólica"
+    },
+    {
+      "id": "ap-c2c-202",
+      "enunciado": "¿A qué se atribuye la mayoría de las cirrosis llamadas criptógenas?",
+      "alternativas": [
+        "A una hepatitis B oculta con HBsAg negativo en suero",
+        "A una hemocromatosis con ferritina normal y estudio de HFE negativo",
+        "A una esteatohepatitis no alcohólica quemada, en más del 90%",
+        "A una colangitis biliar primaria con AMA negativo",
+        "A una enfermedad de Wilson con ceruloplasmina normal"
+      ],
+      "respuesta": 2,
+      "pista": "La grasa puede desaparecer cuando la cirrosis ya está establecida.",
+      "argumento": "Se piensa que más del 90% de los casos etiquetados como cirrosis criptógena, es decir, de causa desconocida, corresponden a una esteatohepatitis no alcohólica quemada, en la que la esteatosis y los hepatocitos balonizados ya se han reducido o desaparecido. Las otras opciones proponen causas ocultas de hepatitis viral, sobrecarga de hierro, colangiopatía o Wilson, ninguna de las cuales explica la mayoría de la serie.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Clase 18, diapo 39 (HIGADO Y VIAS BILIARES.pptx)",
+      "diapo": "Clase 18, diapo 39",
+      "respuesta_modelo": "Más del 90% de las cirrosis criptógenas se deben a una esteatohepatitis no alcohólica quemada.",
+      "palabra_clave": "EHNA quemada",
+      "trampa": "Buscar una causa viral oculta: la mayoría corresponde a esteatohepatitis no alcohólica evolucionada.",
+      "subtema": "Esteatosis no alcohólica"
+    },
+    {
+      "id": "ap-c2c-203",
+      "enunciado": "¿Qué tríada caracteriza a la hemocromatosis grave?",
+      "alternativas": [
+        "Cobre en los ganglios basales, cirrosis y anillos de Kayser-Fleischer",
+        "Glóbulos PAS positivos, cirrosis y enfisema pulmonar",
+        "Esteatosis macrovesicular, cirrosis y carcinoma hepatocelular",
+        "Hemosiderina en varios órganos, cirrosis y fibrosis pancreática",
+        "Hemosiderina periportal, inflamación y necrosis en puentes"
+      ],
+      "respuesta": 3,
+      "pista": "Una es el pigmento, otra la fibrosis hepática y otra la pancreática.",
+      "argumento": "La hemocromatosis grave se caracteriza por depósito de hemosiderina en varios órganos en orden decreciente de gravedad, cirrosis y fibrosis pancreática. El cobre con anillos corneales es Wilson; los glóbulos PAS con enfisema son la deficiencia de α1-antitripsina; la esteatosis con carcinoma hepatocelular no es la tríada; y la hemocromatosis cursa sin inflamación, de modo que la opción con inflamación y necrosis en puentes describe otra hepatopatía.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 18, diapo 44 (HIGADO Y VIAS BILIARES.pptx)",
+      "diapo": "Clase 18, diapo 44",
+      "respuesta_modelo": "Hemocromatosis grave: depósito de hemosiderina en múltiples órganos, cirrosis y fibrosis pancreática.",
+      "palabra_clave": "hemosiderina, cirrosis, páncreas",
+      "trampa": "Agregar inflamación: el hierro es hepatotóxico directo y el depósito inicial no inflama.",
+      "subtema": "Hepatopatía hereditaria"
+    },
+    {
+      "id": "ap-c2c-204",
+      "enunciado": "En la hemocromatosis, ¿qué artropatía se describe y por qué se produce?",
+      "alternativas": [
+        "Seudogota por depósito de pirofosfato cálcico en el cartílago",
+        "Artritis reumatoide por autoanticuerpos contra el hierro tisular",
+        "Gota por hiperuricemia secundaria a la disfunción renal",
+        "Artrosis por sobrecarga mecánica de las articulaciones",
+        "Espondilitis por depósito de hemosiderina en los discos"
+      ],
+      "respuesta": 0,
+      "pista": "El pigmento también se deposita en las articulaciones y daña el cartílago.",
+      "argumento": "El depósito excesivo de pirofosfato cálcico daña el cartílago articular y produce una poliartritis incapacitante denominada seudogota. No es una artritis autoinmunitaria, ni gota por ácido úrico, ni artrosis mecánica, ni espondilitis: el mecanismo es la precipitación de pirofosfato cálcico en el cartílago por la sobrecarga de hierro.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Clase 18, diapo 44 (HIGADO Y VIAS BILIARES.pptx)",
+      "diapo": "Clase 18, diapo 44",
+      "respuesta_modelo": "La hemocromatosis produce seudogota por depósito de pirofosfato cálcico que daña el cartílago articular.",
+      "palabra_clave": "seudogota, pirofosfato",
+      "trampa": "Llamarla gota: la seudogota se debe a pirofosfato cálcico, no a urato.",
+      "subtema": "Hepatopatía hereditaria"
+    },
+    {
+      "id": "ap-c2c-205",
+      "enunciado": "En la enfermedad de Wilson, ¿qué patrón histológico hepático puede observarse?",
+      "alternativas": [
+        "Glóbulos PAS positivos resistentes a la diastasa en hepatocitos periportales",
+        "Esteatohepatitis con balonización, Mallory y fibrosis perisinusoidal",
+        "Hemosiderina periportal en el azul de Prusia, sin inflamación",
+        "Granulomas epitelioides mal formados centrados en conductillos",
+        "Vidrio deslustrado por acumulación del antígeno de superficie"
+      ],
+      "respuesta": 1,
+      "pista": "Wilson puede imitar una esteatohepatitis con Mallory prominente.",
+      "argumento": "La hepatitis crónica de Wilson muestra inflamación portal de moderada a intensa y necrosis de hepatocitos, mezclada con esteatosis y rasgos de esteatohepatitis: hepatocitos balonizados, hialina de Mallory prominente y fibrosis perisinusoidal; finalmente sobreviene la cirrosis. Los glóbulos PAS resistentes a la diastasa son de la deficiencia de α1-antitripsina; la hemosiderina sin inflamación es de la hemocromatosis; los granulomas centrados en conductillos son de la colangitis biliar primaria; y el vidrio deslustrado es de la hepatitis B.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Clase 18, diapo 47 (HIGADO Y VIAS BILIARES.pptx)",
+      "diapo": "Clase 18, diapo 47",
+      "respuesta_modelo": "En Wilson el hígado puede mostrar esteatosis con necrosis focal y un patrón de esteatohepatitis con balonización, hialina de Mallory y fibrosis perisinusoidal, hasta la cirrosis.",
+      "palabra_clave": "Wilson, Mallory",
+      "trampa": "Esperar solo cobre: el daño hepático imita una esteatohepatitis.",
+      "subtema": "Hepatopatía hereditaria"
+    },
+    {
+      "id": "ap-c2c-206",
+      "enunciado": "¿Dónde aparecen primero las inclusiones de α1-antitripsina en el hígado?",
+      "alternativas": [
+        "En los hepatocitos centrales, y luego en los periportales",
+        "En las células de Kupffer de los sinusoides centrolobulillares",
+        "En el epitelio de los conductillos biliares periportales",
+        "En los hepatocitos de la zona 3, junto a la vena central",
+        "En los hepatocitos periportales, y luego en los centrales"
+      ],
+      "respuesta": 4,
+      "pista": "El gradiente sigue el flujo sinusoidal: de la periferia al centro.",
+      "argumento": "Las inclusiones aparecen primero en los hepatocitos periportales en las formas tempranas y leves, y con la progresión se extienden a los hepatocitos centrales en la enfermedad grave, como la asociada a la variante PiZZ. No están en las células de Kupffer ni en el epitelio biliar, y el orden no es de central a periportal.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Clase 18, diapo 49 (HIGADO Y VIAS BILIARES.pptx)",
+      "diapo": "Clase 18, diapo 49",
+      "respuesta_modelo": "Las inclusiones de α1-antitripsina aparecen primero en hepatocitos periportales y después en los centrales.",
+      "palabra_clave": "periportal primero",
+      "trampa": "Invertir el gradiente: en la enfermedad grave las inclusiones alcanzan los hepatocitos centrales, no al revés.",
+      "subtema": "Hepatopatía hereditaria"
+    },
+    {
+      "id": "ap-c2c-207",
+      "enunciado": "¿Qué causas de obstrucción de los grandes conductos biliares predominan en el niño?",
+      "alternativas": [
+        "Cálculos, neoplasias de la vía biliar y estenosis quirúrgicas",
+        "Colangitis esclerosante primaria y carcinoma de Klatskin",
+        "Parasitosis por Clonorchis y hepatolitiasis recurrente",
+        "Atresia biliar, fibrosis quística y quistes del colédoco",
+        "Traumatismo biliar, isquemia y pancreatitis crónica"
+      ],
+      "respuesta": 3,
+      "pista": "En el lactante predominan las malformaciones congénitas de la vía.",
+      "argumento": "En el ámbito pediátrico los responsables habituales son la atresia biliar, la fibrosis quística y los quistes del colédoco. En los adultos predominan los cálculos, las neoplasias malignas de la vía biliar o de la cabeza del páncreas y las estenosis por cirugía previa o lesión isquémica; la colangitis esclerosante primaria y el tumor de Klatskin también son del adulto, y la parasitosis y la hepatolitiasis no son las causas pediátricas descritas.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 18, diapo 54 (HIGADO Y VIAS BILIARES.pptx)",
+      "diapo": "Clase 18, diapo 54",
+      "respuesta_modelo": "En el niño la obstrucción de grandes conductos se debe sobre todo a atresia biliar, fibrosis quística y quistes del colédoco.",
+      "palabra_clave": "causas pediátricas",
+      "trampa": "Trasladar al niño las causas del adulto: los cálculos y las neoplasias son excepcionales en esa edad.",
+      "subtema": "Obstrucción biliar"
+    },
+    {
+      "id": "ap-c2c-208",
+      "enunciado": "¿Qué complicación puede precipitar la colangitis ascendente en la obstrucción biliar avanzada?",
+      "alternativas": [
+        "Una insuficiencia hepática aguda sobre una hepatopatía crónica",
+        "Una cirrosis biliar con nódulos irregulares en forma de rompecabezas",
+        "Una hiperplasia nodular regenerativa con hipertensión portal",
+        "Un colangiocarcinoma intrahepático multifocal",
+        "Un quiste de colédoco con unión pancreatobiliar anómala"
+      ],
+      "respuesta": 0,
+      "pista": "La infección biliar se suma a una hepatopatía ya avanzada.",
+      "argumento": "La colangitis ascendente superpuesta a una enfermedad biliar avanzada puede precipitar una insuficiencia hepática aguda sobre crónica. La cirrosis biliar es el resultado de la obstrucción persistente, no de la infección sobreagregada; la hiperplasia nodular regenerativa es un fenómeno de otra enfermedad; el colangiocarcinoma es una complicación tardía de la colangitis esclerosante primaria; y el quiste de colédoco es una malformación congénita.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Clase 18, diapo 55 (HIGADO Y VIAS BILIARES.pptx)",
+      "diapo": "Clase 18, diapo 55",
+      "respuesta_modelo": "La colangitis ascendente sobre una obstrucción biliar avanzada puede precipitar una insuficiencia hepática aguda sobre crónica.",
+      "palabra_clave": "aguda sobre crónica",
+      "trampa": "Atribuir la descompensación a la cirrosis biliar: el desencadenante descrito es la infección ascendente.",
+      "subtema": "Obstrucción biliar"
+    },
+    {
+      "id": "ap-c2c-209",
+      "enunciado": "¿Hasta cuándo se considera fisiológica la ictericia del recién nacido y desde cuándo se estudia?",
+      "alternativas": [
+        "Hasta los 3 meses de edad; después se estudia como colestasis",
+        "Hasta las 2 semanas; después de 14 a 21 días se estudia",
+        "Hasta los 6 meses, mientras el lactante gane peso",
+        "Hasta los 12 meses, si la bilirrubina es conjugada",
+        "Hasta los 2 años, si no hay acolia ni coluria"
+      ],
+      "respuesta": 1,
+      "pista": "Hay una ventana entre la ictericia fisiológica y la colestasis que exige estudio.",
+      "argumento": "La ictericia fisiológica del recién nacido remite a las 2 semanas, y los lactantes que siguen ictéricos después de 14 a 21 días deben evaluarse para detectar colestasis neonatal. Las demás opciones prolongan el plazo fisiológico y retrasan el estudio de una colestasis que, en la atresia biliar, ya puede estar produciendo cirrosis entre los 3 y los 6 meses.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P1",
+      "fuente": "Clase 18, diapo 63 (HIGADO Y VIAS BILIARES.pptx)",
+      "diapo": "Clase 18, diapo 63",
+      "respuesta_modelo": "La ictericia fisiológica remite a las 2 semanas; si persiste después de 14 a 21 días hay que estudiar colestasis neonatal.",
+      "palabra_clave": "14 a 21 días",
+      "trampa": "Esperar meses: la colestasis neonatal se estudia pasado ese plazo, no más tarde.",
+      "subtema": "Colestasis neonatal"
+    },
+    {
+      "id": "ap-c2c-210",
+      "enunciado": "¿Qué proporción representa la atresia biliar en la colestasis neonatal y en los trasplantes infantiles?",
+      "alternativas": [
+        "Dos tercios de la colestasis y 20 a 30% de los trasplantes",
+        "Un tercio de la colestasis y 20 a 30% de los trasplantes",
+        "Un tercio de la colestasis y 50 a 60% de los trasplantes",
+        "La mitad de la colestasis y 70 a 80% de los trasplantes",
+        "Un décimo de la colestasis y 50 a 60% de los trasplantes"
+      ],
+      "respuesta": 2,
+      "pista": "Es la causa obstructiva más frecuente del lactante y gran parte de los trasplantes.",
+      "argumento": "La atresia biliar extrahepática representa un tercio de los casos de colestasis neonatal y del 50 al 60% de los niños remitidos para trasplante de hígado. Las opciones que cambian una de las dos cifras o ambas no corresponden a lo señalado en la clase.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 18, diapo 64 (HIGADO Y VIAS BILIARES.pptx)",
+      "diapo": "Clase 18, diapo 64",
+      "respuesta_modelo": "La atresia biliar es un tercio de la colestasis neonatal y 50 a 60% de los niños remitidos a trasplante.",
+      "palabra_clave": "un tercio, 50 a 60%",
+      "trampa": "Retener solo la primera cifra: el dato de trasplante también es parte del corte.",
+      "subtema": "Colestasis neonatal"
+    },
+    {
+      "id": "ap-c2c-211",
+      "enunciado": "¿Cuál es la particularidad más constante de la colestasis neonatal no obstructiva?",
+      "alternativas": [
+        "La proliferación ductulillar con neutrófilos en la interfase",
+        "La fibrosis periductal concéntrica en capas de cebolla",
+        "Los cálculos de bilirrubinato en conductos dilatados",
+        "La esteatosis microvesicular por disfunción mitocondrial",
+        "La disminución de conductos biliares en los espacios porta"
+      ],
+      "respuesta": 4,
+      "pista": "Lo que falta es el conducto, no lo que lo rodea.",
+      "argumento": "La disminución del número de conductos biliares dentro de los espacios porta es la particularidad más característica y constante de la colestasis neonatal no obstructiva. La colestasis hepatocanalicular y las células gigantes multinucleadas son llamativas pero reactivas. La proliferación ductulillar con neutrófilos es de la obstrucción biliar; las capas de cebolla son de la colangitis esclerosante primaria; los cálculos de bilirrubinato son de la hepatolitiasis; y la esteatosis microvesicular es del hígado graso agudo del embarazo o de fármacos.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Clase 18, diapo 67 (HIGADO Y VIAS BILIARES.pptx)",
+      "diapo": "Clase 18, diapo 67",
+      "respuesta_modelo": "En la colestasis neonatal no obstructiva, el hallazgo más constante es la disminución de conductos biliares en los espacios porta.",
+      "palabra_clave": "ductopenia neonatal",
+      "trampa": "Quedarse con las células gigantes: son llamativas, pero el rasgo más constante es la escasez de conductos.",
+      "subtema": "Colestasis neonatal"
+    },
+    {
+      "id": "ap-c2c-212",
+      "enunciado": "Sobre la colangitis biliar primaria y la esclerosante primaria, señale qué afirmaciones son correctas.  I) La colangitis biliar primaria es AMA positiva en cerca del 95% de los casos.  II) La colangitis esclerosante primaria predomina en hombres, con 70% masculino.  III) La colangitis esclerosante primaria se asocia a síndrome de Sjögren en 70%.",
+      "alternativas": [
+        "II y III",
+        "I solamente",
+        "I, II y III",
+        "I y II",
+        "Ninguna es correcta"
+      ],
+      "respuesta": 3,
+      "pista": "Separe los autoanticuerpos y las enfermedades asociadas de cada colangiopatía.",
+      "argumento": "I es verdadera: la colangitis biliar primaria es AMA positiva en el 95% de los casos. II es verdadera: la colangitis esclerosante primaria predomina en hombres, con 70% masculino y edad media de 30 años. III es falsa: el síndrome de Sjögren en 70% corresponde a la colangitis biliar primaria; la esclerosante primaria se asocia a enfermedad inflamatoria intestinal en 70%. Por eso la combinación correcta es I y II.",
+      "tipo": "suficiencia",
+      "tags": [
+        "c2c",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 18, diapo 70 (HIGADO Y VIAS BILIARES.pptx)",
+      "diapo": "Clase 18, diapo 70",
+      "respuesta_modelo": "CBP: 95% AMA positiva. CEP: 70% masculino y asociación a enfermedad inflamatoria intestinal, no a Sjögren.",
+      "palabra_clave": "AMA, predomino masculino",
+      "trampa": "Asignar Sjögren a la CEP: Sjögren acompaña a la CBP, y la CEP se asocia a enfermedad inflamatoria intestinal.",
+      "subtema": "Colangiopatías autoinmunitarias"
+    },
+    {
+      "id": "ap-c2c-213",
+      "enunciado": "En la colangitis biliar primaria, ¿dónde se acumula la bilis?",
+      "alternativas": [
+        "En las regiones periportales y periseptales, no en la central",
+        "En la zona 3 centrolobulillar, alrededor de la vena central",
+        "En los grandes conductos extrahepáticos, con dilatación proximal",
+        "En los conductos de Hering, con concreciones oscuras",
+        "En la vesícula biliar, con barro biliar y cálculos"
+      ],
+      "respuesta": 0,
+      "pista": "La bilis retenida no se acumula en el centro del lobulillo.",
+      "argumento": "A diferencia de la colestasis obstructiva, inducida por fármacos o asociada a sepsis, la acumulación de bilis en la colangitis biliar primaria no es central sino periportal y periseptal. Esa estasis de sales biliares produce degeneración plumosa y puede dejar hialina de Mallory en los hepatocitos periportales. La zona 3 es el patrón de la congestión y de la lesión tóxica; los grandes conductos dilatados son de la obstrucción; las concreciones en conductos de Hering son de la sepsis; y la vesícula es otro territorio.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Clase 18, diapo 72 (HIGADO Y VIAS BILIARES.pptx)",
+      "diapo": "Clase 18, diapo 72",
+      "respuesta_modelo": "En la colangitis biliar primaria la bilis se acumula en las regiones periportales y periseptales, no en la zona central.",
+      "palabra_clave": "colestasis periportal",
+      "trampa": "Ubicarla en la zona 3: la CBP respeta el centro del lobulillo.",
+      "subtema": "Colangiopatías autoinmunitarias"
+    },
+    {
+      "id": "ap-c2c-214",
+      "enunciado": "¿Qué define a la colangitis esclerosante primaria?",
+      "alternativas": [
+        "Destrucción granulomatosa de los conductos pequeños con ductopenia",
+        "Fibrosis de conductos grandes con dilatación de los conservados",
+        "Dilatación quística múltiple de los conductos intrahepáticos",
+        "Fibrosis periportal con necrosis coagulativa periportal",
+        "Proliferación de conductillos con neutrófilos y edema portal"
+      ],
+      "respuesta": 1,
+      "pista": "La definición menciona los conductos grandes y los segmentos que quedan permeables.",
+      "argumento": "La colangitis esclerosante primaria se caracteriza por inflamación y fibrosis obliterativa de los conductos extrahepáticos e intrahepáticos grandes, con dilatación de los segmentos conservados. La destrucción granulomatosa de conductos pequeños con ductopenia es la colangitis biliar primaria; la dilatación quística múltiple es la enfermedad de Caroli; la fibrosis periportal con necrosis coagulativa es de la preeclampsia; y la proliferación de conductillos con neutrófilos es la obstrucción aguda de grandes conductos.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Clase 18, diapo 73 (HIGADO Y VIAS BILIARES.pptx)",
+      "diapo": "Clase 18, diapo 73",
+      "respuesta_modelo": "La CEP es una inflamación y fibrosis obliterativa de conductos extrahepáticos e intrahepáticos grandes, con dilatación de los segmentos conservados.",
+      "palabra_clave": "conductos grandes, dilatación",
+      "trampa": "Confundirla con la CBP: la CEP ataca conductos grandes, no los pequeños.",
+      "subtema": "Colangiopatías autoinmunitarias"
+    },
+    {
+      "id": "ap-c2c-215",
+      "enunciado": "¿En qué proporción de los casos de hiperplasia nodular focal hay cicatriz estrellada central?",
+      "alternativas": [
+        "Hasta en el 20% de los casos",
+        "Hasta en el 50% de los casos",
+        "Hasta en el 80% de los casos",
+        "Hasta en el 95% de los casos",
+        "Hasta en el 40% de los casos"
+      ],
+      "respuesta": 2,
+      "pista": "La cicatriz central es frecuente, pero no constante.",
+      "argumento": "La hiperplasia nodular focal está bien circunscrita, por lo general carece de cápsula y tiene una cicatriz estrellada central hasta en el 80% de los casos; la mayoría de las lesiones mide 5 cm o menos. Los otros porcentajes no corresponden a lo indicado en la clase.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P2",
+      "fuente": "Clase 18, diapo 93 (HIGADO Y VIAS BILIARES.pptx)",
+      "diapo": "Clase 18, diapo 93",
+      "respuesta_modelo": "La cicatriz estrellada central de la hiperplasia nodular focal aparece hasta en el 80% de los casos.",
+      "palabra_clave": "cicatriz estrellada 80%",
+      "trampa": "Suponer que está siempre: en un 20% de los casos no se encuentra.",
+      "subtema": "Tumores hepáticos"
+    },
+    {
+      "id": "ap-c2c-216",
+      "enunciado": "¿Qué caracteriza al adenoma hepatocelular?",
+      "alternativas": [
+        "Lesión no neoplásica con cicatriz estrellada central y arterias",
+        "Neoplasia maligna del adulto cirrótico con realce arterial",
+        "Hamartoma biliar con conductos irregulares dilatados",
+        "Tumor de la primera infancia con células fetales y osteoide",
+        "Neoplasia benigna de mujeres jóvenes asociada a anticonceptivos"
+      ],
+      "respuesta": 4,
+      "pista": "Los anticonceptivos y los esteroides anabólicos son el nexo.",
+      "argumento": "El adenoma hepatocelular es una neoplasia benigna que ocurre habitualmente en mujeres jóvenes y está fuertemente asociado al uso de anticonceptivos orales y esteroides anabolizantes. La hiperplasia nodular focal es la lesión no neoplásica con cicatriz estrellada y arterias de pared gruesa; el carcinoma hepatocelular es maligno y del adulto cirrótico; el complejo de von Meyenburg es un hamartoma biliar; y el hepatoblastoma es el tumor de la primera infancia.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 18, diapo 95 (HIGADO Y VIAS BILIARES.pptx)",
+      "diapo": "Clase 18, diapo 95",
+      "respuesta_modelo": "El adenoma hepatocelular es una neoplasia benigna de mujeres jóvenes, asociada a anticonceptivos orales y esteroides anabolizantes.",
+      "palabra_clave": "adenoma, anticonceptivos",
+      "trampa": "Llamarlo lesión no neoplásica: el adenoma es una neoplasia benigna; la no neoplásica es la hiperplasia nodular focal.",
+      "subtema": "Tumores hepáticos"
+    },
+    {
+      "id": "ap-c2c-217",
+      "enunciado": "¿Cuál es el tumor hepático más frecuente de la primera infancia?",
+      "alternativas": [
+        "El hepatoblastoma",
+        "El carcinoma hepatocelular",
+        "El adenoma hepatocelular",
+        "La hiperplasia nodular focal",
+        "El colangiocarcinoma"
+      ],
+      "respuesta": 0,
+      "pista": "Es un tumor embrionario, no el carcinoma del adulto.",
+      "argumento": "El hepatoblastoma es el tumor hepático más común de la primera infancia y se agrupa en un tipo epitelial y un tipo mixto epitelial y mesenquimatoso. El carcinoma hepatocelular aparece en el adulto con hepatopatía crónica; el adenoma hepatocelular y la hiperplasia nodular focal son lesiones benignas de la mujer adulta; y el colangiocarcinoma es un adenocarcinoma de la vía biliar del adulto.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P1",
+      "fuente": "Clase 18, diapo 97 (HIGADO Y VIAS BILIARES.pptx)",
+      "diapo": "Clase 18, diapo 97",
+      "respuesta_modelo": "El hepatoblastoma es el tumor hepático más frecuente de la primera infancia.",
+      "palabra_clave": "hepatoblastoma",
+      "trampa": "Elegir el carcinoma hepatocelular: es el tumor del adulto, no el de la infancia.",
+      "subtema": "Tumores hepáticos"
+    },
+    {
+      "id": "ap-c2c-218",
+      "enunciado": "¿Qué proporción de los carcinomas hepatocelulares surge en hígados no cirróticos?",
+      "alternativas": [
+        "Entre 40 y 50%",
+        "Entre 15 y 20%",
+        "Menos de 5%",
+        "Entre 60 y 70%",
+        "Más de 90%"
+      ],
+      "respuesta": 1,
+      "pista": "La minoría de los carcinomas hepatocelulares aparece sin cirrosis.",
+      "argumento": "La mayoría de los carcinomas hepatocelulares ocurre en el contexto de una hepatopatía crónica con cirrosis, mientras que entre el 15 y el 20% se origina en hígados no cirróticos. Las otras cifras sobreestiman o subestiman esa proporción.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Clase 18, diapo 100 (HIGADO Y VIAS BILIARES.pptx)",
+      "diapo": "Clase 18, diapo 100",
+      "respuesta_modelo": "Entre 15 y 20% de los carcinomas hepatocelulares se originan en hígados no cirróticos.",
+      "palabra_clave": "15 a 20% no cirrótico",
+      "trampa": "Suponer que todos nacen en cirrosis: una minoría surge en hígado sano.",
+      "subtema": "Tumores hepáticos"
+    },
+    {
+      "id": "ap-c2c-219",
+      "enunciado": "¿Qué se asocia a los carcinomas hepatocelulares de más de 2 cm?",
+      "alternativas": [
+        "Cápsula íntegra y comportamiento benigno",
+        "Diferenciación fibrolaminar y α-fetoproteína negativa",
+        "Invasión vascular y metástasis intrahepáticas",
+        "Cambio de células grandes sin atipia nuclear",
+        "Origen en adenoma con mutación de β-catenina"
+      ],
+      "respuesta": 2,
+      "pista": "Sobre 2 cm el tumor ya suele haberse metido en los vasos.",
+      "argumento": "Es más probable que los tumores de más de 2 cm se relacionen con invasión vascular y metástasis intrahepáticas, con extensión a la vena porta, a la cava inferior e incluso al lado derecho del corazón. La cápsula íntegra y el comportamiento benigno no corresponden a un carcinoma; la variante fibrolaminar y la α-fetoproteína negativa son rasgos de ese subtipo, no del tamaño; el cambio de células grandes es una lesión premaligna del parénquima; y el origen en adenoma con β-catenina es un mecanismo de hepatocarcinogénesis en hígado no cirrótico.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Clase 18, diapo 101 (HIGADO Y VIAS BILIARES.pptx)",
+      "diapo": "Clase 18, diapo 101",
+      "respuesta_modelo": "Los carcinomas hepatocelulares de más de 2 cm se asocian con mayor frecuencia a invasión vascular y metástasis intrahepáticas.",
+      "palabra_clave": "más de 2 cm, invasión vascular",
+      "trampa": "Creer que el tamaño no cambia el pronóstico: sobre 2 cm la invasión vascular es más probable.",
+      "subtema": "Tumores hepáticos"
+    },
+    {
+      "id": "ap-c2c-220",
+      "enunciado": "¿Con qué infestación parasitaria se asocia el colangiocarcinoma multifocal?",
+      "alternativas": [
+        "Fasciola hepatica, tremátodo de los conductos mayores",
+        "Schistosoma mansoni, con fibrosis portal periportal",
+        "Echinococcus granulosus, con quiste hidatídico",
+        "Clonorchis sinensis, tremátodo de las vías biliares",
+        "Entamoeba histolytica, con abscesos hepáticos"
+      ],
+      "respuesta": 3,
+      "pista": "El tremátodo hepático convive con la neoplasia en zonas endémicas.",
+      "argumento": "La figura de la clase muestra un colangiocarcinoma multifocal en el hígado de un paciente con infestación por el tremátodo hepático Clonorchis sinensis. Fasciola hepatica produce otra parasitosis biliar; Schistosoma mansoni da fibrosis portal; Echinococcus granulosus forma quistes hidatídicos; y Entamoeba histolytica produce abscesos hepáticos, ninguno de ellos asociado al colangiocarcinoma multifocal.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "media",
+      "prioridad": "P3",
+      "fuente": "Clase 18, diapo 106 (HIGADO Y VIAS BILIARES.pptx)",
+      "diapo": "Clase 18, diapo 106",
+      "respuesta_modelo": "El colangiocarcinoma multifocal se ha asociado a la infestación por Clonorchis sinensis.",
+      "palabra_clave": "Clonorchis sinensis",
+      "trampa": "Confundir el tremátodo biliar con los que producen quistes o abscesos.",
+      "subtema": "Tumores hepáticos"
+    },
+    {
+      "id": "ap-c2c-221",
+      "enunciado": "¿Cuáles son factores de riesgo para cálculos de colesterol?",
+      "alternativas": [
+        "Sexo masculino, delgadez, tabaquismo y consumo excesivo de alcohol",
+        "Hemólisis crónica, cirrosis y enfermedad de Crohn",
+        "Infección biliar recurrente y estasis de la vía biliar",
+        "Fibrosis quística, nutrición parenteral y resección ileal",
+        "Edad avanzada, sexo femenino, estrógenos, obesidad y herencia"
+      ],
+      "respuesta": 4,
+      "pista": "Son las mismas condiciones que favorecen la litiasis de colesterol.",
+      "argumento": "Los factores de riesgo para cálculos de colesterol son la edad avanzada, el sexo femenino, el consumo de estrógenos, la obesidad y la herencia. La hemólisis crónica, la infección biliar, la fibrosis quística y la resección ileal se asocian a cálculos pigmentarios, no a los de colesterol; el sexo masculino y la delgadez van en sentido contrario; y el tabaquismo y el alcohol no figuran entre los factores descritos.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P1",
+      "fuente": "Clase 18, diapo 115 (HIGADO Y VIAS BILIARES.pptx)",
+      "diapo": "Clase 18, diapo 115",
+      "respuesta_modelo": "Cálculos de colesterol: edad avanzada, sexo femenino, estrógenos, obesidad y herencia.",
+      "palabra_clave": "edad, sexo femenino, obesidad",
+      "trampa": "Mezclar los factores de los cálculos pigmentarios con los del colesterol.",
+      "subtema": "Vesícula biliar"
+    },
+    {
+      "id": "ap-c2c-222",
+      "enunciado": "¿Qué organismos producen la colecistitis aguda enfisematosa?",
+      "alternativas": [
+        "Clostridios y coliformes, formadores de gas",
+        "Estafilococos aureus y estreptococos del grupo A",
+        "Salmonella typhi y otros bacilos Gram negativos",
+        "Candida albicans y otros hongos oportunistas",
+        "Mycobacterium tuberculosis y micobacterias atípicas"
+      ],
+      "respuesta": 0,
+      "pista": "El gas en la pared delata el tipo de germen.",
+      "argumento": "La invasión de organismos formadores de gas, en particular clostridios y coliformes, puede causar una colecistitis aguda enfisematosa. Los estafilococos, la salmonela, los hongos y las micobacterias pueden infectar la vía biliar, pero no son los productores de gas que definen esta forma.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Clase 18, diapo 109 (HIGADO Y VIAS BILIARES.pptx)",
+      "diapo": "Clase 18, diapo 109",
+      "respuesta_modelo": "La colecistitis aguda enfisematosa se debe a organismos formadores de gas, en particular clostridios y coliformes.",
+      "palabra_clave": "enfisematosa, clostridios",
+      "trampa": "Elegir un germen biliar habitual: la clave es que produzca gas.",
+      "subtema": "Vesícula biliar"
+    },
+    {
+      "id": "ap-c2c-223",
+      "enunciado": "¿Qué es la hidropesía de la vesícula biliar?",
+      "alternativas": [
+        "Vesícula distendida que contiene pus puro en su interior",
+        "Vesícula atrófica y obstruida que contiene secreciones claras",
+        "Vesícula con calcificación distrófica extensa de toda la pared",
+        "Vesícula con mucosa enterrada en la pared muscular",
+        "Vesícula con pared engrosada y macrófagos espumosos"
+      ],
+      "respuesta": 1,
+      "pista": "La vesícula queda atrófica, obstruida y llena de líquido claro.",
+      "argumento": "Una vesícula biliar atrófica, con obstrucción crónica y a menudo dilatada, puede contener solo secreciones claras, situación conocida como hidropesía de la vesícula biliar. El pus puro define el empiema; la calcificación distrófica extensa es la vesícula de porcelana; la mucosa enterrada en la pared corresponde a los senos de Rokitansky-Aschoff; y los macrófagos espumosos con pared engrosada son de la colecistitis xantogranulomatosa.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Clase 18, diapo 110 (HIGADO Y VIAS BILIARES.pptx)",
+      "diapo": "Clase 18, diapo 110",
+      "respuesta_modelo": "Hidropesía vesicular: vesícula atrófica y crónicamente obstruida que contiene solo secreciones claras.",
+      "palabra_clave": "hidropesía, secreciones claras",
+      "trampa": "Confundirla con el empiema: la hidropesía contiene líquido claro, no pus.",
+      "subtema": "Vesícula biliar"
+    },
+    {
+      "id": "ap-c2c-224",
+      "enunciado": "¿Cuál es la neoplasia maligna más frecuente de la vía biliar extrahepática?",
+      "alternativas": [
+        "El colangiocarcinoma intrahepático",
+        "El tumor de Klatskin",
+        "El carcinoma de vesícula biliar",
+        "El carcinoma de la ampolla de Vater",
+        "El adenoma tubular papilar"
+      ],
+      "respuesta": 2,
+      "pista": "La clase la define por su ubicación en la vía biliar extrahepática.",
+      "argumento": "El carcinoma de vesícula biliar es la neoplasia maligna más frecuente de la vía biliar extrahepática. El colangiocarcinoma intrahepático es un tumor del parénquima; el tumor de Klatskin es un adenocarcinoma perihiliar; el carcinoma de la ampolla es otra localización; y el adenoma tubular papilar intracolecístico es una lesión precursora benigna.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P1",
+      "fuente": "Clase 18, diapo 112 (HIGADO Y VIAS BILIARES.pptx)",
+      "diapo": "Clase 18, diapo 112",
+      "respuesta_modelo": "El carcinoma de vesícula biliar es la neoplasia maligna más frecuente de la vía biliar extrahepática.",
+      "palabra_clave": "carcinoma de vesícula",
+      "trampa": "Elegir el colangiocarcinoma: el intrahepático no es vía biliar extrahepática.",
+      "subtema": "Vesícula biliar"
+    },
+    {
+      "id": "ap-c2c-225",
+      "enunciado": "¿En qué proporción de los carcinomas de vesícula biliar hay cálculos?",
+      "alternativas": [
+        "En el 70%",
+        "En el 50%",
+        "En el 30%",
+        "En el 95%",
+        "En el 10%"
+      ],
+      "respuesta": 3,
+      "pista": "Es casi la regla, no una minoría.",
+      "argumento": "Los cálculos biliares son el factor de riesgo más importante para el cáncer de vesícula, además del género y la etnia, y están presentes en el 95% de los casos. Las otras cifras subestiman esa asociación.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P1",
+      "fuente": "Clase 18, diapo 112 (HIGADO Y VIAS BILIARES.pptx)",
+      "diapo": "Clase 18, diapo 112",
+      "respuesta_modelo": "Los cálculos biliares están presentes en el 95% de los carcinomas de vesícula biliar.",
+      "palabra_clave": "95% con cálculos",
+      "trampa": "Elegir una proporción intermedia: la asociación es casi constante.",
+      "subtema": "Vesícula biliar"
+    },
+    {
+      "id": "ap-c2c-226",
+      "enunciado": "Sobre los virus de la hepatitis, señale qué afirmaciones son correctas.  I) El VHA y el VHE se transmiten por vía fecal-oral.  II) El VHB es el único cuyo genoma es ADN parcialmente bicatenario.  III) El VHD se transmite por vía fecal-oral.",
+      "alternativas": [
+        "II y III",
+        "I solamente",
+        "I, II y III",
+        "Ninguna es correcta",
+        "I y II"
+      ],
+      "respuesta": 4,
+      "pista": "Revise la columna de vías de transmisión de la tabla de virus.",
+      "argumento": "I es verdadera: el VHA y el VHE se transmiten por vía fecal-oral, por alimentos o agua contaminados. II es verdadera: el VHB tiene un genoma de ADN parcialmente bicatenario, a diferencia del ARN monocatenario del VHA, el VHC y el VHE y del ARN defectuoso circular del VHD. III es falsa: el VHD se transmite por vía parenteral, igual que el VHB del que depende. Por eso la combinación correcta es I y II.",
+      "tipo": "suficiencia",
+      "tags": [
+        "c2c",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Clase 18, diapo 15 (HIGADO Y VIAS BILIARES.pptx)",
+      "diapo": "Clase 18, diapo 15",
+      "respuesta_modelo": "VHA y VHE son fecales-orales; el VHB es el único con ADN parcialmente bicatenario; el VHD se transmite por vía parenteral.",
+      "palabra_clave": "fecal-oral, ADN parcialmente bicatenario",
+      "trampa": "Poner al VHD entre los de transmisión fecal-oral: el VHD es parenteral.",
+      "subtema": "Hepatitis vírica"
+    }
+  ]
+}

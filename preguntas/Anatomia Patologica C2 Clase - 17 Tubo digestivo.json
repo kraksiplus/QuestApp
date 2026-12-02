@@ -1,0 +1,846 @@
+{
+  "version": 1,
+  "titulo": "Anatomía Patológica C2 Clase: 17 Tubo digestivo",
+  "preguntas": [
+    {
+      "id": "ap-c2c-162",
+      "enunciado": "En la figura de atresia esofágica y fístula traqueoesofágica se muestran tres configuraciones: dos bolsas ciegas unidas por un cordón fibroso, un segmento superior ciego con fístula del segmento inferior a la tráquea, y una fístula sin atresia con esófago permeable. ¿Cuál de ellas es la variedad más frecuente?",
+      "alternativas": [
+        "Dos bolsas ciegas unidas por un cordón fibroso",
+        "Fístula sin atresia con esófago permeable",
+        "Segmento superior ciego con fístula a la tráquea",
+        "Dos fístulas, una por cada segmento, hacia la tráquea",
+        "Atresia del segmento inferior con tráquea normal"
+      ],
+      "respuesta": 2,
+      "pista": "Piense en la configuración que deja el extremo distal esofágico conectado a la vía aérea mientras el proximal termina en fondo de saco.",
+      "argumento": "La variedad con segmento superior ciego y fístula del segmento inferior a la tráquea es la más frecuente de la figura. Las dos bolsas ciegas corresponden a la atresia pura, sin comunicación con la vía aérea. La fístula sin atresia deja el esófago permeable y es otra variedad. Las dos fístulas y la atresia del segmento inferior no aparecen en el esquema y no son variedades descritas.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 17, diapo 3 (TUBO DIGESTIVO.pptx)",
+      "diapo": "Clase 17, diapo 3",
+      "respuesta_modelo": "La variedad más frecuente es el segmento superior ciego con fístula entre el segmento inferior y la tráquea.",
+      "palabra_clave": "atresia esofágica, fístula traqueoesofágica",
+      "trampa": "Elegir la atresia pura porque parece la forma más simple o más grave.",
+      "subtema": "anomalías congénitas"
+    },
+    {
+      "id": "ap-c2c-163",
+      "enunciado": "En el enema opaco preoperatorio de la enfermedad de Hirschsprung, la aganglionosis congénita del colon, se observa un recto constreñido y un sigmoide muy dilatado. ¿Qué representa el segmento estrecho?",
+      "alternativas": [
+        "El segmento dilatado que perdió el peristaltismo",
+        "El segmento aganglionar, sin plexos mientéricos",
+        "La zona de transición con plexos inflamados",
+        "El segmento hipertrófico por obstrucción distal",
+        "El recto respetado, con plexos normales"
+      ],
+      "respuesta": 1,
+      "pista": "La dilatación es siempre consecuencia; pregúntese qué segmento carece del elemento que genera el peristaltismo.",
+      "argumento": "El segmento estrecho es el aganglionar: carece de plexos mientéricos y no se relaja, por lo que el colon proximal se dilata. La opción del segmento dilatado invierte la relación, porque la dilatación es secundaria. La zona de transición no es un segmento inflamado sino el paso entre aganglionar y normal. El segmento hipertrófico y el recto con plexos normales corresponden a la parte dilatada o al colon sano, no al estrecho.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 17, diapo 4 (TUBO DIGESTIVO.pptx)",
+      "diapo": "Clase 17, diapo 4",
+      "respuesta_modelo": "El segmento estrecho es el aganglionar, privado de plexos mientéricos; la dilatación proximal es la consecuencia.",
+      "palabra_clave": "Hirschsprung, aganglionosis",
+      "trampa": "Suponer que el segmento estrecho es el enfermo por fibrosis y no por falta de ganglios.",
+      "subtema": "anomalías congénitas"
+    },
+    {
+      "id": "ap-c2c-164",
+      "enunciado": "¿Qué patrón histológico corresponde a la esofagitis por reflujo, a diferencia de la esofagitis eosinófila?",
+      "alternativas": [
+        "Numerosos eosinófilos intraepiteliales en sábanas",
+        "Eosinófilos formando abscesos dentro de las criptas",
+        "Eosinófilos con degranulación y fibrosis subepitelial",
+        "Pocos eosinófilos dispersos y leve expansión basal",
+        "Eosinófilos aislados y metaplasia de Barrett extensa"
+      ],
+      "respuesta": 3,
+      "pista": "La diferencia está en la cantidad y en la distribución de los eosinófilos, no en su sola presencia.",
+      "argumento": "En el reflujo hay eosinófilos intraepiteliales escasos y dispersos, junto con una ligera expansión de la zona basal. Las opciones de numerosos eosinófilos en sábanas y de abscesos de eosinófilos describen la esofagitis eosinófila, donde son abundantes. La degranulación con fibrosis subepitelial no es el rasgo descrito en la diapositiva. La metaplasia de Barrett es una lesión distinta y no un patrón de esofagitis por reflujo.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Clase 17, diapo 8 (TUBO DIGESTIVO.pptx)",
+      "diapo": "Clase 17, diapo 8",
+      "respuesta_modelo": "La esofagitis por reflujo muestra eosinófilos intraepiteliales dispersos y escasos, con leve expansión de la zona basal.",
+      "palabra_clave": "esofagitis por reflujo, eosinófilos intraepiteliales",
+      "trampa": "Creer que cualquier eosinófilo intraepitelial equivale a esofagitis eosinófila.",
+      "subtema": "esófago"
+    },
+    {
+      "id": "ap-c2c-165",
+      "enunciado": "El esófago de Barrett se subclasifica en segmento largo, de 3 cm o más, y segmento corto, de menos de 3 cm. ¿Qué caracteriza al segmento corto?",
+      "alternativas": [
+        "Compromete solo la unión gastroesofágica y el cardias distal",
+        "Se asocia a displasia de alto grado y mayor riesgo",
+        "Se define por la ausencia de células caliciformes",
+        "Se extiende más de 3 cm desde la unión gastroesofágica",
+        "Puede no dar síntomas de reflujo y tiene menor riesgo"
+      ],
+      "respuesta": 4,
+      "pista": "Compare los dos segmentos en síntomas y en riesgo de displasia o carcinoma.",
+      "argumento": "El segmento corto puede cursar sin síntomas de reflujo y tiene menor riesgo de displasia o carcinoma que el largo. La opción que lo limita a la unión y el cardias no define el criterio, que es la extensión en centímetros. La displasia de alto grado y el mayor riesgo corresponden al segmento largo. La ausencia de células caliciformes no define Barrett, cuya metaplasia se reconoce justamente por ellas. Extenderse más de 3 cm describe el segmento largo.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 17, diapo 9 (TUBO DIGESTIVO.pptx)",
+      "diapo": "Clase 17, diapo 9",
+      "respuesta_modelo": "El segmento corto mide menos de 3 cm, puede no dar síntomas de reflujo y tiene menor riesgo de displasia o carcinoma.",
+      "palabra_clave": "esófago de Barrett, segmento corto",
+      "trampa": "Asumir que todo Barrett tiene el mismo riesgo y los mismos síntomas.",
+      "subtema": "esófago"
+    },
+    {
+      "id": "ap-c2c-166",
+      "enunciado": "En la gastritis por Helicobacter pylori, ¿qué combinación de hallazgos describe el infiltrado de la lámina propia superficial?",
+      "alternativas": [
+        "Linfocitos B monoclonales y lesiones linfoepiteliales",
+        "Granulomas no necrosantes y células gigantes",
+        "Células plasmáticas en sábanas y abscesos crípticos",
+        "Eosinófilos abundantes e hiperplasia del músculo liso",
+        "Macrófagos espumosos con gránulos PAS positivos"
+      ],
+      "respuesta": 2,
+      "pista": "El infiltrado mezcla células productoras de anticuerpos con neutrófilos que atraviesan la membrana basal.",
+      "argumento": "La gastritis por H. pylori muestra gran cantidad de células plasmáticas, a menudo en grupos o sábanas, en la lámina propia superficial, y neutrófilos que atraviesan la membrana basal y forman abscesos crípticos. Los linfocitos B monoclonales con lesiones linfoepiteliales corresponden al MALToma. Los granulomas no necrosantes son de la enfermedad de Crohn. Los eosinófilos con hiperplasia del músculo liso sugieren gastritis eosinófila o prolapso. Los macrófagos espumosos PAS positivos son de la enfermedad de Whipple.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 17, diapo 16 (TUBO DIGESTIVO.pptx)",
+      "diapo": "Clase 17, diapo 16",
+      "respuesta_modelo": "El infiltrado superficial tiene células plasmáticas en sábanas, linfocitos, macrófagos y neutrófilos que forman abscesos crípticos.",
+      "palabra_clave": "H. pylori, abscesos crípticos",
+      "trampa": "Confundir el infiltrado policlonal de la gastritis con el infiltrado monoclonal del linfoma MALT.",
+      "subtema": "gastritis"
+    },
+    {
+      "id": "ap-c2c-167",
+      "enunciado": "¿Por qué se prefiere el antro como sitio de biopsia en la gastritis por Helicobacter pylori?",
+      "alternativas": [
+        "Porque allí el microorganismo forma abscesos crípticos",
+        "Porque es la región que se infecta con más frecuencia",
+        "Porque el antro conserva la mucosa oxíntica intacta",
+        "Porque en el antro no llegan las células plasmáticas",
+        "Porque la tinción de plata solo funciona en el antro"
+      ],
+      "respuesta": 1,
+      "pista": "La razón es de probabilidad de encontrar el germen, no de una propiedad exclusiva del antro.",
+      "argumento": "El antro es el sitio de biopsia preferido porque se infecta con mayor frecuencia, no porque el germen solo viva allí. Los abscesos crípticos pueden aparecer en cualquier mucosa colonizada y no son exclusivos del antro. La mucosa oxíntica está en cuerpo y fondo, de modo que el antro no la conserva. Las células plasmáticas llegan a toda la lámina propia. La tinción de plata funciona en cualquier segmento colonizado.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P2",
+      "fuente": "Clase 17, diapo 16 (TUBO DIGESTIVO.pptx)",
+      "diapo": "Clase 17, diapo 16",
+      "respuesta_modelo": "El antro se biopsia porque es la región que se infecta con mayor frecuencia por H. pylori.",
+      "palabra_clave": "antro, biopsia gástrica",
+      "trampa": "Atribuir la preferencia a una propiedad histológica exclusiva del antro.",
+      "subtema": "gastritis"
+    },
+    {
+      "id": "ap-c2c-168",
+      "enunciado": "En la gastritis atrófica autoinmunitaria, la pérdida de células parietales del cuerpo y el fondo se acompaña de hiperplasia de células endocrinas. ¿Qué lesión puede originar esa hiperplasia?",
+      "alternativas": [
+        "Tumores carcinoides pequeños y multicéntricos",
+        "Adenomas gástricos solitarios del antro distal",
+        "Linfomas MALT con lesiones linfoepiteliales",
+        "Adenocarcinomas difusos con anillo de sello",
+        "Pólipos hiperplásicos de gran tamaño"
+      ],
+      "respuesta": 0,
+      "pista": "Siga la línea de las células enterocromafines y su producto; no la de las células mucosas.",
+      "argumento": "La hiperplasia de células endocrinas y enterocromafines puede evolucionar a tumores neuroendocrinos carcinoides pequeños, multicéntricos y bien diferenciados. Los adenomas gástricos derivan del epitelio y son lesiones antrales solitarias. El linfoma MALT se origina en el tejido linfoide asociado a mucosa. El adenocarcinoma difuso es una neoplasia epitelial. Los pólipos hiperplásicos son lesiones inflamatorias foveolares, no endocrinas.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P1",
+      "fuente": "Clase 17, diapo 18 (TUBO DIGESTIVO.pptx)",
+      "diapo": "Clase 17, diapo 18",
+      "respuesta_modelo": "La hiperplasia de células endocrinas puede dar tumores carcinoides pequeños, multicéntricos y bien diferenciados.",
+      "palabra_clave": "gastritis autoinmunitaria, carcinoides",
+      "trampa": "Relacionar la atrofia con adenocarcinoma gástrico en vez de con tumores neuroendocrinos.",
+      "subtema": "gastritis"
+    },
+    {
+      "id": "ap-c2c-169",
+      "enunciado": "¿Dónde se localizan de forma predominante las úlceras pépticas gástricas y con qué frecuencia son solitarias?",
+      "alternativas": [
+        "Curvatura mayor, fondo gástrico; múltiples en el 80%",
+        "Antro distal, cara anterior; solitarias en el 50%",
+        "Cardias y unión gastroesofágica; múltiples en el 60%",
+        "Curvatura menor, límite cuerpo-antro; solitarias >80%",
+        "Cuerpo gástrico, cara posterior; solitarias en el 30%"
+      ],
+      "respuesta": 3,
+      "pista": "Recuerde el borde anatómico que separa la mucosa oxíntica de la antral.",
+      "argumento": "Las úlceras gástricas se localizan sobre todo en la curvatura menor, cerca del límite entre cuerpo y antro, y son solitarias en más del 80% de los pacientes. La curvatura mayor y el fondo son localizaciones poco habituales. El antro distal, el cardias y la cara posterior del cuerpo no corresponden a la descripción de la clase, y las frecuencias de 30 a 60% contradicen el dato de más del 80%.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 17, diapo 22 (TUBO DIGESTIVO.pptx)",
+      "diapo": "Clase 17, diapo 22",
+      "respuesta_modelo": "Predominan en la curvatura menor cerca del límite cuerpo-antro y son solitarias en más del 80%.",
+      "palabra_clave": "úlcera péptica gástrica, curvatura menor",
+      "trampa": "Elegir la curvatura mayor porque concentra las rugosidades más gruesas.",
+      "subtema": "úlcera péptica"
+    },
+    {
+      "id": "ap-c2c-170",
+      "enunciado": "En el estudio macroscópico de una úlcera gástrica, ¿qué rasgo de su margen favorece el diagnóstico de úlcera péptica benigna sobre carcinoma?",
+      "alternativas": [
+        "Margen sobreelevado y evertido en todo el borde",
+        "Margen indurado con pliegues que no se irradian",
+        "Margen al mismo nivel que la mucosa vecina",
+        "Margen necrótico con nodulación irregular",
+        "Margen con mucosa de aspecto empedrado"
+      ],
+      "respuesta": 2,
+      "pista": "El carcinoma crece y levanta el borde; la úlcera benigna excava y respeta el nivel de la superficie.",
+      "argumento": "En la úlcera péptica el margen suele estar al mismo nivel que la mucosa circundante, aunque puede sobresalir algo en el lado proximal; los márgenes sobreelevados son más característicos de los cánceres. El margen evertido, indurado con pliegues retraídos, necrótico y nodular, o con mucosa empedrada, sugiere malignidad o cronicidad inflamatoria, no la úlcera benigna.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 17, diapo 22 (TUBO DIGESTIVO.pptx)",
+      "diapo": "Clase 17, diapo 22",
+      "respuesta_modelo": "El margen de la úlcera benigna está al mismo nivel que la mucosa vecina; el sobreelevado sugiere cáncer.",
+      "palabra_clave": "úlcera péptica, margen",
+      "trampa": "Creer que la úlcera benigna tiene bordes elevados por el edema, como una úlcera maligna.",
+      "subtema": "úlcera péptica"
+    },
+    {
+      "id": "ap-c2c-171",
+      "enunciado": "Según el esquema de lesión y protección gástrica, ¿qué capas se ordenan desde la luz hacia la profundidad en una úlcera crónica?",
+      "alternativas": [
+        "Necrosis, inflamación aguda, granulación y fibrosis",
+        "Fibrosis, granulación, inflamación aguda y necrosis",
+        "Restos necróticos, fibrosis, granulación e inflamación",
+        "Inflamación aguda, necrosis, fibrosis y granulación",
+        "Granulación, necrosis, fibrosis e inflamación aguda"
+      ],
+      "respuesta": 0,
+      "pista": "Lo que está expuesto al ácido y la pepsina es lo primero; lo que tarda años en formarse queda al fondo.",
+      "argumento": "Desde la luz se ordenan restos necróticos, inflamación aguda inespecífica, tejido de granulación y fibrosis; la cicatriz fibrótica solo aparece en las lesiones crónicas. Las opciones que ponen la fibrosis primero, o la granulación en la superficie, invierten la secuencia. La que intercala fibrosis antes de la granulación también altera el orden. La que empieza con inflamación aguda omite la capa necrótica superficial.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P1",
+      "fuente": "Clase 17, diapo 15 (TUBO DIGESTIVO.pptx)",
+      "diapo": "Clase 17, diapo 15",
+      "respuesta_modelo": "El orden es necrosis, inflamación aguda, tejido de granulación y fibrosis, presente esta última solo en lesiones crónicas.",
+      "palabra_clave": "úlcera, tejido de granulación",
+      "trampa": "Ubicar la fibrosis en la superficie porque es el cambio más llamativo.",
+      "subtema": "úlcera péptica"
+    },
+    {
+      "id": "ap-c2c-172",
+      "enunciado": "La enfermedad de Ménétrier produce un engrosamiento irregular de los pliegues gástricos. ¿Qué distribución topográfica tiene?",
+      "alternativas": [
+        "Antro y píloro, con cuerpo respetado",
+        "Solo el cardias, con cuerpo y antro normales",
+        "Todo el estómago, sin respetar ninguna región",
+        "Cuerpo y antro, con fondo respetado",
+        "Cuerpo y fondo, con antro respetado"
+      ],
+      "respuesta": 4,
+      "pista": "Los pliegues engrosados ocupan la zona de las glándulas oxínticas y dejan libre la salida gástrica.",
+      "argumento": "En la enfermedad de Ménétrier los pliegues engrosados están en el cuerpo y el fondo, y por lo general el antro está respetado. Las opciones que sitúan la lesión en antro y píloro, solo en el cardias o en todo el estómago no corresponden. La que incluye el antro con fondo respetado invierte la distribución descrita.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Clase 17, diapo 27 (TUBO DIGESTIVO.pptx)",
+      "diapo": "Clase 17, diapo 27",
+      "respuesta_modelo": "Compromete cuerpo y fondo gástricos y respeta el antro.",
+      "palabra_clave": "Ménétrier, pliegues gástricos",
+      "trampa": "Suponer que una gastropatía hipertrófica difusa compromete todo el estómago por igual.",
+      "subtema": "gastropatías hipertróficas"
+    },
+    {
+      "id": "ap-c2c-173",
+      "enunciado": "¿Qué caracteriza a la mayoría de los pólipos inflamatorios o hiperplásicos del estómago?",
+      "alternativas": [
+        "Miden más de 3 cm y suelen ser únicos",
+        "Miden menos de 1 cm y suelen ser múltiples",
+        "Miden menos de 1 cm y son adenomas con displasia",
+        "Miden entre 1 y 3 cm y son sésiles y únicos",
+        "Miden más de 5 cm y son pediculados y únicos"
+      ],
+      "respuesta": 1,
+      "pista": "Piense en el contexto en que aparecen: gastritis atrófica con varias lesiones pequeñas.",
+      "argumento": "La mayoría mide menos de 1 cm de diámetro y con frecuencia son múltiples, sobre todo en personas con gastritis atrófica. Las opciones con tamaños de 3 a 5 cm y lesiones únicas no corresponden. La que los describe como adenomas con displasia confunde el pólipo hiperplásico con el adenoma gástrico, que es una lesión neoplásica.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P1",
+      "fuente": "Clase 17, diapo 30 (TUBO DIGESTIVO.pptx)",
+      "diapo": "Clase 17, diapo 30",
+      "respuesta_modelo": "Los pólipos hiperplásicos gástricos suelen medir menos de 1 cm y ser múltiples en la gastritis atrófica.",
+      "palabra_clave": "pólipo hiperplásico, gastritis atrófica",
+      "trampa": "Igualar pólipo hiperplásico con adenoma y atribuirle displasia.",
+      "subtema": "pólipos gástricos"
+    },
+    {
+      "id": "ap-c2c-174",
+      "enunciado": "¿Qué distingue a los pólipos de glándulas fúndicas esporádicos, asociados al uso de inhibidores de la bomba de protones, de los que aparecen en la poliposis adenomatosa familiar?",
+      "alternativas": [
+        "Los esporádicos muestran displasia y carcinomas frecuentes",
+        "Los de la poliposis familiar carecen de riesgo de displasia",
+        "Ambos grupos presentan displasia y carcinomas infrecuentes",
+        "Los esporádicos no conllevan riesgo importante de neoplasia",
+        "Solo los esporádicos desarrollan displasia y carcinomas"
+      ],
+      "respuesta": 3,
+      "pista": "El riesgo depende de si el pólipo se asocia a una poliposis hereditaria o al bloqueo ácido.",
+      "argumento": "Los pólipos esporádicos de glándulas fúndicas, como los asociados a inhibidores de la bomba de protones, no conllevan un riesgo importante de neoplasia; en cambio, los asociados a poliposis adenomatosa familiar pueden mostrar displasia y se han publicado cánceres infrecuentes. Por eso las opciones que atribuyen displasia a los esporádicos, que niegan el riesgo en la poliposis familiar o que igualan ambos grupos son falsas.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P1",
+      "fuente": "Clase 17, diapo 31 (TUBO DIGESTIVO.pptx)",
+      "diapo": "Clase 17, diapo 31",
+      "respuesta_modelo": "Los esporádicos por inhibidores de la bomba de protones no tienen riesgo importante de neoplasia; los de la poliposis adenomatosa familiar pueden tener displasia.",
+      "palabra_clave": "pólipo de glándulas fúndicas, poliposis adenomatosa familiar",
+      "trampa": "Atribuir a todos los pólipos de glándulas fúndicas el mismo riesgo hereditario.",
+      "subtema": "pólipos gástricos"
+    },
+    {
+      "id": "ap-c2c-175",
+      "enunciado": "En un adenoma gástrico, ¿qué alteraciones definen la displasia grave frente a la displasia leve?",
+      "alternativas": [
+        "Aumento de tamaño y seudoestratificación nuclear leve",
+        "Hipercromatismo y alargamiento nuclear sin atipia",
+        "Atipia marcada, gemación y estructuras cribiformes",
+        "Solo hipercromatismo nuclear con arquitectura conservada",
+        "Inflamación intensa y glándulas foveolares quísticas"
+      ],
+      "respuesta": 2,
+      "pista": "Además del cambio citológico, busque la alteración de la arquitectura glandular.",
+      "argumento": "Ambas displasias comparten aumento de tamaño, alargamiento, seudoestratificación e hipercromatismo nuclear; la grave agrega atipia citológica más intensa y alteraciones arquitecturales como gemación glandular y estructuras adosadas o cribiformes. Las opciones que solo enumeran rasgos leves, que niegan la atipia o que describen inflamación con glándulas quísticas no corresponden a displasia grave.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 17, diapo 32 (TUBO DIGESTIVO.pptx)",
+      "diapo": "Clase 17, diapo 32",
+      "respuesta_modelo": "La displasia grave suma atipia citológica marcada y alteraciones arquitecturales: gemación y estructuras cribiformes.",
+      "palabra_clave": "adenoma gástrico, displasia grave",
+      "trampa": "Quedarse con el hipercromatismo nuclear, que ya está en la displasia leve.",
+      "subtema": "pólipos gástricos"
+    },
+    {
+      "id": "ap-c2c-176",
+      "enunciado": "El adenocarcinoma gástrico difuso infiltra la pared como células aisladas en anillo de sello. ¿Qué molécula falta en esas células y qué aspecto macroscópico produce?",
+      "alternativas": [
+        "Falta cadherina E y produce linitis plástica",
+        "Falta mucina y produce una masa exofítica",
+        "Falta CD117 y produce una masa carnosa",
+        "Falta β-catenina y produce linitis plástica",
+        "Falta E-cadherina y produce un anillo de servilleta"
+      ],
+      "respuesta": 0,
+      "pista": "La pérdida de adhesión entre células permite disecar los planos y endurecer la pared sin formar una masa.",
+      "argumento": "El patrón difuso pierde cadherina E, lo que impide la cohesión y permite infiltración celular individual; la reacción desmoplásica rigidiza la pared y produce linitis plástica, la imagen en botella de cuero. La falta de mucina no explica el anillo de sello, que depende de vacuolas de mucina. CD117 corresponde al GIST. La β-catenina no es la molécula descrita. El anillo de servilleta es la estenosis del carcinoma colorrectal distal.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 17, diapo 35 (TUBO DIGESTIVO.pptx)",
+      "diapo": "Clase 17, diapo 35",
+      "respuesta_modelo": "Falta cadherina E, las células infiltran sin cohesión y la desmoplasia produce linitis plástica.",
+      "palabra_clave": "cáncer gástrico difuso, cadherina E",
+      "trampa": "Atribuir la linitis plástica a un tumor que forma una gran masa exofítica.",
+      "subtema": "cáncer gástrico"
+    },
+    {
+      "id": "ap-c2c-177",
+      "enunciado": "En una hernia inguinal incarcerada, la serosa del asa comprometida presenta áreas negruzcas y hemorragia. ¿Qué indica ese hallazgo?",
+      "alternativas": [
+        "Inflamación crónica de la serosa",
+        "Daño isquémico de la pared intestinal",
+        "Transformación metaplásica del peritoneo",
+        "Fibrosis por isquemia crónica de la serosa",
+        "Infiltración tumoral de la serosa"
+      ],
+      "respuesta": 1,
+      "pista": "El color negruzco y la hemorragia hablan del aporte vascular, no de una inflamación de largo plazo.",
+      "argumento": "Las áreas negruzcas de serosa con hemorragia indican daño isquémico del asa incarcerada. La inflamación crónica no produce ese color. La metaplasia del peritoneo no ocurre en este contexto. La fibrosis por isquemia crónica sería un cambio tardío y pálido, no hemorrágico. La infiltración tumoral no se describe en la hernia incarcerada.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P1",
+      "fuente": "Clase 17, diapo 49 (TUBO DIGESTIVO.pptx)",
+      "diapo": "Clase 17, diapo 49",
+      "respuesta_modelo": "Indica isquemia de la pared del asa herniada, con necrosis hemorrágica.",
+      "palabra_clave": "hernia incarcerada, isquemia",
+      "trampa": "Leer el cambio de color como inflamación aguda de la serosa y no como isquemia.",
+      "subtema": "obstrucción intestinal"
+    },
+    {
+      "id": "ap-c2c-178",
+      "enunciado": "¿Cuál es el sitio más habitual de la isquemia gastrointestinal y cómo se distribuyen sus lesiones?",
+      "alternativas": [
+        "El yeyuno, con lesiones continuas y extensas",
+        "El íleon, con lesiones difusas de toda la pared",
+        "El recto, con lesiones continuas desde el sigma",
+        "El estómago, con lesiones únicas y bien circunscritas",
+        "Colon, con lesiones segmentarias y circunscritas"
+      ],
+      "respuesta": 4,
+      "pista": "El segmento con menor reserva vascular relativa es también el más afectado, pero las lesiones no son continuas.",
+      "argumento": "El colon es el sitio más habitual de isquemia gastrointestinal, y aunque las lesiones pueden ser continuas, la mayoría son segmentarias y circunscritas. Yeyuno, íleon, recto y estómago pueden afectarse, pero no son el sitio más frecuente, y las distribuciones continuas o difusas de esas opciones no corresponden al patrón descrito.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 17, diapo 50 (TUBO DIGESTIVO.pptx)",
+      "diapo": "Clase 17, diapo 50",
+      "respuesta_modelo": "El colon es el sitio más frecuente y las lesiones suelen ser segmentarias y circunscritas.",
+      "palabra_clave": "isquemia intestinal, colon",
+      "trampa": "Elegir el intestino delgado por su mayor longitud y superficie.",
+      "subtema": "isquemia intestinal"
+    },
+    {
+      "id": "ap-c2c-179",
+      "enunciado": "Tras una obstrucción arterial aguda del intestino, ¿qué evento de la pared anuncia la perforación?",
+      "alternativas": [
+        "Necrosis caseosa de la mucosa en las primeras horas",
+        "Fibrosis de la lámina propia en 1 a 4 semanas",
+        "Metaplasia escamosa de la serosa en pocas horas",
+        "Necrosis coagulativa de la muscular propia en días",
+        "Apoptosis difusa de la submucosa en 1 a 4 días"
+      ],
+      "respuesta": 3,
+      "pista": "Piense en el tipo de muerte celular que produce un infarto y en la capa que debe ceder para perforar.",
+      "argumento": "Entre 1 y 4 días se produce necrosis coagulativa de la muscular propia, y entonces puede aparecer la perforación. La necrosis caseosa es propia de la tuberculosis, no del infarto. La fibrosis de la lámina propia corresponde a la isquemia crónica. La metaplasia escamosa de la serosa no se describe. La apoptosis difusa de la submucosa no es el evento que antecede a la perforación.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P1",
+      "fuente": "Clase 17, diapo 50 (TUBO DIGESTIVO.pptx)",
+      "diapo": "Clase 17, diapo 50",
+      "respuesta_modelo": "La necrosis coagulativa de la muscular propia en 1 a 4 días precede a la perforación.",
+      "palabra_clave": "isquemia intestinal, necrosis coagulativa",
+      "trampa": "Suponer que la perforación depende solo de la mucosa y no del compromiso de la muscular propia.",
+      "subtema": "isquemia intestinal"
+    },
+    {
+      "id": "ap-c2c-180",
+      "enunciado": "¿Qué segmento del intestino se biopsia para diagnosticar la enfermedad celíaca y por qué se elige?",
+      "alternativas": [
+        "Duodeno proximal y yeyuno, por más gluten",
+        "Íleon terminal y ciego, por las placas de Peyer",
+        "Antro gástrico, por la metaplasia intestinal",
+        "Colon y recto, por la diarrea crónica",
+        "Duodeno distal y yeyuno distal, por menos gluten"
+      ],
+      "respuesta": 0,
+      "pista": "El sitio elegido es el que recibe la mayor carga del péptido tóxico de la dieta.",
+      "argumento": "Se biopsia la segunda porción del duodeno o la porción proximal del yeyuno porque son los segmentos expuestos a las concentraciones más altas de gluten. El íleon y el ciego no reciben esa carga y sus placas de Peyer no son el criterio. El antro gástrico no es el sitio de la lesión celíaca. El colon y el recto no participan. Duodeno y yeyuno distales reciben menos gluten y son menos sensibles.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 17, diapo 54 (TUBO DIGESTIVO.pptx)",
+      "diapo": "Clase 17, diapo 54",
+      "respuesta_modelo": "Se biopsia duodeno proximal o yeyuno proximal, los segmentos con mayor exposición al gluten.",
+      "palabra_clave": "enfermedad celíaca, biopsia duodenal",
+      "trampa": "Biopsiar el íleon por costumbre o por accesibilidad endoscópica.",
+      "subtema": "malabsorción"
+    },
+    {
+      "id": "ap-c2c-181",
+      "enunciado": "En la patogenia de la enfermedad celíaca, la gliadina desamidada por la transglutaminasa tisular se presenta a linfocitos T CD4. ¿Qué moléculas realizan esa presentación?",
+      "alternativas": [
+        "HLA-DR3 o HLA-DR4",
+        "HLA-B27 o HLA-B51",
+        "HLA-DQ2 o HLA-DQ8",
+        "HLA-DQ2 o HLA-DR4",
+        "HLA-DQ8 o HLA-B27"
+      ],
+      "respuesta": 2,
+      "pista": "Son moléculas de clase II del complejo principal de histocompatibilidad, las mismas que definen la susceptibilidad a la celiaquía.",
+      "argumento": "La gliadina desamidada se presenta en el contexto de HLA-DQ2 o HLA-DQ8 a los linfocitos T CD4, lo que activa la vía adaptativa. HLA-DR3, HLA-DR4, HLA-B27 y HLA-B51 corresponden a otros alelos asociados a enfermedades autoinmunitarias distintas. Las combinaciones que mezclan DQ2 o DQ8 con DR4 o B27 no son las descritas en la patogenia celíaca.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Clase 17, diapo 53 (TUBO DIGESTIVO.pptx)",
+      "diapo": "Clase 17, diapo 53",
+      "respuesta_modelo": "La presentación ocurre por HLA-DQ2 o HLA-DQ8 a linfocitos T CD4.",
+      "palabra_clave": "celiaquía, HLA-DQ2",
+      "trampa": "Recordar HLA-DR4 por su asociación con artritis reumatoide y trasladarlo a la celiaquía.",
+      "subtema": "malabsorción"
+    },
+    {
+      "id": "ap-c2c-182",
+      "enunciado": "En la infección por Salmonella, ¿qué lesión del íleon terminal se describe y qué complicación puede seguir?",
+      "alternativas": [
+        "Placas de Peyer atróficas con úlceras lineales que cicatrizan",
+        "Placas de Peyer elevadas y úlceras ovaladas que perforan",
+        "Folículos linfoides hiperplásicos con seudopólipos y fisuras",
+        "Nódulos tifoideos en la mucosa con estenosis fibrótica",
+        "Abscesos crípticos con puentes mucosos y megacolon"
+      ],
+      "respuesta": 1,
+      "pista": "La bacteria coloniza el tejido linfoide del íleon y excava úlceras alineadas con el eje del asa.",
+      "argumento": "La infección por Salmonella agranda las placas de Peyer del íleon terminal en elevaciones en meseta y produce úlceras ovaladas orientadas a lo largo del eje del íleon, que pueden perforarse. Las placas atróficas con úlceras que cicatrizan no corresponden. Los seudopólipos con fisuras son de la enfermedad de Crohn. Los nódulos tifoideos son focos hepáticos, de médula ósea y de ganglios, no una lesión mucosal con estenosis. Los abscesos crípticos con megacolon son de la colitis ulcerosa.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 17, diapo 58 (TUBO DIGESTIVO.pptx)",
+      "diapo": "Clase 17, diapo 58",
+      "respuesta_modelo": "Aumentan las placas de Peyer y se forman úlceras ovaladas que pueden perforarse.",
+      "palabra_clave": "Salmonella, placas de Peyer",
+      "trampa": "Confundir las úlceras tifoideas con las úlceras lineales de la enfermedad de Crohn.",
+      "subtema": "infecciones intestinales"
+    },
+    {
+      "id": "ap-c2c-183",
+      "enunciado": "En la enfermedad de Whipple, la superficie de la mucosa intestinal adopta un aspecto frondoso y muestra placas blancas a amarillas en la endoscopia. ¿Qué explica esos hallazgos?",
+      "alternativas": [
+        "Atrofia vellosa por linfocitos T y fibrosis de la lámina propia",
+        "Hiperplasia de criptas con células caliciformes metaplásicas",
+        "Edema de la submucosa con infiltrado de eosinófilos",
+        "Fibrosis submucosa con hipertrofia de la muscular propia",
+        "Expansión vellosa por macrófagos y linfáticos dilatados"
+      ],
+      "respuesta": 4,
+      "pista": "Los macrófagos cargados ocupan la lámina propia y obstruyen el drenaje linfático.",
+      "argumento": "La expansión de las vellosidades por densos infiltrados de macrófagos da el aspecto frondoso, y la dilatación linfática con depósito de lípidos explica las placas blancas o amarillas. La atrofia vellosa con fibrosis es el patrón celíaco. La hiperplasia de criptas con células caliciformes corresponde a la metaplasia intestinal. El edema con eosinófilos es propio de la gastroenteritis eosinófila. La fibrosis submucosa con hipertrofia muscular describe la pared del Crohn.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P1",
+      "fuente": "Clase 17, diapo 61 (TUBO DIGESTIVO.pptx)",
+      "diapo": "Clase 17, diapo 61",
+      "respuesta_modelo": "La expansión vellosa por macrófagos y la dilatación linfática con lípidos explican el aspecto frondoso y las placas.",
+      "palabra_clave": "Whipple, macrófagos espumosos",
+      "trampa": "Explicar el aspecto por atrofia vellosa, que reduce la superficie en vez de expandirla.",
+      "subtema": "malabsorción"
+    },
+    {
+      "id": "ap-c2c-184",
+      "enunciado": "En una biopsia de colon se ven esferas azules en la superficie del borde en cepillo que, en realidad, están rodeadas por una fina capa de citoplasma de la célula huésped. ¿Qué microorganismo corresponde?",
+      "alternativas": [
+        "Cryptosporidium",
+        "Giardia lamblia",
+        "Entamoeba histolytica",
+        "Ascaris lumbricoides",
+        "Trichuris trichiura"
+      ],
+      "respuesta": 0,
+      "pista": "No está sobre la célula sino dentro de ella, en una vacuola que parece parte del borde en cepillo.",
+      "argumento": "Cryptosporidium se ve como esferas azules que parecen estar en la superficie del borde en cepillo, pero están rodeadas por una fina capa de citoplasma de la célula huésped. Giardia queda en el espacio luminal sobre vellosidades casi normales y se pasa por alto. Entamoeba histolytica ingiere eritrocitos en la lámina propia. Ascaris y Trichuris son helmintos grandes, visibles en la luz o en la mucosa, no como esferas intracelulares.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Clase 17, diapo 65 (TUBO DIGESTIVO.pptx)",
+      "diapo": "Clase 17, diapo 65",
+      "respuesta_modelo": "Corresponde a Cryptosporidium, un parásito intracelular de localización apical.",
+      "palabra_clave": "Cryptosporidium, borde en cepillo",
+      "trampa": "Asignarlo a Giardia por su fama de parásito de superficie que pasa desapercibido.",
+      "subtema": "infecciones intestinales"
+    },
+    {
+      "id": "ap-c2c-185",
+      "enunciado": "¿Qué localización y qué distribución de las lesiones caracterizan a la enfermedad de Crohn?",
+      "alternativas": [
+        "Recto y colon izquierdo, con afectación continua",
+        "Colon derecho aislado, con lesiones difusas de la mucosa",
+        "Íleon terminal, válvula ileocecal y ciego, salteadas",
+        "Yeyuno proximal, con úlceras superficiales de base ancha",
+        "Íleon terminal y colon, con pancolitis continua"
+      ],
+      "respuesta": 2,
+      "pista": "Busque el extremo del intestino delgado y la idea de segmentos enfermos separados por mucosa sana.",
+      "argumento": "La enfermedad de Crohn suele afectar el íleon terminal, la válvula ileocecal y el ciego, con áreas de enfermedad múltiples e independientes que dan lesiones salteadas. Recto y colon izquierdo con afectación continua describen la colitis ulcerosa. El colon derecho aislado con lesiones difusas no es el patrón. El yeyuno proximal con úlceras superficiales de base ancha corresponde a la colitis ulcerosa. La pancolitis continua es de la colitis ulcerosa.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P1",
+      "fuente": "Clase 17, diapo 68 (TUBO DIGESTIVO.pptx)",
+      "diapo": "Clase 17, diapo 68",
+      "respuesta_modelo": "Compromete íleon terminal, válvula ileocecal y ciego, con lesiones salteadas.",
+      "palabra_clave": "Crohn, lesiones salteadas",
+      "trampa": "Elegir la afectación continua porque es la imagen clásica de la enfermedad inflamatoria intestinal.",
+      "subtema": "enfermedad inflamatoria intestinal"
+    },
+    {
+      "id": "ap-c2c-186",
+      "enunciado": "En la enfermedad de Crohn, ¿qué explica que la pared intestinal esté engrosada, elástica y con estenosis?",
+      "alternativas": [
+        "Fibrosis submucosa limitada a la mucosa y la submucosa",
+        "Edema transparietal, fibrosis e hipertrofia muscular",
+        "Atrofia de la muscular propia con dilatación luminal",
+        "Depósito de banda de colágeno subepitelial densa",
+        "Infiltrado linfocítico con lesiones linfoepiteliales"
+      ],
+      "respuesta": 1,
+      "pista": "La lesión atraviesa todas las capas y suma fibrosis e hipertrofia, no solo edema.",
+      "argumento": "El engrosamiento elástico con estenosis se debe al edema transparietal, la inflamación, la fibrosis submucosa y la hipertrofia de la muscular propia. La fibrosis limitada a mucosa y submucosa corresponde a la colitis ulcerosa. La atrofia con dilatación luminal es lo contrario. La banda de colágeno subepitelial es la colitis colágena. El infiltrado con lesiones linfoepiteliales es del linfoma MALT.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 17, diapo 69 (TUBO DIGESTIVO.pptx)",
+      "diapo": "Clase 17, diapo 69",
+      "respuesta_modelo": "La pared se engrosa por edema transparietal, inflamación, fibrosis submucosa e hipertrofia de la muscular propia.",
+      "palabra_clave": "Crohn, fibrosis transmural",
+      "trampa": "Explicar la estenosis por fibrosis de la mucosa, como en la colitis ulcerosa.",
+      "subtema": "enfermedad inflamatoria intestinal"
+    },
+    {
+      "id": "ap-c2c-187",
+      "enunciado": "En la colitis ulcerosa grave con pancolitis puede aparecer una inflamación leve de la porción distal del íleon. ¿Cómo se denomina esa lesión?",
+      "alternativas": [
+        "Ileítis por reflujo biliar",
+        "Enteritis regional",
+        "Ileítis folicular",
+        "Ileítis retrógrado",
+        "Yeyunitis erosiva"
+      ],
+      "respuesta": 3,
+      "pista": "El nombre alude a que la inflamación asciende desde el colon hacia el íleon, no a una causa biliar.",
+      "argumento": "La inflamación leve de la porción distal del íleon en la pancolitis grave se denomina ileítis retrógrado. La ileítis por reflujo biliar no es el término usado. La enteritis regional es un sinónimo de enfermedad de Crohn. La ileítis folicular no corresponde a esta lesión. La yeyunitis erosiva afecta el yeyuno y no se describe en la colitis ulcerosa.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Clase 17, diapo 73 (TUBO DIGESTIVO.pptx)",
+      "diapo": "Clase 17, diapo 73",
+      "respuesta_modelo": "Se denomina ileítis retrógrado, propia de la pancolitis grave.",
+      "palabra_clave": "colitis ulcerosa, ileítis retrógrado",
+      "trampa": "Confundirla con enfermedad de Crohn ileal, que es salteada y transmural.",
+      "subtema": "enfermedad inflamatoria intestinal"
+    },
+    {
+      "id": "ap-c2c-188",
+      "enunciado": "¿Qué rasgo histológico es patognomónico del pólipo hiperplásico del colon?",
+      "alternativas": [
+        "Superficie estrellada limitada al tercio superior",
+        "Displasia epitelial con estratificación nuclear",
+        "Arquitectura serrada hasta la base de la cripta",
+        "Glándulas dilatadas con mucina y restos inflamatorios",
+        "Red arborescente de músculo liso en la lámina propia"
+      ],
+      "respuesta": 0,
+      "pista": "El rasgo es arquitectural, superficial y no se extiende a toda la cripta.",
+      "argumento": "La arquitectura de superficie estrellada, limitada al tercio superior de la cripta, es el signo morfológico patognomónico del pólipo hiperplásico. La displasia epitelial con estratificación nuclear es del adenoma. La arquitectura serrada que llega hasta la base de la cripta define el adenoma serrado sésil. Las glándulas dilatadas con mucina y restos inflamatorios son del pólipo juvenil. La red arborescente con músculo liso es del pólipo de Peutz-Jeghers.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 17, diapo 81 (TUBO DIGESTIVO.pptx)",
+      "diapo": "Clase 17, diapo 81",
+      "respuesta_modelo": "El pólipo hiperplásico muestra superficie estrellada limitada al tercio superior de la cripta.",
+      "palabra_clave": "pólipo hiperplásico, superficie estrellada",
+      "trampa": "Confundirlo con el adenoma serrado sésil, que extiende el serrado a toda la cripta.",
+      "subtema": "pólipos colorrectales"
+    },
+    {
+      "id": "ap-c2c-189",
+      "enunciado": "¿Qué cambios citológicos definen la displasia epitelial de un adenoma colorrectal?",
+      "alternativas": [
+        "Atipia marcada con gemación y estructuras cribiformes",
+        "Células caliciformes maduras con superficie estrellada",
+        "Macrófagos espumosos con gránulos PAS positivos",
+        "Células en anillo de sello con mucina abundante",
+        "Hipercromatismo, alargamiento y estratificación"
+      ],
+      "respuesta": 4,
+      "pista": "Son cambios del núcleo y de su ordenamiento en la fila epitelial, visibles sobre todo en la superficie.",
+      "argumento": "Las características distintivas de la displasia epitelial son hipercromatismo, alargamiento y estratificación nuclear, con nucléolos prominentes, citoplasma eosinófilo y reducción de células caliciformes. La atipia con gemación y cribiformes corresponde a displasia grave gástrica. Las células caliciformes maduras con superficie estrellada son del pólipo hiperplásico. Los macrófagos PAS positivos son de Whipple. Las células en anillo de sello son del carcinoma difuso.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 17, diapo 89 (TUBO DIGESTIVO.pptx)",
+      "diapo": "Clase 17, diapo 89",
+      "respuesta_modelo": "La displasia del adenoma muestra hipercromatismo, alargamiento y estratificación nuclear.",
+      "palabra_clave": "adenoma colorrectal, displasia",
+      "trampa": "Buscar células en anillo de sello o atipia extrema, que corresponden a carcinoma.",
+      "subtema": "pólipos colorrectales"
+    },
+    {
+      "id": "ap-c2c-190",
+      "enunciado": "En el carcinoma colorrectal, ¿qué explica la consistencia dura del tumor y qué rasgo se asocia a mal pronóstico?",
+      "alternativas": [
+        "Necrosis caseosa central; células en anillo de sello",
+        "Fibrosis capsular; infiltrado linfocitario peritumoral",
+        "Respuesta desmoplásica estromal; mucina abundante",
+        "Metaplasia ósea; invasión linfovascular extensa",
+        "Calcificación distrófica; necrosis en la pared"
+      ],
+      "respuesta": 2,
+      "pista": "El componente invasivo induce un estroma rico en colágeno, y el exceso de moco empeora el pronóstico.",
+      "argumento": "El componente invasivo provoca una intensa respuesta desmoplásica estromal, responsable de la consistencia dura, y los tumores que producen abundante mucina acumulada en la pared se asocian a mal pronóstico. La necrosis caseosa no es propia del adenocarcinoma. La fibrosis capsular con linfocitos no explica la dureza. La metaplasia ósea no se describe. La calcificación distrófica puede aparecer en la pared, pero no es el mecanismo de la dureza ni el rasgo de mal pronóstico.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 17, diapo 95 (TUBO DIGESTIVO.pptx)",
+      "diapo": "Clase 17, diapo 95",
+      "respuesta_modelo": "La desmoplasia estromal da la dureza y la producción abundante de mucina se asocia a mal pronóstico.",
+      "palabra_clave": "cáncer colorrectal, desmoplasia",
+      "trampa": "Atribuir la dureza a necrosis calcificada, que es un hallazgo imagenológico de la pared.",
+      "subtema": "cáncer colorrectal"
+    },
+    {
+      "id": "ap-c2c-191",
+      "enunciado": "En la apendicitis aguda, ¿qué evento vascular y de la mucosa precede a la necrosis gangrenosa y a la perforación?",
+      "alternativas": [
+        "Hiperplasia linfoide folicular del apéndice",
+        "Fibrosis transmural con estenosis del lumen",
+        "Metaplasia intestinal del epitelio apendicular",
+        "Infiltrado eosinófilo de la muscular propia",
+        "Trombosis de los vasos y úlcera hemorrágica"
+      ],
+      "respuesta": 4,
+      "pista": "Siga la cadena que va del compromiso del flujo sanguíneo a la úlcera y luego a la gangrena.",
+      "argumento": "La trombosis de los vasos produce isquemia, úlcera hemorrágica y necrosis gangrenosa que se extiende a la serosa, y puede seguir la rotura con peritonitis supurativa. La hiperplasia folicular puede obstruir el lumen, pero no es el evento que precede a la gangrena. La fibrosis transmural con estenosis no forma parte de la apendicitis aguda. La metaplasia intestinal no corresponde. El infiltrado eosinófilo sugiere otra causa, como parasitosis o alergia.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 17, diapo 98 (TUBO DIGESTIVO.pptx)",
+      "diapo": "Clase 17, diapo 98",
+      "respuesta_modelo": "La trombosis vascular causa isquemia y úlcera hemorrágica, y luego necrosis gangrenosa y perforación.",
+      "palabra_clave": "apendicitis aguda, necrosis gangrenosa",
+      "trampa": "Quedarse en la obstrucción luminal inicial y no en el compromiso vascular que gangrena la pared.",
+      "subtema": "apendicitis"
+    }
+  ]
+}

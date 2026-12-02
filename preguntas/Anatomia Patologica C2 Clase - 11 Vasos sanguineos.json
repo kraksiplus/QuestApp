@@ -1,0 +1,566 @@
+{
+  "version": 1,
+  "titulo": "Anatomía Patológica C2 Clase: 11 Vasos sanguíneos",
+  "preguntas": [
+    {
+      "id": "ap-c2c-001",
+      "enunciado": "¿Cuáles son las dos grandes categorías fisiopatológicas en que se agrupan los trastornos de los vasos sanguíneos?",
+      "alternativas": [
+        "Vasodilatación arteriolar y aumento del gasto cardíaco",
+        "Trombosis venosa y linfedema crónico de extremidades",
+        "Estrechamiento de la luz y debilitamiento de la pared",
+        "Inflamación de la pared y proliferación tumoral endotelial",
+        "Calcificación medial y fibrosis de la adventicia"
+      ],
+      "respuesta": 2,
+      "pista": "Una categoría reduce el calibre y la otra compromete la resistencia mecánica del vaso.",
+      "argumento": "La clase abre el capítulo con dos escenarios: el estrechamiento u obstrucción de la luz, progresivo o repentino, y el debilitamiento de la pared, que causa dilatación o rotura. La vasodilatación arteriolar con aumento del gasto cardíaco describe un mecanismo de elevación de la presión, no una categoría lesional. La trombosis venosa con linfedema reúne dos entidades concretas del sistema venoso y linfático, no la clasificación general. La inflamación y la proliferación tumoral endotelial son grupos de enfermedades que caben dentro de esas dos categorías. La calcificación medial con fibrosis de la adventicia corresponde a lesiones específicas, como la esclerosis de Mönckeberg.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap11",
+        "vasos"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P1",
+      "fuente": "Clase 11, diapo 2 (VASOS SANGUINEOS.pptx)",
+      "diapo": "Clase 11, diapo 2",
+      "respuesta_modelo": "Estrechamiento u obstrucción de la luz vascular, progresivo o repentino, y debilitamiento de la pared vascular con dilatación o rotura.",
+      "palabra_clave": "estenosis, debilitamiento parietal",
+      "trampa": "Elegir una entidad concreta, como la trombosis, en lugar de las dos categorías generales.",
+      "subtema": "Generalidades de patología vascular"
+    },
+    {
+      "id": "ap-c2c-002",
+      "enunciado": "En el esquema de especializaciones regionales de la vasculatura, ¿qué rasgo de la pared venosa explica su mayor capacitancia?",
+      "alternativas": [
+        "Media delgada y escasamente desarrollada",
+        "Media gruesa con láminas elásticas",
+        "Ausencia completa de adventicia",
+        "Íntima con lámina elástica interna marcada",
+        "Predominio de pericitos en la media"
+      ],
+      "respuesta": 0,
+      "pista": "Compare el grosor relativo de la capa contráctil en un vaso de presión baja.",
+      "argumento": "La figura muestra que el sistema venoso tiene capas medias más delgadas y escasamente desarrolladas, lo que permite una mayor capacitancia y un funcionamiento a presión baja. Una media gruesa con láminas elásticas corresponde a la aorta y a las arterias elásticas, construidas para presión elevada y pulsatilidad. La adventicia no desaparece en la vena: sigue siendo la capa de sostén. La lámina elástica interna marcada caracteriza a la arteria muscular. Los pericitos rodean capilares y vénulas poscapilares y no constituyen la media venosa.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap11",
+        "vasos"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P1",
+      "fuente": "Clase 11, diapo 3 (VASOS SANGUINEOS.pptx)",
+      "diapo": "Clase 11, diapo 3",
+      "respuesta_modelo": "La vena tiene una media delgada y escasamente desarrollada, lo que le da mayor capacitancia y le permite trabajar a presión baja.",
+      "palabra_clave": "capacitancia venosa",
+      "trampa": "Suponer que la vena compensa su pared delgada con más adventicia o con pericitos.",
+      "subtema": "Estructura y función vasculares"
+    },
+    {
+      "id": "ap-c2c-003",
+      "enunciado": "En la figura que compara endotelio basal y activado, ¿qué condiciones mantienen el estado basal?",
+      "alternativas": [
+        "Flujo turbulento e hipertensión",
+        "Citocinas y productos bacterianos",
+        "Hipoxia y acidosis locales",
+        "Presión normal y flujo laminar",
+        "LDL modificadas y humo de cigarrillo"
+      ],
+      "respuesta": 3,
+      "pista": "Busque el conjunto que no incluye ningún estímulo inflamatorio ni hemodinámico adverso.",
+      "argumento": "El estado basal se mantiene con presión arterial normal, flujo laminar y concentraciones estables de factores de crecimiento: la superficie queda no adhesiva y no trombógena, con un tono adecuado del músculo liso. Flujo turbulento e hipertensión, citocinas y productos bacterianos, hipoxia y acidosis, y LDL modificadas con humo de cigarrillo son inductores del estado activado, en el que aparece superficie procoagulante, adhesión leucocitaria y factores que contraen el músculo liso o promueven proliferación y matriz.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap11",
+        "vasos"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P1",
+      "fuente": "Clase 11, diapo 8 (VASOS SANGUINEOS.pptx)",
+      "diapo": "Clase 11, diapo 8",
+      "respuesta_modelo": "Presión arterial normal, flujo laminar y factores de crecimiento estables mantienen el endotelio basal, no adhesivo y no trombógeno.",
+      "palabra_clave": "flujo laminar, estado basal",
+      "trampa": "Confundir la hipoxia o el humo del cigarrillo con condiciones fisiológicas por ser habituales.",
+      "subtema": "Endotelio: estados basal y activado"
+    },
+    {
+      "id": "ap-c2c-004",
+      "enunciado": "Después de una lesión vascular, ¿de dónde provienen las células musculares lisas que engrosan la íntima?",
+      "alternativas": [
+        "Solo la media, nunca de la circulación",
+        "Los pericitos de los capilares vecinos",
+        "Los fibroblastos de la adventicia",
+        "El endotelio por transdiferenciación directa",
+        "La media o precursores circulantes"
+      ],
+      "respuesta": 4,
+      "pista": "La respuesta prototípica admite dos fuentes, una parietal y otra sanguínea.",
+      "argumento": "Las células musculares lisas de la íntima provienen de la media subyacente o se reclutan de precursores circulantes; una vez en la íntima adoptan un fenotipo proliferativo, sintético y no contráctil. Decir que solo provienen de la media niega el reclutamiento desde la circulación. Los pericitos acompañan capilares y vénulas poscapilares y no son la fuente descrita para el engrosamiento intimal. Los fibroblastos adventiciales y la transdiferenciación del endotelio no figuran entre las fuentes que la clase señala.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap11",
+        "vasos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 11, diapo 9 (VASOS SANGUINEOS.pptx)",
+      "diapo": "Clase 11, diapo 9",
+      "respuesta_modelo": "Provienen de la media subyacente o de precursores circulantes, y en la íntima cambian a un fenotipo proliferativo y sintético.",
+      "palabra_clave": "precursores circulantes, fenotipo sintético",
+      "trampa": "Cerrar la respuesta a la media y olvidar el reclutamiento de precursores circulantes.",
+      "subtema": "Respuesta de la pared vascular a la lesión"
+    },
+    {
+      "id": "ap-c2c-005",
+      "enunciado": "¿Cuál de las siguientes causas de hipertensión secundaria es de origen endocrino?",
+      "alternativas": [
+        "Estenosis de la arteria renal",
+        "Feocromocitoma",
+        "Coartación de la aorta",
+        "Apnea del sueño",
+        "Psicógena"
+      ],
+      "respuesta": 1,
+      "pista": "Separe las causas renales, cardiovasculares y neurológicas de las que dependen de una glándula.",
+      "argumento": "El feocromocitoma figura en el grupo endocrino de la hipertensión secundaria, junto con la hiperfunción corticosuprarrenal, el hipertiroidismo, la acromegalia y la preeclampsia. La estenosis de la arteria renal pertenece al grupo renal. La coartación de la aorta integra el grupo cardiovascular. La apnea del sueño y la hipertensión psicógena están en el grupo neurológico.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap11",
+        "vasos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Clase 11, diapo 12 (VASOS SANGUINEOS.pptx)",
+      "diapo": "Clase 11, diapo 12",
+      "respuesta_modelo": "El feocromocitoma es endocrino. La estenosis de la arteria renal es renal; la coartación aórtica es cardiovascular; la apnea del sueño y la psicógena son neurológicas.",
+      "palabra_clave": "feocromocitoma, hipertensión secundaria",
+      "trampa": "Clasificar la coartación como endocrina por su relación con la presión y no con la anatomía del vaso.",
+      "subtema": "Hipertensión secundaria"
+    },
+    {
+      "id": "ap-c2c-006",
+      "enunciado": "¿Qué estímulo desencadena la secreción de renina por el riñón?",
+      "alternativas": [
+        "Aumento de la presión en la arteriola eferente",
+        "Sobrecarga de volumen con natriuresis",
+        "Caída de la presión en las arteriolas aferentes",
+        "Estímulo de los receptores β-adrenérgicos cardíacos",
+        "Elevación del péptido natriurético auricular"
+      ],
+      "respuesta": 2,
+      "pista": "El sensor de presión está en la entrada del glomérulo, no en la salida ni en el corazón.",
+      "argumento": "La renina se secreta cuando disminuye la presión en las arteriolas aferentes renales; escinde el angiotensinógeno hepático y genera angiotensina I, que la enzima conversora endotelial transforma en angiotensina II. Un aumento de presión en la eferente o una sobrecarga de volumen con natriuresis frenan el sistema en lugar de activarlo. El estímulo β-adrenérgico modifica frecuencia y contractilidad cardíacas y no es el estímulo descrito para la renina. El péptido natriurético auricular se libera con la sobrecarga de volumen y se opone al eje.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap11",
+        "vasos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 11, diapo 16 (VASOS SANGUINEOS.pptx)",
+      "diapo": "Clase 11, diapo 16",
+      "respuesta_modelo": "La caída de la presión en las arteriolas aferentes renales. La renina corta el angiotensinógeno y pone en marcha la cascada que termina en angiotensina II y aldosterona.",
+      "palabra_clave": "arteriola aferente, renina",
+      "trampa": "Atribuir la liberación de renina al exceso de volumen, cuando el estímulo es la baja de presión.",
+      "subtema": "Eje renina-angiotensina-aldosterona"
+    },
+    {
+      "id": "ap-c2c-007",
+      "enunciado": "Señale cuál(es) de las siguientes afirmaciones sobre la patología vascular de la hipertensión es/son correcta(s).  I) Acelera la aterogenia.  II) Produce cambios degenerativos en arterias grandes y medias.  III) La enfermedad de pequeños vasos incluye la arterioloesclerosis hialina e hiperplásica.  IV) La enfermedad de pequeños vasos predomina en el pulmón.",
+      "alternativas": [
+        "Solo I y II",
+        "Solo II y III",
+        "Solo III y IV",
+        "I, II y III",
+        "Todas son correctas"
+      ],
+      "respuesta": 3,
+      "pista": "Revise el territorio que la diapositiva nombra como sede principal de la enfermedad de pequeños vasos.",
+      "argumento": "I) Verdadera: la hipertensión acelera la aterogenia. II) Verdadera: produce cambios degenerativos en las paredes de arterias grandes y medias. III) Verdadera: la enfermedad de pequeños vasos comprende la arterioloesclerosis hialina, la hiperplásica y la arteriolitis necrosante. IV) Falsa: la diapositiva dice que predomina en el riñón, no en el pulmón. Por eso la respuesta es I, II y III. 'Solo I y II' omite un numeral verdadero; 'Solo II y III' descarta el primero; 'Solo III y IV' incluye el numeral falso y omite dos verdaderos; 'Todas son correctas' incluye el numeral falso.",
+      "tipo": "suficiencia",
+      "tags": [
+        "c2c",
+        "cap11",
+        "vasos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 11, diapo 17 (VASOS SANGUINEOS.pptx)",
+      "diapo": "Clase 11, diapo 17",
+      "respuesta_modelo": "I, II y III son verdaderas. IV es falsa: la enfermedad de pequeños vasos de la hipertensión predomina en el riñón.",
+      "palabra_clave": "arterioloesclerosis, riñón",
+      "trampa": "Aceptar el numeral IV por la asociación de la hipertensión con el daño pulmonar, que no es lo que dice la diapositiva.",
+      "subtema": "Patología vascular en la hipertensión"
+    },
+    {
+      "id": "ap-c2c-008",
+      "enunciado": "Señale cuál(es) de las siguientes afirmaciones sobre la arterioesclerosis es/son correcta(s).  I) La ateroesclerosis es una lesión centrada en la media arterial.  II) La esclerosis de Mönckeberg calcifica la media de arterias musculares.  III) La hiperplasia fibromuscular de la íntima se debe a inflamación o lesión mecánica.  IV) La arterioloesclerosis compromete las arteriolas.",
+      "alternativas": [
+        "Solo I y II",
+        "Solo II y III",
+        "Solo II, III y IV",
+        "Solo I y IV",
+        "Todas son correctas"
+      ],
+      "respuesta": 2,
+      "pista": "Recuerde en qué capa se centra el ateroma y cuál de los cuatro tipos afecta vasos de menor calibre.",
+      "argumento": "I) Falsa: la ateroesclerosis es un proceso centrado en la íntima, con efectos secundarios sobre la media. II) Verdadera: la esclerosis de Mönckeberg es la calcificación de la media en arterias musculares. III) Verdadera: la hiperplasia fibromuscular de la íntima se provoca por inflamación o lesión mecánica. IV) Verdadera: la arterioloesclerosis compromete las arteriolas. La respuesta es II, III y IV. Las demás opciones descartan algún numeral verdadero y todas incluyen el numeral I, que es falso.",
+      "tipo": "suficiencia",
+      "tags": [
+        "c2c",
+        "cap11",
+        "vasos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Clase 11, diapo 20 (VASOS SANGUINEOS.pptx)",
+      "diapo": "Clase 11, diapo 20",
+      "respuesta_modelo": "II, III y IV son verdaderas. I es falsa: la ateroesclerosis se centra en la íntima, no en la media.",
+      "palabra_clave": "arterioesclerosis, íntima",
+      "trampa": "Dar por verdadero el numeral I porque las placas avanzadas adelgazan la media subyacente.",
+      "subtema": "Arterioesclerosis"
+    },
+    {
+      "id": "ap-c2c-009",
+      "enunciado": "La rotura de los vasos de pared delgada de las áreas de neovascularización de una placa produce:",
+      "alternativas": [
+        "Hemorragia dentro de la placa",
+        "Ateroembolia distal",
+        "Trombosis oclusiva de la luz",
+        "Formación de un aneurisma",
+        "Calcificación del núcleo necrótico"
+      ],
+      "respuesta": 0,
+      "pista": "El evento queda contenido en la placa y puede expandirla o romperla.",
+      "argumento": "La hemorragia intraplaca se produce por rotura de la cubierta fibrosa o de los vasos de pared delgada de las áreas de neovascularización, y el hematoma contenido puede expandir la placa o causar su rotura. La ateroembolia resulta de la descarga de residuos ateroescleróticos al torrente cuando la placa se rompe. La trombosis oclusiva sigue a la rotura, ulceración o erosión de la superficie. El aneurisma se forma por la presión sobre una media atrofiada con pérdida de tejido elástico. La calcificación es un proceso secundario sobre fosfolípidos y desechos necróticos.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap11",
+        "vasos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Clase 11, diapo 39 (VASOS SANGUINEOS.pptx)",
+      "diapo": "Clase 11, diapo 39",
+      "respuesta_modelo": "Hemorragia dentro de la placa, que puede expandirla o romperla cuando el hematoma queda contenido.",
+      "palabra_clave": "neovascularización, hemorragia intraplaca",
+      "trampa": "Confundirla con la rotura de la superficie, que expone material trombógeno y produce trombosis.",
+      "subtema": "Complicaciones de la placa"
+    },
+    {
+      "id": "ap-c2c-010",
+      "enunciado": "En la clasificación de los factores de riesgo de ateroesclerosis, ¿cuál se considera adicional y no modificable principal?",
+      "alternativas": [
+        "Hiperlipidemia",
+        "Hiperhomocisteinemia",
+        "Diabetes mellitus",
+        "Consumo de tabaco",
+        "Hipertensión arterial"
+      ],
+      "respuesta": 1,
+      "pista": "Los modificables principales son cuatro y muy nombrados; busque el que queda fuera de esa lista corta.",
+      "argumento": "La clase separa los factores propios del organismo (genética, edad y sexo), los modificables principales (hiperlipidemia, hipertensión, consumo de tabaco y diabetes mellitus) y los adicionales, donde entran la inflamación, la hiperhomocisteinemia, el síndrome metabólico, la lipoproteína A y los factores que afectan la hemostasia. Hiperlipidemia, diabetes mellitus, consumo de tabaco e hipertensión arterial son los cuatro modificables principales.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap11",
+        "vasos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Clase 11, diapo 23 (VASOS SANGUINEOS.pptx)",
+      "diapo": "Clase 11, diapo 23",
+      "respuesta_modelo": "La hiperhomocisteinemia es adicional. Hiperlipidemia, hipertensión, tabaco y diabetes mellitus son los modificables principales.",
+      "palabra_clave": "factores adicionales",
+      "trampa": "Marcar la hiperlipidemia por ser el factor más asociado a la placa; igual es un modificable principal.",
+      "subtema": "Factores de riesgo"
+    },
+    {
+      "id": "ap-c2c-011",
+      "enunciado": "En la secuencia de ocho pasos de la patogenia de la ateroesclerosis, ¿cuál es el paso final?",
+      "alternativas": [
+        "Acumulación de lípidos dentro y fuera de las células",
+        "Proliferación de células musculares lisas y matriz",
+        "Adhesión de plaquetas al endotelio activado",
+        "Calcificación de matriz extracelular y desechos",
+        "Adhesión y migración de monocitos a la íntima"
+      ],
+      "respuesta": 3,
+      "pista": "El último paso ocurre sobre el material ya muerto de la lesión avanzada.",
+      "argumento": "La secuencia termina con la calcificación de la matriz extracelular y de los desechos necróticos. La acumulación de lípidos es el paso siete; la proliferación de células musculares lisas con producción de matriz y reclutamiento de linfocitos T es el seis; la adhesión plaquetaria es el cuatro; la adhesión y migración de monocitos con transformación en macrófagos es el tres.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap11",
+        "vasos"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P1",
+      "fuente": "Clase 11, diapo 26 (VASOS SANGUINEOS.pptx)",
+      "diapo": "Clase 11, diapo 26",
+      "respuesta_modelo": "La calcificación de la matriz extracelular y de los desechos necróticos cierra la secuencia de ocho pasos.",
+      "palabra_clave": "calcificación, secuencia de ocho pasos",
+      "trampa": "Ubicar la calcificación como paso inicial de la lesión por ser el hallazgo más llamativo en la imagen.",
+      "subtema": "Patogenia de la ateroesclerosis"
+    },
+    {
+      "id": "ap-c2c-012",
+      "enunciado": "En el esquema del macrófago subendotelial de la placa, ¿qué evento activa el inflamasoma NLRP3?",
+      "alternativas": [
+        "La señalización de NF-κB inducida por TLR",
+        "La captación de LDL por el receptor CD36",
+        "El eflujo de colesterol hacia la HDL",
+        "La producción de pro-IL-1β y pro-IL-18",
+        "Daño lisosomal por cristales de colesterol"
+      ],
+      "respuesta": 4,
+      "pista": "Distinga la vía que transcribe precursores de la que ensambla un complejo proteico por daño de organelos.",
+      "argumento": "La captación de LDL oxidadas y la cristalización consiguiente del colesterol dañan los lisosomas, ensamblan el inflamasoma NLRP3 y activan por proteólisis la IL-1β y la IL-18. La vía de NF-κB iniciada por los receptores tipo Toll es transcripcional: induce pro-IL-1β y pro-IL-18, pero no activa el inflamasoma. La entrada por CD36 es el paso previo de captación de la lipoproteína. El eflujo hacia la HDL reduce el colesterol acumulado. La producción de los precursores pertenece a la vía de NF-κB.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap11",
+        "vasos"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Clase 11, diapo 32 (VASOS SANGUINEOS.pptx)",
+      "diapo": "Clase 11, diapo 32",
+      "respuesta_modelo": "El daño lisosomal causado por los cristales de colesterol, que ensambla el inflamasoma NLRP3 y activa IL-1β e IL-18 por proteólisis.",
+      "palabra_clave": "inflamasoma NLRP3, cristales de colesterol",
+      "trampa": "Atribuir la activación del inflamasoma a NF-κB, que solo induce los precursores inactivos.",
+      "subtema": "Inflamación en la placa"
+    },
+    {
+      "id": "ap-c2c-013",
+      "enunciado": "Si la pared arterial está expuesta de manera uniforme a los factores de riesgo, ¿a qué se atribuye la focalidad de las placas?",
+      "alternativas": [
+        "A diferencias genéticas entre segmentos",
+        "A la variabilidad de la hemodinámica local",
+        "Al grosor desigual de la adventicia",
+        "A la distribución aleatoria de los lípidos",
+        "A la densidad capilar de los vasa vasorum"
+      ],
+      "respuesta": 1,
+      "pista": "Las lesiones se concentran en bifurcaciones y orígenes de ramas.",
+      "argumento": "Las placas son parcheadas y excéntricas pese a la exposición uniforme de la pared a toxinas del humo, LDL elevadas e hiperglucemia; la focalidad se atribuye a la variabilidad de la hemodinámica vascular, con flujo no laminar o turbulento en los puntos de ramificación. Diferencias genéticas entre segmentos, grosor de la adventicia, azar en el depósito de lípidos y densidad de vasa vasorum no son las explicaciones que entrega la clase.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap11",
+        "vasos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 11, diapo 37 (VASOS SANGUINEOS.pptx)",
+      "diapo": "Clase 11, diapo 37",
+      "respuesta_modelo": "A la variabilidad de la hemodinámica vascular: el flujo no laminar de bifurcaciones y orígenes hace más propensas esas porciones del vaso.",
+      "palabra_clave": "focalidad, turbulencia",
+      "trampa": "Buscar una causa sistémica, cuando la explicación es geométrica y local.",
+      "subtema": "Morfología de la placa"
+    },
+    {
+      "id": "ap-c2c-014",
+      "enunciado": "En la figura de progresión de la placa, ¿a partir de qué grado de estenosis el diámetro interno comienza a disminuir?",
+      "alternativas": [
+        "Cerca del 40%",
+        "Cerca del 10%",
+        "Cerca del 20%",
+        "Cerca del 60%",
+        "Cerca del 80%"
+      ],
+      "respuesta": 0,
+      "pista": "La pared externa se expande de forma compensadora hasta que el mecanismo se agota.",
+      "argumento": "La figura muestra que la pared externa se expande para mantener el diámetro interno y que, con una estenosis cercana al 40%, el diámetro interno comienza a disminuir. Por eso una placa puede crecer durante años sin reducir el flujo; la estenosis crítica aparece con placas mucho mayores y produce angina. El 10% y el 20% quedan dentro de la fase compensada; el 60% y el 80% ya están en la etapa de reducción progresiva del diámetro y no marcan el inicio.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap11",
+        "vasos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 11, diapo 42 (VASOS SANGUINEOS.pptx)",
+      "diapo": "Clase 11, diapo 42",
+      "respuesta_modelo": "Con una estenosis cercana al 40% el diámetro interno comienza a disminuir, porque la expansión compensadora de la pared externa deja de bastar.",
+      "palabra_clave": "expansión compensadora, 40%",
+      "trampa": "Confundir este umbral con la estenosis crítica que produce angina.",
+      "subtema": "Progresión de la placa"
+    },
+    {
+      "id": "ap-c2c-015",
+      "enunciado": "En la clasificación de las disecciones aórticas, ¿qué define el tipo B o distal?",
+      "alternativas": [
+        "Compromete la aorta ascendente y es DeBakey I",
+        "Compromete la ascendente de forma aislada, DeBakey II",
+        "Se origina en el cayado y respeta la descendente",
+        "Se limita a la aorta abdominal infrarrenal",
+        "Aparece distal al origen de los grandes vasos"
+      ],
+      "respuesta": 4,
+      "pista": "El corte entre A y B está en el origen de los troncos que salen del cayado.",
+      "argumento": "El tipo B o distal corresponde al DeBakey III y se desarrolla después del origen de los grandes vasos. El tipo A, proximal, compromete la aorta ascendente como DeBakey I extensa o como DeBakey II aislada, y se asocia a más complicaciones y mayor mortalidad. El tipo B no se define por nacer en el cayado ni por limitarse a la aorta abdominal.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap11",
+        "vasos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 11, diapo 51 (VASOS SANGUINEOS.pptx)",
+      "diapo": "Clase 11, diapo 51",
+      "respuesta_modelo": "El tipo B es distal, equivale al DeBakey III y se desarrolla después del origen de los grandes vasos; el tipo A compromete la ascendente.",
+      "palabra_clave": "tipo B, DeBakey III",
+      "trampa": "Llamar tipo B a toda disección de la descendente, aunque el punto de partida sea la ascendente.",
+      "subtema": "Disección aórtica"
+    },
+    {
+      "id": "ap-c2c-016",
+      "enunciado": "Según los conceptos clave, ¿cuál es el mecanismo común de los aneurismas y las disecciones?",
+      "alternativas": [
+        "Inflamación granulomatosa de la elástica interna",
+        "Depósito hialino en la pared de la arteriola",
+        "Pérdida de CML y señalización alterada de TGF-β",
+        "Proliferación intimal tras lesión mecánica",
+        "Trombosis organizada que dilata la luz"
+      ],
+      "respuesta": 2,
+      "pista": "El mecanismo combina una vía de señalización con la pérdida de un componente celular de la media.",
+      "argumento": "Ambas entidades se deben a debilidad estructural de la pared por señalización alterada del TGF-β, pérdida de células musculares lisas y cambios en la matriz extracelular, originados por isquemia, defectos genéticos o remodelación defectuosa. La inflamación granulomatosa de la elástica interna es la arteritis de células gigantes; el depósito hialino es la arterioloesclerosis; la proliferación intimal poslesión es la hiperplasia fibromuscular; la trombosis organizada no es el mecanismo de la dilatación parietal.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap11",
+        "vasos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 11, diapo 52 (VASOS SANGUINEOS.pptx)",
+      "diapo": "Clase 11, diapo 52",
+      "respuesta_modelo": "Debilidad estructural de la pared por señalización alterada del TGF-β, pérdida de células musculares lisas y cambios en la matriz extracelular.",
+      "palabra_clave": "TGF-β, pérdida de CML",
+      "trampa": "Quedarse con la causa mecánica o inflamatoria y no con la vía molecular señalada.",
+      "subtema": "Aneurismas y disecciones"
+    },
+    {
+      "id": "ap-c2c-017",
+      "enunciado": "¿Qué vasculitis primaria se asocia a asma, atopia y eosinofilia?",
+      "alternativas": [
+        "Panarteritis nudosa",
+        "Granulomatosis con polivasculitis",
+        "Enfermedad de Buerger",
+        "Granulomatosis de Churg-Strauss",
+        "Arteritis de células gigantes"
+      ],
+      "respuesta": 3,
+      "pista": "En la tabla de vasculitis primarias, busque la columna con eosinófilos necesarios y antecedente atópico.",
+      "argumento": "La granulomatosis de Churg-Strauss exige eosinófilos en la tabla de vasculitis primarias y se asocia a asma y atopia. La panarteritis nudosa no tiene granulomas ni asma y se asocia a necrosis fibrinoide segmentaria. La granulomatosis con polivasculitis requiere granulomas, se vincula a ANCA y no al asma. La enfermedad de Buerger aparece en hombres jóvenes fumadores con trombosis necesaria. La arteritis de células gigantes se presenta sobre los 40 años con polimialgia reumática.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap11",
+        "vasos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Clase 11, diapo 54 (VASOS SANGUINEOS.pptx)",
+      "diapo": "Clase 11, diapo 54",
+      "respuesta_modelo": "La granulomatosis de Churg-Strauss: asma, atopia y eosinófilos necesarios en la pared vascular.",
+      "palabra_clave": "Churg-Strauss, eosinófilos",
+      "trampa": "Confundirla con la granulomatosis con polivasculitis por compartir los granulomas.",
+      "subtema": "Vasculitis primarias"
+    },
+    {
+      "id": "ap-c2c-018",
+      "enunciado": "En la figura que ordena las vasculitis por calibre, ¿cuál de vasos pequeños se debe a inmunocomplejos?",
+      "alternativas": [
+        "Púrpura de Schönlein-Henoch",
+        "Polivasculitis microscópica",
+        "Granulomatosis con polivasculitis",
+        "Granulomatosis de Churg-Strauss",
+        "Arteritis de Takayasu"
+      ],
+      "respuesta": 0,
+      "pista": "Separe el grupo con ANCA del grupo con depósito de complejos antígeno-anticuerpo.",
+      "argumento": "Las vasculitis de vasos pequeños se dividen en las mediadas por ANCA y las mediadas por inmunocomplejos. En el segundo grupo están la púrpura de Schönlein-Henoch por IgA, la vasculitis del LES, la crioglobulinemia y la enfermedad de Goodpasture. La polivasculitis microscópica, la granulomatosis con polivasculitis y la de Churg-Strauss pertenecen al grupo con ANCA. La arteritis de Takayasu es una vasculitis de vasos grandes.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap11",
+        "vasos"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Clase 11, diapo 55 (VASOS SANGUINEOS.pptx)",
+      "diapo": "Clase 11, diapo 55",
+      "respuesta_modelo": "La púrpura de Schönlein-Henoch, mediada por inmunocomplejos de IgA. Las otras tres de vasos pequeños del listado son del grupo ANCA.",
+      "palabra_clave": "inmunocomplejos, IgA",
+      "trampa": "Incluir la polivasculitis microscópica por ser de vasos pequeños y olvidar que su vía es ANCA.",
+      "subtema": "Vasculitis por inmunocomplejos"
+    },
+    {
+      "id": "ap-c2c-019",
+      "enunciado": "En la clasificación de tumores vasculares en benignos, de grado intermedio y malignos, ¿dónde se ubica el sarcoma de Kaposi?",
+      "alternativas": [
+        "Neoplasia benigna adquirida",
+        "Neoplasia de grado intermedio",
+        "Neoplasia maligna",
+        "Ectasia vascular",
+        "Proliferación vascular reactiva"
+      ],
+      "respuesta": 1,
+      "pista": "No está en el bloque de las benignas ni en el de las malignas francas.",
+      "argumento": "La tabla ubica el sarcoma de Kaposi entre las neoplasias de grado intermedio, junto con el hemangioendotelioma. No es benigno ni aparece entre las malignas, donde están el angiosarcoma y el hemangiopericitoma. Tampoco es una ectasia vascular ni una proliferación reactiva: esas categorías agrupan el nevo flamígero, las telangiectasias y la angiomatosis bacilar.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap11",
+        "vasos"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P2",
+      "fuente": "Clase 11, diapo 60 (VASOS SANGUINEOS.pptx)",
+      "diapo": "Clase 11, diapo 60",
+      "respuesta_modelo": "El sarcoma de Kaposi es una neoplasia de grado intermedio, junto con el hemangioendotelioma.",
+      "palabra_clave": "grado intermedio",
+      "trampa": "Clasificarlo como maligno por su comportamiento en el sida, cuando la tabla lo pone en el grado intermedio.",
+      "subtema": "Tumores vasculares"
+    },
+    {
+      "id": "ap-c2c-020",
+      "enunciado": "En el angiosarcoma, ¿qué marcador demuestra el origen endotelial de las células tumorales?",
+      "alternativas": [
+        "PDGF y factor de crecimiento de fibroblastos",
+        "TGF-β y sus receptores de membrana",
+        "CD36 y receptores depuradores",
+        "Citoqueratinas y desmina",
+        "CD31 y factor de von Willebrand"
+      ],
+      "respuesta": 4,
+      "pista": "Se busca una proteína de superficie propia de la célula que reviste los vasos.",
+      "argumento": "El origen endotelial del angiosarcoma se demuestra con tinción inmunohistoquímica para CD31 o factor de von Willebrand. PDGF y FGF son factores de crecimiento y no marcadores de linaje. TGF-β pertenece a la señalización de la pared vascular y no identifica endotelio. CD36 es un receptor depurador del macrófago. Las citoqueratinas y la desmina marcan linajes epitelial y muscular.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap11",
+        "vasos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Clase 11, diapo 65 (VASOS SANGUINEOS.pptx)",
+      "diapo": "Clase 11, diapo 65",
+      "respuesta_modelo": "CD31 o factor de von Willebrand: la tinción inmunohistoquímica para cualquiera de los dos confirma la naturaleza endotelial del tumor.",
+      "palabra_clave": "CD31, factor de von Willebrand",
+      "trampa": "Elegir un factor de crecimiento por su presencia en el endotelio, sin ser marcador de linaje.",
+      "subtema": "Angiosarcoma"
+    }
+  ]
+}

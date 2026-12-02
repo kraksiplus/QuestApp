@@ -1,0 +1,790 @@
+{
+  "version": 1,
+  "titulo": "Anatomía Patológica C2 Clase: 22 Genital femenino",
+  "preguntas": [
+    {
+      "id": "ap-c2c-272",
+      "enunciado": "En la descripción macroscópica de los tumores ováricos epiteliales, ¿qué rasgo separa a los mucinosos de los serosos?",
+      "alternativas": [
+        "Suelen ser bilaterales en la mitad de los casos",
+        "Producen ascitis por diseminación peritoneal",
+        "Casi nunca afectan la superficie ovárica",
+        "Forman papilas frágiles dentro de quistes",
+        "Se acompañan de cuerpos de psamoma"
+      ],
+      "respuesta": 2,
+      "pista": "Compare la superficie del ovario y la frecuencia de bilateralidad en ambos grupos.",
+      "argumento": "La diapositiva señala que en los tumores mucinosos la superficie ovárica casi nunca se afecta y solo un 5% de los cistoadenomas y carcinomas mucinosos primarios son bilaterales, mientras que una proporción significativa de los serosos borderline y malignos compromete la superficie. La bilateralidad frecuente, la ascitis peritoneal y las papilas frágiles son rasgos serosos, y los cuerpos de psamoma también se describen en los tumores serosos.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap22",
+        "genital_femenino"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 22, diapo 57 (APARATO GENITAL FEMENINO.pptx)",
+      "diapo": "Clase 22, diapo 57",
+      "respuesta_modelo": "Los mucinosos casi nunca comprometen la superficie ovárica y rara vez son bilaterales, a diferencia de los serosos borderline y malignos.",
+      "palabra_clave": "tumor mucinoso, tumor seroso, bilateralidad",
+      "trampa": "Atribuir a los mucinosos la ascitis y la siembra peritoneal, que son propias de los serosos.",
+      "subtema": "Tumores epiteliales del ovario"
+    },
+    {
+      "id": "ap-c2c-273",
+      "enunciado": "Al microscopio, un tumor ovárico seroso muestra calcificaciones concéntricas. ¿Qué significado tienen los cuerpos de psamoma?",
+      "alternativas": [
+        "Frecuentes en tumores serosos, no específicos",
+        "Confirman siempre un carcinoma de alto grado",
+        "Indican diferenciación mucinosa del epitelio",
+        "Marcan el sitio de invasión de la cápsula",
+        "Aparecen solo en cistoadenomas benignos"
+      ],
+      "respuesta": 0,
+      "pista": "Piense si el hallazgo aparece en todos los grados de un mismo grupo tumoral.",
+      "argumento": "Las calcificaciones concéntricas llamadas cuerpos de psamoma son frecuentes en todos los tipos de tumores serosos, benignos, borderline y malignos, pero no son específicas de las neoplasias. Por eso no confirman un grado determinado ni una invasión capsular, no indican diferenciación mucinosa y no se limitan a los cistoadenomas benignos.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap22",
+        "genital_femenino"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Clase 22, diapo 53 (APARATO GENITAL FEMENINO.pptx)",
+      "diapo": "Clase 22, diapo 53",
+      "respuesta_modelo": "Son calcificaciones frecuentes en todos los tumores serosos, sin especificidad diagnóstica.",
+      "palabra_clave": "cuerpo de psamoma, tumor seroso, calcificación",
+      "trampa": "Convertir un hallazgo frecuente pero inespecífico en marcador de malignidad o de grado.",
+      "subtema": "Tumores epiteliales del ovario"
+    },
+    {
+      "id": "ap-c2c-274",
+      "enunciado": "¿Qué rasgo histológico separa al carcinoma seroso ovárico de alto grado del de bajo grado?",
+      "alternativas": [
+        "La presencia de papilas dentro del quiste",
+        "La ausencia de atipia nuclear marcada",
+        "El revestimiento cilíndrico con cilios",
+        "Infiltración o borramiento del estroma",
+        "La bilateralidad de la lesión ovárica"
+      ],
+      "respuesta": 3,
+      "pista": "Distinga el patrón arquitectónico del grado de atipia y del compromiso del estroma.",
+      "argumento": "El carcinoma seroso de alto grado se diferencia por patrones de crecimiento más complejos y por la infiltración generalizada o el borramiento franco del estroma subyacente, junto con atipia nuclear marcada, polimorfismo y mitosis atípicas. Las papilas dentro del quiste y el revestimiento cilíndrico con cilios corresponden a lesiones benignas o borderline, la ausencia de atipia marcada contradice el alto grado y la bilateralidad se observa también en tumores benignos y borderline.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap22",
+        "genital_femenino"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 22, diapo 53 (APARATO GENITAL FEMENINO.pptx)",
+      "diapo": "Clase 22, diapo 53",
+      "respuesta_modelo": "La infiltración o el borramiento del estroma subyacente define al carcinoma seroso de alto grado.",
+      "palabra_clave": "carcinoma seroso, alto grado, invasión estromal",
+      "trampa": "Elegir la atipia nuclear como único criterio y olvidar el patrón de infiltración del estroma.",
+      "subtema": "Tumores epiteliales del ovario"
+    },
+    {
+      "id": "ap-c2c-275",
+      "enunciado": "En el carcinoma mucinoso ovárico, ¿qué patrón de invasión se describe como característico?",
+      "alternativas": [
+        "Nidos escamosos queratinizados",
+        "Glándulas confluyentes por expansión",
+        "Papilas frágiles sin invasión del estroma",
+        "Cordones de células claras entre el estroma",
+        "Islotes basaloides que cruzan la membrana basal"
+      ],
+      "respuesta": 1,
+      "pista": "Recuerde el término que la diapositiva usa para la invasión de glándulas confluyentes.",
+      "argumento": "Los carcinomas mucinosos muestran glándulas confluyentes, lo que se reconoce como una forma de invasión por expansión. Los nidos escamosos con perlas corresponden al carcinoma epidermoide, las papilas frágiles sin invasión al tumor seroso borderline, los cordones de células claras al carcinoma de células claras y los islotes basaloides que cruzan la membrana basal al carcinoma vulvar o cervical asociado a VPH.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap22",
+        "genital_femenino"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Clase 22, diapo 57 (APARATO GENITAL FEMENINO.pptx)",
+      "diapo": "Clase 22, diapo 57",
+      "respuesta_modelo": "Glándulas confluyentes que configuran una invasión por expansión.",
+      "palabra_clave": "carcinoma mucinoso, invasión por expansión",
+      "trampa": "Buscar un patrón infiltrativo clásico y descartar la expansión, que es el patrón descrito en este tumor.",
+      "subtema": "Tumores epiteliales del ovario"
+    },
+    {
+      "id": "ap-c2c-276",
+      "enunciado": "En el tumor de Brenner ovárico, ¿qué criterio separa la forma maligna del carcinoma de células de transición?",
+      "alternativas": [
+        "Nidos benignos mezclados con células malignas",
+        "Bilateralidad de la masa quística ovárica",
+        "Presencia de glándulas mucinosas centrales",
+        "Estroma fibroso con células de aspecto tecal",
+        "Más del 50% de epitelio transicional maligno"
+      ],
+      "respuesta": 4,
+      "pista": "El criterio es cuantitativo y se refiere a la proporción del componente epitelial maligno.",
+      "argumento": "Los tumores con nidos de Brenner benignos mezclados con células tumorales malignas se denominan tumores de Brenner malignos, mientras que aquellos con más del 50% de epitelio de transición maligno se consideran carcinomas de células de transición. La bilateralidad, las glándulas mucinosas centrales y el estroma con células de aspecto tecal son rasgos morfológicos del tumor de Brenner que no definen esta distinción.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap22",
+        "genital_femenino"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Clase 22, diapo 60 (APARATO GENITAL FEMENINO.pptx)",
+      "diapo": "Clase 22, diapo 60",
+      "respuesta_modelo": "El carcinoma de células de transición exige más del 50% de epitelio de transición maligno.",
+      "palabra_clave": "tumor de Brenner, células de transición",
+      "trampa": "Confundir el tumor de Brenner maligno, con nidos benignos y malignos mezclados, con el carcinoma de células de transición.",
+      "subtema": "Tumores epiteliales del ovario"
+    },
+    {
+      "id": "ap-c2c-277",
+      "enunciado": "En el teratoma quístico maduro (quiste dermoide) del ovario, ¿qué se sabe de su transformación maligna?",
+      "alternativas": [
+        "Ocurre en un tercio y suele ser coriocarcinoma",
+        "Es frecuente y suele dar carcinoma mucinoso",
+        "En cerca del 1% y suele ser epidermoide",
+        "Solo aparece en teratomas sólidos bilaterales",
+        "Se vigila por su alto riesgo de sarcoma"
+      ],
+      "respuesta": 2,
+      "pista": "La frecuencia es baja y el tipo histológico predominante es de estirpe escamosa.",
+      "argumento": "Aproximadamente el 1% de los quistes dermoides sufre una transformación maligna, con más frecuencia a carcinoma epidermoide, aunque también a carcinoma tiroideo o melanoma. Un tercio, la transformación frecuente a carcinoma mucinoso y el alto riesgo de sarcoma son cifras o tipos que la diapositiva no sostiene, y el teratoma maduro no se limita a las formas sólidas bilaterales.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap22",
+        "genital_femenino"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Clase 22, diapo 64 (APARATO GENITAL FEMENINO.pptx)",
+      "diapo": "Clase 22, diapo 64",
+      "respuesta_modelo": "Cerca del 1% de los quistes dermoides se maligniza, habitualmente a carcinoma epidermoide.",
+      "palabra_clave": "teratoma maduro, quiste dermoide, transformación maligna",
+      "trampa": "Sobreestimar el riesgo o atribuirlo al carcinoma mucinoso, que no es el tipo descrito.",
+      "subtema": "Tumores de células germinales"
+    },
+    {
+      "id": "ap-c2c-278",
+      "enunciado": "¿Cuáles son los teratomas monodérmicos o altamente especializados más frecuentes del ovario?",
+      "alternativas": [
+        "El estruma ovárico y el carcinoide",
+        "El disgerminoma y el coriocarcinoma",
+        "El teratoma inmaduro y el maduro",
+        "El tumor de Brenner y el fibrotecoma",
+        "El carcinoma endometrioide y el seroso"
+      ],
+      "respuesta": 0,
+      "pista": "Piense en tumores compuestos por un solo tipo de tejido, como tiroides o células neuroendocrinas.",
+      "argumento": "La diapositiva señala que los teratomas monodérmicos constituyen un grupo excepcional y que los más frecuentes son el estroma ovárico y el carcinoide. El disgerminoma y el coriocarcinoma son tumores germinales no monodérmicos, el teratoma maduro e inmaduro son las otras dos categorías de teratomas, y el tumor de Brenner, el fibrotecoma, el carcinoma endometrioide y el seroso pertenecen a otros grupos.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap22",
+        "genital_femenino"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Clase 22, diapo 67 (APARATO GENITAL FEMENINO.pptx)",
+      "diapo": "Clase 22, diapo 67",
+      "respuesta_modelo": "Los teratomas monodérmicos más frecuentes son el estruma ovárico y el carcinoide.",
+      "palabra_clave": "teratoma monodérmico, estruma ovárico, carcinoide",
+      "trampa": "Incluir el disgerminoma o el coriocarcinoma como monodérmicos por ser tumores germinales.",
+      "subtema": "Tumores de células germinales"
+    },
+    {
+      "id": "ap-c2c-279",
+      "enunciado": "¿Qué rasgo separa al tecoma del fibroma ovárico?",
+      "alternativas": [
+        "Células estromales sin lípidos y con colágeno",
+        "Nidos epiteliales dentro de estroma fibroso",
+        "Túbulos de Sertoli con células de Leydig",
+        "Células fusiformes con gotitas de lípidos",
+        "Papilas revestidas por epitelio cilíndrico"
+      ],
+      "respuesta": 3,
+      "pista": "Diferencie ambos tumores por el contenido citoplasmático de sus células estromales.",
+      "argumento": "Los tumores del estroma ovárico están compuestos por fibroblastos en el fibroma o por células fusiformes ensanchadas con gotitas de lípidos en el tecoma. Las células sin lípidos con colágeno describen el fibroma, los nidos epiteliales corresponden al tumor de Brenner, los túbulos de Sertoli con células de Leydig al tumor de Sertoli-Leydig y las papilas cilíndricas a los tumores serosos.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap22",
+        "genital_femenino"
+      ],
+      "dificultad": "media",
+      "prioridad": "P3",
+      "fuente": "Clase 22, diapo 75 (APARATO GENITAL FEMENINO.pptx)",
+      "diapo": "Clase 22, diapo 75",
+      "respuesta_modelo": "El tecoma se compone de células fusiformes ensanchadas con gotitas de lípidos.",
+      "palabra_clave": "tecoma, fibroma, estroma ovárico",
+      "trampa": "Intercambiar fibroma y tecoma, que comparten estirpe estromal pero difieren en el contenido lipídico.",
+      "subtema": "Tumores del estroma ovárico"
+    },
+    {
+      "id": "ap-c2c-280",
+      "enunciado": "El síndrome del ovario poliquístico se describe como un trastorno endocrino complejo. ¿Qué conjunto de rasgos lo caracteriza?",
+      "alternativas": [
+        "Hiperestrogenismo con ovulación conservada",
+        "Hiperandrogenismo y anovulación crónica",
+        "Hipogonadismo con amenorrea primaria",
+        "Hipercortisolismo con hirsutismo",
+        "Hipertiroidismo con ciclos irregulares"
+      ],
+      "respuesta": 1,
+      "pista": "El eje del síndrome es el exceso de andrógenos con ausencia de ovulación sostenida.",
+      "argumento": "La diapositiva define el síndrome del ovario poliquístico por hiperandrogenismo, alteraciones menstruales, ovarios poliquísticos, anovulación crónica y disminución de la fertilidad. La ovulación conservada, el hipogonadismo con amenorrea primaria, el hipercortisolismo y el hipertiroidismo corresponden a otros trastornos endocrinos que no forman parte de esta definición.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap22",
+        "genital_femenino"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P2",
+      "fuente": "Clase 22, diapo 47 (APARATO GENITAL FEMENINO.pptx)",
+      "diapo": "Clase 22, diapo 47",
+      "respuesta_modelo": "Hiperandrogenismo con anovulación crónica, alteraciones menstruales y menor fertilidad.",
+      "palabra_clave": "ovario poliquístico, hiperandrogenismo, anovulación",
+      "trampa": "Quedarse con los quistes ováricos y olvidar el componente hormonal y la anovulación.",
+      "subtema": "Quistes no neoplásicos y funcionales"
+    },
+    {
+      "id": "ap-c2c-281",
+      "enunciado": "¿En qué grupo de edad se observa con más frecuencia la hipertecosis estromal ovárica y con qué se relaciona?",
+      "alternativas": [
+        "Jóvenes, con quistes foliculares múltiples",
+        "Prepuberales, con virilización progresiva",
+        "Gestantes, con decidualización del estroma",
+        "Adolescentes, con ciclos anovulatorios",
+        "Posmenopáusicas, con superposición al SOP"
+      ],
+      "respuesta": 4,
+      "pista": "La diapositiva la sitúa en un extremo de la vida reproductiva y la vincula con el síndrome poliquístico.",
+      "argumento": "La hipertecosis estromal, también llamada hiperplasia estromal cortical, es un trastorno del estroma ovárico observado con más frecuencia en mujeres posmenopáusicas, aunque puede superponerse al síndrome del ovario poliquístico en las de menor edad. Las edades jóvenes, prepuberales, gestacionales y adolescentes no corresponden al grupo descrito, y los quistes foliculares múltiples pertenecen a otra entidad.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap22",
+        "genital_femenino"
+      ],
+      "dificultad": "media",
+      "prioridad": "P3",
+      "fuente": "Clase 22, diapo 47 (APARATO GENITAL FEMENINO.pptx)",
+      "diapo": "Clase 22, diapo 47",
+      "respuesta_modelo": "Predomina en posmenopáusicas y puede superponerse al síndrome del ovario poliquístico en mujeres más jóvenes.",
+      "palabra_clave": "hipertecosis estromal, hiperplasia estromal cortical",
+      "trampa": "Suponer que por ser un trastorno androgénico aparece sobre todo en adolescentes.",
+      "subtema": "Quistes no neoplásicos y funcionales"
+    },
+    {
+      "id": "ap-c2c-282",
+      "enunciado": "Los carcinomas serosos ováricos, de bajo o alto grado, tienden a diseminarse de una forma característica. ¿Cuál es?",
+      "alternativas": [
+        "A los ganglios inguinales, sin compromiso peritoneal",
+        "Por contigüidad al recto y a la vejiga",
+        "A la superficie peritoneal y al epiplón, con ascitis",
+        "Por vía hematógena al hígado y los pulmones",
+        "A la médula ósea, con lesiones líticas"
+      ],
+      "respuesta": 2,
+      "pista": "Piense en la cavidad que contiene el ovario y en el líquido que se acumula.",
+      "argumento": "La diapositiva indica que los tumores serosos ováricos se diseminan a la superficie peritoneal y al epiplón y a menudo se asocian a ascitis, y que la extensión extraovárica determina el estadio. La diseminación ganglionar inguinal sin compromiso peritoneal, la extensión por contigüidad al recto y la vejiga y las metástasis hematógenas a hígado, pulmón o médula ósea no son el patrón descrito para estos tumores.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap22",
+        "genital_femenino"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 22, diapo 53 (APARATO GENITAL FEMENINO.pptx)",
+      "diapo": "Clase 22, diapo 53",
+      "respuesta_modelo": "Se diseminan a la superficie peritoneal y al epiplón, con ascitis frecuente.",
+      "palabra_clave": "carcinoma seroso, diseminación peritoneal, ascitis",
+      "trampa": "Elegir la vía hematógena por ser la más intuitiva, cuando el patrón descrito es peritoneal.",
+      "subtema": "Tumores epiteliales del ovario"
+    },
+    {
+      "id": "ap-c2c-283",
+      "enunciado": "¿Qué proporción de los tumores ováricos corresponde a tumores de células germinales y cuál es su subtipo más frecuente?",
+      "alternativas": [
+        "15-20%, con predominio del teratoma quístico",
+        "5-10%, con predominio del disgerminoma",
+        "30-40%, con predominio del tumor del saco vitelino",
+        "Cerca del 50%, con predominio del coriocarcinoma",
+        "Menos del 1%, con predominio del teratoma inmaduro"
+      ],
+      "respuesta": 0,
+      "pista": "El grupo es minoritario pero no excepcional, y su forma más común es benigna y quística.",
+      "argumento": "Los tumores de células germinales constituyen el 15-20% de todos los tumores ováricos y la mayoría son teratomas quísticos benignos, aunque algunos subtipos malignos aparecen principalmente en niñas y adultas jóvenes. Las cifras de 5-10%, 30-40%, 50% y menos del 1% no corresponden, y los subtipos predominantes señalados en esas opciones no son los más frecuentes.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap22",
+        "genital_femenino"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Clase 22, diapo 62 (APARATO GENITAL FEMENINO.pptx)",
+      "diapo": "Clase 22, diapo 62",
+      "respuesta_modelo": "Representan el 15-20% de los tumores ováricos y predominan los teratomas quísticos benignos.",
+      "palabra_clave": "tumor germinal, teratoma quístico",
+      "trampa": "Asociar tumor germinal con malignidad y elegir un subtipo maligno como el más frecuente.",
+      "subtema": "Tumores de células germinales"
+    },
+    {
+      "id": "ap-c2c-284",
+      "enunciado": "En la histología del ciclo menstrual, ¿qué hallazgo define la fase secretora tardía del endometrio?",
+      "alternativas": [
+        "Mitosis abundantes en las glándulas",
+        "Vacuolas subnucleares en el epitelio",
+        "Descomposición del estroma y hemorragia",
+        "Predecidualización del estroma endometrial",
+        "Glándulas rectas con epitelio seudoestratificado"
+      ],
+      "respuesta": 3,
+      "pista": "Es un cambio del estroma, no de las glándulas, y antecede a la menstruación.",
+      "argumento": "La figura 22.19 muestra la fase secretora tardía con agotamiento secretor y predecidualización del estroma. Las mitosis abundantes y las glándulas rectas corresponden a la fase proliferativa, las vacuolas subnucleares a la fase secretora precoz y la descomposición del estroma con hemorragia al endometrio menstrual.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap22",
+        "genital_femenino"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 22, diapo 28 (APARATO GENITAL FEMENINO.pptx)",
+      "diapo": "Clase 22, diapo 28",
+      "respuesta_modelo": "La predecidualización del estroma, junto con el agotamiento secretor, define la fase secretora tardía.",
+      "palabra_clave": "fase secretora tardía, predecidualización",
+      "trampa": "Confundir la vacuola subnuclear de la secretora precoz con el cambio propio de la fase tardía.",
+      "subtema": "Endometrio y ciclo menstrual"
+    },
+    {
+      "id": "ap-c2c-285",
+      "enunciado": "Según la clase, ¿para qué sirve la apariencia histológica del endometrio?",
+      "alternativas": [
+        "Predecir la respuesta a la estimulación ovárica",
+        "Documentar la ovulación y el estado hormonal",
+        "Estadificar el carcinoma de cérvix asociado",
+        "Medir la reserva folicular del ovario",
+        "Diagnosticar la endometriosis peritoneal"
+      ],
+      "respuesta": 1,
+      "pista": "El endometrio responde a las hormonas ováricas, de modo que su imagen refleja el ciclo.",
+      "argumento": "La diapositiva señala que la apariencia histológica del endometrio puede utilizarse para evaluar el estado hormonal, documentar la ovulación y determinar las causas de hemorragia endometrial e infertilidad. No sirve para predecir la respuesta a la estimulación ovárica, estadificar un carcinoma cervical, medir la reserva folicular ni diagnosticar endometriosis peritoneal.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap22",
+        "genital_femenino"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P2",
+      "fuente": "Clase 22, diapo 27 (APARATO GENITAL FEMENINO.pptx)",
+      "diapo": "Clase 22, diapo 27",
+      "respuesta_modelo": "Permite evaluar el estado hormonal, documentar la ovulación y estudiar hemorragia e infertilidad.",
+      "palabra_clave": "endometrio, estado hormonal, ovulación",
+      "trampa": "Atribuirle funciones de reserva ovárica o de estadificación de otros tumores.",
+      "subtema": "Endometrio y ciclo menstrual"
+    },
+    {
+      "id": "ap-c2c-286",
+      "enunciado": "En la tabla de causas de hemorragia uterina anómala según el grupo de edad, ¿cuál es la única variante ovulatoria de la hemorragia disfuncional?",
+      "alternativas": [
+        "El ciclo anovulatorio persistente",
+        "La atrofia endometrial difusa",
+        "Pólipos endometriales",
+        "La hiperplasia endometrial",
+        "La fase lútea inadecuada"
+      ],
+      "respuesta": 4,
+      "pista": "Se ubica en la edad fértil y se ejemplifica con una fase del ciclo.",
+      "argumento": "La tabla 22.3 incluye, dentro de la hemorragia uterina disfuncional de la edad fértil, el ciclo anovulatorio y la hemorragia disfuncional ovulatoria, cuyo ejemplo es la fase lútea inadecuada. El ciclo anovulatorio es la variante no ovulatoria, y la atrofia endometrial, los pólipos y la hiperplasia son causas anatómicas o funcionales de otros grupos de edad, no variantes ovulatorias.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap22",
+        "genital_femenino"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Clase 22, diapo 29 (APARATO GENITAL FEMENINO.pptx)",
+      "diapo": "Clase 22, diapo 29",
+      "respuesta_modelo": "La fase lútea inadecuada es la variante ovulatoria de la hemorragia disfuncional.",
+      "palabra_clave": "hemorragia disfuncional, fase lútea inadecuada",
+      "trampa": "Elegir el ciclo anovulatorio, que es la variante más frecuente pero no ovulatoria.",
+      "subtema": "Hemorragia uterina anómala"
+    },
+    {
+      "id": "ap-c2c-287",
+      "enunciado": "La hiperplasia endometrial típica se debe a estimulación estrogénica persistente. ¿Qué se sabe de su progresión?",
+      "alternativas": [
+        "Progresa a carcinoma en cerca del 50%",
+        "Progresa a carcinoma endometrioide en un tercio",
+        "Progresa a adenocarcinoma en cerca del 1-3%",
+        "Progresa siempre a carcinoma seroso",
+        "Progresa a carcinosarcoma en un tercio"
+      ],
+      "respuesta": 2,
+      "pista": "La cifra de progresión es baja y contrasta con la de la hiperplasia atípica.",
+      "argumento": "La hiperplasia típica está causada por estimulación estrogénica persistente y rara vez progresa a adenocarcinoma, en cerca del 1-3%. Las cifras de 50% y de un tercio corresponden a la hiperplasia atípica o a otras evoluciones, la progresión siempre a carcinoma seroso contradice el tipo endometrioide habitual y el carcinosarcoma no es la evolución descrita.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap22",
+        "genital_femenino"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 22, diapo 35 (APARATO GENITAL FEMENINO.pptx)",
+      "diapo": "Clase 22, diapo 35",
+      "respuesta_modelo": "Progresa a adenocarcinoma solo en cerca del 1-3% de los casos.",
+      "palabra_clave": "hiperplasia típica, progresión, adenocarcinoma",
+      "trampa": "Extrapolar a la hiperplasia típica el 50% de carcinoma asociado que tiene la atípica.",
+      "subtema": "Hiperplasia endometrial"
+    },
+    {
+      "id": "ap-c2c-288",
+      "enunciado": "En la hiperplasia atípica (neoplasia intraepitelial endometrial), ¿qué dato refleja su relación con el cáncer?",
+      "alternativas": [
+        "Hasta el 50% tiene carcinoma en la histerectomía",
+        "Cerca del 1-3% de ellas progresa a adenocarcinoma",
+        "Nunca se acompaña de carcinoma invasor",
+        "Solo el 5% muestra atipia nuclear marcada",
+        "El 50% regresa de forma espontánea"
+      ],
+      "respuesta": 0,
+      "pista": "El dato es de hallazgo quirúrgico, no de seguimiento, y la cifra es alta.",
+      "argumento": "La diapositiva señala que hasta el 50% de las mujeres con diagnóstico de hiperplasia atípica tiene un carcinoma al realizarse la histerectomía, porque sus características se solapan con las del adenocarcinoma bien diferenciado. El 1-3% corresponde a la hiperplasia típica, la atipia nuclear es justamente su rasgo definitorio y no se describe regresión espontánea en la mitad de los casos.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap22",
+        "genital_femenino"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 22, diapo 36 (APARATO GENITAL FEMENINO.pptx)",
+      "diapo": "Clase 22, diapo 36",
+      "respuesta_modelo": "Hasta el 50% de las hiperplasias atípicas ya tiene carcinoma al hacer la histerectomía.",
+      "palabra_clave": "hiperplasia atípica, neoplasia intraepitelial endometrial",
+      "trampa": "Asignarle la baja progresión de la hiperplasia típica e infravalorar el carcinoma coexistente.",
+      "subtema": "Hiperplasia endometrial"
+    },
+    {
+      "id": "ap-c2c-289",
+      "enunciado": "En el adenocarcinoma endometrioide del endometrio, ¿de qué depende el grado histológico 1 a 3?",
+      "alternativas": [
+        "Del tamaño y la bilateralidad",
+        "De las células claras en el epitelio",
+        "De la acumulación de p53 en los núcleos",
+        "De la proporción de áreas sólidas",
+        "Del grado de necrosis y hemorragia"
+      ],
+      "respuesta": 3,
+      "pista": "El grado se asigna por arquitectura, comparando dos patrones de crecimiento.",
+      "argumento": "La figura 22.25 muestra el adenocarcinoma endometrioide grado 1 con arquitectura glandular mantenida, el grado 2 con arquitectura glandular mezclada con áreas sólidas y el grado 3 con patrón sólido predominante, de modo que el grado depende de la proporción de áreas sólidas. El tamaño, las células claras, la p53 y la necrosis no definen esta graduación.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap22",
+        "genital_femenino"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 22, diapo 39 (APARATO GENITAL FEMENINO.pptx)",
+      "diapo": "Clase 22, diapo 39",
+      "respuesta_modelo": "Depende de la proporción de patrón sólido frente a la arquitectura glandular conservada.",
+      "palabra_clave": "adenocarcinoma endometrioide, grado histológico",
+      "trampa": "Buscar un marcador molecular o el tamaño, cuando el criterio es arquitectural.",
+      "subtema": "Carcinoma de endometrio"
+    },
+    {
+      "id": "ap-c2c-290",
+      "enunciado": "¿Qué caracteriza al leiomioma uterino, llamado habitualmente mioma?",
+      "alternativas": [
+        "Masa única hemorrágica con mitosis atípicas",
+        "Nódulos blancos, firmes y bien delimitados",
+        "Nódulos blandos amarillos con lípidos",
+        "Proliferación glandular sin estroma interpuesto",
+        "Sarcoma con atipia y células gigantes"
+      ],
+      "respuesta": 1,
+      "pista": "Piense en el aspecto al corte descrito para los tumores de músculo liso benignos.",
+      "argumento": "La figura 22.28 muestra múltiples leiomiomas submucosos, intramurales y subserosos, blancos y firmes al corte, con células de músculo liso fusiformes regulares y bien diferenciadas e hialinización. La masa única hemorrágica con mitosis atípicas y el sarcoma con atipia corresponden al leiomiosarcoma, y los nódulos amarillos con lípidos y la proliferación glandular sin estroma a otros tumores.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap22",
+        "genital_femenino"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P1",
+      "fuente": "Clase 22, diapo 44 (APARATO GENITAL FEMENINO.pptx)",
+      "diapo": "Clase 22, diapo 44",
+      "respuesta_modelo": "Múltiples nódulos blancos, firmes y bien delimitados, submucosos, intramurales o subserosos.",
+      "palabra_clave": "leiomioma, mioma, músculo liso",
+      "trampa": "Confundirlo con el leiomiosarcoma al ver varias lesiones o al pensar en malignidad.",
+      "subtema": "Tumores del miometrio"
+    },
+    {
+      "id": "ap-c2c-291",
+      "enunciado": "Según la clase, ¿de dónde se considera que se originan los leiomiosarcomas uterinos?",
+      "alternativas": [
+        "De la degeneración maligna de un leiomioma previo",
+        "Del epitelio endometrial superficial",
+        "De restos müllerianos embrionarios",
+        "De los vasos linfáticos del miometrio",
+        "De células precursoras del miometrio o estroma"
+      ],
+      "respuesta": 4,
+      "pista": "La diapositiva niega expresamente el origen a partir del tumor benigno.",
+      "argumento": "La diapositiva indica que estas neoplasias malignas infrecuentes tienen su origen, según se cree, en células precursoras del miometrio o del estroma endometrial, no en leiomiomas. Por eso la degeneración maligna de un leiomioma previo es la trampa principal; el epitelio endometrial superficial, los restos müllerianos y los vasos linfáticos no son el origen descrito.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap22",
+        "genital_femenino"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Clase 22, diapo 43 (APARATO GENITAL FEMENINO.pptx)",
+      "diapo": "Clase 22, diapo 43",
+      "respuesta_modelo": "Se originan en células precursoras del miometrio o del estroma endometrial, no en leiomiomas.",
+      "palabra_clave": "leiomiosarcoma, células precursoras, miometrio",
+      "trampa": "Suponer la secuencia clásica de benigno a maligno, que la diapositiva descarta.",
+      "subtema": "Tumores del miometrio"
+    },
+    {
+      "id": "ap-c2c-292",
+      "enunciado": "En el carcinosarcoma uterino, ¿qué se observa habitualmente en la metástasis ganglionar?",
+      "alternativas": [
+        "Solo el componente mesenquimatoso",
+        "Ambos componentes en proporciones iguales",
+        "Casi siempre solo el componente epitelial",
+        "Solo necrosis y hemorragia, sin células",
+        "Elementos heterólogos como cartílago"
+      ],
+      "respuesta": 2,
+      "pista": "Recuerde qué componente del tumor suele colonizar el ganglio, según la figura 22.27.",
+      "argumento": "La figura 22.27B muestra una metástasis ganglionar de carcinosarcoma que solo contiene el componente epitelial, como suele suceder. Por eso no se observan ambos componentes en igual proporción ni solo el mesenquimatoso, la metástasis no es acelular y los elementos heterólogos como el cartílago pertenecen al componente mesenquimatoso del tumor primario.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap22",
+        "genital_femenino"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P3",
+      "fuente": "Clase 22, diapo 42 (APARATO GENITAL FEMENINO.pptx)",
+      "diapo": "Clase 22, diapo 42",
+      "respuesta_modelo": "La metástasis ganglionar suele contener solo el componente epitelial.",
+      "palabra_clave": "carcinosarcoma, metástasis ganglionar, componente epitelial",
+      "trampa": "Esperar que ambos componentes malignos viajen juntos al ganglio.",
+      "subtema": "Carcinoma de endometrio"
+    },
+    {
+      "id": "ap-c2c-293",
+      "enunciado": "En la infección cervical por VPH, ¿dónde se encuentran las cargas víricas más elevadas?",
+      "alternativas": [
+        "En queratinocitos en maduración superficial",
+        "En las células basales del epitelio escamoso",
+        "En el estroma fibroso cervical subyacente",
+        "En las células endocervicales mucinosas",
+        "En los linfocitos del infiltrado peritumoral"
+      ],
+      "respuesta": 0,
+      "pista": "La replicación viral acompaña la maduración celular hacia la superficie del epitelio.",
+      "argumento": "Las cargas víricas más elevadas, medidas por hibridación in situ del ADN de VPH, se encuentran en los queratinocitos en maduración de la mitad superior del epitelio. Las células basales, el estroma, las células endocervicales y los linfocitos no son el sitio de mayor carga viral descrito.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap22",
+        "genital_femenino"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Clase 22, diapo 19 (APARATO GENITAL FEMENINO.pptx)",
+      "diapo": "Clase 22, diapo 19",
+      "respuesta_modelo": "Las mayores cargas de ADN viral están en los queratinocitos en maduración de la mitad superior.",
+      "palabra_clave": "VPH, carga viral, coilocito",
+      "trampa": "Ubicar el virus en la capa basal, donde están las células que se dividen.",
+      "subtema": "Neoplasia intraepitelial cervical"
+    },
+    {
+      "id": "ap-c2c-294",
+      "enunciado": "El carcinoma neuroendocrino de cérvix se parece al carcinoma de células pequeñas del pulmón. ¿Qué lo distingue?",
+      "alternativas": [
+        "Afecta solo a mujeres posmenopáusicas",
+        "Produce metástasis solo por vía linfática",
+        "Carece de atipia nuclear marcada",
+        "Es positivo para VPH de alto riesgo",
+        "Se origina en el epitelio glandular endocervical"
+      ],
+      "respuesta": 3,
+      "pista": "La diferencia que señala la diapositiva es virológica, no morfológica.",
+      "argumento": "La diapositiva señala que el carcinoma neuroendocrino cervical presenta una imagen similar a la del carcinoma de células pequeñas del pulmón, pero se diferencia en que es positivo para VPH de alto riesgo. La edad de presentación, la vía de metástasis, la atipia nuclear y el epitelio de origen no son el criterio de distinción indicado.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap22",
+        "genital_femenino"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Clase 22, diapo 22 (APARATO GENITAL FEMENINO.pptx)",
+      "diapo": "Clase 22, diapo 22",
+      "respuesta_modelo": "Se distingue del carcinoma pulmonar de células pequeñas por su positividad para VPH de alto riesgo.",
+      "palabra_clave": "carcinoma neuroendocrino, VPH de alto riesgo",
+      "trampa": "Separarlos por la morfología, que es justamente la que comparten.",
+      "subtema": "Carcinoma cervical"
+    },
+    {
+      "id": "ap-c2c-295",
+      "enunciado": "¿Qué define al carcinoma adenoescamoso de cérvix?",
+      "alternativas": [
+        "Nidos escamosos con perlas de queratina centrales",
+        "Epitelios malignos glandular y escamoso entremezclados",
+        "Glándulas oscuras con mucina escasa y núcleos grandes",
+        "Células pequeñas con positividad para VPH",
+        "Células claras con glucógeno abundante"
+      ],
+      "respuesta": 1,
+      "pista": "El nombre anticipa dos estirpes epiteliales que coexisten en el mismo tumor.",
+      "argumento": "El carcinoma adenoescamoso está compuesto por epitelios malignos glandular y escamoso entremezclados. Los nidos escamosos con perlas describen el carcinoma epidermoide queratinizante, las glándulas oscuras con mucina escasa el adenocarcinoma, las células pequeñas positivas para VPH el carcinoma neuroendocrino y las células claras con glucógeno el carcinoma de células claras.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap22",
+        "genital_femenino"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Clase 22, diapo 22 (APARATO GENITAL FEMENINO.pptx)",
+      "diapo": "Clase 22, diapo 22",
+      "respuesta_modelo": "La coexistencia de epitelios malignos glandular y escamoso entremezclados.",
+      "palabra_clave": "carcinoma adenoescamoso, cérvix",
+      "trampa": "Elegir el adenocarcinoma por el componente glandular y omitir el escamoso.",
+      "subtema": "Carcinoma cervical"
+    },
+    {
+      "id": "ap-c2c-296",
+      "enunciado": "¿Qué rasgo distingue a la neoplasia intraepitelial vulvar diferenciada, negativa para VPH, de la forma clásica?",
+      "alternativas": [
+        "Células basaloides inmaduras en todo el espesor",
+        "Coilocitos con halos perinucleares extensos",
+        "Infiltración del estroma por nidos tumorales",
+        "Células de Paget en la epidermis",
+        "Maduración superficial con atipia basal"
+      ],
+      "respuesta": 4,
+      "pista": "La forma diferenciada conserva la maduración del epitelio y atipia en la capa basal.",
+      "argumento": "La figura 22.8 muestra la neoplasia intraepitelial vulvar diferenciada con maduración de las capas superficiales, hiperqueratosis y atipia de las células epiteliales basales, sin invasión. Las células basaloides inmaduras a todo espesor y los coilocitos corresponden a la forma clásica asociada a VPH, la infiltración del estroma define un carcinoma invasor y las células de Paget a la enfermedad de Paget.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap22",
+        "genital_femenino"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 22, diapo 10 (APARATO GENITAL FEMENINO.pptx)",
+      "diapo": "Clase 22, diapo 10",
+      "respuesta_modelo": "Conserva la maduración superficial y muestra atipia de las células basales, sin invasión.",
+      "palabra_clave": "NIV diferenciada, VPH negativo, atipia basal",
+      "trampa": "Aplicar el criterio de la forma clásica, células inmaduras a todo espesor, a la lesión diferenciada.",
+      "subtema": "Neoplasia vulvar"
+    },
+    {
+      "id": "ap-c2c-297",
+      "enunciado": "Las células de Paget de la vulva se tiñen con mucicarmín, PAS y azul alciano. ¿Qué otra tinción las identifica frente al epitelio escamoso?",
+      "alternativas": [
+        "Citoqueratina 20 positiva",
+        "Melan-A positiva",
+        "Citoqueratina 7 positiva",
+        "CD30 positiva en la membrana",
+        "S100 positiva y HMB45 positiva"
+      ],
+      "respuesta": 2,
+      "pista": "La diapositiva contrapone una citoqueratina de las células de Paget a la del epitelio escamoso.",
+      "argumento": "La diapositiva señala que las células de Paget expresan citoqueratina 7, a diferencia del epitelio escamoso, y que su citoplasma con mucopolisacáridos se tiñe con PAS, azul alciano o mucicarmín. La citoqueratina 20, Melan-A, CD30, S100 y HMB45 no son los marcadores descritos para estas células.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap22",
+        "genital_femenino"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Clase 22, diapo 13 (APARATO GENITAL FEMENINO.pptx)",
+      "diapo": "Clase 22, diapo 13",
+      "respuesta_modelo": "Expresan citoqueratina 7, además de la positividad para mucopolisacáridos.",
+      "palabra_clave": "enfermedad de Paget, citoqueratina 7",
+      "trampa": "Confundirla con un melanoma vulvar y elegir S100 o HMB45.",
+      "subtema": "Neoplasia vulvar"
+    },
+    {
+      "id": "ap-c2c-298",
+      "enunciado": "En la placenta de una gestación con preeclampsia, ¿qué alteración microscópica refleja la isquemia vellosa?",
+      "alternativas": [
+        "Aumento de los nudos sincitiales",
+        "Menos infartos placentarios",
+        "Hiperplasia del citotrofoblasto velloso",
+        "Fibrosis del estroma con capilares dilatados",
+        "Ausencia de hematomas retroplacentarios"
+      ],
+      "respuesta": 0,
+      "pista": "Es un cambio del trofoblasto que aparece cuando la perfusión está comprometida.",
+      "argumento": "La diapositiva describe alteraciones isquémicas exageradas en las vellosidades coriónicas y el trofoblasto, consistentes en aumento de los nudos sincitiales, junto con infartos más grandes y numerosos, hematomas retroplacentarios y vasos deciduales anómalos. La disminución de infartos, la hiperplasia del citotrofoblasto y la fibrosis con capilares dilatados no corresponden a lo descrito, y los hematomas retroplacentarios son frecuentes, no ausentes.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap22",
+        "genital_femenino"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Clase 22, diapo 85 (APARATO GENITAL FEMENINO.pptx)",
+      "diapo": "Clase 22, diapo 85",
+      "respuesta_modelo": "El aumento de los nudos sincitiales, junto con infartos y hematomas retroplacentarios.",
+      "palabra_clave": "preeclampsia, nudos sincitiales, isquemia placentaria",
+      "trampa": "Elegir la fibrosis con capilares dilatados, que describe la vellosidad normal del tercer trimestre.",
+      "subtema": "Preeclampsia y eclampsia"
+    },
+    {
+      "id": "ap-c2c-299",
+      "enunciado": "En la preeclampsia, ¿qué lesión renal describe la clase?",
+      "alternativas": [
+        "Necrosis tubular aguda con cilindros hemáticos",
+        "Glomerulonefritis con semilunas epiteliales",
+        "Amiloidosis glomerular difusa",
+        "Tumefacción endotelial y depósitos densos",
+        "Necrosis papilar bilateral con obstrucción"
+      ],
+      "respuesta": 3,
+      "pista": "El cambio se ubica en el glomérulo y compromete células endoteliales y mesangiales.",
+      "argumento": "La diapositiva describe glomérulos con tumefacción marcada de las células endoteliales, depósitos densos amorfos en la cara endotelial de la membrana basal y hiperplasia de las células mesangiales, con depósitos de fibrina en la inmunofluorescencia. La necrosis tubular aguda, la glomerulonefritis con semilunas, la amiloidosis y la necrosis papilar no corresponden a las lesiones renales de la preeclampsia.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap22",
+        "genital_femenino"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Clase 22, diapo 86 (APARATO GENITAL FEMENINO.pptx)",
+      "diapo": "Clase 22, diapo 86",
+      "respuesta_modelo": "Tumefacción endotelial, depósitos densos subendoteliales e hiperplasia mesangial, con fibrina.",
+      "palabra_clave": "preeclampsia, glomeruloendoteliosis, riñón",
+      "trampa": "Elegir la necrosis cortical, que aparece solo en casos avanzados con trombosis generalizada.",
+      "subtema": "Preeclampsia y eclampsia"
+    }
+  ]
+}

@@ -1,0 +1,482 @@
+{
+  "version": 1,
+  "titulo": "Anatomía Patológica C2 Clase: 21 Vías urinarias y genital masculino",
+  "preguntas": [
+    {
+      "id": "ap-c2c-255",
+      "enunciado": "En la vejiga se describen dos lesiones precursoras del carcinoma urotelial invasivo.  I) La neoplasia urotelial papilar no invasiva crece hacia la luz y puede progresar a carcinoma papilar infiltrante.  II) El carcinoma urotelial plano in situ muestra un urotelio desorganizado, sin formación de papilas.  III) El carcinoma in situ deriva del papiloma, que pierde su arquitectura y se aplana.  IV) Ambas vías convergen en el carcinoma infiltrante tras cambios genéticos adicionales.  ¿Qué combinación de afirmaciones es correcta?",
+      "alternativas": [
+        "I y II",
+        "I, II y IV",
+        "II y IV",
+        "III y IV",
+        "Todas son correctas"
+      ],
+      "respuesta": 1,
+      "pista": "Separa las dos vías, una exofítica y otra plana, y revisa si el CIS se origina en el papiloma.",
+      "argumento": "I es verdadera: la neoplasia papilar no invasiva crece hacia la luz y puede progresar a carcinoma papilar infiltrante. II es verdadera: el CIS es plano, con urotelio desorganizado y núcleos pleomorfos, sin papilas. III es falsa: la clase subraya que son dos vías paralelas y que el CIS no es una transformación del papiloma; el eje común es no invasivo a invasivo. IV es verdadera: ambas rutas acumulan cambios adicionales y convergen en el cáncer infiltrante. Por eso la combinación correcta es I, II y IV; las demás opciones incluyen III o excluyen algún numeral verdadero.",
+      "tipo": "suficiencia",
+      "tags": [
+        "c2c",
+        "cap21",
+        "vias_urinarias"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 21, diapo 11 (VÍAS URINARIAS INFERIORES.pptx)",
+      "diapo": "Clase 21, diapo 11",
+      "respuesta_modelo": "Son dos vías paralelas: la papilar no invasiva y el CIS plano; ambas acumulan cambios adicionales y convergen en el carcinoma infiltrante, sin que el CIS derive del papiloma.",
+      "palabra_clave": "vías precursoras, papilar, carcinoma in situ",
+      "trampa": "Suponer que el CIS es un estadio evolutivo del papiloma, cuando en realidad son dos rutas independientes.",
+      "subtema": "Neoplasias uroteliales: lesiones precursoras"
+    },
+    {
+      "id": "ap-c2c-256",
+      "enunciado": "En la patogenia del cáncer de vejiga se describen dos rutas: una que parte de la neoplasia urotelial papilar y otra que parte del carcinoma in situ. ¿Qué mutaciones caracterizan a cada ruta?",
+      "alternativas": [
+        "RAS y FGFR3 en la papilar; TP53 y RB en el CIS",
+        "TP53 y RB en la papilar; RAS y FGFR3 en el CIS",
+        "RAS y TP53 en la papilar; FGFR3 y RB en el CIS",
+        "FGFR3 y RB en la papilar; RAS y TP53 en el CIS",
+        "RAS y RB en la papilar; FGFR3 y TP53 en el CIS"
+      ],
+      "respuesta": 0,
+      "pista": "La vía papilar usa receptores y vías de crecimiento; la vía plana, genes de control del ciclo y de apoptosis.",
+      "argumento": "La vía papilar se asocia a mutaciones de RAS y FGFR3, mientras que el carcinoma in situ se asocia a TP53 y RB; ambas convergen en cáncer infiltrante. Las opciones que intercambian los genes entre las vías, o que mezclan un gen de cada una (RAS con TP53, FGFR3 con RB, RAS con RB), describen combinaciones que la clase no plantea.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap21",
+        "vias_urinarias"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 21, diapo 13 (VÍAS URINARIAS INFERIORES.pptx)",
+      "diapo": "Clase 21, diapo 13",
+      "respuesta_modelo": "La ruta papilar se vincula a RAS y FGFR3; la ruta del carcinoma in situ, a TP53 y RB.",
+      "palabra_clave": "FGFR3, TP53, vía molecular",
+      "trampa": "Intercambiar los genes de ambas vías porque ambas terminan en cáncer infiltrante.",
+      "subtema": "Neoplasias uroteliales: vías moleculares"
+    },
+    {
+      "id": "ap-c2c-257",
+      "enunciado": "El carcinoma urotelial plano in situ de la vejiga se contrapone al urotelio normal. ¿Qué rasgo histológico lo define?",
+      "alternativas": [
+        "Frondas papilares delgadas revestidas por urotelio de aspecto normal",
+        "Nódulos sólidos que infiltran el músculo detrusor y la grasa perivesical",
+        "Urotelio desorganizado, plano, con núcleos pleomorfos y muy agrandados",
+        "Glándulas mucinosas con células caliciformes dentro de la lámina propia",
+        "Macrófagos espumosos con cuerpos de Michaelis-Gutmann en la submucosa"
+      ],
+      "respuesta": 2,
+      "pista": "Piensa en la superficie de la lesión, plana o con papilas, y en el aspecto de los núcleos.",
+      "argumento": "El CIS es una lesión plana: el urotelio se desorganiza y muestra numerosas células con núcleos pleomorfos y muy agrandados, sin papilas. Las frondas papilares con urotelio de aspecto normal corresponden al papiloma; los nódulos que infiltran el detrusor, al carcinoma infiltrante; las glándulas mucinosas con caliciformes, a la cistitis glandular; y los macrófagos espumosos con cuerpos de Michaelis-Gutmann, a la malacoplaquia.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap21",
+        "vias_urinarias"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 21, diapo 16 (VÍAS URINARIAS INFERIORES.pptx)",
+      "diapo": "Clase 21, diapo 16",
+      "respuesta_modelo": "El CIS es plano, con urotelio desorganizado y núcleos pleomorfos muy agrandados, sin formación de papilas.",
+      "palabra_clave": "carcinoma in situ, plano, pleomorfismo",
+      "trampa": "Confundir el CIS con una lesión papilar porque ambas son no invasivas.",
+      "subtema": "Neoplasias uroteliales: carcinoma in situ"
+    },
+    {
+      "id": "ap-c2c-258",
+      "enunciado": "La neoplasia papilar de bajo potencial maligno (NUPBPM) se ubica entre el papiloma y el carcinoma papilar. ¿Qué la distingue del carcinoma papilar de bajo grado?",
+      "alternativas": [
+        "Atipia citológica marcada con pérdida completa de la polaridad",
+        "Núcleos hipercromáticos dispersos con figuras mitóticas frecuentes",
+        "Invasión de la lámina propia con nidos celulares irregulares",
+        "Ausencia de células paraguas y de maduración del urotelio",
+        "Mayor densidad celular y urotelio más grueso, sin atipia"
+      ],
+      "respuesta": 4,
+      "pista": "La categoría intermedia conserva un urotelio ordenado pese a ser más grueso y celular.",
+      "argumento": "La NUPBPM muestra un urotelio más grueso y mayor densidad celular, pero sin la atipia marcada del carcinoma. La atipia citológica marcada con pérdida de polaridad corresponde al carcinoma de alto grado; los núcleos hipercromáticos dispersos con mitosis, al carcinoma papilar de bajo grado; la invasión de la lámina propia, a un carcinoma ya infiltrante; y la ausencia de células paraguas y de maduración, al carcinoma de alto grado o al CIS.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap21",
+        "vias_urinarias"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P1",
+      "fuente": "Clase 21, diapo 15 (VÍAS URINARIAS INFERIORES.pptx)",
+      "diapo": "Clase 21, diapo 15",
+      "respuesta_modelo": "La NUPBPM tiene urotelio más grueso y mayor densidad celular, pero mantiene un aspecto ordenado sin atipia marcada.",
+      "palabra_clave": "NUPBPM, bajo potencial maligno, bajo grado",
+      "trampa": "Igualar NUPBPM con carcinoma de bajo grado por su aspecto ordenado.",
+      "subtema": "Neoplasias uroteliales papilares"
+    },
+    {
+      "id": "ap-c2c-259",
+      "enunciado": "La tabla de causas de obstrucción ureteral separa las causas intrínsecas de las extrínsecas. ¿Cuál de las siguientes es una causa extrínseca?",
+      "alternativas": [
+        "Cálculo renal impactado en el uréter",
+        "Coágulo por hematuria masiva",
+        "Estenosis congénita de la unión pieloureteral",
+        "Fibrosis retroperitoneal esclerosante",
+        "Carcinoma urotelial originado en el uréter"
+      ],
+      "respuesta": 3,
+      "pista": "Distingue lo que nace dentro de la vía de lo que la comprime desde fuera.",
+      "argumento": "En la tabla, la fibrosis retroperitoneal esclerosante aparece dentro de la inflamación periureteral, que es una causa extrínseca. El cálculo renal impactado, el coágulo por hematuria masiva, la estenosis congénita de la unión pieloureteral y el carcinoma urotelial del uréter son causas intrínsecas, porque nacen o están dentro de la luz o de la pared ureteral.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap21",
+        "vias_urinarias"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 21, diapo 4 (VÍAS URINARIAS INFERIORES.pptx)",
+      "diapo": "Clase 21, diapo 4",
+      "respuesta_modelo": "La fibrosis retroperitoneal esclerosante es extrínseca; cálculos, coágulos, estenosis y carcinomas uroteliales son intrínsecos.",
+      "palabra_clave": "obstrucción ureteral, intrínseca, extrínseca",
+      "trampa": "Clasificar la fibrosis retroperitoneal como intrínseca por su nombre difuso.",
+      "subtema": "Obstrucción ureteral"
+    },
+    {
+      "id": "ap-c2c-260",
+      "enunciado": "Los cálculos ureterales de 5 mm o menos impactan y producen un cólico renal intenso. ¿Cuál es el mecanismo?",
+      "alternativas": [
+        "Ocluyen la arteria renal y producen infarto del parénquima",
+        "Impactan en los estrechamientos del uréter y lo distienden",
+        "Crecen dentro del parénquima y comprimen la cápsula renal",
+        "Migran por la linfa y obstruyen los ganglios paraaórticos",
+        "Provocan espasmo del esfínter uretral por irritación refleja"
+      ],
+      "respuesta": 1,
+      "pista": "Recuerda dónde se estrecha el uréter y qué le hace el cálculo a la pared.",
+      "argumento": "Los cálculos de 5 mm o menos impactan en los tres estrechamientos del uréter (unión pieloureteral, cruce de los vasos iliacos y entrada a la vejiga), distienden la pared y producen el cólico renal intenso. No ocluyen la arteria renal ni infartan el parénquima, no crecen en el parénquima, no migran por la linfa y no actúan por espasmo reflejo del esfínter.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap21",
+        "vias_urinarias"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P1",
+      "fuente": "Clase 21, diapo 4 (VÍAS URINARIAS INFERIORES.pptx)",
+      "diapo": "Clase 21, diapo 4",
+      "respuesta_modelo": "Impactan en los tres estrechamientos ureterales y distienden la pared, generando cólico renal intenso.",
+      "palabra_clave": "cálculo, estrechamiento ureteral, cólico renal",
+      "trampa": "Atribuir el dolor a irritación refleja del esfínter en vez de a la distensión por impactación.",
+      "subtema": "Obstrucción ureteral: cálculos"
+    },
+    {
+      "id": "ap-c2c-261",
+      "enunciado": "La obstrucción ureteral por lesiones intrínsecas o extrínsecas tiene consecuencias sobre el riñón y la vía. ¿Qué tríada de consecuencias se describe?",
+      "alternativas": [
+        "Hidrouréter, hidronefrosis y pielonefritis",
+        "Hidrouréter, nefroesclerosis y glomerulopatía",
+        "Hidronefrosis, cistitis quística y malacoplaquia",
+        "Pielonefritis, absceso perirrenal y trombosis",
+        "Hidronefrosis, pionefrosis y carcinoma"
+      ],
+      "respuesta": 0,
+      "pista": "Piensa en la dilatación progresiva de uréter y pelvis y en la infección sobreañadida.",
+      "argumento": "La diapositiva enumera hidrouréter, hidronefrosis y pielonefritis como consecuencias de la obstrucción ureteral. Las demás opciones agregan entidades que no figuran en esa lista (nefroesclerosis, glomerulopatía, cistitis quística, malacoplaquia, absceso perirrenal, trombosis, pionefrosis, carcinoma) o sustituyen alguna de las tres consecuencias correctas.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap21",
+        "vias_urinarias"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P1",
+      "fuente": "Clase 21, diapo 2 (VÍAS URINARIAS INFERIORES.pptx)",
+      "diapo": "Clase 21, diapo 2",
+      "respuesta_modelo": "La obstrucción ureteral produce hidrouréter, hidronefrosis y pielonefritis.",
+      "palabra_clave": "hidrouréter, hidronefrosis, pielonefritis",
+      "trampa": "Sumar complicaciones infecciosas o tumorales que la diapositiva no enumera en esa cadena.",
+      "subtema": "Obstrucción ureteral: consecuencias"
+    },
+    {
+      "id": "ap-c2c-262",
+      "enunciado": "¿A qué grupo de edad y sexo afectan predominantemente los tumores de células germinales testiculares?",
+      "alternativas": [
+        "Hombres prepúberes de 1 a 10 años",
+        "Hombres mayores de 60 años",
+        "Hombres caucásicos de 15 a 45 años",
+        "Hombres adolescentes de 10 a 14 años",
+        "Hombres adultos de 45 a 60 años"
+      ],
+      "respuesta": 2,
+      "pista": "Es el tumor maligno más frecuente en hombres jóvenes, con un rango etario acotado.",
+      "argumento": "Los tumores de células germinales afectan predominantemente a hombres caucásicos entre 15 y 45 años y son el tumor maligno más frecuente en ese grupo de edad. Los prepúberes, los mayores de 60 años, los adolescentes de 10 a 14 y los adultos de 45 a 60 no corresponden al rango que destaca la clase.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap21",
+        "vias_urinarias"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P1",
+      "fuente": "Clase 21, diapo 29 (VÍAS URINARIAS INFERIORES.pptx)",
+      "diapo": "Clase 21, diapo 29",
+      "respuesta_modelo": "A hombres caucásicos entre 15 y 45 años, en quienes es el tumor maligno más frecuente.",
+      "palabra_clave": "células germinales, 15 a 45 años, caucásicos",
+      "trampa": "Desplazar el rango hacia la infancia o hacia la vejez por confundirlo con otros tumores testiculares.",
+      "subtema": "Tumores testiculares: células germinales"
+    },
+    {
+      "id": "ap-c2c-263",
+      "enunciado": "El seminoma testicular tiene un aspecto macroscópico y microscópico característico. ¿Cuál descripción corresponde?",
+      "alternativas": [
+        "Masa heterogénea con focos extensos de hemorragia y necrosis",
+        "Masa quística con cartílago y epitelio escamoso bien maduro",
+        "Tumor pequeño, muy hemorrágico, con dos poblaciones celulares",
+        "Masa lobulada homogénea, pálida, sin hemorragia ni necrosis",
+        "Masa amarillenta y blanda con macrófagos espumosos y detritos"
+      ],
+      "respuesta": 3,
+      "pista": "Distingue una masa pálida y uniforme de una masa abigarrada con sangre y necrosis.",
+      "argumento": "El seminoma forma una masa lobulada, homogénea, blanco grisácea, habitualmente sin hemorragia ni necrosis, con finos tabiques fibrosos que contienen linfocitos. La masa heterogénea con hemorragia y necrosis corresponde al carcinoma embrionario; la masa quística con cartílago y epitelio escamoso, al teratoma; el tumor pequeño y hemorrágico con dos poblaciones, al coriocarcinoma; y la masa amarillenta con macrófagos espumosos no describe un tumor germinal testicular.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap21",
+        "vias_urinarias"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 21, diapo 31 (VÍAS URINARIAS INFERIORES.pptx)",
+      "diapo": "Clase 21, diapo 31",
+      "respuesta_modelo": "El seminoma es una masa lobulada, homogénea y pálida, con tabiques linfocíticos y sin hemorragia ni necrosis.",
+      "palabra_clave": "seminoma, masa homogénea, tabiques linfocíticos",
+      "trampa": "Asignarle al seminoma la hemorragia y necrosis que caracterizan al carcinoma embrionario.",
+      "subtema": "Tumores testiculares: seminoma"
+    },
+    {
+      "id": "ap-c2c-264",
+      "enunciado": "El carcinoma embrionario y el seminoma son tumores germinales puros, pero difieren en morfología e inmunohistoquímica. ¿Qué rasgo separa al carcinoma embrionario del seminoma?",
+      "alternativas": [
+        "Es homogéneo y pálido, con finos tabiques fibrosos ricos en linfocitos",
+        "Heterogéneo por hemorragia y necrosis, positivo para citoqueratina",
+        "Muestra células con citoplasma claro y núcleos uniformes",
+        "Se tiñe con KIT y podoplanina y es negativo para citoqueratina",
+        "Produce masas lobuladas que no atraviesan la túnica albugínea"
+      ],
+      "respuesta": 1,
+      "pista": "Fíjate en la heterogeneidad macroscópica y en el perfil de citoqueratina y KIT.",
+      "argumento": "El carcinoma embrionario es heterogéneo por focos de hemorragia y necrosis, con células anaplásicas, y se tiñe con OCT3/4 y citoqueratina, pero no con KIT ni podoplanina. El patrón homogéneo y pálido con tabiques linfocíticos, las células de citoplasma claro y núcleos uniformes, la positividad para KIT y podoplanina y las masas lobuladas que respetan la túnica albugínea corresponden al seminoma.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap21",
+        "vias_urinarias"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P1",
+      "fuente": "Clase 21, diapo 34 (VÍAS URINARIAS INFERIORES.pptx)",
+      "diapo": "Clase 21, diapo 34",
+      "respuesta_modelo": "El carcinoma embrionario es heterogéneo, hemorrágico y necrótico, positivo para citoqueratina y negativo para KIT y podoplanina, al revés que el seminoma.",
+      "palabra_clave": "carcinoma embrionario, citoqueratina, KIT",
+      "trampa": "Quedarse con la positividad para OCT3/4, que comparten ambos tumores.",
+      "subtema": "Tumores testiculares: carcinoma embrionario"
+    },
+    {
+      "id": "ap-c2c-265",
+      "enunciado": "El coriocarcinoma primario de testículo se compone de dos poblaciones celulares íntimamente yuxtapuestas. ¿Cuáles son y qué hormona produce la población sincitial?",
+      "alternativas": [
+        "Células de Sertoli y de Leydig; producen testosterona y estrógenos",
+        "Seminoma y carcinoma embrionario; producen AFP y hCG",
+        "Sincitiotrofoblasto y células gigantes; producen alfafetoproteína",
+        "Citotrofoblasto y trofoblasto intermedio; producen lactógeno",
+        "Sincitiotrofoblasto y citotrofoblasto; el sincitio produce hCG"
+      ],
+      "respuesta": 4,
+      "pista": "Identifica la población multinucleada productora de gonadotropina coriónica.",
+      "argumento": "El coriocarcinoma combina sincitiotrofoblasto, multinucleado y productor de hCG, con citotrofoblasto, mononucleado y de bordes definidos; suele ser pequeño, con hemorragia y necrosis intensas. Las células de Sertoli y Leydig son tumores del estroma; la pareja seminoma con carcinoma embrionario no define al coriocarcinoma; el sincitio con células gigantes y AFP no corresponde; y el trofoblasto intermedio con lactógeno no es la población descrita.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap21",
+        "vias_urinarias"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 21, diapo 37 (VÍAS URINARIAS INFERIORES.pptx)",
+      "diapo": "Clase 21, diapo 37",
+      "respuesta_modelo": "Lo componen sincitiotrofoblasto, que produce hCG, y citotrofoblasto; el tumor suele ser pequeño y muy hemorrágico.",
+      "palabra_clave": "coriocarcinoma, sincitiotrofoblasto, hCG",
+      "trampa": "Atribuir la hCG a las células citotrofoblásticas o confundir las poblaciones con las del seminoma.",
+      "subtema": "Tumores testiculares: coriocarcinoma"
+    },
+    {
+      "id": "ap-c2c-266",
+      "enunciado": "En el teratoma pospuberal del testículo puede aparecer un tumor maligno de células no germinales. ¿Qué implica esa transformación somática?",
+      "alternativas": [
+        "Una neoplasia que responde mejor al tratamiento sistémico habitual",
+        "La pérdida del isocromosoma 12p y un nuevo origen independiente",
+        "Tumor secundario quimiorresistente, clonal con el teratoma previo",
+        "Una variante del seminoma con células sincitiotrofoblásticas",
+        "Un tumor benigno que solo requiere observación periódica"
+      ],
+      "respuesta": 2,
+      "pista": "Piensa en un tumor dentro del tumor y en su respuesta al tratamiento sistémico.",
+      "argumento": "La transformación maligna de tipo somático genera un carcinoma, sarcoma u otro tumor no germinal dentro del teratoma; es quimiorresistente, conserva el isocromosoma 12p y demuestra relación clonal con el teratoma previo, de modo que la resección es la única opción curativa. Las otras opciones niegan la quimiorresistencia, afirman pérdida del isocromosoma 12p, lo confunden con una variante del seminoma o lo describen como lesión benigna.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap21",
+        "vias_urinarias"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Clase 21, diapo 39 (VÍAS URINARIAS INFERIORES.pptx)",
+      "diapo": "Clase 21, diapo 39",
+      "respuesta_modelo": "Es un tumor secundario quimiorresistente, clonal con el teratoma previo y que conserva el isocromosoma 12p.",
+      "palabra_clave": "teratoma, transformación somática, quimiorresistencia",
+      "trampa": "Suponer que el tumor secundario hereda la quimiosensibilidad del tumor germinal original.",
+      "subtema": "Tumores testiculares: teratoma"
+    },
+    {
+      "id": "ap-c2c-267",
+      "enunciado": "La hiperplasia benigna de próstata se distingue del adenocarcinoma por su topografía y su histología. ¿Cuál descripción corresponde a la HBP?",
+      "alternativas": [
+        "Nódulos en la zona de transición, con dos capas conservadas",
+        "Nódulos en la zona periférica, con una sola capa epitelial",
+        "Glándulas pequeñas y aglomeradas, sin células basales",
+        "Láminas sólidas de células malignas sin formación de glándulas",
+        "Glándulas cribiformes que infiltran el tejido periprostático"
+      ],
+      "respuesta": 0,
+      "pista": "Ubica la lesión en la zona de transición y cuenta las capas celulares.",
+      "argumento": "La HBP afecta la zona de transición, forma nódulos y conserva las dos capas celulares: una interna secretora y una externa basal. La zona periférica con una sola capa, las glándulas pequeñas y aglomeradas sin basales, las láminas sólidas sin glándulas y las glándulas cribiformes infiltrantes corresponden al adenocarcinoma o a sus patrones de alto grado.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap21",
+        "vias_urinarias"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 21, diapo 43 (VÍAS URINARIAS INFERIORES.pptx)",
+      "diapo": "Clase 21, diapo 43",
+      "respuesta_modelo": "La HBP forma nódulos en la zona de transición y conserva las capas secretora y basal.",
+      "palabra_clave": "HBP, zona de transición, células basales",
+      "trampa": "Ubicar la HBP en la zona periférica, que es el asiento del adenocarcinoma.",
+      "subtema": "Próstata: hiperplasia benigna"
+    },
+    {
+      "id": "ap-c2c-268",
+      "enunciado": "El adenocarcinoma de próstata habitual o acinar tiene una topografía y un patrón histológico propios. ¿Cuál descripción corresponde?",
+      "alternativas": [
+        "Zona de transición anterior, con glándulas de dos capas celulares",
+        "Zona central, con nódulos fibromusculares y glándulas dilatadas",
+        "Zona periférica, con glándulas grandes y pliegues papilares",
+        "Zona periférica posterior, con glándulas sin células basales",
+        "Zona de transición, con infiltración perineural y células basales"
+      ],
+      "respuesta": 3,
+      "pista": "Ubica el tumor en la periferia posterior y busca la capa celular que falta.",
+      "argumento": "El adenocarcinoma acinar surge en la zona periférica en cerca del 70% de los casos, de localización posterior, con glándulas pequeñas revestidas por una sola capa y sin células basales. La zona de transición con dos capas corresponde a la HBP; la zona central con nódulos fibromusculares es una descripción de hiperplasia; las glándulas grandes con pliegues papilares son benignas; y la infiltración perineural con células basales mezcla un rasgo maligno con uno benigno.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap21",
+        "vias_urinarias"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 21, diapo 45 (VÍAS URINARIAS INFERIORES.pptx)",
+      "diapo": "Clase 21, diapo 45",
+      "respuesta_modelo": "Surge en la zona periférica posterior, con glándulas pequeñas de una sola capa y sin células basales.",
+      "palabra_clave": "adenocarcinoma, zona periférica, células basales",
+      "trampa": "Aceptar la opción que menciona infiltración perineural junto con células basales, que son incompatibles.",
+      "subtema": "Próstata: adenocarcinoma"
+    },
+    {
+      "id": "ap-c2c-269",
+      "enunciado": "En la gradación de Gleason del adenocarcinoma de próstata, ¿qué arquitectura define al patrón 5?",
+      "alternativas": [
+        "Glándulas cribiformes, mal formadas o fusionadas entre sí",
+        "Láminas, cordones, células aisladas, nidos sólidos o necrosis",
+        "Glándulas discretas, bien formadas y de tamaño uniforme",
+        "Glándulas adosadas de tamaño uniforme con una sola capa",
+        "Glándulas ramificadas con papilas y células basales bien intactas"
+      ],
+      "respuesta": 1,
+      "pista": "Pregúntate si aún se reconocen glándulas o solo hay sábanas y necrosis.",
+      "argumento": "El patrón 5 se define por láminas, cordones, células aisladas, nidos sólidos o necrosis, sin glándulas identificables. El patrón 4 corresponde a glándulas cribiformes, mal formadas o fusionadas; los patrones 1 a 3, a glándulas discretas y bien formadas, adosadas o de tamaño uniforme; y las glándulas ramificadas con papilas y basales intactas no corresponden a ningún patrón de Gleason.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap21",
+        "vias_urinarias"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 21, diapo 55 (VÍAS URINARIAS INFERIORES.pptx)",
+      "diapo": "Clase 21, diapo 55",
+      "respuesta_modelo": "El patrón 5 son láminas, cordones, células aisladas, nidos sólidos o necrosis, sin glándulas identificables.",
+      "palabra_clave": "Gleason 5, láminas, necrosis",
+      "trampa": "Asignar al patrón 5 las glándulas cribiformes o fusionadas, que son el patrón 4.",
+      "subtema": "Próstata: gradación de Gleason"
+    },
+    {
+      "id": "ap-c2c-270",
+      "enunciado": "El condiloma acuminado del pene es una lesión benigna asociada al VPH. ¿Qué hallazgo histológico la caracteriza?",
+      "alternativas": [
+        "Disqueratosis con mitosis atípicas por encima de la capa basal",
+        "Células gigantes multinucleadas con inclusiones eosinófilas",
+        "Pérdida de la maduración ordenada del epitelio escamoso",
+        "Infiltración de la submucosa por linfocitos y eosinófilos",
+        "Coilocitosis, es decir, vacuolización citoplásmica perinuclear"
+      ],
+      "respuesta": 4,
+      "pista": "Busca el cambio citoplásmico perinuclear típico del VPH.",
+      "argumento": "El condiloma acuminado muestra coilocitosis, la vacuolización citoplásmica perinuclear característica del VPH, sobre un epitelio con maduración ordenada conservada. La disqueratosis con mitosis atípicas por encima de la basal corresponde a la enfermedad de Bowen; las células gigantes multinucleadas con inclusiones sugieren herpes; la pérdida de maduración y la infiltración inflamatoria no son el rasgo distintivo del condiloma.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap21",
+        "vias_urinarias"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P1",
+      "fuente": "Clase 21, diapo 19 (VÍAS URINARIAS INFERIORES.pptx)",
+      "diapo": "Clase 21, diapo 19",
+      "respuesta_modelo": "La coilocitosis o vacuolización citoplásmica perinuclear, con maduración epitelial conservada.",
+      "palabra_clave": "condiloma, coilocitosis, VPH",
+      "trampa": "Confundir el condiloma con la enfermedad de Bowen por ambas ser lesiones virales del pene.",
+      "subtema": "Pene: condiloma acuminado"
+    },
+    {
+      "id": "ap-c2c-271",
+      "enunciado": "En el carcinoma epidermoide de pene, la clasificación de la OMS separa variantes relacionadas y no relacionadas con el VPH. ¿Qué combinación de relación viral y grado corresponde al verrugoso y al basaloide?",
+      "alternativas": [
+        "Verrugoso VPH positivo y grado 1; basaloide VPH negativo y grado 3",
+        "Verrugoso VPH negativo y grado 3; basaloide VPH positivo y grado 1",
+        "Verrugoso VPH negativo y grado 1; basaloide VPH positivo y grado 3",
+        "Verrugoso y basaloide VPH negativos, ambos de grado 1 y bien diferenciados",
+        "Verrugoso y basaloide VPH positivos, ambos de grado 3 y poco diferenciados"
+      ],
+      "respuesta": 2,
+      "pista": "Cruza cada variante con su relación con el VPH y con su grado histológico.",
+      "argumento": "El carcinoma verrugoso es una variante exofítica, bien diferenciada de grado 1, no relacionada con el VPH, que infiltra localmente pero rara vez metastatiza. El basaloide sí se relaciona con el VPH, tiene células pequeñas hipercromáticas, invasión destructiva, curso agresivo y grado 3. Las opciones que invierten la relación viral o el grado, y las que atribuyen a ambos la misma relación con el VPH y el mismo grado, son falsas.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap21",
+        "vias_urinarias"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P1",
+      "fuente": "Clase 21, diapo 22 (VÍAS URINARIAS INFERIORES.pptx)",
+      "diapo": "Clase 21, diapo 22",
+      "respuesta_modelo": "Verrugoso: VPH negativo, grado 1, poco metastásico. Basaloide: VPH positivo, grado 3, agresivo.",
+      "palabra_clave": "carcinoma verrugoso, basaloide, VPH",
+      "trampa": "Suponer que todas las variantes del carcinoma epidermoide de pene son VPH positivas.",
+      "subtema": "Pene: carcinoma epidermoide"
+    }
+  ]
+}

@@ -1,0 +1,566 @@
+{
+  "version": 1,
+  "titulo": "Anatomía Patológica C2 Clase: 14 Eritrocitos y trastornos hemorrágicos",
+  "preguntas": [
+    {
+      "id": "ap-c2c-086",
+      "enunciado": "En la práctica clínica, ¿con qué parámetros de laboratorio se establece una anemia?",
+      "alternativas": [
+        "Descenso del recuento de reticulocitos y del VCM",
+        "Aumento del hematocrito con hemoglobina normal",
+        "Descenso de leucocitos y de plaquetas",
+        "Descenso del hematocrito y de la hemoglobina",
+        "Aumento aislado del volumen corpuscular medio"
+      ],
+      "respuesta": 3,
+      "pista": "La diapositiva define la anemia por la masa eritrocitaria, pero agrega qué se mide en la práctica diaria.",
+      "argumento": "La clase define la anemia como la reducción de la masa total de eritrocitos circulantes bajo los límites normales y precisa que en la práctica se usa la reducción del hematocrito y de la concentración de hemoglobina, porque la masa eritrocitaria no se mide de forma directa. Bajar el recuento de reticulocitos y el VCM no define anemia: los reticulocitos miden la respuesta medular y el VCM clasifica el tipo de anemia. Hematocrito alto con hemoglobina normal corresponde a hemoconcentración, no a anemia. Descenso de leucocitos y de plaquetas describe leucopenia y trombocitopenia. El VCM alto aislado es un rasgo morfológico macrocítico, no el criterio diagnóstico.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap14",
+        "eritrocitos"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P1",
+      "fuente": "Clase 14, diapo 2 (TRASTORNOS DE LOS ERITROCITOS Y TRASTORNOS HEMORRAGICOS.pptx)",
+      "diapo": "Clase 14, diapo 2",
+      "respuesta_modelo": "Se usa el descenso del hematocrito y de la concentración de hemoglobina, porque la masa eritrocitaria total no se mide en la práctica.",
+      "palabra_clave": "anemia, hematocrito, hemoglobina",
+      "trampa": "Confundir la definición fisiopatológica (masa eritrocitaria) con los parámetros que efectivamente se usan.",
+      "subtema": "Definición y clasificación de anemia"
+    },
+    {
+      "id": "ap-c2c-087",
+      "enunciado": "En la esferocitosis hereditaria, ¿qué proteínas del esqueleto de membrana del eritrocito están comprometidas?",
+      "alternativas": [
+        "Espectrina, anquirina, banda 3 y banda 4.2",
+        "Glucoforina A, glucoforina C y canal de calcio",
+        "Canal de calcio, ATPasa y acuaporina 1",
+        "Hemoglobina, haptoglobina y transferrina",
+        "Ferroportina 1, DMT1 y hefaestina"
+      ],
+      "respuesta": 0,
+      "pista": "Las proteínas que unen la bicapa lipídica con el citoesqueleto son las que fallan; las glucoforinas no sostienen esa unión.",
+      "argumento": "La figura de la clase muestra que las mutaciones afectan a la α-espectrina, la β-espectrina, la anquirina, la banda 4.2 o la banda 3, y que al debilitarse sus interacciones el eritrocito pierde fragmentos de membrana y se convierte en esferocito. Las glucoforinas son glucoproteínas de superficie y no forman parte del esqueleto que mantiene la forma. El canal de calcio, la ATPasa y la acuaporina 1 son proteínas de transporte. La hemoglobina, la haptoglobina y la transferrina no son proteínas de membrana eritrocítica. La ferroportina 1, DMT1 y la hefaestina son transportadores del hierro en el enterocito duodenal.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap14",
+        "eritrocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Clase 14, diapo 10 (TRASTORNOS DE LOS ERITROCITOS Y TRASTORNOS HEMORRAGICOS.pptx)",
+      "diapo": "Clase 14, diapo 10",
+      "respuesta_modelo": "Espectrina α y β, anquirina, banda 4.2 y banda 3: su mutación debilita la unión con la bicapa y produce pérdida de membrana.",
+      "palabra_clave": "espectrina, anquirina, banda 3",
+      "trampa": "Incluir glucoforinas o proteínas de transporte creyendo que cualquier proteína de membrana sirve.",
+      "subtema": "Esferocitosis hereditaria"
+    },
+    {
+      "id": "ap-c2c-088",
+      "enunciado": "En la fisiopatología de la esferocitosis hereditaria, ¿qué consecuencia sigue a la pérdida de membrana del eritrocito?",
+      "alternativas": [
+        "Mayor relación superficie-volumen y mayor deformabilidad",
+        "Aumento del volumen celular con membrana estable",
+        "Pérdida de hemoglobina con membrana conservada",
+        "Aumento de la deformabilidad con atrapamiento hepático",
+        "Menor relación superficie-volumen y menor deformabilidad"
+      ],
+      "respuesta": 4,
+      "pista": "La célula pierde membrana sin perder volumen: piense qué le pasa a la relación entre superficie y volumen.",
+      "argumento": "La secuencia de la figura es: defecto primario del esqueleto, menor estabilidad de la membrana, pérdida de membrana, descenso de la relación superficie-volumen (esferocitosis), menor deformabilidad, atrapamiento esplénico, eritroestasia con caída de glucosa y pH y, finalmente, fagocitosis y hemólisis extravascular. Las opciones que aumentan la relación superficie-volumen o la deformabilidad invierten la dirección del cambio. El aumento del volumen con membrana estable no es el mecanismo. La pérdida de hemoglobina no es el evento inicial, sino la pérdida de membrana. El atrapamiento ocurre en el bazo y no en el hígado.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap14",
+        "eritrocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Clase 14, diapo 11 (TRASTORNOS DE LOS ERITROCITOS Y TRASTORNOS HEMORRAGICOS.pptx)",
+      "diapo": "Clase 14, diapo 11",
+      "respuesta_modelo": "La pérdida de membrana reduce la relación superficie-volumen, lo que da la forma esférica, disminuye la deformabilidad y lleva al atrapamiento esplénico.",
+      "palabra_clave": "superficie-volumen, deformabilidad, eritroestasia",
+      "trampa": "Elegir la opción que aumenta la deformabilidad, sin notar que el esferocito es justamente menos deformable.",
+      "subtema": "Esferocitosis hereditaria"
+    },
+    {
+      "id": "ap-c2c-089",
+      "enunciado": "En la drepanocitosis, ¿qué efecto tiene la desoxigenación de la hemoglobina S dentro del eritrocito?",
+      "alternativas": [
+        "Oxida el hierro y forma metahemoglobina estable",
+        "Polimeriza y deforma la célula de forma irreversible",
+        "Aumenta la afinidad por el oxígeno y la deformabilidad",
+        "Libera potasio y calcio al exterior celular",
+        "Impide la formación de polímeros y la hemólisis"
+      ],
+      "respuesta": 1,
+      "pista": "La mutación puntual de la β-globina favorece el ensamblaje de la hemoglobina desoxigenada; siga esa cadena y no la invierta.",
+      "argumento": "La clase describe la drepanocitosis como una mutación puntual de la β-globina que promueve la polimerización de la hemoglobina desoxigenada y así distorsiona el eritrocito, produce anemia hemolítica, obstrucción microvascular y lesión isquémica. En la figura, la desoxigenación lleva al polímero, con salida de K⁺ y agua y entrada de Ca²⁺, deshidratación, daño de membrana y cambio falciforme irreversible. La oxidación del hierro con metahemoglobina es otro mecanismo. El aumento de la afinidad por el oxígeno corresponde a hemoglobinas mutantes de la tabla de policitemia. La salida de calcio está invertida: el Ca²⁺ entra a la célula. Impedir la polimerización es lo contrario de lo que ocurre.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap14",
+        "eritrocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 14, diapo 14 (TRASTORNOS DE LOS ERITROCITOS Y TRASTORNOS HEMORRAGICOS.pptx)",
+      "diapo": "Clase 14, diapo 14",
+      "respuesta_modelo": "La desoxigenación hace polimerizar la HbS, lo que distorsiona el eritrocito y produce hemólisis y oclusión microvascular.",
+      "palabra_clave": "HbS, polimerización, desoxigenación",
+      "trampa": "Confundir el movimiento iónico: sale K⁺ y agua, pero el Ca²⁺ entra.",
+      "subtema": "Drepanocitosis"
+    },
+    {
+      "id": "ap-c2c-090",
+      "enunciado": "En el adulto con drepanocitosis, ¿qué lesión cutánea produce el estancamiento vascular de los tejidos subcutáneos?",
+      "alternativas": [
+        "Petequias en las extremidades",
+        "Telangiectasias mucocutáneas",
+        "Úlceras crónicas en las piernas",
+        "Nódulos subcutáneos dolorosos",
+        "Pápulas pruriginosas diseminadas en el tronco"
+      ],
+      "respuesta": 2,
+      "pista": "La diapositiva describe una complicación del adulto por estasis en el tejido subcutáneo, poco frecuente en niños.",
+      "argumento": "La morfología de la drepanocitosis señala que en los pacientes adultos el estancamiento vascular de los tejidos subcutáneos produce úlceras en las piernas, complicación rara en niños. Las petequias traducen trombocitopenia, no estasis. Las telangiectasias mucocutáneas corresponden a la telangiectasia hemorrágica hereditaria, un trastorno de la pared vascular. Los nódulos subcutáneos dolorosos no aparecen descritos en la diapositiva. Las pápulas pruriginosas sugieren una reacción alérgica o medicamentosa.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap14",
+        "eritrocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P3",
+      "fuente": "Clase 14, diapo 15 (TRASTORNOS DE LOS ERITROCITOS Y TRASTORNOS HEMORRAGICOS.pptx)",
+      "diapo": "Clase 14, diapo 15",
+      "respuesta_modelo": "Úlceras crónicas de las piernas por estancamiento vascular subcutáneo, típicas del adulto y raras en el niño.",
+      "palabra_clave": "úlceras de pierna, estasis vascular",
+      "trampa": "Atribuir las petequias a la drepanocitosis cuando en realidad expresan trombocitopenia.",
+      "subtema": "Drepanocitosis"
+    },
+    {
+      "id": "ap-c2c-091",
+      "enunciado": "¿Qué diferencia molecular separa a la α-talasemia de la β-talasemia?",
+      "alternativas": [
+        "La α por deleciones génicas y la β por mutaciones puntuales",
+        "La α por mutaciones puntuales y la β por deleciones génicas",
+        "Ambas por deleciones de los genes de globina",
+        "La α por el gen de la espectrina y la β por el de la anquirina",
+        "Ambas por mutaciones del cromosoma X"
+      ],
+      "respuesta": 0,
+      "pista": "Una de las dos se explica por pérdida de genes completos y la otra por cambios de una sola base que alteran el procesamiento del ARNm.",
+      "argumento": "La tabla de clasificación de la talasemia indica que la α-talasemia se debe principalmente a deleciones génicas (portador silente con pérdida de un gen, rasgo con dos, enfermedad HbH con tres e hidropesía fetal con los cuatro) y que la β-talasemia se debe a muchas mutaciones puntuales que producen defectos de transcripción, corte y empalme o traducción del ARNm de la β-globina. La opción que invierte ambas es el error clásico. Decir que ambas son por deleción borra la diferencia que la tabla explicita. La espectrina y la anquirina pertenecen a la esferocitosis hereditaria. El cromosoma X corresponde al déficit de G6PD y a las hemofilias.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap14",
+        "eritrocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Clase 14, diapo 21 (TRASTORNOS DE LOS ERITROCITOS Y TRASTORNOS HEMORRAGICOS.pptx)",
+      "diapo": "Clase 14, diapo 21",
+      "respuesta_modelo": "La α-talasemia se debe sobre todo a deleciones génicas y la β-talasemia a mutaciones puntuales que afectan la transcripción, el corte y empalme o la traducción.",
+      "palabra_clave": "deleción génica, mutación puntual, globina",
+      "trampa": "Invertir los mecanismos: asignar las mutaciones puntuales a la α y las deleciones a la β.",
+      "subtema": "Talasemias"
+    },
+    {
+      "id": "ap-c2c-092",
+      "enunciado": "En la β-talasemia mayor el recuento de reticulocitos está elevado, pero es menor de lo esperado para la intensidad de la anemia. ¿Qué lo explica?",
+      "alternativas": [
+        "La hemorragia crónica con pérdida de hierro",
+        "La falta de eritropoyetina por el daño renal crónico asociado",
+        "La destrucción esplénica de los reticulocitos circulantes",
+        "La eritropoyesis ineficaz con muerte de precursores en médula",
+        "La ausencia de respuesta medular a la eritropoyetina"
+      ],
+      "respuesta": 3,
+      "pista": "El problema no está en la señal de la eritropoyetina, sino en lo que les ocurre a los precursores dentro de la médula.",
+      "argumento": "La morfología de la talasemia explica que el recuento de reticulocitos está elevado, pero es menor de lo esperado para la anemia, porque la eritropoyesis es ineficaz: los agregados insolubles de α-globina dañan los precursores y la mayoría muere en la médula, como muestra la figura de patogenia. La hemorragia crónica con ferropenia es otro mecanismo de anemia y no el de la talasemia. La falta de eritropoyetina por daño renal corresponde a la anemia de la insuficiencia renal. La destrucción esplénica de reticulocitos no es la explicación que da la clase. La ausencia de respuesta medular contradice el aumento de eritropoyetina y la hiperplasia eritroide descritos.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap14",
+        "eritrocitos"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Clase 14, diapo 22 (TRASTORNOS DE LOS ERITROCITOS Y TRASTORNOS HEMORRAGICOS.pptx)",
+      "diapo": "Clase 14, diapo 22",
+      "respuesta_modelo": "La eritropoyesis ineficaz: la mayoría de los eritroblastos muere en la médula por los agregados de α-globina, así que la reticulocitosis no alcanza lo esperado.",
+      "palabra_clave": "eritropoyesis ineficaz, reticulocitos, agregados de α-globina",
+      "trampa": "Suponer falla de la eritropoyetina cuando la médula sí responde y está hiperplásica.",
+      "subtema": "Talasemias"
+    },
+    {
+      "id": "ap-c2c-093",
+      "enunciado": "En la anemia megaloblástica la médula ósea es hipercelular, pero la sangre muestra pancitopenia. ¿Qué lo explica?",
+      "alternativas": [
+        "Fibrosis medular con reemplazo por tejido colágeno",
+        "Apoptosis de precursores por falla de la síntesis de ADN",
+        "Aumento de la destrucción periférica de los eritrocitos maduros",
+        "Hipoplasia medular con pérdida de células madre",
+        "Secuestro esplénico de las tres series hematopoyéticas"
+      ],
+      "respuesta": 1,
+      "pista": "La médula está llena de precursores grandes, pero muchos no llegan a madurar; revise qué les ocurre dentro de la médula.",
+      "argumento": "La morfología de la anemia megaloblástica describe una médula intensamente hipercelular por el aumento de precursores, pero la perturbación de la síntesis de ADN hace que la mayoría sufra apoptosis en la médula, ejemplo de hematopoyesis ineficaz, y ello provoca pancitopenia. La fibrosis con reemplazo medular corresponde a un proceso mieloptísico. La destrucción periférica de eritrocitos maduros es hemólisis y no explica por sí sola la pancitopenia. La hipoplasia con pérdida de células madre es la anemia aplásica. El secuestro esplénico produce consumo periférico, no hipercelularidad medular con apoptosis.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap14",
+        "eritrocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 14, diapo 28 (TRASTORNOS DE LOS ERITROCITOS Y TRASTORNOS HEMORRAGICOS.pptx)",
+      "diapo": "Clase 14, diapo 28",
+      "respuesta_modelo": "La hematopoyesis ineficaz: los precursores proliferan pero mueren por apoptosis en la médula, de modo que la producción útil cae.",
+      "palabra_clave": "hematopoyesis ineficaz, apoptosis, pancitopenia",
+      "trampa": "Elegir hipoplasia medular por la pancitopenia, sin notar que aquí la médula es hipercelular.",
+      "subtema": "Anemias por descenso de la eritropoyesis"
+    },
+    {
+      "id": "ap-c2c-094",
+      "enunciado": "¿Qué alteración del sistema nervioso explica la paraparesia espástica y la ataxia sensorial de la anemia perniciosa?",
+      "alternativas": [
+        "Degeneración de las neuronas del asta anterior",
+        "Infartos lacunares por microangiopatía trombótica",
+        "Desmielinización de los nervios craneales bajos",
+        "Neuropatía axonal periférica por depósito de hierro en el nervio",
+        "Desmielinización de cordones posteriores y laterales medulares"
+      ],
+      "respuesta": 4,
+      "pista": "El daño neurológico de la anemia perniciosa se localiza en la médula espinal, no en la periferia ni en el encéfalo.",
+      "argumento": "La morfología de la anemia perniciosa describe desmielinización de los tractos dorsal y lateral de la médula espinal, en ocasiones seguida de pérdida de axones, lo que produce paraparesia espástica, ataxia sensorial y parestesias graves en las extremidades inferiores; los cambios también pueden aparecer sin signos hematológicos claros. La degeneración del asta anterior corresponde a enfermedad de motoneurona. Los infartos lacunares son vasculares. La desmielinización de nervios craneales no es la lesión descrita. El depósito de hierro daña corazón, hígado y páncreas en la sobrecarga férrica, no produce esta neuropatía.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap14",
+        "eritrocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 14, diapo 32 (TRASTORNOS DE LOS ERITROCITOS Y TRASTORNOS HEMORRAGICOS.pptx)",
+      "diapo": "Clase 14, diapo 32",
+      "respuesta_modelo": "Desmielinización de los cordones posteriores y laterales de la médula espinal, con pérdida axonal secundaria.",
+      "palabra_clave": "cordones posteriores, desmielinización, B12",
+      "trampa": "Ubicar la lesión en los nervios periféricos cuando el compromiso principal es medular.",
+      "subtema": "Anemias por descenso de la eritropoyesis"
+    },
+    {
+      "id": "ap-c2c-095",
+      "enunciado": "¿Qué hallazgo de la médula ósea tiene valor diagnóstico en la ferropenia?",
+      "alternativas": [
+        "Aumento de la celularidad con predominio de precursores linfoides",
+        "Hiperplasia de megacariocitos con núcleos lobulados",
+        "Ausencia de hierro teñible en los macrófagos con azul de Prusia",
+        "Presencia de macrófagos cargados de hemosiderina",
+        "Infiltración por células plasmáticas y linfocitos"
+      ],
+      "respuesta": 2,
+      "pista": "El dato no está en el número de precursores, sino en el hierro de depósito que se tiñe en el frotis medular.",
+      "argumento": "La morfología de la ferropenia señala que la médula muestra un incremento moderado de progenitores eritroides y que el dato significativo para el diagnóstico es la ausencia de hierro teñible en los macrófagos, valorada con azul de Prusia en el frotis de médula aspirada. Macrófagos cargados de hemosiderina indican sobrecarga de hierro, no déficit. La hiperplasia de megacariocitos refleja trombopoyesis acelerada. La infiltración por células plasmáticas sugiere mieloma. El predominio de precursores linfoides no es el hallazgo descrito.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap14",
+        "eritrocitos"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P1",
+      "fuente": "Clase 14, diapo 36 (TRASTORNOS DE LOS ERITROCITOS Y TRASTORNOS HEMORRAGICOS.pptx)",
+      "diapo": "Clase 14, diapo 36",
+      "respuesta_modelo": "La ausencia de hierro teñible en los macrófagos medulares con azul de Prusia, junto con el aumento moderado de precursores eritroides.",
+      "palabra_clave": "azul de Prusia, hierro medular, ferropenia",
+      "trampa": "Elegir macrófagos con hemosiderina, que es el hallazgo opuesto, propio de la sobrecarga de hierro.",
+      "subtema": "Anemias por descenso de la eritropoyesis"
+    },
+    {
+      "id": "ap-c2c-096",
+      "enunciado": "Sobre la regulación del hierro por la hepcidina: I) La hepcidina elevada degrada la ferroportina 1 y reduce la absorción de hierro.  II) La hepcidina aumenta en la inflamación sistémica.  III) En la hemocromatosis primaria la hepcidina está elevada.  IV) El hierro absorbido en el duodeno se une a la transferrina plasmática. ¿Cuál(es) es/son correcta(s)?",
+      "alternativas": [
+        "Solo I, II y IV",
+        "Solo I y II",
+        "Solo II y III",
+        "Solo I y IV",
+        "Todas son correctas"
+      ],
+      "respuesta": 0,
+      "pista": "Revise cada numeral por separado, sobre todo el que trata de la hemocromatosis: ahí la lógica se invierte.",
+      "argumento": "I: V. La hepcidina alta se une a la ferroportina 1, la degrada y limita la salida de hierro del enterocito, de modo que la absorción baja. II: V. En la inflamación sistémica la hepcidina sube, reduce la captación de hierro y lo confina en los macrófagos. III: F. En la hemocromatosis primaria y en la eritropoyesis ineficaz la hepcidina disminuye, y por eso la absorción de hierro aumenta; decir que está elevada invierte el mecanismo. IV: V. El hierro absorbido pasa a la sangre portal unido a la transferrina plasmática, que lo lleva a la médula eritroide. La combinación correcta es I, II y IV; las demás incluyen el numeral falso o dejan fuera numerales verdaderos.",
+      "tipo": "suficiencia",
+      "tags": [
+        "c2c",
+        "cap14",
+        "eritrocitos"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P1",
+      "fuente": "Clase 14, diapo 35 (TRASTORNOS DE LOS ERITROCITOS Y TRASTORNOS HEMORRAGICOS.pptx)",
+      "diapo": "Clase 14, diapo 35",
+      "respuesta_modelo": "I, II y IV son verdaderas; III es falsa porque en la hemocromatosis primaria la hepcidina está baja y la absorción de hierro aumenta.",
+      "palabra_clave": "hepcidina, ferroportina 1, transferrina",
+      "trampa": "Dar por verdadero que la hepcidina sube en la hemocromatosis, cuando en realidad disminuye.",
+      "subtema": "Anemias por descenso de la eritropoyesis"
+    },
+    {
+      "id": "ap-c2c-097",
+      "enunciado": "Según la fisiopatología de la anemia aplásica, ¿qué mecanismo inmunitario destruye la médula ósea?",
+      "alternativas": [
+        "Autoanticuerpos dirigidos contra los precursores eritroides",
+        "Depósito de complejos inmunes en los sinusoides de la médula ósea",
+        "Activación del complemento sobre los megacariocitos",
+        "Linfocitos T que liberan IFN-γ y TNF contra células madre dañadas",
+        "Macrófagos que fagocitan eritrocitos recubiertos de IgG"
+      ],
+      "respuesta": 3,
+      "pista": "La respuesta que destruye la médula en la aplasia es celular, con citocinas, y no mediada por anticuerpos.",
+      "argumento": "La figura de patogenia de la anemia aplásica muestra que las células madre dañadas expresan neoantígenos, lo que evoca una respuesta de linfocitos T con liberación de IFN-γ y TNF y conduce a la aplasia medular; la vía alternativa es una población clonal con menor capacidad proliferativa. Los autoanticuerpos contra precursores eritroides corresponden a la aplasia eritrocítica pura autoinmunitaria, no a la aplasia medular global. El depósito de complejos inmunes en sinusoides no es el mecanismo descrito. La activación del complemento sobre megacariocitos no aparece en la diapositiva. La fagocitosis de eritrocitos con IgG describe la hemólisis extravascular inmunitaria.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap14",
+        "eritrocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 14, diapo 40 (TRASTORNOS DE LOS ERITROCITOS Y TRASTORNOS HEMORRAGICOS.pptx)",
+      "diapo": "Clase 14, diapo 40",
+      "respuesta_modelo": "Una respuesta de linfocitos T contra neoantígenos de células madre dañadas, con IFN-γ y TNF, que lleva a la aplasia medular.",
+      "palabra_clave": "linfocitos T, IFN-γ, aplasia medular",
+      "trampa": "Elegir un mecanismo por autoanticuerpos, propio de la aplasia eritrocítica pura y no de la aplasia medular.",
+      "subtema": "Anemias por descenso de la eritropoyesis"
+    },
+    {
+      "id": "ap-c2c-098",
+      "enunciado": "¿Cuál es el trastorno hemorrágico hereditario más frecuente?",
+      "alternativas": [
+        "La hemofilia A clásica",
+        "La enfermedad de von Willebrand",
+        "La hemofilia B de Christmas",
+        "El déficit de factor VII",
+        "La telangiectasia hemorrágica hereditaria"
+      ],
+      "respuesta": 1,
+      "pista": "Frecuencia y gravedad no son lo mismo: la clase separa el trastorno más común del que produce hemorragias potencialmente mortales.",
+      "argumento": "La diapositiva de enfermedad de von Willebrand la define como el trastorno hemorrágico hereditario más frecuente. La hemofilia A es la enfermedad hereditaria más frecuente asociada a hemorragias potencialmente mortales, lo que no la hace la más prevalente. La hemofilia B es clínicamente similar a la A, pero tampoco es la más frecuente. El déficit de factor VII no aparece en la clase como entidad destacada. La telangiectasia hemorrágica hereditaria es un trastorno de la pared vascular, no el más frecuente.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap14",
+        "eritrocitos"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P2",
+      "fuente": "Clase 14, diapo 56 (TRASTORNOS DE LOS ERITROCITOS Y TRASTORNOS HEMORRAGICOS.pptx)",
+      "diapo": "Clase 14, diapo 56",
+      "respuesta_modelo": "La enfermedad de von Willebrand, por defecto cuantitativo o cualitativo del factor de von Willebrand.",
+      "palabra_clave": "von Willebrand, frecuencia, herencia",
+      "trampa": "Confundir el más frecuente con el más grave y marcar hemofilia A.",
+      "subtema": "Coagulopatías"
+    },
+    {
+      "id": "ap-c2c-099",
+      "enunciado": "¿Qué distingue la herencia de la enfermedad de von Willebrand de la de la hemofilia A?",
+      "alternativas": [
+        "Von Willebrand dominante y hemofilia A ligada al X",
+        "Ambas se heredan de forma autosómica recesiva clásica",
+        "Von Willebrand ligada al X y hemofilia A autosómica",
+        "Ambas se heredan como rasgo recesivo ligado al X",
+        "Von Willebrand autosómica recesiva y hemofilia A dominante"
+      ],
+      "respuesta": 0,
+      "pista": "Una compromete a hombres y mujeres por igual y la otra afecta casi solo a varones.",
+      "argumento": "Los conceptos clave definen la enfermedad de von Willebrand como un trastorno autosómico dominante por mutaciones del factor de von Willebrand, mientras que la hemofilia A se hereda como rasgo recesivo ligado al cromosoma X. Por eso la opción que invierte los patrones es falsa, igual que las que atribuyen herencia autosómica recesiva a ambas o herencia ligada al X a ambas. La hemofilia A nunca es dominante, y la de von Willebrand no es ligada al X.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap14",
+        "eritrocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P3",
+      "fuente": "Clase 14, diapo 63 (TRASTORNOS DE LOS ERITROCITOS Y TRASTORNOS HEMORRAGICOS.pptx)",
+      "diapo": "Clase 14, diapo 63",
+      "respuesta_modelo": "La enfermedad de von Willebrand es autosómica dominante y la hemofilia A es recesiva ligada al cromosoma X.",
+      "palabra_clave": "autosómica dominante, ligada al X, hemofilia A",
+      "trampa": "Igualar ambas por ser coagulopatías hereditarias y suponer que las dos son ligadas al X.",
+      "subtema": "Coagulopatías"
+    },
+    {
+      "id": "ap-c2c-100",
+      "enunciado": "Sobre la coagulación intravascular diseminada: I) Se caracteriza por activación excesiva de la coagulación con trombos en la microvasculatura.  II) La liberación de factor tisular y la lesión endotelial extensa son sus dos desencadenantes principales.  III) El consumo de factores y plaquetas, junto con la fibrinólisis, explica la hemorragia.  IV) Solo se presenta como complicación de la sepsis. ¿Cuál(es) es/son correcta(s)?",
+      "alternativas": [
+        "Solo I y II",
+        "Solo II y III",
+        "Solo I, II y III",
+        "Solo III y IV",
+        "Todas son correctas"
+      ],
+      "respuesta": 2,
+      "pista": "El numeral que restringe la causa a una sola entidad es el que hay que revisar con más cuidado.",
+      "argumento": "I: V. La definición de la clase es un trastorno trombohemorrágico agudo, subagudo o crónico con activación excesiva de la coagulación y formación de trombos en la red microvascular. II: V. Los dos mecanismos desencadenantes que enumera la diapositiva son la liberación de factor tisular o de otros procoagulantes a la circulación y la lesión extensa de las células endoteliales. III: V. La oclusión consume factores de coagulación y plaquetas y la activación de plasmina genera fibrinólisis, con productos de degradación que inhiben la trombina y la agregación plaquetaria, lo que produce hemorragia. IV: F. La CID es una complicación secundaria a muchos trastornos (sepsis, traumatismos graves, cáncer, complicaciones obstétricas), no exclusiva de la sepsis. La combinación correcta es I, II y III.",
+      "tipo": "suficiencia",
+      "tags": [
+        "c2c",
+        "cap14",
+        "eritrocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Clase 14, diapo 59 (TRASTORNOS DE LOS ERITROCITOS Y TRASTORNOS HEMORRAGICOS.pptx)",
+      "diapo": "Clase 14, diapo 59",
+      "respuesta_modelo": "I, II y III son verdaderas; IV es falsa porque la CID complica muchos trastornos y no solo la sepsis.",
+      "palabra_clave": "CID, factor tisular, consumo de factores",
+      "trampa": "Aceptar el numeral que limita la CID a la sepsis y descartar así la única combinación correcta.",
+      "subtema": "Coagulopatías"
+    },
+    {
+      "id": "ap-c2c-101",
+      "enunciado": "En la clasificación de la trombocitopenia, ¿dónde ubica la clase a la coagulación intravascular diseminada y a las microangiopatías trombóticas?",
+      "alternativas": [
+        "Descenso de la supervivencia plaquetaria no inmunitario",
+        "Descenso de la producción de plaquetas en la médula ósea",
+        "Destrucción plaquetaria mediada por autoanticuerpos",
+        "Secuestro esplénico por hiperesplenismo",
+        "Dilución por transfusiones masivas"
+      ],
+      "respuesta": 0,
+      "pista": "No falla la producción ni hay anticuerpos: la plaqueta se consume en el vaso.",
+      "argumento": "El esquema de la trombocitopenia separa el descenso de la producción del descenso de la supervivencia plaquetaria; dentro de este último distingue la destrucción inmunitaria de la no inmunitaria, y en esta última agrupa la coagulación intravascular diseminada y las microangiopatías trombóticas, junto con el secuestro y la dilución. Por eso las dos entidades mencionadas corresponden a un descenso no inmunitario de la supervivencia. El descenso de producción medular es otra rama. La destrucción por autoanticuerpos es la rama inmunitaria, propia de la púrpura trombocitopénica inmunitaria. El secuestro y la dilución son categorías hermanas, no la que contiene a la CID.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap14",
+        "eritrocitos"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P3",
+      "fuente": "Clase 14, diapo 49 (TRASTORNOS DE LOS ERITROCITOS Y TRASTORNOS HEMORRAGICOS.pptx)",
+      "diapo": "Clase 14, diapo 49",
+      "respuesta_modelo": "En el descenso de la supervivencia plaquetaria de mecanismo no inmunitario, por consumo intravascular.",
+      "palabra_clave": "supervivencia plaquetaria, no inmunitario, microangiopatía",
+      "trampa": "Clasificarlas como destrucción inmunitaria solo porque hay trombosis y consumo plaquetario.",
+      "subtema": "Trombocitopenias y microangiopatías trombóticas"
+    },
+    {
+      "id": "ap-c2c-102",
+      "enunciado": "En la púrpura trombótica trombocitopénica, ¿qué hace ADAMTS13 y qué ocurre cuando falta?",
+      "alternativas": [
+        "Activa el factor X de la cascada; su déficit impide la coagulación",
+        "Degrada la fibrina; su déficit mantiene trombos estables",
+        "Inhibe el complemento; su déficit activa la vía alterna",
+        "Escinde multímeros de vWF; sin ella quedan demasiado grandes",
+        "Adhiere plaquetas al colágeno; su déficit impide la hemostasia"
+      ],
+      "respuesta": 3,
+      "pista": "Es una metaloproteasa plasmática cuyo sustrato es el factor de von Willebrand de muy alto peso molecular.",
+      "argumento": "Los conceptos clave describen ADAMTS13 como una metaloproteasa plasmática que escinde los multímeros de factor de von Willebrand de muy alto peso molecular; su déficit, hereditario o por autoanticuerpos, deja multímeros anormalmente grandes que activan las plaquetas y producen trombosis microvascular. Activar el factor X es función de la vía de coagulación, no de ADAMTS13. Degradar la fibrina corresponde a la plasmina. Inhibir el complemento se relaciona con el síndrome hemolítico urémico atípico, por defectos del factor H, CD46 o factor I. Adherir plaquetas al colágeno es una de las funciones del propio factor de von Willebrand.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap14",
+        "eritrocitos"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Clase 14, diapo 62 (TRASTORNOS DE LOS ERITROCITOS Y TRASTORNOS HEMORRAGICOS.pptx)",
+      "diapo": "Clase 14, diapo 62",
+      "respuesta_modelo": "Escinde los multímeros de vWF de alto peso molecular; al faltar, estos multímeros persisten y activan las plaquetas, generando microtrombosis.",
+      "palabra_clave": "ADAMTS13, multímeros de vWF, microtrombosis",
+      "trampa": "Atribuir el déficit al complemento, que corresponde al SHU atípico y no a la PTT.",
+      "subtema": "Trombocitopenias y microangiopatías trombóticas"
+    },
+    {
+      "id": "ap-c2c-103",
+      "enunciado": "¿Qué manifestación es más típica de la púrpura trombótica trombocitopénica que del síndrome hemolítico urémico?",
+      "alternativas": [
+        "Insuficiencia renal con oliguria",
+        "Fiebre y compromiso del sistema nervioso central",
+        "Anemia hemolítica microangiopática con esquistocitos",
+        "Trombocitopenia con petequias cutáneas",
+        "Diarrea sanguinolenta por toxina de Shiga"
+      ],
+      "respuesta": 1,
+      "pista": "Las tres manifestaciones comunes no sirven para separarlas; busque la que la clase atribuye preferentemente a la PTT.",
+      "argumento": "Los conceptos clave señalan que ambas se manifiestan por trombocitopenia, anemia hemolítica microangiopática e insuficiencia renal, y que la fiebre y la afectación del sistema nervioso central son más típicas de la PTT. Por eso la insuficiencia renal, la anemia microangiopática y la trombocitopenia son hallazgos compartidos y no discriminan. La diarrea sanguinolenta por toxina de tipo Shiga caracteriza al SHU típico por E. coli O157:H7, es decir, apunta a la entidad contraria.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap14",
+        "eritrocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Clase 14, diapo 62 (TRASTORNOS DE LOS ERITROCITOS Y TRASTORNOS HEMORRAGICOS.pptx)",
+      "diapo": "Clase 14, diapo 62",
+      "respuesta_modelo": "La fiebre y el compromiso del sistema nervioso central, que la clase considera más propios de la PTT.",
+      "palabra_clave": "PTT, fiebre, sistema nervioso central",
+      "trampa": "Elegir la insuficiencia renal, que aparece en ambas entidades y por lo tanto no las separa.",
+      "subtema": "Trombocitopenias y microangiopatías trombóticas"
+    },
+    {
+      "id": "ap-c2c-104",
+      "enunciado": "¿Qué entidad de la clasificación de las policitemias cursa con eritropoyetina baja?",
+      "alternativas": [
+        "La policitemia de Chuvash",
+        "La cardiopatía cianótica congénita",
+        "La enfermedad pulmonar crónica",
+        "El hemangioblastoma cerebeloso",
+        "La policitemia vera primaria"
+      ],
+      "respuesta": 4,
+      "pista": "La clasificación separa primero por volumen plasmático y después por eritropoyetina alta o baja; ubique cada ejemplo en su rama.",
+      "argumento": "La tabla de clasificación fisiopatológica agrupa la policitemia absoluta primaria como aquella con eritropoyetina baja, e incluye allí la policitemia vera y las mutaciones hereditarias del receptor de eritropoyetina. Las policitemias absolutas secundarias cursan con eritropoyetina alta: la forma compensatoria por enfermedad pulmonar o cardiopatía cianótica y la forma paraneoplásica por tumores secretores de eritropoyetina, como el hemangioblastoma cerebeloso. La policitemia de Chuvash, por mutaciones homocigóticas de VHL, también integra el grupo con eritropoyetina alta. La policitemia relativa, por hemoconcentración, no corresponde a ninguna de estas opciones.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap14",
+        "eritrocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Clase 14, diapo 46 (TRASTORNOS DE LOS ERITROCITOS Y TRASTORNOS HEMORRAGICOS.pptx)",
+      "diapo": "Clase 14, diapo 46",
+      "respuesta_modelo": "La policitemia vera, incluida en la policitemia absoluta primaria con eritropoyetina baja.",
+      "palabra_clave": "policitemia vera, eritropoyetina baja, primaria",
+      "trampa": "Marcar una causa secundaria compensatoria, que cursa con eritropoyetina alta y no baja.",
+      "subtema": "Policitemia"
+    },
+    {
+      "id": "ap-c2c-105",
+      "enunciado": "¿Qué infección viral se asocia a la aplasia eritrocítica pura aguda?",
+      "alternativas": [
+        "Virus de Epstein-Barr",
+        "Citomegalovirus",
+        "Parvovirus B19",
+        "Virus de la hepatitis B",
+        "Herpes zóster"
+      ],
+      "respuesta": 2,
+      "pista": "El virus de la lista de aplasia eritrocítica pura no es el mismo que la clase menciona entre las causas de anemia aplásica.",
+      "argumento": "La diapositiva de aplasia eritrocítica pura la asocia a neoplasias, exposición a fármacos, trastornos autoinmunitarios e infección por parvovirus B19, y los conceptos clave precisan que la forma aguda se debe a este virus. El virus de Epstein-Barr, el citomegalovirus y el herpes zóster aparecen en la tabla de causas de anemia aplásica, no de aplasia eritrocítica pura. La hepatitis por virus desconocido también figura entre las causas virales de anemia aplásica. El virus de la hepatitis B no aparece en la lista de la clase.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap14",
+        "eritrocitos"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P3",
+      "fuente": "Clase 14, diapo 43 (TRASTORNOS DE LOS ERITROCITOS Y TRASTORNOS HEMORRAGICOS.pptx)",
+      "diapo": "Clase 14, diapo 43",
+      "respuesta_modelo": "El parvovirus B19, que causa la forma aguda de aplasia eritrocítica pura.",
+      "palabra_clave": "parvovirus B19, aplasia eritrocítica pura",
+      "trampa": "Elegir uno de los virus de la tabla de anemia aplásica, que es otra entidad y otra lista.",
+      "subtema": "Anemias por descenso de la eritropoyesis"
+    }
+  ]
+}

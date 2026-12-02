@@ -1,0 +1,286 @@
+{
+  "version": 1,
+  "titulo": "Anatomía Patológica C2 Clase: 19 Páncreas",
+  "preguntas": [
+    {
+      "id": "ap-c2c-227",
+      "enunciado": "La pancreatitis aguda se define por lesión del parénquima e inflamación reversibles. ¿Qué mecanismo las produce?",
+      "alternativas": [
+        "Activación inapropiada de enzimas que digieren el parénquima",
+        "Invasión bacteriana del conducto con necrosis y supuración purulenta",
+        "Autoanticuerpos IgG4 dirigidos contra el epitelio ductal",
+        "Isquemia por ateroembolia de la arteria pancreática principal",
+        "Fibrosis progresiva con pérdida de acinos e islotes de Langerhans"
+      ],
+      "respuesta": 0,
+      "pista": "Piense en lo que ocurre cuando las proenzimas se activan dentro de la glándula y no en el duodeno.",
+      "argumento": "La pancreatitis aguda es consecuencia de la producción y la activación inapropiadas de enzimas pancreáticas que destruyen el tejido e inducen una reacción inflamatoria aguda: ese es el mecanismo común detrás de los tóxicos, la obstrucción ductal, los defectos genéticos, la lesión vascular y las infecciones. La invasión bacteriana con supuración describe una pancreatitis infectada o un absceso, no el mecanismo inicial. Los autoanticuerpos IgG4 corresponden a la pancreatitis autoinmunitaria, que es crónica. La ateroembolia es solo una causa vascular entre varias. La fibrosis con pérdida de acinos e islotes es el resultado de la pancreatitis crónica, que es irreversible.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap19",
+        "pancreas"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 19, diapo 3 (PANCREAS.pptx)",
+      "diapo": "Clase 19, diapo 3",
+      "respuesta_modelo": "Producción y activación inapropiadas de enzimas pancreáticas que destruyen el parénquima e inducen una reacción inflamatoria aguda. Las causas enumeradas son desencadenantes de ese mecanismo único.",
+      "palabra_clave": "activación enzimática, autodigestión",
+      "trampa": "Confundir el mecanismo con una de sus causas, como la isquemia por ateroembolia.",
+      "subtema": "Pancreatitis aguda"
+    },
+    {
+      "id": "ap-c2c-228",
+      "enunciado": "En la tabla de factores etiológicos de la pancreatitis aguda, ¿qué agentes forman el grupo vascular?",
+      "alternativas": [
+        "Alcoholismo, hiperlipoproteinemia e hipercalcemia sostenida",
+        "Cálculos biliares, traumatismo y lesión quirúrgica yatrógena",
+        "Shock, ateroembolia y vasculitis por panarteritis nudosa",
+        "Parotiditis y virus de Coxsackie como infecciones previas",
+        "Mutaciones de PRSS1, SPINK1 y CASR de herencia familiar"
+      ],
+      "respuesta": 2,
+      "pista": "El grupo reúne fenómenos que comprometen la perfusión del órgano.",
+      "argumento": "La tabla agrupa shock, ateroembolia y vasculitis, con la panarteritis nudosa como ejemplo, entre los factores vasculares, porque todos alteran el flujo sanguíneo. Alcoholismo, hiperlipoproteinemia, hipercalcemia y fármacos son metabólicos. Cálculos biliares, traumatismo y lesión quirúrgica o endoscópica son mecánicos. Parotiditis y virus de Coxsackie son infecciosos. Las mutaciones de PRSS1, SPINK1, CASR y CFTR son genéticas.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap19",
+        "pancreas"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Clase 19, diapo 4 (PANCREAS.pptx)",
+      "diapo": "Clase 19, diapo 4",
+      "respuesta_modelo": "Shock, ateroembolia y vasculitis por panarteritis nudosa forman el grupo vascular; el resto de las opciones corresponde a los grupos metabólico, mecánico, infeccioso y genético.",
+      "palabra_clave": "factores vasculares, ateroembolia",
+      "trampa": "Ubicar el alcoholismo entre los vasculares por su efecto sobre el flujo, cuando la tabla lo pone entre los metabólicos.",
+      "subtema": "Etiología de la pancreatitis aguda"
+    },
+    {
+      "id": "ap-c2c-229",
+      "enunciado": "En la figura de las tres vías de la pancreatitis aguda, la obstrucción ductal, la lesión de células acinares y el transporte intracelular defectuoso desembocan en un mismo punto. ¿Cuál es?",
+      "alternativas": [
+        "Fibrosis estrellada del estroma con pérdida de acinos",
+        "Obstrucción del colédoco distal con dilatación biliar",
+        "Infiltrado linfoplasmocitario con células IgG4 positivas",
+        "Necrosis grasa peripancreática con saponificación cálcica",
+        "Lesión de las células acinares con activación de enzimas"
+      ],
+      "respuesta": 4,
+      "pista": "Las tres cadenas comparten el mismo blanco celular antes de que aparezca la inflamación.",
+      "argumento": "Las tres vías terminan en la lesión de las células acinares con activación enzimática, y desde ese nodo se ramifican en paralelo la inflamación y el edema intersticial, la proteólisis, la necrosis grasa y el daño de las paredes vasculares con hemorragia. La fibrosis estrellada con pérdida de acinos es de la pancreatitis crónica. La obstrucción del colédoco es uno de los desencadenantes de la vía ductal, no el punto donde convergen las tres. El infiltrado IgG4 es de la pancreatitis autoinmunitaria. La necrosis grasa con saponificación es una consecuencia situada después de la activación enzimática, no el paso común.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap19",
+        "pancreas"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 19, diapo 5 (PANCREAS.pptx)",
+      "diapo": "Clase 19, diapo 5",
+      "respuesta_modelo": "En la lesión de las células acinares con activación de enzimas. Ninguna vía llega a pancreatitis sin ese paso, y de ahí salen la inflamación, la proteólisis, la necrosis grasa y la hemorragia.",
+      "palabra_clave": "convergencia, células acinares",
+      "trampa": "Elegir la necrosis grasa o la inflamación, que son consecuencias posteriores a la activación enzimática.",
+      "subtema": "Patogenia de la pancreatitis aguda"
+    },
+    {
+      "id": "ap-c2c-230",
+      "enunciado": "En la pancreatitis aguda la necrosis grasa puede alcanzar el epiplón, el mesenterio y la grasa subcutánea. ¿Qué lo explica?",
+      "alternativas": [
+        "El reflujo de bilis hacia el parénquima y la grasa",
+        "La liberación sistémica de lipasa hacia la circulación",
+        "La diseminación linfática de tripsina desde el conducto",
+        "La trombosis venosa con congestión e infarto del tejido",
+        "La migración de neutrófilos desde el peritoneo"
+      ],
+      "respuesta": 1,
+      "pista": "Piense en una enzima que llega a la grasa subcutánea por la sangre.",
+      "argumento": "La necrosis grasa se extiende más allá de la cavidad abdominal porque la lipasa pasa a la circulación y digiere la grasa subcutánea, además del epiplón y el mesenterio del intestino adyacente. El reflujo biliar no alcanza la grasa a distancia. La difusión linfática de tripsina no es el mecanismo que la diapositiva invoca para los focos subcutáneos. La trombosis venosa produce congestión e infarto, no necrosis grasa. Los neutrófilos median la inflamación, no la digestión del tejido adiposo, que depende de la lipasa y termina en saponificación.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap19",
+        "pancreas"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Clase 19, diapo 6 (PANCREAS.pptx)",
+      "diapo": "Clase 19, diapo 6",
+      "respuesta_modelo": "La liberación sistémica de lipasa, que hidroliza la grasa a distancia del páncreas y produce focos de necrosis grasa en epiplón, mesenterio y tejido subcutáneo.",
+      "palabra_clave": "lipasa sistémica, necrosis grasa",
+      "trampa": "Atribuir la extensión a la tripsina o a la inflamación local en vez de a la lipasa circulante.",
+      "subtema": "Morfología de la pancreatitis aguda"
+    },
+    {
+      "id": "ap-c2c-231",
+      "enunciado": "En la pancreatitis crónica, ¿qué cambios muestra el epitelio de los conductos pancreáticos?",
+      "alternativas": [
+        "Metaplasia mucinosa con estroma de tipo ovárico",
+        "Displasia de alto grado con mitosis atípicas",
+        "Epitelio cúbico sin atipia con glucógeno",
+        "Atrofia, hiperplasia o metaplasia escamosa",
+        "Revestimiento de fibrina y tejido de granulación"
+      ],
+      "respuesta": 3,
+      "pista": "La diapositiva menciona tres aspectos posibles del epitelio ductal, no uno solo.",
+      "argumento": "En la pancreatitis crónica el epitelio ductal se vuelve atrófico, hiperplásico o metaplásico escamoso, junto con la fibrosis, la atrofia acinar y la dilatación ductal variable. La metaplasia mucinosa sobre un estroma de tipo ovárico pertenece a la neoplasia quística mucinosa. La displasia de alto grado con mitosis atípicas es propia de la neoplasia intraepitelial pancreática. El epitelio cúbico sin atipia con glucógeno describe el cistoadenoma seroso. El revestimiento de fibrina y tejido de granulación es la pared del seudoquiste, que carece de epitelio verdadero.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap19",
+        "pancreas"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Clase 19, diapo 10 (PANCREAS.pptx)",
+      "diapo": "Clase 19, diapo 10",
+      "respuesta_modelo": "Atrofia, hiperplasia o metaplasia escamosa del epitelio ductal, junto con fibrosis, atrofia y pérdida del tejido acinar y dilatación ductal variable.",
+      "palabra_clave": "metaplasia escamosa, epitelio ductal",
+      "trampa": "Confundir la metaplasia escamosa de la crónica con la displasia de la PanIN.",
+      "subtema": "Morfología de la pancreatitis crónica"
+    },
+    {
+      "id": "ap-c2c-232",
+      "enunciado": "Las dos variantes de pancreatitis autoinmunitaria comparten infiltrados linfoplasmocitarios. ¿Qué hallazgo define al tipo 2?",
+      "alternativas": [
+        "Células plasmáticas secretoras de IgG4 abundantes en el estroma",
+        "Fibrosis estoriforme con flebitis obliterante de venas",
+        "Neutrófilos en el epitelio y la luz de conductos medianos",
+        "Granulomas con necrosis caseosa en el parénquima periductal",
+        "Metaplasia escamosa con tapones proteicos calcificados"
+      ],
+      "respuesta": 2,
+      "pista": "Distinga el infiltrado del estroma del que aparece dentro de los conductos.",
+      "argumento": "El tipo 2 se reconoce por lesiones epiteliales granulocíticas: neutrófilos en el epitelio y en la luz de los conductos pancreáticos de tamaño medio, sin las abundantes células plasmáticas IgG4 que caracterizan al tipo 1. Las células plasmáticas IgG4 y la fibrosis arremolinada o estoriforme con flebitis obliterante son rasgos del tipo 1, que además puede comprometer otros órganos. Los granulomas con necrosis caseosa sugieren tuberculosis, no pancreatitis autoinmunitaria. La metaplasia escamosa con tapones proteicos calcificados corresponde a la pancreatitis crónica alcohólica.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap19",
+        "pancreas"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Clase 19, diapo 10 (PANCREAS.pptx)",
+      "diapo": "Clase 19, diapo 10",
+      "respuesta_modelo": "Neutrófilos en el epitelio y la luz de conductos medianos, es decir, lesiones epiteliales granulocíticas sin IgG4 abundante. El tipo 1 muestra fibrosis estoriforme, flebitis obliterante y células plasmáticas IgG4.",
+      "palabra_clave": "lesiones granulocíticas, IgG4",
+      "trampa": "Asignar al tipo 2 la fibrosis estoriforme y las células plasmáticas IgG4, que son del tipo 1.",
+      "subtema": "Pancreatitis autoinmunitaria"
+    },
+    {
+      "id": "ap-c2c-233",
+      "enunciado": "¿Dónde se localizan habitualmente los seudoquistes pancreáticos y qué tamaño alcanzan?",
+      "alternativas": [
+        "En la transcavidad de los epiplones o el retroperitoneo, de 2 a 30 cm",
+        "En la cabeza del páncreas, de 1 a 3 cm, múltiples y tabicados por fibrosis",
+        "En la cola del páncreas, de 5 a 10 cm, llenos de mucina firme",
+        "En el conducto principal dilatado, de 1 a 2 cm, con proyecciones papilares",
+        "En la grasa subcutánea, de 3 a 8 cm, con jabones cálcicos"
+      ],
+      "respuesta": 0,
+      "pista": "El seudoquiste no está dentro de la glándula: se tabica en los espacios que la rodean.",
+      "argumento": "Los seudoquistes son habitualmente solitarios y se ubican en el páncreas o, con mayor frecuencia, en la transcavidad de los epiplones o el retroperitoneo, entre el estómago y el colon transverso o entre el estómago y el hígado, y pueden ser subdiafragmáticos; miden de 2 a 30 cm y su pared es fibrosis y tejido de granulación. Los quistes pequeños y múltiples de la cabeza no corresponden a esta lesión. Los quistes de la cola llenos de mucina firme son la neoplasia quística mucinosa. El conducto principal dilatado con proyecciones papilares es una neoplasia mucinosa papilar intraductal. Los focos subcutáneos con jabones cálcicos son necrosis grasa de la pancreatitis aguda.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap19",
+        "pancreas"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Clase 19, diapo 13 (PANCREAS.pptx)",
+      "diapo": "Clase 19, diapo 13",
+      "respuesta_modelo": "Habitualmente solitarios, en la transcavidad de los epiplones o el retroperitoneo, entre estómago y colon transverso o entre estómago e hígado, con tamaño de 2 a 30 cm.",
+      "palabra_clave": "seudoquiste, transcavidad de los epiplones",
+      "trampa": "Ubicarlo dentro de la glándula y con el tamaño de un quiste congénito.",
+      "subtema": "Quistes no neoplásicos"
+    },
+    {
+      "id": "ap-c2c-234",
+      "enunciado": "De los quistes pancreáticos, ¿qué fracción corresponde a neoplasias, y de las neoplasias pancreáticas, qué fracción es quística?",
+      "alternativas": [
+        "Entre 50 y 60% de los quistes; cerca del 20% de las neoplasias",
+        "Menos del 5% de los quistes; entre 15 y 20% de las neoplasias",
+        "Cerca del 75% de los quistes; alrededor del 10% de las neoplasias",
+        "Entre 30 y 40% de los quistes; menos del 1% de las neoplasias",
+        "Entre 5 y 15% de los quistes; menos del 5% de las neoplasias"
+      ],
+      "respuesta": 4,
+      "pista": "La clase da dos cortes distintos: uno para los quistes y otro para las neoplasias.",
+      "argumento": "Solo entre el 5 y el 15% del total de los quistes pancreáticos son neoplásicos y, a su vez, menos del 5% del total de las neoplasias pancreáticas son quísticas; por eso la mayoría de los quistes corresponde a seudoquistes y quistes congénitos. Las otras opciones invierten o exageran las cifras: 50 a 60%, 75% o 30 a 40% de quistes neoplásicos son demasiado altas, y 15 a 20%, 20% o 10% de neoplasias quísticas contradicen el corte de menos del 5%.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap19",
+        "pancreas"
+      ],
+      "dificultad": "media",
+      "prioridad": "P3",
+      "fuente": "Clase 19, diapo 15 (PANCREAS.pptx)",
+      "diapo": "Clase 19, diapo 15",
+      "respuesta_modelo": "Entre 5 y 15% de los quistes pancreáticos son neoplásicos, y menos del 5% de las neoplasias pancreáticas son quísticas.",
+      "palabra_clave": "5 a 15%, menos del 5%",
+      "trampa": "Intercambiar los dos porcentajes o suponer que la mayoría de los quistes pancreáticos son tumorales.",
+      "subtema": "Neoplasias quísticas"
+    },
+    {
+      "id": "ap-c2c-235",
+      "enunciado": "¿Cómo se distribuyen los carcinomas pancreáticos según el sector de la glándula donde se originan?",
+      "alternativas": [
+        "60% en el cuerpo, 15% en la cabeza, 20% en la cola y 5% en todo el órgano",
+        "40% en la cabeza, 30% en el cuerpo, 20% en la cola y 10% en todo el órgano",
+        "80% en la cabeza, 10% en el cuerpo, 5% en la cola y 5% en todo el órgano",
+        "60% en la cabeza, 15% en el cuerpo, 5% en la cola y 20% en todo el órgano",
+        "20% en la cabeza, 20% en el cuerpo, 20% en la cola y 40% en todo el órgano"
+      ],
+      "respuesta": 3,
+      "pista": "La mayor parte se concentra en el sector que también aloja el colédoco distal.",
+      "argumento": "Alrededor del 60% de los cánceres pancreáticos se origina en la cabeza, el 15% en el cuerpo y el 5% en la cola, y en el 20% de los casos está afectado todo el páncreas. La opción que pone al cuerpo como sede principal invierte los dos primeros valores. La de 40, 30, 20 y 10% reparte la masa por los tres sectores y no coincide con la diapositiva. La de 80, 10, 5 y 5% exagera la cabeza. La de 20, 20, 20 y 40% supone un compromiso difuso mayoritario que la clase no describe.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap19",
+        "pancreas"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Clase 19, diapo 21 (PANCREAS.pptx)",
+      "diapo": "Clase 19, diapo 21",
+      "respuesta_modelo": "60% en la cabeza, 15% en el cuerpo, 5% en la cola y 20% con afectación de todo el páncreas.",
+      "palabra_clave": "topografía, cabeza del páncreas",
+      "trampa": "Suponer que el cuerpo es la sede más frecuente o que el compromiso difuso es la regla.",
+      "subtema": "Morfología del carcinoma pancreático"
+    },
+    {
+      "id": "ap-c2c-236",
+      "enunciado": "¿Por qué los carcinomas de cuerpo y cola suelen ser grandes y estar diseminados al diagnóstico?",
+      "alternativas": [
+        "No obstruyen la vía biliar y crecen sin producir ictericia",
+        "Obstruyen el colédoco distal y producen ictericia indolora",
+        "Invaden el duodeno y provocan obstrucción intestinal temprana",
+        "Producen hormonas que causan síntomas digestivos precoces",
+        "Se originan en los islotes y crecen con escasa desmoplasia"
+      ],
+      "respuesta": 1,
+      "pista": "Piense en qué estructura anatómica atraviesa la cabeza y no el cuerpo ni la cola.",
+      "argumento": "Los carcinomas del cuerpo y la cola no afectan a las vías biliares, de modo que no producen ictericia y pueden crecer hasta ser grandes y estar ampliamente diseminados en el momento del diagnóstico. La obstrucción del colédoco distal con ictericia indolora es lo propio de los tumores de cabeza, donde además el árbol biliar se dilata en cerca de la mitad de los pacientes. La obstrucción duodenal y los síntomas por hormonas no son el mecanismo descrito en la diapositiva. El origen en los islotes corresponde a tumores endocrinos, no al adenocarcinoma ductal, que es el que induce desmoplasia.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap19",
+        "pancreas"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Clase 19, diapo 21 (PANCREAS.pptx)",
+      "diapo": "Clase 19, diapo 21",
+      "respuesta_modelo": "Porque no comprometen la vía biliar: crecen sin ictericia y se diagnostican cuando ya son grandes y están diseminados.",
+      "palabra_clave": "cuerpo y cola, ictericia",
+      "trampa": "Trasladar a cuerpo y cola el comportamiento obstructivo propio de la cabeza del páncreas.",
+      "subtema": "Morfología del carcinoma pancreático"
+    }
+  ]
+}

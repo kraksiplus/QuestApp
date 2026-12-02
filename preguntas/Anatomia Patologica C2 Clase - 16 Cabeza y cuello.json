@@ -1,0 +1,594 @@
+{
+  "version": 1,
+  "titulo": "Anatomía Patológica C2 Clase: 16 Cabeza y cuello",
+  "preguntas": [
+    {
+      "id": "ap-c2c-141",
+      "enunciado": "En la cavidad oral, ¿cuál es la causa más frecuente de pérdida de dientes en personas menores de 35 años?",
+      "alternativas": [
+        "La caries dental avanzada",
+        "La periodontitis crónica",
+        "La gingivitis recurrente",
+        "La leucoplasia displásica",
+        "El quiste radicular"
+      ],
+      "respuesta": 0,
+      "pista": "Piense en el proceso destructivo que la clase describe como desmineralización focal por ácidos bacterianos.",
+      "argumento": "La caries es la causa más común de pérdida dentaria en menores de 35 años: los ácidos finales de la fermentación bacteriana de azúcares destruyen esmalte y dentina. La periodontitis crónica destruye el soporte dentario pero predomina en edades mayores y no es la causa principal en ese grupo etario. La gingivitis es reversible y no produce pérdida de dientes. La leucoplasia es una lesión potencialmente maligna de la mucosa, no una causa de pérdida dentaria. El quiste radicular es una lesión odontógena inflamatoria periapical, no la causa poblacional de pérdida de piezas.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap16",
+        "cabeza_cuello"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P1",
+      "fuente": "Clase 16, diapo 23 (CABEZA Y CUELLO.pptx)",
+      "diapo": "Clase 16, diapo 23",
+      "respuesta_modelo": "La caries dental, por destrucción ácida bacteriana del esmalte y la dentina.",
+      "palabra_clave": "caries, pérdida dentaria, desmineralización",
+      "trampa": "Confundir la periodontitis, que destruye el soporte del diente, con la causa más frecuente de pérdida en menores de 35 años.",
+      "subtema": "caries dental"
+    },
+    {
+      "id": "ap-c2c-142",
+      "enunciado": "En la mucosa oral, la lesión reactiva llamada fibroma por irritación recibe además estos nombres:",
+      "alternativas": [
+        "Granuloma piógeno y hemangioma capilar",
+        "Fibroma traumático e hiperplasia focal",
+        "Papiloma escamoso y verruga vulgar",
+        "Quiste gingival y quiste de erupción",
+        "Fibroma osificante y fibroma odontógeno"
+      ],
+      "respuesta": 1,
+      "pista": "La diapositiva enumera tres denominaciones para una misma lesión fibrosa reactiva.",
+      "argumento": "El fibroma por irritación, también llamado fibroma traumático e hiperplasia fibrosa focal, es una lesión reactiva de la mucosa oral. El granuloma piógeno es otra lesión reactiva, vascular y sangrante, no un sinónimo. El papiloma escamoso es una neoplasia benigna epitelial asociada a VPH. El quiste gingival y el de erupción son quistes odontógenos del desarrollo. El fibroma osificante y el fibroma odontógeno son entidades fibroóseas y tumorales distintas, no denominaciones del fibroma por irritación.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap16",
+        "cabeza_cuello"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P2",
+      "fuente": "Clase 16, diapo 3 (CABEZA Y CUELLO.pptx)",
+      "diapo": "Clase 16, diapo 3",
+      "respuesta_modelo": "Fibroma traumático e hiperplasia fibrosa focal, junto con fibroma por irritación.",
+      "palabra_clave": "fibroma por irritación, hiperplasia fibrosa focal, lesión reactiva",
+      "trampa": "Cambiar el fibroma por irritación por el granuloma piógeno, que también es reactivo pero vascular.",
+      "subtema": "lesiones reactivas"
+    },
+    {
+      "id": "ap-c2c-143",
+      "enunciado": "En la infección oral por virus herpes simple, ¿qué cuadro predomina en niños, en adultos y en inmunodeprimidos, respectivamente?",
+      "alternativas": [
+        "Faringitis, gingivoestomatitis y leucoplasia vellosa",
+        "Mucocutánea crónica, faringitis y gingivoestomatitis",
+        "Gingivoestomatitis, faringitis y mucocutánea crónica",
+        "Gingivoestomatitis, leucoplasia vellosa y candidiasis",
+        "Faringitis, mucocutánea crónica y gingivitis"
+      ],
+      "respuesta": 2,
+      "pista": "El virus se manifiesta según la madurez inmunitaria del huésped; en el extremo opuesto está la forma crónica extensa.",
+      "argumento": "La clase señala que el herpes oral se presenta como gingivoestomatitis en niños, faringitis en adultos e infección mucocutánea crónica en inmunodeprimidos. Las opciones que invierten el orden niño/adulto fallan en el primer término. La leucoplasia vellosa no es una forma de herpes simple sino una lesión por virus de Epstein Barr en inmunocomprometidos. La candidiasis es una infección fúngica, no una presentación del herpes. La opción que termina en gingivitis crónica simple no corresponde a la forma descrita para el inmunodeprimido.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap16",
+        "cabeza_cuello"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 16, diapo 7 (CABEZA Y CUELLO.pptx)",
+      "diapo": "Clase 16, diapo 7",
+      "respuesta_modelo": "Gingivoestomatitis en niños, faringitis en adultos y mucocutánea crónica en inmunodeprimidos.",
+      "palabra_clave": "herpes simple, gingivoestomatitis, mucocutánea crónica",
+      "trampa": "Atribuir la leucoplasia vellosa al herpes simple, cuando corresponde al virus de Epstein Barr.",
+      "subtema": "infecciones virales"
+    },
+    {
+      "id": "ap-c2c-144",
+      "enunciado": "¿Qué proporción de la población porta Candida albicans como componente normal de la flora oral?",
+      "alternativas": [
+        "Cerca del 5%",
+        "Cerca del 20%",
+        "Cerca del 35%",
+        "Cerca del 50%",
+        "Cerca del 75%"
+      ],
+      "respuesta": 3,
+      "pista": "La diapositiva subraya que el hongo es comensal habitual, no un hallazgo excepcional.",
+      "argumento": "Candida albicans es componente normal de la flora oral en el 50% de la población, y aun así la candidiasis es la infección fúngica oral más frecuente. Las cifras de 5%, 20%, 35% y 75% no aparecen en la diapositiva y subestiman o sobreestiman ese carácter de comensal. El dato importa porque explica que el cultivo positivo aislado no equivale a enfermedad.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap16",
+        "cabeza_cuello"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Clase 16, diapo 7 (CABEZA Y CUELLO.pptx)",
+      "diapo": "Clase 16, diapo 7",
+      "respuesta_modelo": "Alrededor del 50% de la población la porta como flora oral normal.",
+      "palabra_clave": "Candida albicans, flora oral, muguet",
+      "trampa": "Suponer que un hongo patógeno no puede formar parte de la flora normal y elegir un porcentaje bajo.",
+      "subtema": "candidiasis oral"
+    },
+    {
+      "id": "ap-c2c-145",
+      "enunciado": "En la escarlatina, ¿qué dos denominaciones recibe la lengua según su aspecto?",
+      "alternativas": [
+        "Lisa y luego fisurada",
+        "Saburral y luego negra",
+        "Atrofiada y luego edematosa",
+        "Geográfica y luego plegada",
+        "Frambuesa y luego fresa"
+      ],
+      "respuesta": 4,
+      "pista": "Los nombres aluden a dos frutas y dependen de si las papilas quedan al descubierto o cubiertas por una capa blanca.",
+      "argumento": "La tabla de manifestaciones orales de enfermedades sistémicas describe en la escarlatina una lengua rojo fuego con papilas prominentes, llamada lengua de frambuesa, y una lengua cubierta de blanco a través de la cual se proyectan papilas hiperémicas, llamada lengua de fresa. Las demás opciones describen cambios morfológicos de otras entidades, como la lengua fisurada, la lengua saburral, la atrófica o la geográfica, y no corresponden a los términos de la escarlatina.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap16",
+        "cabeza_cuello"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Clase 16, diapo 10 (CABEZA Y CUELLO.pptx)",
+      "diapo": "Clase 16, diapo 10",
+      "respuesta_modelo": "Lengua de frambuesa y lengua de fresa.",
+      "palabra_clave": "escarlatina, lengua de frambuesa, lengua de fresa",
+      "trampa": "Elegir lengua saburral, que describe un revestimiento blanco inespecífico y no la sucesión de la escarlatina.",
+      "subtema": "manifestaciones sistémicas"
+    },
+    {
+      "id": "ap-c2c-146",
+      "enunciado": "Las manchas de Koplik del sarampión son ulceraciones de la mucosa bucal que se ubican en relación con:",
+      "alternativas": [
+        "El conducto de Stensen",
+        "El conducto de Wharton",
+        "El ganglio trigémino",
+        "La glándula sublingual",
+        "El conducto torácico"
+      ],
+      "respuesta": 0,
+      "pista": "El enantema del sarampión se localiza junto al conducto excretor de la glándula parótida.",
+      "argumento": "La tabla 16.1 ubica las ulceraciones del sarampión en la mucosa bucal alrededor del conducto de Stensen, y allí constituyen las manchas de Koplik, que preceden al exantema. El conducto de Wharton drena la submaxilar y no es el sitio descrito. El ganglio trigémino es el sitio de latencia del herpes simple. La glándula sublingual y el conducto torácico no participan de esta lesión.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap16",
+        "cabeza_cuello"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Clase 16, diapo 10 (CABEZA Y CUELLO.pptx)",
+      "diapo": "Clase 16, diapo 10",
+      "respuesta_modelo": "Alrededor del conducto de Stensen, en la mucosa bucal.",
+      "palabra_clave": "manchas de Koplik, sarampión, conducto de Stensen",
+      "trampa": "Confundir Stensen, de la parótida, con Wharton, de la submaxilar.",
+      "subtema": "manifestaciones sistémicas"
+    },
+    {
+      "id": "ap-c2c-147",
+      "enunciado": "¿Cuál de estas localizaciones es típica del carcinoma epidermoide queratinizante VPH negativo de la cavidad oral?",
+      "alternativas": [
+        "Criptas amigdalinas",
+        "Superficie ventral de la lengua",
+        "Base de la lengua",
+        "Amígdala lingual",
+        "La pared posterior de la faringe"
+      ],
+      "respuesta": 1,
+      "pista": "El tumor clásico prefiere mucosa expuesta a carcinógenos, no el epitelio reticulado de las criptas linfoides.",
+      "argumento": "Para el carcinoma epidermoide queratinizante clásico VPH negativo las localizaciones preferentes son la superficie ventral de la lengua, el suelo de la boca, el labio inferior, el paladar blando y la encía. Los carcinomas asociados a VPH son no queratinizantes y surgen en el epitelio reticulado de las criptas amigdalinas, la amígdala lingual, la base de la lengua, el paladar blando y la faringe. Por eso las criptas amigdalinas, la base de la lengua, la amígdala lingual y la pared posterior de la faringe apuntan al perfil VPH positivo.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap16",
+        "cabeza_cuello"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 16, diapo 16 (CABEZA Y CUELLO.pptx)",
+      "diapo": "Clase 16, diapo 16",
+      "respuesta_modelo": "La superficie ventral de la lengua, junto con el suelo de la boca, el labio inferior y la encía.",
+      "palabra_clave": "carcinoma epidermoide queratinizante, VPH, localización",
+      "trampa": "Elegir la base de la lengua o las criptas amigdalinas, que son los sitios del carcinoma VPH positivo.",
+      "subtema": "carcinoma epidermoide"
+    },
+    {
+      "id": "ap-c2c-148",
+      "enunciado": "¿Cuál de los siguientes quistes odontógenos corresponde al grupo de los inflamatorios?",
+      "alternativas": [
+        "Quiste dentígero",
+        "Quiste de erupción",
+        "Quiste radicular",
+        "Quiste gingival",
+        "Quiste del conducto nasopalatino"
+      ],
+      "respuesta": 2,
+      "pista": "El grupo inflamatorio es pequeño y se asocia a la respuesta periapical frente a una pieza necrótica.",
+      "argumento": "La tabla 16.3 agrupa como inflamatorios al quiste radicular, al quiste residual y al quiste paradental. El quiste dentígero, el queratoquiste odontógeno, el quiste gingival, el de erupción, el periodontal lateral, el odontógeno glandular, el odontógeno epitelial calcificante y el del conducto nasopalatino son del desarrollo. Por eso el dentígero, el de erupción, el gingival y el nasopalatino pertenecen al otro grupo.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap16",
+        "cabeza_cuello"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Clase 16, diapo 21 (CABEZA Y CUELLO.pptx)",
+      "diapo": "Clase 16, diapo 21",
+      "respuesta_modelo": "El quiste radicular, junto con el residual y el paradental, es un quiste odontógeno inflamatorio.",
+      "palabra_clave": "quiste radicular, quiste odontógeno, clasificación",
+      "trampa": "Incluir el quiste dentígero entre los inflamatorios por su relación con un diente no erupcionado.",
+      "subtema": "quistes odontógenos"
+    },
+    {
+      "id": "ap-c2c-149",
+      "enunciado": "El angiofibroma nasofaríngeo, tumor benigno muy vascularizado, se presenta casi exclusivamente en:",
+      "alternativas": [
+        "Mujeres posmenopáusicas",
+        "Niños prepuberales",
+        "Adultos mayores fumadores",
+        "Hombres adolescentes",
+        "Mujeres jóvenes"
+      ],
+      "respuesta": 3,
+      "pista": "La diapositiva combina sexo masculino y un grupo etario cercano a la pubertad.",
+      "argumento": "El angiofibroma nasofaríngeo es un tumor benigno muy vascularizado que se presenta casi exclusivamente en hombres adolescentes. Está formado por vasos de pared delgada separados por un estroma denso de colágeno con fibroblastos pequeños. Las mujeres posmenopáusicas, los niños prepuberales, los adultos mayores fumadores y las mujeres jóvenes no corresponden al perfil descrito, y el dato importa porque hace muy improbable este diagnóstico fuera de ese grupo.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap16",
+        "cabeza_cuello"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P1",
+      "fuente": "Clase 16, diapo 27 (CABEZA Y CUELLO.pptx)",
+      "diapo": "Clase 16, diapo 27",
+      "respuesta_modelo": "En hombres adolescentes, de forma casi exclusiva.",
+      "palabra_clave": "angiofibroma nasofaríngeo, adolescente, tumor vascular",
+      "trampa": "Olvidar la restricción por sexo y elegir un grupo etario amplio como niños prepuberales.",
+      "subtema": "tumores nasofaríngeos"
+    },
+    {
+      "id": "ap-c2c-150",
+      "enunciado": "¿Qué variantes morfológicas reconoce la clase en el papiloma nasosinusal?",
+      "alternativas": [
+        "Seroso, mucinoso y mixto",
+        "Exofítico, endofítico y oncocítico",
+        "Queratinizante, no queratinizante y basaloide",
+        "Compuesto, complejo y mixto",
+        "Tubular, sólido y cribiforme"
+      ],
+      "respuesta": 1,
+      "pista": "Una variante crece hacia la luz y otra hacia el estroma, lo que le da su nombre característico.",
+      "argumento": "El papiloma nasosinusal es una neoplasia benigna de la mucosa respiratoria de la cavidad nasal y los senos paranasales, con variantes exofítica, endofítica o invertida, y oncocítica. La clasificación queratinizante, no queratinizante y basaloide corresponde al carcinoma nasofaríngeo. Compuesto y complejo son tipos de odontoma. Tubular, sólido y cribiforme son patrones del carcinoma adenoideo quístico. Seroso, mucinoso y mixto no es una clasificación de esta lesión.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap16",
+        "cabeza_cuello"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 16, diapo 29 (CABEZA Y CUELLO.pptx)",
+      "diapo": "Clase 16, diapo 29",
+      "respuesta_modelo": "Exofítica, endofítica o invertida, y oncocítica.",
+      "palabra_clave": "papiloma nasosinusal, papiloma invertido, oncocítico",
+      "trampa": "Atribuir al papiloma nasosinusal las variantes del carcinoma nasofaríngeo por compartir localización.",
+      "subtema": "papiloma nasosinusal"
+    },
+    {
+      "id": "ap-c2c-151",
+      "enunciado": "¿De qué células y de qué sector de la cavidad nasal surge el neuroblastoma olfativo?",
+      "alternativas": [
+        "De células neuroectodérmicas olfatorias de la mucosa nasal superior",
+        "De células escamosas del vestíbulo nasal anterior y del ala",
+        "De las glándulas seromucosas del tabique y de los cornetes",
+        "De los linfocitos B del anillo linfático de Waldeyer nasofaríngeo",
+        "De melanocitos de la mucosa del cornete inferior"
+      ],
+      "respuesta": 0,
+      "pista": "El tumor nace del epitelio olfatorio, en el techo de la fosa nasal.",
+      "argumento": "El neuroblastoma olfativo surge de células olfatorias neuroectodérmicas de la mucosa, sobre todo en la parte superior de la cavidad nasal. No nace del vestíbulo escamoso, ni de glándulas seromucosas, ni de linfocitos del anillo de Waldeyer, ni de melanocitos: esos orígenes corresponden a otras neoplasias nasales.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap16",
+        "cabeza_cuello"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Clase 16, diapo 31 (CABEZA Y CUELLO.pptx)",
+      "diapo": "Clase 16, diapo 31",
+      "respuesta_modelo": "De células olfatorias neuroectodérmicas de la mucosa de la parte superior de la cavidad nasal.",
+      "palabra_clave": "estesioneuroblastoma, epitelio olfatorio",
+      "trampa": "Atribuirlo al epitelio escamoso del vestíbulo nasal por su localización anterior.",
+      "subtema": "neuroblastoma olfativo"
+    },
+    {
+      "id": "ap-c2c-152",
+      "enunciado": "¿Qué variantes histológicas describe la clase en el carcinoma nasofaríngeo?",
+      "alternativas": [
+        "Exofítico, endofítico (invertido) y oncocítico",
+        "Compuesto, complejo y mixto",
+        "Tubular, sólido y cribiforme",
+        "Bajo, intermedio y alto grado",
+        "Queratinizante, no queratinizante y basaloide"
+      ],
+      "respuesta": 4,
+      "pista": "Las tres variantes se ordenan por el grado de queratinización y una de ellas imita la capa basal.",
+      "argumento": "El carcinoma nasofaríngeo se clasifica en carcinoma escamoso queratinizante, no queratinizante y basaloide. La variante no queratinizante indiferenciada muestra células grandes con apariencia sincitial, infiltradas por linfocitos T, y se asocia a VEB. Exofítico, invertido y oncocítico son variantes del papiloma nasosinusal. Compuesto y complejo corresponden al odontoma. Tubular, sólido y cribiforme son patrones del carcinoma adenoideo quístico. Bajo, intermedio y alto grado es la graduación del carcinoma mucoepidermoide.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap16",
+        "cabeza_cuello"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 16, diapo 34 (CABEZA Y CUELLO.pptx)",
+      "diapo": "Clase 16, diapo 34",
+      "respuesta_modelo": "Queratinizante, no queratinizante y basaloide.",
+      "palabra_clave": "carcinoma nasofaríngeo, variantes, VEB",
+      "trampa": "Elegir los patrones del carcinoma adenoideo quístico por ser también una clasificación histológica de tres términos.",
+      "subtema": "carcinoma nasofaríngeo"
+    },
+    {
+      "id": "ap-c2c-153",
+      "enunciado": "La papilomatosis laríngea infantil se debe a VPH adquirido en el canal del parto. ¿Qué tipos virales se implican?",
+      "alternativas": [
+        "VPH 6 y 11",
+        "VPH 16 y 18",
+        "VPH 31 y 33",
+        "VPH 45 y 52",
+        "VPH 6 y 16"
+      ],
+      "respuesta": 0,
+      "pista": "Son los mismos tipos de bajo riesgo que producen los papilomas escamosos benignos, no los de alto riesgo oncogénico.",
+      "argumento": "La diapositiva atribuye la papilomatosis infantil a VPH tipos 6 y 11 adquiridos en el canal del parto. El 16 y el 18 son los tipos de alto riesgo asociados a carcinoma, igual que el 31, el 33, el 45 y el 52. La opción que mezcla 6 con 16 introduce un tipo oncogénico y no corresponde a la pareja descrita.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap16",
+        "cabeza_cuello"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 16, diapo 39 (CABEZA Y CUELLO.pptx)",
+      "diapo": "Clase 16, diapo 39",
+      "respuesta_modelo": "VPH tipos 6 y 11.",
+      "palabra_clave": "papilomatosis laríngea, VPH 6 y 11, canal del parto",
+      "trampa": "Elegir 16 y 18 por ser los VPH de alto riesgo más recordados.",
+      "subtema": "papiloma laríngeo"
+    },
+    {
+      "id": "ap-c2c-154",
+      "enunciado": "En la comparación esquemática de las lesiones laríngeas, ¿qué rasgo distingue al carcinoma del nódulo del cantante?",
+      "alternativas": [
+        "Es un nódulo pequeño y simétrico",
+        "Es una lesión verrugosa y sésil",
+        "Es una placa blanca no desprendible",
+        "Es una masa ulcerada e infiltrante",
+        "Es un quiste de retención mucoso"
+      ],
+      "respuesta": 3,
+      "pista": "El esquema opone una lesión pequeña y simétrica a una masa grande que destruye el borde libre.",
+      "argumento": "La figura 16.13 compara el nódulo del cantante, pequeño y simétrico en el borde libre, el papiloma, lesión exofítica verrugosa, y el carcinoma, masa grande, fungosa y ulcerada que infiltra la cuerda vocal. El nódulo pequeño y simétrico describe al nódulo del cantante. La lesión verrugosa y sésil corresponde al papiloma. La placa blanca no desprendible corresponde a leucoplasia. El quiste de retención no es una de las tres lesiones comparadas.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap16",
+        "cabeza_cuello"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Clase 16, diapo 40 (CABEZA Y CUELLO.pptx)",
+      "diapo": "Clase 16, diapo 40",
+      "respuesta_modelo": "El carcinoma es una masa grande, ulcerada, fungosa e infiltrante.",
+      "palabra_clave": "carcinoma de laringe, nódulo del cantante, laringoscopia",
+      "trampa": "Quedarse con la lesión verrugosa del papiloma y atribuirla al carcinoma.",
+      "subtema": "carcinoma de laringe"
+    },
+    {
+      "id": "ap-c2c-155",
+      "enunciado": "En los paragangliomas hereditarios de cabeza y cuello, ¿qué alteración molecular se asocia?",
+      "alternativas": [
+        "Translocación del gen NUT en línea media",
+        "Mutación de succinato deshidrogenasa",
+        "Pérdida de expresión de p16",
+        "Mutación del gen APC colorrectal",
+        "Amplificación del gen MDM2"
+      ],
+      "respuesta": 1,
+      "pista": "El gen implicado codifica una enzima del ciclo de Krebs y su mutación vuelve los tumores múltiples y más precoces.",
+      "argumento": "La clase señala que los paragangliomas hereditarios de cabeza y cuello se asocian a mutaciones en el gen de la succinato deshidrogenasa, lo que explica su aparición más temprana, su multiplicidad y la posibilidad de malignidad. La translocación de NUT define al carcinoma de la línea media NUT. La pérdida de p16 se usa como marcador del carcinoma epidermoide asociado a VPH. APC y MDM2 pertenecen a la carcinogénesis colorrectal y a sarcomas, respectivamente.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap16",
+        "cabeza_cuello"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Clase 16, diapo 51 (CABEZA Y CUELLO.pptx)",
+      "diapo": "Clase 16, diapo 51",
+      "respuesta_modelo": "Mutaciones del gen de la succinato deshidrogenasa.",
+      "palabra_clave": "paraganglioma, succinato deshidrogenasa, hereditario",
+      "trampa": "Atribuir los paragangliomas a la vía VHL o a mutaciones de p53 en vez de la succinato deshidrogenasa.",
+      "subtema": "paraganglioma"
+    },
+    {
+      "id": "ap-c2c-156",
+      "enunciado": "El adenoma pleomorfo localizado en el paladar recurre tras la enucleación simple porque:",
+      "alternativas": [
+        "Presenta mitosis atípicas frecuentes",
+        "Infiltra el hueso maxilar desde el inicio",
+        "Su cápsula no está completamente formada",
+        "Es un tumor multicéntrico de la mucosa",
+        "Origina metástasis linfáticas precoces"
+      ],
+      "respuesta": 2,
+      "pista": "En ciertas localizaciones la cápsula es incompleta y el crecimiento expansivo deja prolongaciones en la glándula vecina.",
+      "argumento": "El adenoma pleomorfo está encapsulado, pero en algunos sitios, en particular el paladar, la cápsula no está completamente desarrollada y el crecimiento expansivo produce protuberancias en la glándula circundante, lo que explica la recidiva cuando solo se enuclea. No presenta mitosis atípicas frecuentes ni displasia. No infiltra el hueso desde el inicio ni es multicéntrico, y no da metástasis linfáticas: es una neoplasia benigna.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap16",
+        "cabeza_cuello"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P1",
+      "fuente": "Clase 16, diapo 56 (CABEZA Y CUELLO.pptx)",
+      "diapo": "Clase 16, diapo 56",
+      "respuesta_modelo": "Porque su cápsula está incompleta en el paladar y deja prolongaciones que la enucleación no reseca.",
+      "palabra_clave": "adenoma pleomorfo, cápsula, recidiva",
+      "trampa": "Explicar la recidiva por malignidad o multicentricidad en un tumor benigno y bien delimitado.",
+      "subtema": "adenoma pleomorfo"
+    },
+    {
+      "id": "ap-c2c-157",
+      "enunciado": "¿Qué lugar ocupa el tumor de Warthin entre las neoplasias de glándulas salivales?",
+      "alternativas": [
+        "El primero en frecuencia",
+        "El tercero en frecuencia",
+        "El cuarto en frecuencia",
+        "El más infrecuente de todos",
+        "El segundo en frecuencia"
+      ],
+      "respuesta": 4,
+      "pista": "Solo el adenoma pleomorfo lo supera en frecuencia, y surge casi exclusivamente en la parótida.",
+      "argumento": "El tumor de Warthin, o cistoadenoma linfomatoso papilar, es la segunda neoplasia de glándulas salivales más frecuente, detrás del adenoma pleomorfo, y surge casi exclusivamente en la glándula parótida. Las opciones que lo ponen primero, tercero, cuarto o como el más infrecuente alteran ese orden. El tumor maligno primario más frecuente es el carcinoma mucoepidermoide, dato que no cambia el lugar del Warthin entre las neoplasias benignas y malignas en conjunto.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap16",
+        "cabeza_cuello"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P1",
+      "fuente": "Clase 16, diapo 59 (CABEZA Y CUELLO.pptx)",
+      "diapo": "Clase 16, diapo 59",
+      "respuesta_modelo": "Es la segunda neoplasia de glándulas salivales más frecuente, después del adenoma pleomorfo.",
+      "palabra_clave": "tumor de Warthin, frecuencia, parótida",
+      "trampa": "Ponerlo primero por su exclusividad parotídea, olvidando que el adenoma pleomorfo es más frecuente.",
+      "subtema": "tumor de Warthin"
+    },
+    {
+      "id": "ap-c2c-158",
+      "enunciado": "¿Cuál es el tumor maligno primario más frecuente de las glándulas salivales?",
+      "alternativas": [
+        "Carcinoma mucoepidermoide",
+        "Carcinoma adenoideo quístico",
+        "Carcinoma de células acinares",
+        "Carcinoma epidermoide",
+        "Carcinoma ex adenoma pleomorfo"
+      ],
+      "respuesta": 0,
+      "pista": "Es el tumor maligno que mezcla células escamosas, mucosas e intermedias, y la mayoría asienta en la parótida.",
+      "argumento": "El carcinoma mucoepidermoide es el tumor maligno primario más frecuente de las glándulas salivales y la mayoría ocurre en la parótida. El carcinoma adenoideo quístico es menos frecuente y la mitad se localiza en glándulas menores. El carcinoma de células acinares es una neoplasia de células serosas con gránulos de cimógeno. El carcinoma epidermoide salival es poco frecuente y el carcinoma ex adenoma pleomorfo es una transformación maligna de un adenoma previo.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap16",
+        "cabeza_cuello"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P1",
+      "fuente": "Clase 16, diapo 62 (CABEZA Y CUELLO.pptx)",
+      "diapo": "Clase 16, diapo 62",
+      "respuesta_modelo": "El carcinoma mucoepidermoide, con predilección por la parótida.",
+      "palabra_clave": "carcinoma mucoepidermoide, glándula salival, frecuencia",
+      "trampa": "Elegir el adenoideo quístico por su patrón cribiforme llamativo, cuando es menos frecuente.",
+      "subtema": "carcinoma mucoepidermoide"
+    },
+    {
+      "id": "ap-c2c-159",
+      "enunciado": "El carcinoma mucoepidermoide se subdivide en grados bajo, intermedio y alto según:",
+      "alternativas": [
+        "El tamaño tumoral y la infiltración capsular",
+        "El patrón cribiforme y el material hialino",
+        "La presencia de infiltración perineural",
+        "El grado de anaplasia y las vacuolas de moco",
+        "El número de mitosis por campo"
+      ],
+      "respuesta": 3,
+      "pista": "La diapositiva contrapone una citología inocente y homogénea con otra francamente anaplásica.",
+      "argumento": "La gradación del carcinoma mucoepidermoide se basa en la citología, que puede ser homogénea e inocente o muy anaplásica e inconfundiblemente maligna, junto con la proporción de células escamosas, mucosas e intermedias con vacuolas de moco. Por eso se subclasifica en bajo, intermedio y alto. El patrón cribiforme con material hialino corresponde al carcinoma adenoideo quístico y la infiltración perineural es característica de ese mismo tumor. El tamaño y el número de mitosis aislados no definen la graduación descrita.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap16",
+        "cabeza_cuello"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Clase 16, diapo 63 (CABEZA Y CUELLO.pptx)",
+      "diapo": "Clase 16, diapo 63",
+      "respuesta_modelo": "Por la citología, desde homogénea e inocente hasta francamente anaplásica, y la mezcla de células escamosas, mucosas e intermedias.",
+      "palabra_clave": "carcinoma mucoepidermoide, grado histológico, anaplasia",
+      "trampa": "Graduar por tamaño o por mitosis, cuando la clase lo hace por el aspecto citológico y la mezcla celular.",
+      "subtema": "carcinoma mucoepidermoide"
+    },
+    {
+      "id": "ap-c2c-160",
+      "enunciado": "El carcinoma adenoideo quístico se localiza en glándulas salivales menores en aproximadamente:",
+      "alternativas": [
+        "El 10% de los casos",
+        "El 25% de los casos",
+        "El 50% de los casos",
+        "El 75% de los casos",
+        "El 90% de los casos"
+      ],
+      "respuesta": 2,
+      "pista": "La cifra equivale a la mitad de los casos y explica su frecuencia en el paladar y otras glándulas accesorias.",
+      "argumento": "La diapositiva señala que el 50% de los carcinomas adenoideos quísticos ocurren en glándulas salivales menores. Las demás cifras no aparecen en el material. Este dato se relaciona con su patrón cribiforme en queso suizo, el material hialino que representa exceso de membrana basal y su tendencia a la infiltración perineural.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap16",
+        "cabeza_cuello"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Clase 16, diapo 65 (CABEZA Y CUELLO.pptx)",
+      "diapo": "Clase 16, diapo 65",
+      "respuesta_modelo": "En el 50% de los casos.",
+      "palabra_clave": "carcinoma adenoideo quístico, glándulas menores, incidencia",
+      "trampa": "Sobreestimar la frecuencia en glándulas menores y elegir 75% o 90%.",
+      "subtema": "carcinoma adenoideo quístico"
+    },
+    {
+      "id": "ap-c2c-161",
+      "enunciado": "¿Qué causas reconoce la sialoadenitis?",
+      "alternativas": [
+        "Cálculo obstructivo, radiación y deshidratación",
+        "Tabaco, alcohol y reflujo ácido",
+        "VPH, VEB y bacterias anaerobias",
+        "Isquemia, trombosis y embolia",
+        "Traumatismo, infección y autoinmunidad"
+      ],
+      "respuesta": 4,
+      "pista": "La diapositiva agrupa una causa mecánica, una microbiológica y una inmunológica.",
+      "argumento": "La sialoadenitis es la inflamación de las glándulas salivales y puede deberse a traumatismo, infección o enfermedad autoinmunitaria. El cálculo obstructivo produce el mucocele por filtración de saliva, no la sialoadenitis descrita en la diapositiva. Tabaco y alcohol son factores de riesgo del carcinoma epidermoide oral. VPH y VEB se asocian a carcinomas, no a esta inflamación. La isquemia y la trombosis no son las causas enumeradas.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap16",
+        "cabeza_cuello"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P2",
+      "fuente": "Clase 16, diapo 70 (CABEZA Y CUELLO.pptx)",
+      "diapo": "Clase 16, diapo 70",
+      "respuesta_modelo": "Traumatismo, infección y enfermedad autoinmunitaria.",
+      "palabra_clave": "sialoadenitis, glándula salival, inflamación",
+      "trampa": "Confundir la sialoadenitis con el mucocele, que se produce por obstrucción ductal y filtración de saliva.",
+      "subtema": "sialoadenitis"
+    }
+  ]
+}

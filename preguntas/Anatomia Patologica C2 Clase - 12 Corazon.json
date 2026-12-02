@@ -1,0 +1,986 @@
+{
+  "version": 1,
+  "titulo": "Anatomía Patológica C2 Clase: 12 Corazón",
+  "preguntas": [
+    {
+      "id": "ap-c2c-021",
+      "enunciado": "Según su duración, las anomalías de la conducción miocárdica se clasifican en:",
+      "alternativas": [
+        "Mantenidas y paroxísticas",
+        "Agudas y subagudas",
+        "Sintomáticas y silentes",
+        "Primarias y secundarias",
+        "Supraventriculares y ventriculares"
+      ],
+      "respuesta": 0,
+      "pista": "El criterio es el tiempo que dura la alteración, no su origen ni su expresión clínica.",
+      "argumento": "La diapositiva las divide en mantenidas y paroxísticas, es decir, permanentes o en episodios. Agudas y subagudas es la división de la endocarditis infecciosa. Sintomáticas y silentes clasifica por clínica, criterio que la clase no usa. Primarias y secundarias es la división de las miocardiopatías. Supraventriculares y ventriculares clasifica por origen anatómico del ritmo, no por duración.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap12",
+        "corazon"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P2",
+      "fuente": "Clase 12, diapo 52 (CORAZON 2.pptx)",
+      "diapo": "Clase 12, diapo 52",
+      "respuesta_modelo": "Las anomalías de la conducción miocárdica pueden ser mantenidas o paroxísticas.",
+      "palabra_clave": "arritmia mantenida, paroxística",
+      "trampa": "Responder con la clasificación por origen, supraventricular o ventricular, en vez de la clasificación por duración.",
+      "subtema": "Arritmias"
+    },
+    {
+      "id": "ap-c2c-022",
+      "enunciado": "Los ritmos aberrantes de la conducción miocárdica se originan en:",
+      "alternativas": [
+        "El endocardio mural",
+        "La adventicia de las coronarias epicárdicas",
+        "Cualquier punto del sistema de conducción",
+        "El nodo sinoauricular y el haz de His",
+        "El pericardio visceral y el epicardio"
+      ],
+      "respuesta": 2,
+      "pista": "La diapositiva no limita el origen a una estructura única del sistema de conducción.",
+      "argumento": "La clase afirma que los ritmos aberrantes se originan en cualquier punto del sistema de conducción. El nodo sinoauricular es solo un punto de ese sistema y no agota el origen posible. El pericardio visceral, el endocardio mural y la adventicia coronaria no forman parte del sistema de conducción, de modo que no pueden ser su origen.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap12",
+        "corazon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Clase 12, diapo 52 (CORAZON 2.pptx)",
+      "diapo": "Clase 12, diapo 52",
+      "respuesta_modelo": "Se originan en cualquier punto del sistema de conducción, y la lesión isquémica es una causa frecuente.",
+      "palabra_clave": "ritmo aberrante, sistema de conducción",
+      "trampa": "Quedarse con el nodo sinoauricular por ser el marcapasos fisiológico y no ver que la respuesta abarca todo el sistema.",
+      "subtema": "Arritmias"
+    },
+    {
+      "id": "ap-c2c-023",
+      "enunciado": "¿Qué causa frecuente explica una lesión del sistema de conducción cardiaco?",
+      "alternativas": [
+        "La fibrosis del pericardio visceral",
+        "El derrame pericárdico",
+        "La hipertrofia auricular",
+        "La calcificación valvular",
+        "La isquemia miocárdica grave"
+      ],
+      "respuesta": 4,
+      "pista": "Es el mismo proceso que la clase señala como causa habitual de muerte súbita.",
+      "argumento": "La diapositiva de arritmias advierte que la lesión isquémica es causa frecuente de daño del sistema de conducción. La fibrosis pericárdica, el derrame, la hipertrofia auricular y la calcificación valvular no se enumeran como causa de lesión del sistema de conducción; la fibrosis pericárdica produce constricción y el derrame produce taponamiento, mecanismos de llenado y no de conducción.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap12",
+        "corazon"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P1",
+      "fuente": "Clase 12, diapo 52 (CORAZON 2.pptx)",
+      "diapo": "Clase 12, diapo 52",
+      "respuesta_modelo": "La lesión isquémica es causa frecuente de lesión del sistema de conducción.",
+      "palabra_clave": "isquemia, sistema de conducción",
+      "trampa": "Elegir el derrame pericárdico por asociarlo a arritmias, cuando su efecto es de llenado y no de conducción.",
+      "subtema": "Arritmias"
+    },
+    {
+      "id": "ap-c2c-024",
+      "enunciado": "En la taquicardia ventricular polimorfa catecolaminérgica, ¿qué gen y mecanismo corresponden?",
+      "alternativas": [
+        "CACNB2 con pérdida de función del canal de Ca²⁺",
+        "RYR2 con liberación diastólica de Ca²⁺",
+        "KCNQ1 con pérdida de función del canal de K⁺",
+        "SCN5A con ganancia de función del canal de Na⁺",
+        "CAV3 con pérdida de función de caveolina"
+      ],
+      "respuesta": 1,
+      "pista": "El nombre del trastorno alude a una descarga de calcio en diástole desencadenada por catecolaminas.",
+      "argumento": "La tabla de la clase asigna a la taquicardia ventricular polimorfa catecolaminérgica los genes RYR2 y CASQ2, ambos con ganancia de función que aumenta la liberación diastólica de calcio. KCNQ1 con pérdida de función pertenece al QT largo. SCN5A con ganancia de función pertenece al QT largo, y su pérdida de función al síndrome de Brugada. CAV3 aparece con ganancia de función, no con pérdida, y en el QT largo. CACNB2 con pérdida de función corresponde al síndrome de Brugada.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap12",
+        "corazon"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Clase 12, diapo 54 (CORAZON 2.pptx)",
+      "diapo": "Clase 12, diapo 54",
+      "respuesta_modelo": "RYR2 con ganancia de función y liberación diastólica de calcio; CASQ2 es el otro gen de la misma entidad.",
+      "palabra_clave": "TVPC, RYR2, calcio diastólico",
+      "trampa": "Cruzar los genes de canales de potasio y sodio con el trastorno equivocado de la tabla.",
+      "subtema": "Arritmias hereditarias"
+    },
+    {
+      "id": "ap-c2c-025",
+      "enunciado": "En un corazón estructuralmente normal, las arritmias se deben con frecuencia a:",
+      "alternativas": [
+        "Isquemia coronaria aguda",
+        "Dilatación de las cavidades",
+        "Infiltración amiloide",
+        "Mutaciones de canales iónicos",
+        "Fibrosis miocárdica previa extensa"
+      ],
+      "respuesta": 3,
+      "pista": "Si no hay alteración estructural, el defecto tiene que ser eléctrico.",
+      "argumento": "Los conceptos clave de arritmias señalan que, en corazones estructuralmente normales, la arritmia se debe con frecuencia a mutaciones de canales iónicos que producen repolarización o despolarización aberrante. La fibrosis previa, la isquemia aguda, la dilatación de cavidades y la infiltración amiloide son alteraciones estructurales o isquémicas, justamente lo que el enunciado excluye.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap12",
+        "corazon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 12, diapo 55 (CORAZON 2.pptx)",
+      "diapo": "Clase 12, diapo 55",
+      "respuesta_modelo": "A mutaciones de canales iónicos que causan despolarización o repolarización aberrante.",
+      "palabra_clave": "canal iónico, arritmia primaria",
+      "trampa": "Elegir la isquemia por ser la causa frecuente de arritmia en general y no notar la condición de corazón estructuralmente normal.",
+      "subtema": "Arritmias"
+    },
+    {
+      "id": "ap-c2c-026",
+      "enunciado": "¿Cuál es la principal causa de muerte súbita cardiaca?",
+      "alternativas": [
+        "La miocarditis viral",
+        "La hipertensión pulmonar",
+        "La enfermedad arterial coronaria",
+        "La miocardiopatía hipertrófica",
+        "El prolapso de la válvula mitral"
+      ],
+      "respuesta": 2,
+      "pista": "Distingue la causa principal de las causas no ateroscleróticas que también se enumeran.",
+      "argumento": "La diapositiva de muerte súbita cardiaca declara que la enfermedad arterial coronaria es la principal causa. La miocardiopatía hipertrófica, el prolapso mitral, la miocarditis y la hipertensión pulmonar aparecen en la lista de causas no ateroscleróticas, todas reales pero minoritarias frente a la coronaria.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap12",
+        "corazon"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P1",
+      "fuente": "Clase 12, diapo 56 (CORAZON 2.pptx)",
+      "diapo": "Clase 12, diapo 56",
+      "respuesta_modelo": "La enfermedad arterial coronaria, con la fibrilación ventricular como mecanismo habitual.",
+      "palabra_clave": "muerte súbita, enfermedad coronaria",
+      "trampa": "Confundir una causa no aterosclerótica llamativa, como la miocardiopatía hipertrófica del joven, con la causa principal de la serie.",
+      "subtema": "Muerte súbita cardiaca"
+    },
+    {
+      "id": "ap-c2c-027",
+      "enunciado": "La muerte súbita cardiaca es habitualmente el resultado de:",
+      "alternativas": [
+        "Una fibrilación ventricular",
+        "Una fibrilación auricular",
+        "Un bloqueo auriculoventricular",
+        "Una taquicardia sinusal",
+        "Una bradicardia sinusal"
+      ],
+      "respuesta": 0,
+      "pista": "El ritmo terminal es ventricular y desorganizado, no una pausa ni una taquicardia organizada.",
+      "argumento": "La clase señala que la muerte súbita cardiaca es normalmente el resultado de una fibrilación ventricular, consecuencia de la enfermedad arterial coronaria, con irritabilidad miocárdica por isquemia no mortal o fibrosis previa. La fibrilación auricular rara vez es letal por sí misma, el bloqueo auriculoventricular solo mata si no hay escape, y la taquicardia y la bradicardia sinusal son ritmos organizados.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap12",
+        "corazon"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P1",
+      "fuente": "Clase 12, diapo 57 (CORAZON 2.pptx)",
+      "diapo": "Clase 12, diapo 57",
+      "respuesta_modelo": "De una fibrilación ventricular desencadenada por isquemia no mortal o fibrosis previa.",
+      "palabra_clave": "fibrilación ventricular, muerte súbita",
+      "trampa": "Elegir la fibrilación auricular por el parecido del nombre y no distinguir el territorio auricular del ventricular.",
+      "subtema": "Muerte súbita cardiaca"
+    },
+    {
+      "id": "ap-c2c-028",
+      "enunciado": "La sobrecarga de presión de la hipertensión sistémica crónica produce en el ventrículo izquierdo una hipertrofia:",
+      "alternativas": [
+        "Excéntrica del ventrículo izquierdo",
+        "Asimétrica del tabique interventricular",
+        "Dilatada de las cuatro cavidades",
+        "Restrictiva del ventrículo derecho",
+        "Concéntrica del ventrículo izquierdo"
+      ],
+      "respuesta": 4,
+      "pista": "La sobrecarga es de presión, no de volumen, y el ventrículo comprometido es el izquierdo.",
+      "argumento": "La cardiopatía hipertensiva sistémica cursa con hipertrofia concéntrica del ventrículo izquierdo, inicialmente sin dilatación. La hipertrofia excéntrica con dilatación es la respuesta a la sobrecarga de volumen por insuficiencia valvular. La hipertrofia asimétrica del tabique es el patrón de la miocardiopatía hipertrófica. La dilatación de las cuatro cavidades corresponde a la miocardiopatía dilatada, y el ventrículo derecho es el territorio del corazón pulmonar.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap12",
+        "corazon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 12, diapo 59 (CORAZON 2.pptx)",
+      "diapo": "Clase 12, diapo 59",
+      "respuesta_modelo": "Hipertrofia concéntrica del ventrículo izquierdo, en ausencia de otros trastornos cardiovasculares.",
+      "palabra_clave": "hipertrofia concéntrica, sobrecarga de presión",
+      "trampa": "Elegir la hipertrofia excéntrica, que corresponde a la sobrecarga de volumen y no a la hipertensión.",
+      "subtema": "Cardiopatía hipertensiva"
+    },
+    {
+      "id": "ap-c2c-029",
+      "enunciado": "El diagnóstico anatomopatológico de cardiopatía hipertensiva sistémica exige hipertrofia del ventrículo izquierdo en ausencia de:",
+      "alternativas": [
+        "Consumo crónico de alcohol",
+        "Diabetes mellitus de larga data",
+        "Obesidad con apnea del sueño",
+        "Otros trastornos cardiovasculares",
+        "Antecedente familiar de cardiopatía"
+      ],
+      "respuesta": 3,
+      "pista": "El criterio es de exclusión: la hipertrofia no debe tener otra explicación cardiovascular.",
+      "argumento": "Los criterios patológicos mínimos son hipertrofia del ventrículo izquierdo, habitualmente concéntrica, en ausencia de otros trastornos cardiovasculares, más anamnesis o muestras anatomopatológicas de hipertensión en otros órganos. El antecedente familiar, el alcohol, la diabetes y la obesidad con apnea son factores de riesgo o condiciones asociadas, pero no son el criterio de exclusión que exige la diapositiva.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap12",
+        "corazon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Clase 12, diapo 59 (CORAZON 2.pptx)",
+      "diapo": "Clase 12, diapo 59",
+      "respuesta_modelo": "En ausencia de otros trastornos cardiovasculares, junto con evidencia de hipertensión en otros órganos.",
+      "palabra_clave": "criterio mínimo, hipertrofia ventricular",
+      "trampa": "Confundir factores de riesgo cardiovascular con el criterio de exclusión diagnóstica.",
+      "subtema": "Cardiopatía hipertensiva"
+    },
+    {
+      "id": "ap-c2c-030",
+      "enunciado": "En la cardiopatía hipertensiva sistémica avanzada, ¿qué peso y qué espesor de pared del ventrículo izquierdo puede alcanzar el corazón?",
+      "alternativas": [
+        "Más de 350 g y más de 3,0 cm",
+        "Más de 500 g y más de 2,0 cm",
+        "Más de 500 g y más de 1,0 cm",
+        "Más de 400 g y más de 2,5 cm",
+        "Más de 600 g y más de 1,5 cm"
+      ],
+      "respuesta": 1,
+      "pista": "El peso supera el doble de un corazón normal y la pared duplica su grosor habitual.",
+      "argumento": "La morfología de la cardiopatía hipertensiva sistémica indica que el peso del corazón puede superar los 500 g y que el espesor de la pared del ventrículo izquierdo a veces es mayor de 2,0 cm. Las otras combinaciones alteran una de las dos cifras o ambas y no aparecen en la diapositiva.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap12",
+        "corazon"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Clase 12, diapo 60 (CORAZON 2.pptx)",
+      "diapo": "Clase 12, diapo 60",
+      "respuesta_modelo": "Peso superior a 500 g y espesor parietal mayor de 2,0 cm.",
+      "palabra_clave": "peso cardiaco, espesor parietal",
+      "trampa": "Retener solo una de las dos cifras y aceptar una combinación con la otra cambiada.",
+      "subtema": "Cardiopatía hipertensiva"
+    },
+    {
+      "id": "ap-c2c-031",
+      "enunciado": "La insuficiencia valvular corresponde a:",
+      "alternativas": [
+        "Apertura incompleta con obstrucción",
+        "Fusión de comisuras sin fuga",
+        "Prolapso de la valva sin fuga",
+        "Calcificación del anillo sin fuga",
+        "Cierre incompleto con regurgitación"
+      ],
+      "respuesta": 4,
+      "pista": "La válvula falla en el cierre, no en la apertura.",
+      "argumento": "La diapositiva define la insuficiencia como la incapacidad de una válvula de cerrarse totalmente, lo que permite la regurgitación de la sangre. La apertura incompleta con obstrucción es la estenosis. La fusión de comisuras es el mecanismo de la estenosis reumática. El prolapso y la calcificación del anillo pueden producir insuficiencia, pero las opciones los niegan al decir sin fuga.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap12",
+        "corazon"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P1",
+      "fuente": "Clase 12, diapo 65 (CORAZON 2.pptx)",
+      "diapo": "Clase 12, diapo 65",
+      "respuesta_modelo": "La incapacidad de cerrarse por completo, con regurgitación del flujo.",
+      "palabra_clave": "insuficiencia, regurgitación",
+      "trampa": "Intercambiar la definición de estenosis y la de insuficiencia.",
+      "subtema": "Cardiopatía valvular"
+    },
+    {
+      "id": "ap-c2c-032",
+      "enunciado": "¿Cuál es la causa más frecuente de estenosis mitral?",
+      "alternativas": [
+        "Endocarditis infecciosa",
+        "Cardiopatía reumática",
+        "Degeneración mixomatosa",
+        "Calcificación del anillo",
+        "Dilatación de la aorta"
+      ],
+      "respuesta": 1,
+      "pista": "La clase le atribuye casi la totalidad de las estenosis mitrales adquiridas.",
+      "argumento": "La clase indica que la cardiopatía reumática es la causa más frecuente de estenosis mitral y, en los conceptos clave, responsable del 99% de las estenosis mitrales adquiridas. La degeneración mixomatosa y la calcificación del anillo producen sobre todo insuficiencia. La dilatación de la aorta ascendente causa insuficiencia aórtica. La endocarditis infecciosa destruye valvas y deja insuficiencia.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap12",
+        "corazon"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P1",
+      "fuente": "Clase 12, diapo 67 (CORAZON 2.pptx)",
+      "diapo": "Clase 12, diapo 67",
+      "respuesta_modelo": "La cardiopatía reumática, que explica el 99% de las estenosis mitrales adquiridas.",
+      "palabra_clave": "estenosis mitral, cardiopatía reumática",
+      "trampa": "Elegir la calcificación del anillo mitral por ser una lesión degenerativa frecuente en el anciano, cuando su efecto típico es la insuficiencia.",
+      "subtema": "Cardiopatía valvular"
+    },
+    {
+      "id": "ap-c2c-033",
+      "enunciado": "La estenosis aórtica calcificada se atribuye a una lesión crónica repetida por los mismos factores implicados en:",
+      "alternativas": [
+        "La fiebre reumática",
+        "La endocarditis trombótica",
+        "La degeneración mixomatosa",
+        "La arteriosclerosis",
+        "La amiloidosis"
+      ],
+      "respuesta": 3,
+      "pista": "Los factores que la diapositiva enumera son hiperlipidemia, hipertensión e inflamación.",
+      "argumento": "La diapositiva atribuye la estenosis aórtica calcificada a una lesión crónica repetida por hiperlipidemia, hipertensión, inflamación y otros factores implicados en la arteriosclerosis, con depósito final de hidroxiapatita de calcio. La amiloidosis da miocardiopatía restrictiva. La fiebre reumática produce fusión de comisuras. La endocarditis trombótica deja vegetaciones estériles y la degeneración mixomatosa produce insuficiencia.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap12",
+        "corazon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 12, diapo 68 (CORAZON 2.pptx)",
+      "diapo": "Clase 12, diapo 68",
+      "respuesta_modelo": "A los factores de la arteriosclerosis: hiperlipidemia, hipertensión e inflamación, con depósito de calcio.",
+      "palabra_clave": "estenosis aórtica calcificada, arteriosclerosis",
+      "trampa": "Atribuirla a la fiebre reumática, que es la causa de la estenosis aórtica con fusión de comisuras.",
+      "subtema": "Cardiopatía valvular"
+    },
+    {
+      "id": "ap-c2c-034",
+      "enunciado": "En la estenosis aórtica calcificada no reumática, ¿qué porción de la cúspide queda habitualmente sin afectarse?",
+      "alternativas": [
+        "Los extremos libres",
+        "La base de la cúspide",
+        "La línea de cierre",
+        "La fibrosa valvular",
+        "El centro de la cúspide"
+      ],
+      "respuesta": 0,
+      "pista": "El calcio se amontona en la superficie expuesta al flujo y respeta el borde que no soporta el choque.",
+      "argumento": "La morfología de la estenosis aórtica calcificada señala masas calcificadas en las superficies expuestas al flujo y agrega que los extremos libres de las cúspides no están afectados habitualmente. La base y la fibrosa valvular son el sitio donde comienza la calcificación, en los puntos de máxima flexión. La línea de cierre es el asiento de las vegetaciones de la fiebre reumática, no la zona respetada por el calcio.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap12",
+        "corazon"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Clase 12, diapo 70 (CORAZON 2.pptx)",
+      "diapo": "Clase 12, diapo 70",
+      "respuesta_modelo": "Los extremos libres de las cúspides quedan habitualmente indemnes, mientras el calcio se amontona en la superficie expuesta al flujo.",
+      "palabra_clave": "extremos libres, calcio, cúspide",
+      "trampa": "Suponer que toda la cúspide se calcifica y no recordar que el borde libre se respeta.",
+      "subtema": "Cardiopatía valvular"
+    },
+    {
+      "id": "ap-c2c-035",
+      "enunciado": "En casos excepcionales, la calcificación del anillo mitral puede provocar:",
+      "alternativas": [
+        "Trombosis auricular y embolia sistémica",
+        "Derrame y taponamiento pericárdico",
+        "Insuficiencia, estenosis y arritmias",
+        "Estenosis aórtica y síncope",
+        "Prolapso y rotura de cuerdas"
+      ],
+      "respuesta": 2,
+      "pista": "La diapositiva enumera tres consecuencias posibles del anillo calcificado.",
+      "argumento": "La diapositiva de calcificación del anillo mitral indica que en casos excepcionales puede provocar insuficiencia, estenosis y arritmias. La estenosis aórtica pertenece a otra válvula. El prolapso con rotura de cuerdas es la complicación del prolapso mixomatoso. La trombosis y la embolia son propias de la fibrilación auricular con estenosis mitral reumática y de las prótesis, no del anillo calcificado. El derrame y el taponamiento son pericarditis.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap12",
+        "corazon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P3",
+      "fuente": "Clase 12, diapo 71 (CORAZON 2.pptx)",
+      "diapo": "Clase 12, diapo 71",
+      "respuesta_modelo": "Insuficiencia, estenosis y arritmias, aunque de forma excepcional.",
+      "palabra_clave": "anillo mitral, calcificación",
+      "trampa": "Descartar la insuficiencia porque el calcio suele asociarse a estenosis y olvidar que la diapositiva incluye ambas.",
+      "subtema": "Cardiopatía valvular"
+    },
+    {
+      "id": "ap-c2c-036",
+      "enunciado": "El prolapso de la válvula mitral puede causar insuficiencia por rotura de:",
+      "alternativas": [
+        "Senos de Valsalva",
+        "Cuerdas tendinosas",
+        "Músculo papilar",
+        "Comisuras valvulares",
+        "Anillo mitral"
+      ],
+      "respuesta": 1,
+      "pista": "El aparato que sostiene la valva se alarga, se adelgaza y a veces se rompe en la degeneración mixomatosa.",
+      "argumento": "La diapositiva de prolapso mitral enumera la insuficiencia mitral, ocasionalmente con rotura de cuerdas, entre sus complicaciones, y la morfología describe cuerdas alargadas, adelgazadas o rotas. La rotura de músculo papilar es la complicación del infarto agudo. Las comisuras se fusionan en la enfermedad reumática. El anillo dilatado acompaña pero no se rompe. Los senos de Valsalva pertenecen a la raíz aórtica.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap12",
+        "corazon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 12, diapo 72 (CORAZON 2.pptx)",
+      "diapo": "Clase 12, diapo 72",
+      "respuesta_modelo": "Por rotura de cuerdas tendinosas, en el contexto de una degeneración mixomatosa.",
+      "palabra_clave": "prolapso mitral, cuerdas tendinosas",
+      "trampa": "Elegir la rotura de músculo papilar, que produce insuficiencia mitral aguda pero por infarto, no por prolapso.",
+      "subtema": "Cardiopatía valvular"
+    },
+    {
+      "id": "ap-c2c-037",
+      "enunciado": "¿Qué infección precede clásicamente, por algunas semanas, a la fiebre reumática?",
+      "alternativas": [
+        "Endocarditis por Streptococcus viridans",
+        "Gastroenteritis por estreptococo",
+        "Neumonía por neumococo",
+        "Faringitis por estreptococo del grupo A",
+        "Infección cutánea por estafilococo"
+      ],
+      "respuesta": 3,
+      "pista": "El agente es un estreptococo y la puerta de entrada clásica es la faringe.",
+      "argumento": "La clase define la fiebre reumática como una enfermedad inflamatoria multisistémica, mediada por la inmunidad, que se produce clásicamente a las pocas semanas de una faringitis por estreptococos del grupo A, y en ocasiones por infecciones en otras zonas como la piel. El estafilococo cutáneo, la endocarditis por viridans, la gastroenteritis estreptocócica y la neumonía neumocócica no son el antecedente descrito.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap12",
+        "corazon"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P1",
+      "fuente": "Clase 12, diapo 75 (CORAZON 2.pptx)",
+      "diapo": "Clase 12, diapo 75",
+      "respuesta_modelo": "Una faringitis por estreptococos del grupo A ocurrida pocas semanas antes.",
+      "palabra_clave": "fiebre reumática, estreptococo grupo A",
+      "trampa": "Elegir la endocarditis por viridans por asociarla a valvulopatía, cuando el antecedente de la fiebre reumática es faríngeo.",
+      "subtema": "Fiebre reumática"
+    },
+    {
+      "id": "ap-c2c-038",
+      "enunciado": "En la cardiopatía reumática crónica, ¿qué válvula está afectada prácticamente siempre?",
+      "alternativas": [
+        "La válvula mitral",
+        "La válvula aórtica",
+        "La válvula tricúspide",
+        "La válvula pulmonar",
+        "Las válvulas derechas"
+      ],
+      "respuesta": 0,
+      "pista": "La lesión aislada de esa válvula ocurre en dos tercios de los casos.",
+      "argumento": "La morfología de la cardiopatía reumática crónica afirma que la válvula mitral está afectada prácticamente siempre: de forma aislada en unos dos tercios de los casos y junto con la aórtica en otro 25%. La tricúspide se altera de forma infrecuente y la pulmonar solo rara vez, de modo que las válvulas derechas son la excepción y no la regla.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap12",
+        "corazon"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P1",
+      "fuente": "Clase 12, diapo 77 (CORAZON 2.pptx)",
+      "diapo": "Clase 12, diapo 77",
+      "respuesta_modelo": "La válvula mitral, aislada en dos tercios de los casos y junto con la aórtica en otro 25%.",
+      "palabra_clave": "cardiopatía reumática crónica, válvula mitral",
+      "trampa": "Generalizar la afectación a las válvulas derechas, cuando la clase la declara infrecuente.",
+      "subtema": "Fiebre reumática"
+    },
+    {
+      "id": "ap-c2c-039",
+      "enunciado": "¿Cuál de las manifestaciones de la fiebre reumática corresponde a un exantema cutáneo anular irregular?",
+      "alternativas": [
+        "El nódulo subcutáneo",
+        "La corea de Sydenham",
+        "La poliartritis migratoria",
+        "La pancarditis",
+        "El eritema marginado"
+      ],
+      "respuesta": 4,
+      "pista": "Distingue la lesión de piel del nódulo, del movimiento involuntario y de la artritis.",
+      "argumento": "La diapositiva describe el eritema marginado como un exantema cutáneo anular irregular. El nódulo subcutáneo es una lesión palpable en las superficies extensoras. La corea de Sydenham es un trastorno neurológico con movimientos involuntarios rápidos. La poliartritis migratoria compromete grandes articulaciones. La pancarditis es la inflamación de las tres capas del corazón.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap12",
+        "corazon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 12, diapo 80 (CORAZON 2.pptx)",
+      "diapo": "Clase 12, diapo 80",
+      "respuesta_modelo": "El eritema marginado, un exantema cutáneo anular irregular.",
+      "palabra_clave": "eritema marginado, criterios de Jones",
+      "trampa": "Confundir el eritema marginado con los nódulos subcutáneos, ambos manifestaciones cutáneas de la misma enfermedad.",
+      "subtema": "Fiebre reumática"
+    },
+    {
+      "id": "ap-c2c-040",
+      "enunciado": "En la fiebre reumática aguda, ¿dónde pueden encontrarse los cuerpos de Aschoff?",
+      "alternativas": [
+        "En el miocardio ventricular",
+        "En las arterias coronarias",
+        "En las tres capas del corazón",
+        "En el endocardio y las valvas",
+        "En el pericardio visceral"
+      ],
+      "respuesta": 2,
+      "pista": "La lesión de la fiebre reumática aguda se describe como una inflamación de todo el órgano.",
+      "argumento": "La morfología indica que en la fiebre reumática aguda se encuentra inflamación difusa y cuerpos de Aschoff en cualquiera de las tres capas del corazón, con el resultado de pericarditis, miocarditis o endocarditis, es decir, pancarditis. Las opciones que los confinan al endocardio, al pericardio, al miocardio o a las coronarias recortan un compromiso que la clase describe como difuso.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap12",
+        "corazon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 12, diapo 76 (CORAZON 2.pptx)",
+      "diapo": "Clase 12, diapo 76",
+      "respuesta_modelo": "En cualquiera de las tres capas, produciendo pericarditis, miocarditis o endocarditis.",
+      "palabra_clave": "cuerpos de Aschoff, pancarditis",
+      "trampa": "Confundir los cuerpos de Aschoff con las vegetaciones valvulares y limitarlos al endocardio.",
+      "subtema": "Fiebre reumática"
+    },
+    {
+      "id": "ap-c2c-041",
+      "enunciado": "Las vegetaciones de la endocarditis infecciosa están formadas por:",
+      "alternativas": [
+        "Colágeno y calcio amorfo",
+        "Proteoglucanos y elastina",
+        "Amiloide y linfocitos T",
+        "Desechos trombóticos y gérmenes",
+        "Fibrina y células de Anichkov activadas"
+      ],
+      "respuesta": 3,
+      "pista": "Se trata de un trombo infectado, no de un depósito degenerativo ni de un infiltrado inflamatorio.",
+      "argumento": "La definición de endocarditis infecciosa describe vegetaciones compuestas por desechos trombóticos y gérmenes, asociadas a destrucción de los tejidos cardiacos subyacentes. Las células de Anichkov pertenecen a los cuerpos de Aschoff reumáticos. El colágeno con calcio amorfo describe la calcificación valvular degenerativa. Los proteoglucanos con elastina corresponden a la degeneración mixomatosa. El amiloide con linfocitos T no forma vegetaciones valvulares.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap12",
+        "corazon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 12, diapo 81 (CORAZON 2.pptx)",
+      "diapo": "Clase 12, diapo 81",
+      "respuesta_modelo": "Desechos trombóticos y gérmenes, con frecuencia sobre tejido valvular destruido.",
+      "palabra_clave": "vegetación, endocarditis infecciosa",
+      "trampa": "Elegir células de Anichkov por asociarlas a vegetaciones, cuando pertenecen a la lesión reumática y no a la infecciosa.",
+      "subtema": "Endocarditis infecciosa"
+    },
+    {
+      "id": "ap-c2c-042",
+      "enunciado": "La embolización de una vegetación de endocarditis infecciosa puede producir:",
+      "alternativas": [
+        "Infartos sépticos y aneurismas micóticos",
+        "Infartos blancos y fibrosis",
+        "Trombos estériles y calcificación",
+        "Nódulos de Osler y manchas de Roth",
+        "Embolias pulmonares estériles de repetición"
+      ],
+      "respuesta": 0,
+      "pista": "El fragmento embólico lleva gérmenes vivos y siembra la pared del vaso donde se aloja.",
+      "argumento": "La morfología señala que las vegetaciones son susceptibles de embolizar y que, como los fragmentos contienen organismos virulentos, se desarrollan abscesos donde se alojan, con secuelas como infartos sépticos o aneurismas micóticos. Los infartos blancos con fibrosis son propios del infarto de miocardio no infectado. Los trombos estériles corresponden a la endocarditis trombótica no bacteriana. Los nódulos de Osler y las manchas de Roth son fenómenos inmunitarios, no embólicos. Las embolias pulmonares estériles no derivan de una vegetación infectada.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap12",
+        "corazon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 12, diapo 83 (CORAZON 2.pptx)",
+      "diapo": "Clase 12, diapo 83",
+      "respuesta_modelo": "Infartos sépticos y aneurismas micóticos, por siembra de gérmenes en el territorio embolizado.",
+      "palabra_clave": "émbolo séptico, aneurisma micótico",
+      "trampa": "Elegir los nódulos de Osler por ser lesiones de endocarditis, sin notar que son fenómenos inmunitarios y no embólicos.",
+      "subtema": "Endocarditis infecciosa"
+    },
+    {
+      "id": "ap-c2c-043",
+      "enunciado": "Según los criterios de Duke modificados, ¿qué combinación clínica define una endocarditis infecciosa posible?",
+      "alternativas": [
+        "5 menores",
+        "2 mayores aislados",
+        "1 mayor y 1 menor",
+        "2 mayores y 1 menor",
+        "1 mayor y 3 menores"
+      ],
+      "respuesta": 2,
+      "pista": "El diagnóstico posible exige menos criterios que el definitivo.",
+      "argumento": "La tabla de criterios indica que el diagnóstico posible se establece con 1 mayor más 1 menor, o con 3 menores. Las combinaciones de 2 mayores, 1 mayor más 3 menores y 5 menores definen el diagnóstico definitivo, de modo que las opciones que las presentan no corresponden al posible.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap12",
+        "corazon"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Clase 12, diapo 84 (CORAZON 2.pptx)",
+      "diapo": "Clase 12, diapo 84",
+      "respuesta_modelo": "Con 1 criterio mayor y 1 menor, o con 3 menores.",
+      "palabra_clave": "criterios de Duke, endocarditis posible",
+      "trampa": "Elegir 5 menores por ser la combinación numéricamente más exigente, cuando esa ya define el diagnóstico definitivo.",
+      "subtema": "Endocarditis infecciosa"
+    },
+    {
+      "id": "ap-c2c-044",
+      "enunciado": "En el lupus eritematoso sistémico, ¿dónde se ubican las vegetaciones de la endocarditis de Libman-Sacks?",
+      "alternativas": [
+        "En la línea de cierre",
+        "En el endocardio mural auricular",
+        "En las cuerdas tendinosas",
+        "En los senos de Valsalva",
+        "En ambas caras de las valvas"
+      ],
+      "respuesta": 4,
+      "pista": "A diferencia de la fiebre reumática, no respetan la línea de cierre.",
+      "argumento": "La comparación de las endocarditis verrugosas indica que la endocarditis de Libman-Sacks tiene vegetaciones pequeñas o intermedias en una o ambas caras de las valvas. La línea de cierre es el asiento de las vegetaciones de la fiebre reumática y de la endocarditis trombótica no bacteriana. El endocardio mural auricular es donde se ven las placas de MacCallum. Las cuerdas y los senos de Valsalva no son la ubicación descrita.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap12",
+        "corazon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Clase 12, diapo 79 (CORAZON 2.pptx)",
+      "diapo": "Clase 12, diapo 79",
+      "respuesta_modelo": "En una o ambas caras de las valvas, sin la predilección reumática por la línea de cierre.",
+      "palabra_clave": "Libman-Sacks, ambas caras",
+      "trampa": "Ubicarlas en la línea de cierre como las verrugas reumáticas y perder el rasgo que las distingue.",
+      "subtema": "Endocarditis no infecciosa"
+    },
+    {
+      "id": "ap-c2c-045",
+      "enunciado": "Las manchas de Roth, criterio menor de endocarditis infecciosa, corresponden a:",
+      "alternativas": [
+        "Petequias conjuntivales indoloras",
+        "Hemorragias retinianas ovales con centro pálido",
+        "Máculas eritematosas indoloras en palmas y plantas",
+        "Nódulos dolorosos en el pulpejo",
+        "Émbolos sépticos en arterias mayores"
+      ],
+      "respuesta": 1,
+      "pista": "Se observan en el fondo de ojo.",
+      "argumento": "La tabla de criterios describe las manchas de Roth como hemorragias retinianas ovales con centros pálidos. Las máculas indoloras en palmas y plantas son las lesiones de Janeway. Los nódulos dolorosos del pulpejo son los nódulos de Osler. Los émbolos arteriales mayores y las hemorragias conjuntivales figuran como lesiones vasculares, categoría distinta dentro de los mismos criterios menores.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap12",
+        "corazon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Clase 12, diapo 84 (CORAZON 2.pptx)",
+      "diapo": "Clase 12, diapo 84",
+      "respuesta_modelo": "Hemorragias retinianas ovales con centro pálido.",
+      "palabra_clave": "manchas de Roth, fondo de ojo",
+      "trampa": "Intercambiar Roth con Janeway u Osler, las tres lesiones periféricas de la endocarditis.",
+      "subtema": "Endocarditis infecciosa"
+    },
+    {
+      "id": "ap-c2c-046",
+      "enunciado": "¿Qué par de causas corresponde a la miocardiopatía dilatada en la tabla de patrones de la clase?",
+      "alternativas": [
+        "Constricción pericárdica y uremia",
+        "Depósito de glucógeno y Fabry",
+        "Alcohol y antraciclinas",
+        "Amiloidosis y radiación",
+        "Estenosis aórtica e hipertensión"
+      ],
+      "respuesta": 2,
+      "pista": "Es el patrón con disfunción sistólica, y sus causas incluyen tóxicos y fármacos cardiotóxicos.",
+      "argumento": "La tabla de miocardiopatías asigna a la forma dilatada, con disfunción sistólica, causas como genética, alcohol, periparto, hemocromatosis, anemia crónica, antraciclinas, sarcoidosis e idiopática. La amiloidosis y la fibrosis por radiación son causas de la restrictiva. La estenosis aórtica y la cardiopatía hipertensiva figuran como imitadoras de la hipertrófica. La constricción pericárdica imita a la restrictiva. Los errores innatos del metabolismo con depósito también se asocian a la restrictiva.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap12",
+        "corazon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 12, diapo 96 (CORAZON 2.pptx)",
+      "diapo": "Clase 12, diapo 96",
+      "respuesta_modelo": "Alcohol y antraciclinas, junto con genética, periparto, hemocromatosis, anemia crónica y sarcoidosis.",
+      "palabra_clave": "miocardiopatía dilatada, antraciclinas",
+      "trampa": "Atribuir la amiloidosis a la forma dilatada por ser la miocardiopatía más frecuente, cuando la tabla la asigna a la restrictiva.",
+      "subtema": "Miocardiopatías"
+    },
+    {
+      "id": "ap-c2c-047",
+      "enunciado": "La miocardiopatía arritmogénica del ventrículo derecho es autosómica dominante y puede causar muerte súbita. ¿Qué la caracteriza morfológicamente?",
+      "alternativas": [
+        "Hipertrofia septal asimétrica",
+        "Dilatación de las cuatro cavidades",
+        "Depósito intersticial de material amiloide",
+        "Fibrosis endomiocárdica del ventrículo",
+        "Sustitución grasa y fibrosis de la pared"
+      ],
+      "respuesta": 4,
+      "pista": "El músculo del ventrículo derecho es reemplazado por dos tejidos que no conducen ni contraen.",
+      "argumento": "La figura de la miocardiopatía arritmogénica muestra dilatación del ventrículo derecho con sustitución casi transmural de la pared libre por grasa y fibrosis. La hipertrofia septal asimétrica es la miocardiopatía hipertrófica. La dilatación de las cuatro cavidades es la dilatada. El amiloide intersticial corresponde a la restrictiva por amiloidosis. La fibrosis endomiocárdica es otra forma restrictiva.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap12",
+        "corazon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 12, diapo 103 (CORAZON 2.pptx)",
+      "diapo": "Clase 12, diapo 103",
+      "respuesta_modelo": "Dilatación del ventrículo derecho con sustitución casi transmural de la pared libre por grasa y fibrosis.",
+      "palabra_clave": "miocardiopatía arritmogénica, grasa",
+      "trampa": "Confundirla con la dilatada por la dilatación ventricular y no ver que la clave es la sustitución fibrograsa de la pared derecha.",
+      "subtema": "Miocardiopatías"
+    },
+    {
+      "id": "ap-c2c-048",
+      "enunciado": "¿En qué proporción de los casos de miocardiopatía hipertrófica hay obstrucción intermitente al flujo de salida ventricular?",
+      "alternativas": [
+        "Tres de cada cuatro casos",
+        "Un tercio de los casos",
+        "La mitad de los casos",
+        "Todos los casos",
+        "Uno de cada diez casos"
+      ],
+      "respuesta": 1,
+      "pista": "La mayoría de los pacientes no tiene obstrucción, aunque el fenómeno es el más temido.",
+      "argumento": "La definición de miocardiopatía hipertrófica señala que en un tercio de los casos hay obstrucción intermitente al flujo de salida ventricular. La mitad, todos los casos, uno de cada diez y tres de cada cuatro no aparecen en la diapositiva y contradicen la proporción descrita.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap12",
+        "corazon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 12, diapo 104 (CORAZON 2.pptx)",
+      "diapo": "Clase 12, diapo 104",
+      "respuesta_modelo": "En un tercio de los casos, por hipertrofia septal que obstruye el tracto de salida.",
+      "palabra_clave": "miocardiopatía hipertrófica, obstrucción",
+      "trampa": "Suponer que la obstrucción al flujo de salida está presente en todas las formas, cuando es un tercio.",
+      "subtema": "Miocardiopatías"
+    },
+    {
+      "id": "ap-c2c-049",
+      "enunciado": "En la miocardiopatía hipertrófica, el diámetro transversal de los miocardiocitos supera a menudo:",
+      "alternativas": [
+        "25 µm",
+        "60 µm",
+        "80 µm",
+        "40 µm",
+        "15 µm"
+      ],
+      "respuesta": 3,
+      "pista": "El valor normal es de unas 15 µm, y en esta enfermedad casi se triplica.",
+      "argumento": "La histología de la miocardiopatía hipertrófica describe hipertrofia masiva de los miocardiocitos con diámetros transversales que superan a menudo 40 µm, frente a los 15 µm normales. Las otras cifras corresponden al valor normal o a aumentos no descritos en la diapositiva.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap12",
+        "corazon"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Clase 12, diapo 107 (CORAZON 2.pptx)",
+      "diapo": "Clase 12, diapo 107",
+      "respuesta_modelo": "40 µm, frente a los 15 µm de un miocardiocito normal.",
+      "palabra_clave": "miocardiocito, 40 µm",
+      "trampa": "Elegir 15 µm, que es el diámetro normal y no el de la célula hipertrofiada.",
+      "subtema": "Miocardiopatías"
+    },
+    {
+      "id": "ap-c2c-050",
+      "enunciado": "¿Cuál es la miocardiopatía restrictiva más frecuente?",
+      "alternativas": [
+        "La fibrosis endomiocárdica",
+        "La endomiocarditis de Löffler",
+        "La fibroelastosis endocárdica",
+        "La amiloidosis cardiaca",
+        "La sarcoidosis cardiaca"
+      ],
+      "respuesta": 0,
+      "pista": "La diapositiva la señala expresamente dentro de los otros trastornos restrictivos.",
+      "argumento": "La diapositiva de miocardiopatías restrictivas afirma que la fibrosis endomiocárdica es la más frecuente de las miocardiopatías restrictivas. La endomiocarditis de Löffler y la fibroelastosis endocárdica se enumeran como otros trastornos restrictivos, sin esa jerarquía. La amiloidosis y la sarcoidosis son causas de restricción por infiltración, pero no la más frecuente según la clase.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap12",
+        "corazon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 12, diapo 109 (CORAZON 2.pptx)",
+      "diapo": "Clase 12, diapo 109",
+      "respuesta_modelo": "La fibrosis endomiocárdica, la más frecuente de las miocardiopatías restrictivas.",
+      "palabra_clave": "fibrosis endomiocárdica, restrictiva",
+      "trampa": "Elegir la amiloidosis por ser la causa restrictiva más recordada, cuando la diapositiva destaca la fibrosis endomiocárdica.",
+      "subtema": "Miocardiopatías"
+    },
+    {
+      "id": "ap-c2c-051",
+      "enunciado": "La infiltración amiloide de las arterias intramurales cardiacas produce:",
+      "alternativas": [
+        "Estenosis valvular aórtica",
+        "Trombosis de la aurícula izquierda",
+        "Disección de la aorta ascendente",
+        "Hipertrofia del ventrículo derecho por sobrecarga",
+        "Isquemia por enfermedad de pequeños vasos"
+      ],
+      "respuesta": 4,
+      "pista": "El amiloide comprime y ocluye la luz de vasos pequeños, no de grandes arterias.",
+      "argumento": "La morfología de la amiloidosis cardiaca señala que las arterias y arteriolas intramurales pueden tener tanto amiloide en su pared que comprimen y ocluyen la luz, produciendo isquemia del miocardio, lo que la clase llama enfermedad de pequeños vasos. La estenosis aórtica es degenerativa o reumática, la trombosis auricular depende de la estasis, la disección es de la aorta y la hipertrofia derecha corresponde al corazón pulmonar.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap12",
+        "corazon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Clase 12, diapo 111 (CORAZON 2.pptx)",
+      "diapo": "Clase 12, diapo 111",
+      "respuesta_modelo": "Isquemia miocárdica por enfermedad de pequeños vasos, al ocluirse arterias y arteriolas intramurales.",
+      "palabra_clave": "amiloidosis, pequeños vasos",
+      "trampa": "Pensar que el amiloide solo engruesa el intersticio y no recordar que también ocluye vasos pequeños.",
+      "subtema": "Miocardiopatías"
+    },
+    {
+      "id": "ap-c2c-052",
+      "enunciado": "De los tres grupos fisiopatológicos de miocardiopatía, ¿cuál es el más frecuente?",
+      "alternativas": [
+        "La arritmogénica",
+        "La fibroelastósica",
+        "La dilatada",
+        "La hipertrófica",
+        "La restrictiva"
+      ],
+      "respuesta": 2,
+      "pista": "Representa alrededor del 90% de las miocardiopatías.",
+      "argumento": "Los conceptos clave indican que la dilatada corresponde al 90% de las miocardiopatías, mientras la hipertrófica es menos frecuente y la restrictiva es la menos frecuente. La arritmogénica del ventrículo derecho y la fibroelastosis endocárdica no forman parte de esa tríada fisiopatológica.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap12",
+        "corazon"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P1",
+      "fuente": "Clase 12, diapo 116 (CORAZON 2.pptx)",
+      "diapo": "Clase 12, diapo 116",
+      "respuesta_modelo": "La dilatada, con cerca del 90% de los casos.",
+      "palabra_clave": "miocardiopatía dilatada, frecuencia",
+      "trampa": "Elegir la hipertrófica por su protagonismo en la muerte súbita del joven, cuando la más frecuente es la dilatada.",
+      "subtema": "Miocardiopatías"
+    },
+    {
+      "id": "ap-c2c-053",
+      "enunciado": "¿Qué protozoo figura entre las causas de miocarditis?",
+      "alternativas": [
+        "Trypanosoma cruzi",
+        "Corynebacterium diphtheriae",
+        "Borrelia burgdorferi",
+        "Candida albicans",
+        "Coxsackie B"
+      ],
+      "respuesta": 0,
+      "pista": "Es el agente de la enfermedad de Chagas, endémico en América.",
+      "argumento": "La tabla de causas de miocarditis ubica a Trypanosoma cruzi, agente de la enfermedad de Chagas, junto a la toxoplasmosis entre los protozoos. Corynebacterium diphtheriae y Borrelia burgdorferi son bacterias. Candida albicans es un hongo. Coxsackie B es un virus, la causa viral clásica y la más frecuente en Estados Unidos, pero no un protozoo.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap12",
+        "corazon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 12, diapo 113 (CORAZON 2.pptx)",
+      "diapo": "Clase 12, diapo 113",
+      "respuesta_modelo": "Trypanosoma cruzi, agente de la enfermedad de Chagas; la toxoplasmosis es el otro protozoo de la tabla.",
+      "palabra_clave": "miocarditis, Trypanosoma cruzi",
+      "trampa": "Elegir Coxsackie B por ser la causa más frecuente, sin notar que el enunciado pide un protozoo.",
+      "subtema": "Miocarditis"
+    },
+    {
+      "id": "ap-c2c-054",
+      "enunciado": "¿Cuál es el infiltrado inflamatorio más frecuente en la miocarditis?",
+      "alternativas": [
+        "Granulomatoso con células gigantes",
+        "Neutrofílico con abscesos",
+        "Plasmocitario perivascular",
+        "Difuso mononuclear linfocítico",
+        "Perivascular con eosinófilos"
+      ],
+      "respuesta": 3,
+      "pista": "Es el patrón de la miocarditis viral, la causa más frecuente en Estados Unidos.",
+      "argumento": "La morfología de la miocarditis indica que el infiltrado más frecuente es difuso, mononuclear y predominantemente linfocítico, con miocardiocitos en degeneración o apoptosis. El infiltrado perivascular con eosinófilos corresponde a la miocarditis por hipersensibilidad. El granulomatoso con células gigantes define la miocarditis de células gigantes, variante fulminante. El neutrofílico con abscesos no es el patrón descrito y el plasmocitario perivascular tampoco.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap12",
+        "corazon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 12, diapo 115 (CORAZON 2.pptx)",
+      "diapo": "Clase 12, diapo 115",
+      "respuesta_modelo": "Un infiltrado difuso, mononuclear y predominantemente linfocítico.",
+      "palabra_clave": "miocarditis linfocítica, infiltrado mononuclear",
+      "trampa": "Elegir los eosinófilos por recordar la miocarditis por hipersensibilidad, que es una variante y no el patrón más frecuente.",
+      "subtema": "Miocarditis"
+    },
+    {
+      "id": "ap-c2c-055",
+      "enunciado": "Dentro de la enfermedad pericárdica, ¿qué formas de pericarditis aguda se enumeran?",
+      "alternativas": [
+        "Purulenta y hemorrágica",
+        "Serosa, fibrinosa y purulenta",
+        "Constrictiva, cicatrizada y calcificada",
+        "Serosa y constrictiva",
+        "Fibrinosa y mediastínica"
+      ],
+      "respuesta": 1,
+      "pista": "La diapositiva separa las formas agudas de las crónicas y de la mediastinopericarditis.",
+      "argumento": "La lista de enfermedad pericárdica ordena el derrame y hemopericardio, la pericarditis aguda con sus formas serosa, fibrinosa o serofibrinosa y purulenta, y luego la pericarditis crónica o cicatrizada, la mediastinopericarditis y la pericarditis constrictiva. La constrictiva y la cicatrizada son crónicas, la mediastinopericarditis es una entidad aparte y la forma hemorrágica no aparece en la enumeración.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap12",
+        "corazon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Clase 12, diapo 117 (CORAZON 2.pptx)",
+      "diapo": "Clase 12, diapo 117",
+      "respuesta_modelo": "Las formas serosa, fibrinosa o serofibrinosa y purulenta.",
+      "palabra_clave": "pericarditis aguda, formas",
+      "trampa": "Incluir la constrictiva entre las agudas, cuando la diapositiva la ubica entre las crónicas.",
+      "subtema": "Pericardio"
+    }
+  ]
+}
