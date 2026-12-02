@@ -77,6 +77,30 @@
       "titulo": "Anatomía Patológica C2 Clase: banco completo (399 preguntas)",
       "total": 399,
       "descartadas": 0
+    },
+    {
+      "archivo": "Anatomia Patologica C2 - 23 Mama.json",
+      "titulo": "Anatomía Patológica C2: 23 Mama",
+      "total": 23,
+      "descartadas": 0
+    },
+    {
+      "archivo": "Anatomia Patologica C2 - 24 Endocrino.json",
+      "titulo": "Anatomía Patológica C2: 24 Sistema endocrino",
+      "total": 34,
+      "descartadas": 0
+    },
+    {
+      "archivo": "Anatomia Patologica C2 - 25 Piel.json",
+      "titulo": "Anatomía Patológica C2: 25 Piel",
+      "total": 31,
+      "descartadas": 0
+    },
+    {
+      "archivo": "Anatomia Patologica C2 - 26 Huesos y partes blandas.json",
+      "titulo": "Anatomía Patológica C2: 26 Huesos, articulaciones y tejidos blandos",
+      "total": 25,
+      "descartadas": 0
     }
   ]
 }
