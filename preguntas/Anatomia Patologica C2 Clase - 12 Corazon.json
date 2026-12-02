@@ -981,6 +981,230 @@
       "palabra_clave": "pericarditis aguda, formas",
       "trampa": "Incluir la constrictiva entre las agudas, cuando la diapositiva la ubica entre las crónicas.",
       "subtema": "Pericardio"
+    },
+    {
+      "id": "ap-c2c-308",
+      "enunciado": "En la tabla de trastornos que predisponen al corazón pulmonar, la obesidad marcada con apnea del sueño figura en el grupo de:",
+      "alternativas": [
+        "Trastornos del parénquima pulmonar difuso",
+        "Enfermedades de los vasos pulmonares",
+        "Trastornos que afectan al movimiento del tórax",
+        "Trastornos inductores de constricción de las arterias",
+        "Trastornos de la musculatura respiratoria"
+      ],
+      "respuesta": 2,
+      "pista": "El peso torácico y la apnea impiden la expansión, no alteran el vaso ni el alvéolo.",
+      "argumento": "La tabla agrupa la obesidad marcada, con apnea del sueño o síndrome de Pickwick, junto con la cifoescoliosis y las enfermedades neuromusculares, entre los trastornos que afectan al movimiento del tórax. El parénquima pulmonar reúne EPOC, fibrosis intersticial difusa, neumoconiosis, fibrosis quística y bronquiectasias. Los vasos pulmonares reúnen tromboembolia de repetición, hipertensión pulmonar primaria, arteritis y microembolias tumorales. La constricción arterial agrupa acidosis metabólica, hipoxemia, mal de altura e hipoventilación alveolar. La musculatura respiratoria no es un grupo de la tabla, aunque las enfermedades neuromusculares aparecen como ejemplo del grupo torácico.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap12",
+        "corazon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 12, diapo 61 (CORAZON 2.pptx)",
+      "diapo": "Clase 12, diapo 61",
+      "respuesta_modelo": "Entre los trastornos que afectan al movimiento del tórax, junto con la cifoescoliosis y las enfermedades neuromusculares.",
+      "palabra_clave": "corazón pulmonar, apnea del sueño, movimiento torácico",
+      "trampa": "Ubicarla entre las enfermedades de los vasos pulmonares por la hipoxemia que la acompaña, cuando el mecanismo tabulado es la limitación del movimiento torácico.",
+      "subtema": "Cardiopatía hipertensiva pulmonar"
+    },
+    {
+      "id": "ap-c2c-309",
+      "enunciado": "En el corazón pulmonar crónico, la hipertrofia pronunciada del ventrículo derecho puede producir sobre la válvula tricúspide:",
+      "alternativas": [
+        "Estenosis con fusión de comisuras",
+        "Prolapso con rotura de cuerdas",
+        "Calcificación del anillo y estenosis",
+        "Vegetaciones estériles en la línea de cierre",
+        "Insuficiencia y engrosamiento fibroso"
+      ],
+      "respuesta": 4,
+      "pista": "La cavidad derecha agrandada deforma el aparato valvular sin inflamación ni depósito.",
+      "argumento": "La morfología del corazón pulmonar crónico señala que el ventrículo derecho hipertrofiado puede comprimir la cavidad izquierda o provocar insuficiencia y engrosamiento fibroso de la válvula tricúspide. La fusión de comisuras es reumática y la estenosis por calcificación anular es degenerativa. El prolapso con rotura de cuerdas pertenece a la degeneración mixomatosa. Las vegetaciones estériles en la línea de cierre corresponden a la endocarditis trombótica no bacteriana. Ninguna de esas lesiones deriva de la sola sobrecarga de presión derecha.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap12",
+        "corazon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Clase 12, diapo 62 (CORAZON 2.pptx)",
+      "diapo": "Clase 12, diapo 62",
+      "respuesta_modelo": "Insuficiencia tricuspídea con engrosamiento fibroso, por la dilatación e hipertrofia del ventrículo derecho.",
+      "palabra_clave": "corazón pulmonar, válvula tricúspide",
+      "trampa": "Atribuir la lesión tricuspídea a la fiebre reumática, que es la causa clásica de fusión de comisuras, en vez de a la sobrecarga derecha.",
+      "subtema": "Cardiopatía hipertensiva pulmonar"
+    },
+    {
+      "id": "ap-c2c-310",
+      "enunciado": "En la endocarditis trombótica no bacteriana, ¿cómo es el trombo que forma la vegetación?",
+      "alternativas": [
+        "Blando, laxo y sin inflamación de la cúspide",
+        "Firme, organizado y con inflamación granulomatosa",
+        "Friable, con destrucción del tejido valvular",
+        "Caseoso, con células gigantes multinucleadas",
+        "Hialino, con calcificación de la fibrosa"
+      ],
+      "respuesta": 0,
+      "pista": "No hay gérmenes, de modo que no hay respuesta inflamatoria ni destrucción.",
+      "argumento": "La microfotografía de la endocarditis trombótica no bacteriana muestra un trombo blando, sin inflamación prácticamente en la cúspide ni en el depósito trombótico, unido tan solo de forma laxa a la valva. La firmeza con inflamación granulomatosa y el caseoso con células gigantes no son patrones de esta lesión. La friabilidad con destrucción valvular es de la endocarditis infecciosa. La hialinización con calcificación de la fibrosa es la degeneración calcificada senil.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap12",
+        "corazon"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Clase 12, diapo 86 (CORAZON 2.pptx)",
+      "diapo": "Clase 12, diapo 86",
+      "respuesta_modelo": "Un trombo blando, prácticamente sin inflamación, unido de forma laxa a la cúspide.",
+      "palabra_clave": "ETNB, trombo laxo, sin inflamación",
+      "trampa": "Elegir el trombo firme y organizado porque suena a lesión crónica, cuando la ETNB se describe como un depósito laxo.",
+      "subtema": "Endocarditis no infecciosa"
+    },
+    {
+      "id": "ap-c2c-311",
+      "enunciado": "Las lesiones endocárdicas de la cardiopatía carcinoide están compuestas por células de músculo liso y escasas fibras de colágeno inmersas en:",
+      "alternativas": [
+        "Un exudado fibrinoso con neutrófilos",
+        "Un depósito amorfo de material amiloide",
+        "Una matriz de mucopolisacáridos ácidos",
+        "Una necrosis caseosa calcificada",
+        "Un infiltrado linfocítico perivascular"
+      ],
+      "respuesta": 2,
+      "pista": "El material de matriz es rico en sustancias mucosas ácidas y deja indemne la estructura subyacente.",
+      "argumento": "La morfología de la cardiopatía carcinoide describe engrosamientos en placa de la íntima, blancos y brillantes, formados por células de músculo liso y fibras de colágeno escasas inmersas en una matriz rica en mucopolisacáridos ácidos, con las estructuras subyacentes indemnes. El exudado fibrinoso con neutrófilos es de la pericarditis aguda. El amiloide amorfo es de la amiloidosis. La necrosis caseosa calcificada es tuberculosa. El infiltrado linfocítico perivascular describe la miocarditis.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap12",
+        "corazon"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Clase 12, diapo 88 (CORAZON 2.pptx)",
+      "diapo": "Clase 12, diapo 88",
+      "respuesta_modelo": "Una matriz rica en mucopolisacáridos ácidos, con células de músculo liso y colágeno escaso.",
+      "palabra_clave": "cardiopatía carcinoide, mucopolisacáridos ácidos",
+      "trampa": "Confundir la placa carcinoide con fibrosis colágena densa, cuando el colágeno es escaso y predomina la matriz mucoide.",
+      "subtema": "Cardiopatía carcinoide"
+    },
+    {
+      "id": "ap-c2c-312",
+      "enunciado": "¿Cuál de las siguientes es una complicación por deterioro estructural intrínseco de una prótesis valvular?",
+      "alternativas": [
+        "Fuga paravalvular por cicatrización inadecuada",
+        "Desgarro de las cúspides de la bioprótesis",
+        "Hemólisis por flujo turbulento",
+        "Tromboembolia sobre la prótesis",
+        "Obstrucción por cicatrización exuberante"
+      ],
+      "respuesta": 1,
+      "pista": "El deterioro intrínseco compromete el material de la válvula, no el anillo ni el flujo.",
+      "argumento": "La tabla de complicaciones separa el deterioro estructural intrínseco, que incluye desgarro, fractura, fallo del cabezal en válvulas esféricas, desgarro de cúspides y calcificación, de los otros tipos de disfunción, donde figuran la fuga paravalvular por cicatrización inadecuada, la obstrucción por cicatrización exuberante y la hemólisis. La tromboembolia forma un grupo aparte, junto con la hemorragia por anticoagulantes y la endocarditis protésica. La fuga, la hemólisis y la obstrucción por cicatrización dependen del anillo o del flujo, no del material valvular.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap12",
+        "corazon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Clase 12, diapo 91 (CORAZON 2.pptx)",
+      "diapo": "Clase 12, diapo 91",
+      "respuesta_modelo": "El desgarro de cúspides, junto con la fractura, el fallo del cabezal y la calcificación.",
+      "palabra_clave": "prótesis valvular, deterioro estructural",
+      "trampa": "Elegir la fuga paravalvular por ser un fallo de la prótesis, sin notar que la tabla la clasifica como disfunción por cicatrización y no como deterioro del material.",
+      "subtema": "Prótesis valvulares"
+    },
+    {
+      "id": "ap-c2c-313",
+      "enunciado": "En la miocardiopatía dilatada, la insuficiencia mitral que aparece se debe a:",
+      "alternativas": [
+        "Alteración primaria de las valvas mitrales",
+        "Fusión de comisuras por cicatriz reumática",
+        "Prolapso mixomatoso con cuerdas rotas",
+        "Dilatación de la cavidad ventricular izquierda",
+        "Calcificación del anillo con rigidez y estenosis"
+      ],
+      "respuesta": 3,
+      "pista": "La válvula es normal y falla solo porque la cavidad que la sostiene se agranda.",
+      "argumento": "La morfología de la miocardiopatía dilatada exige que el corazón no tenga alteraciones valvulares primarias y aclara que la insuficiencia mitral o tricúspide se debe a la dilatación de la cavidad ventricular, es decir, es funcional. La alteración primaria de las valvas, la fusión reumática de comisuras, el prolapso mixomatoso con rotura de cuerdas y la calcificación anular son lesiones valvulares primarias, justamente lo que el diagnóstico excluye.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap12",
+        "corazon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 12, diapo 101 (CORAZON 2.pptx)",
+      "diapo": "Clase 12, diapo 101",
+      "respuesta_modelo": "A la dilatación de la cavidad ventricular izquierda, que produce insuficiencia funcional sobre valvas normales.",
+      "palabra_clave": "miocardiopatía dilatada, insuficiencia funcional",
+      "trampa": "Atribuirla a una valvulopatía primaria, cuando la definición de miocardiopatía dilatada la descarta.",
+      "subtema": "Miocardiopatías"
+    },
+    {
+      "id": "ap-c2c-314",
+      "enunciado": "En la amiloidosis cardíaca, en la superficie endocárdica de las aurículas pueden observarse:",
+      "alternativas": [
+        "Nódulos semitransparentes de aspecto céreo",
+        "Placas blancas brillantes de la íntima",
+        "Vegetaciones verrugosas en la línea de cierre",
+        "Trombos murales laminares del ápex",
+        "Máculas hemorrágicas de centro pálido"
+      ],
+      "respuesta": 0,
+      "pista": "El aspecto es el de gotas de cera, sobre todo en la aurícula izquierda.",
+      "argumento": "La morfología de la amiloidosis cardíaca describe nódulos pequeños y semitransparentes que parecen gotas de cera en la superficie endocárdica de las aurículas, especialmente la izquierda. Las placas blancas brillantes de la íntima son de la cardiopatía carcinoide. Las vegetaciones verrugosas en la línea de cierre son reumáticas. Los trombos murales del ápex aparecen en la miocardiopatía dilatada y en el infarto. Las máculas hemorrágicas con centro pálido corresponden a las manchas de Roth de la endocarditis infecciosa.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap12",
+        "corazon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Clase 12, diapo 111 (CORAZON 2.pptx)",
+      "diapo": "Clase 12, diapo 111",
+      "respuesta_modelo": "Nódulos pequeños y semitransparentes que parecen gotas de cera, sobre todo en la aurícula izquierda.",
+      "palabra_clave": "amiloidosis cardíaca, gotas de cera",
+      "trampa": "Elegir las placas blancas brillantes por asociarlas a depósito, cuando ese aspecto es de la cardiopatía carcinoide.",
+      "subtema": "Miocardiopatías"
+    },
+    {
+      "id": "ap-c2c-315",
+      "enunciado": "Sobre los tumores cardíacos y el trasplante, señale qué afirmaciones son correctas.  I) El mixoma es el tumor cardíaco primario más frecuente en el adulto.  II) El rabdomioma es el tumor cardíaco primario más frecuente en el niño.  III) La vasculopatía del injerto produce engrosamiento concéntrico de la íntima con estenosis crítica.  IV) El rechazo celular del injerto se reconoce por el depósito capilar de C4d.",
+      "alternativas": [
+        "Solo I y II",
+        "Solo II y III",
+        "Solo II y IV",
+        "Solo I, II y III",
+        "Todas son correctas"
+      ],
+      "respuesta": 3,
+      "pista": "Revise por separado el tumor de cada edad, la lesión vascular crónica del injerto y el marcador de cada tipo de rechazo.",
+      "argumento": "I: verdadera, la diapositiva señala el mixoma como el tumor cardíaco primario más frecuente en el adulto. II: verdadera, el rabdomioma es el más frecuente en el niño. III: verdadera, la vasculopatía del aloinjerto muestra engrosamiento concéntrico de la íntima, grave y difuso, con estenosis crítica y lámina elástica interna indemne. IV: falsa, el depósito capilar de C4d identifica el rechazo mediado por anticuerpos, mientras el rechazo celular se tipifica por infiltrado linfocítico con daño de los miocardiocitos. Por eso la respuesta es solo I, II y III: la opción que deja fuera la III omite una afirmación verdadera, la que deja fuera la I omite el tumor del adulto y la que incluye la IV acepta un marcador que corresponde al rechazo humoral.",
+      "tipo": "suficiencia",
+      "tags": [
+        "c2c",
+        "cap12",
+        "corazon"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Clase 12, diapo 119 (CORAZON 2.pptx)",
+      "diapo": "Clase 12, diapo 119",
+      "respuesta_modelo": "Solo I, II y III. El C4d capilar marca el rechazo mediado por anticuerpos, no el celular.",
+      "palabra_clave": "mixoma, rabdomioma, vasculopatía del injerto",
+      "trampa": "Aceptar el numeral IV por asociar el C4d al rechazo en general, sin distinguir el rechazo humoral del celular.",
+      "subtema": "Tumores y trasplante"
     }
   ]
 }

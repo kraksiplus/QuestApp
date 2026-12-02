@@ -561,6 +561,230 @@
       "palabra_clave": "CD31, factor de von Willebrand",
       "trampa": "Elegir un factor de crecimiento por su presencia en el endotelio, sin ser marcador de linaje.",
       "subtema": "Angiosarcoma"
+    },
+    {
+      "id": "ap-c2c-300",
+      "enunciado": "La clase enumera cuatro anomalías vasculares congénitas. ¿Cuál de las siguientes pertenece a ese grupo?",
+      "alternativas": [
+        "Ateroesclerosis de la aorta abdominal",
+        "Trombosis venosa de los miembros",
+        "Origen anómalo de las coronarias",
+        "Esclerosis calcificada de la media",
+        "Arterioloesclerosis hialina renal"
+      ],
+      "respuesta": 2,
+      "pista": "Distinga un defecto del desarrollo de las lesiones degenerativas que aparecen con la edad y la hipertensión.",
+      "argumento": "El origen anómalo de las arterias coronarias figura entre las anomalías vasculares congénitas, junto con los aneurismas congénitos de vasos cerebrales, las fístulas arteriovenosas y la displasia fibromuscular. La ateroesclerosis de la aorta es una lesión adquirida de la íntima. La trombosis venosa de los miembros es un fenómeno adquirido por estasis. La esclerosis calcificada de la media es la calcificación de Mönckeberg, degenerativa. La arterioloesclerosis hialina renal es la lesión adquirida de la hipertensión.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap11",
+        "vasos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Clase 11, diapo 5 (VASOS SANGUINEOS.pptx)",
+      "diapo": "Clase 11, diapo 5",
+      "respuesta_modelo": "El origen anómalo de las arterias coronarias, junto con los aneurismas congénitos cerebrales, las fístulas arteriovenosas y la displasia fibromuscular.",
+      "palabra_clave": "anomalías congénitas, coronarias",
+      "trampa": "Elegir la esclerosis de Mönckeberg por su nombre propio, aunque es una lesión degenerativa adquirida.",
+      "subtema": "Anomalías vasculares congénitas"
+    },
+    {
+      "id": "ap-c2c-301",
+      "enunciado": "En el esquema de regulación de la presión arterial, ¿qué conjunto reúne factores humorales vasoconstrictores?",
+      "alternativas": [
+        "Receptores alfa y beta adrenérgicos",
+        "Autorregulación, pH e hipoxia del tejido",
+        "Prostaglandinas, cininas y óxido nítrico",
+        "Sodio, mineralocorticoides y volemia corporal",
+        "Angiotensina II, catecolaminas y endotelina"
+      ],
+      "respuesta": 4,
+      "pista": "Separe los grupos por su vía de acción: humoral, neural y local.",
+      "argumento": "El esquema ubica la angiotensina II, las catecolaminas, el tromboxano, los leucotrienos y la endotelina entre los factores humorales constrictores. Las prostaglandinas, las cininas y el óxido nítrico son los factores humorales dilatadores. El sodio, los mineralocorticoides y el péptido natriurético regulan la volemia y con ella el gasto cardíaco. Los receptores alfa y beta adrenérgicos pertenecen a los factores neurales, constrictores y dilatadores respectivamente. La autorregulación, el pH y la hipoxia son factores locales.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap11",
+        "vasos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 11, diapo 14 (VASOS SANGUINEOS.pptx)",
+      "diapo": "Clase 11, diapo 14",
+      "respuesta_modelo": "Angiotensina II, catecolaminas, tromboxano, leucotrienos y endotelina, todos humorales constrictores.",
+      "palabra_clave": "factores humorales, vasoconstrictores",
+      "trampa": "Incluir las prostaglandinas o el óxido nítrico por ser mediadores endoteliales, cuando son dilatadores.",
+      "subtema": "Regulación de la presión arterial"
+    },
+    {
+      "id": "ap-c2c-302",
+      "enunciado": "¿Cuál de las siguientes no figura entre las consecuencias de la enfermedad ateroesclerótica que enumera la clase?",
+      "alternativas": [
+        "Infarto agudo de miocardio",
+        "Infarto cerebral isquémico",
+        "Aneurisma de la aorta",
+        "Enfermedad vascular periférica",
+        "Hipertensión arterial esencial"
+      ],
+      "respuesta": 4,
+      "pista": "La lista de la diapositiva tiene cuatro elementos y todos son desenlaces; compare cada opción con esa lista.",
+      "argumento": "La clase enumera cuatro consecuencias de la ateroesclerosis: infarto miocárdico, infarto cerebral, aneurismas aórticos y enfermedad vascular periférica. La hipertensión arterial esencial no está en esa lista: es un factor de riesgo modificable que acelera la aterogenia y precede a la placa. El infarto agudo de miocardio, el infarto cerebral isquémico, el aneurisma aórtico y la enfermedad vascular periférica son las cuatro consecuencias enumeradas.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap11",
+        "vasos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 11, diapo 41 (VASOS SANGUINEOS.pptx)",
+      "diapo": "Clase 11, diapo 41",
+      "respuesta_modelo": "La hipertensión arterial esencial, que es un factor de riesgo y no una consecuencia de la placa.",
+      "palabra_clave": "consecuencias, hipertensión esencial",
+      "trampa": "Contar la hipertensión como consecuencia porque la placa también daña la pared y eleva la presión.",
+      "subtema": "Consecuencias de la ateroesclerosis"
+    },
+    {
+      "id": "ap-c2c-303",
+      "enunciado": "En la figura de los tipos de aneurisma, ¿qué define al seudoaneurisma o falso aneurisma?",
+      "alternativas": [
+        "Dilatación focal con pared atenuada intacta",
+        "Dilatación circunferencial sin rotura de la pared",
+        "Rotura parietal con hematoma pulsátil contenido",
+        "Sangre que diseca las capas de la media",
+        "Dilatación congénita de un vaso cerebral"
+      ],
+      "respuesta": 2,
+      "pista": "Pregúntese qué estructura contiene la sangre cuando la pared vascular está rota.",
+      "argumento": "El seudoaneurisma es un hematoma pulsátil: la pared está rota y la sangre queda limitada por el tejido conjuntivo extravascular. La dilatación focal con pared atenuada pero intacta es el aneurisma verdadero sacular; la dilatación circunferencial sin rotura es el verdadero fusiforme. La sangre que diseca las capas de la media corresponde a la disección, no a un falso aneurisma. El aneurisma congénito de un vaso cerebral es un aneurisma verdadero del desarrollo.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap11",
+        "vasos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 11, diapo 46 (VASOS SANGUINEOS.pptx)",
+      "diapo": "Clase 11, diapo 46",
+      "respuesta_modelo": "Rotura de la pared con un hematoma pulsátil contenido por el tejido conjuntivo extravascular.",
+      "palabra_clave": "seudoaneurisma, hematoma pulsátil",
+      "trampa": "Llamar falso aneurisma a la disección, porque ambas dejan sangre fuera de la luz.",
+      "subtema": "Aneurismas"
+    },
+    {
+      "id": "ap-c2c-304",
+      "enunciado": "En la degeneración quística de la media que muestra la clase, ¿qué alteración explica la debilidad de la pared aórtica?",
+      "alternativas": [
+        "Fragmentación de elastina con proteoglucanos",
+        "Necrosis fibrinoide segmentaria de la pared arterial",
+        "Calcificación de la media muscular",
+        "Células gigantes en la elástica interna",
+        "Depósito hialino en la pared arteriolar"
+      ],
+      "respuesta": 0,
+      "pista": "Fíjese en el tejido que la tinción negra destaca y en el contenido de los espacios.",
+      "argumento": "La degeneración quística de la media muestra fragmentación marcada de la elastina y espacios semejantes a quistes que en realidad están llenos de proteoglucanos; es el sustrato de la debilidad parietal del síndrome de Marfan que lleva a aneurisma y disección. La necrosis fibrinoide segmentaria es la panarteritis nudosa. La calcificación de la media muscular es la esclerosis de Mönckeberg. Las células gigantes en la elástica interna corresponden a la arteritis de células gigantes. El depósito hialino en la arteriola es la arterioloesclerosis hialina.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap11",
+        "vasos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Clase 11, diapo 47 (VASOS SANGUINEOS.pptx)",
+      "diapo": "Clase 11, diapo 47",
+      "respuesta_modelo": "Fragmentación de la elastina con espacios llenos de proteoglucanos, el sustrato de la debilidad parietal en el síndrome de Marfan.",
+      "palabra_clave": "degeneración quística, elastina",
+      "trampa": "Tomar los espacios como quistes llenos de líquido, cuando contienen proteoglucanos.",
+      "subtema": "Degeneración quística de la media"
+    },
+    {
+      "id": "ap-c2c-305",
+      "enunciado": "Señale cuál(es) de las siguientes afirmaciones sobre las vasculitis de vasos grandes es/son correcta(s).  I) La arteritis de células gigantes compromete la arteria temporal y destruye la elástica interna.  II) La arteritis de Takayasu produce estenosis de los troncos del cayado aórtico.  III) Ambas son vasculitis granulomatosas con células gigantes.  IV) La panarteritis nudosa pertenece a este mismo grupo de vasos grandes.",
+      "alternativas": [
+        "Solo I y II",
+        "I, II y III",
+        "Solo II y III",
+        "Solo I y IV",
+        "Todas son correctas"
+      ],
+      "respuesta": 1,
+      "pista": "Compare el calibre de cada entidad con el grupo que encabeza la lista.",
+      "argumento": "I) Verdadera: la arteritis de células gigantes afecta la arteria temporal, con células gigantes en la membrana elástica interna degenerada y destrucción focal de ella. II) Verdadera: la angiografía de Takayasu muestra estenosis de las arterias braquiocefálica, carótida y subclavia. III) Verdadera: la figura las agrupa como vasculitis granulomatosa de vasos grandes, y la histología de Takayasu muestra células gigantes inflamatorias. IV) Falsa: la panarteritis nudosa es una vasculitis de vasos intermedios mediada por inmunocomplejos. Por eso la respuesta es I, II y III; las demás opciones omiten un numeral verdadero o incluyen el falso.",
+      "tipo": "suficiencia",
+      "tags": [
+        "c2c",
+        "cap11",
+        "vasos"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P1",
+      "fuente": "Clase 11, diapo 57 (VASOS SANGUINEOS.pptx)",
+      "diapo": "Clase 11, diapo 57",
+      "respuesta_modelo": "I, II y III son verdaderas; IV es falsa porque la panarteritis nudosa es una vasculitis de vasos intermedios, no de vasos grandes.",
+      "palabra_clave": "vasos grandes, células gigantes",
+      "trampa": "Aceptar el numeral IV por el nombre de panarteritis, que sugiere una arteria de gran calibre.",
+      "subtema": "Vasculitis de vasos grandes"
+    },
+    {
+      "id": "ap-c2c-306",
+      "enunciado": "En la morfología de la panarteritis nudosa, ¿qué hallazgo describe la lesión vascular?",
+      "alternativas": [
+        "Necrosis fibrinoide segmentaria transmural",
+        "Granulomas con células gigantes en la aorta",
+        "Eosinofilia con asma y granulomas de pared",
+        "Trombosis venosa en el fumador joven",
+        "Estenosis del cayado por aortitis"
+      ],
+      "respuesta": 0,
+      "pista": "La lesión respeta parte del perímetro del vaso y se asocia a trombosis de la luz.",
+      "argumento": "La panarteritis nudosa produce inflamación necrosante transmural segmentaria de arterias pequeñas y medianas, con necrosis fibrinoide y trombosis luminal, y predilección por los puntos de ramificación; afecta riñón, corazón, hígado y tubo digestivo por orden decreciente. Los granulomas con células gigantes en la aorta corresponden a las vasculitis de vasos grandes. La eosinofilia con asma y granulomas es la granulomatosis de Churg-Strauss. La trombosis venosa en el fumador joven describe la enfermedad de Buerger. La estenosis del cayado por aortitis es la arteritis de Takayasu.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap11",
+        "vasos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 11, diapo 59 (VASOS SANGUINEOS.pptx)",
+      "diapo": "Clase 11, diapo 59",
+      "respuesta_modelo": "Inflamación necrosante transmural segmentaria con necrosis fibrinoide y trombosis luminal de arterias pequeñas y medianas.",
+      "palabra_clave": "necrosis fibrinoide, panarteritis nudosa",
+      "trampa": "Confundirla con la granulomatosis con polivasculitis por compartir el compromiso de arterias medianas.",
+      "subtema": "Panarteritis nudosa"
+    },
+    {
+      "id": "ap-c2c-307",
+      "enunciado": "En la fase nodular del sarcoma de Kaposi clásico, ¿qué describe la histología?",
+      "alternativas": [
+        "Láminas de células fusiformes con mitosis",
+        "Espacios vasculares dilatados de tipo granulación",
+        "Placas elevadas con conductos vasculares irregulares",
+        "Máculas planas con linfocitos y plasmáticas",
+        "Pápulas rojas pequeñas y asintomáticas"
+      ],
+      "respuesta": 0,
+      "pista": "Distinga las tres fases por su arquitectura y por el grado de proliferación celular.",
+      "argumento": "La fase nodular se compone de láminas de células fusiformes rechonchas en proliferación, con pequeños vasos en hendidura, hemorragia, hemosiderina, inflamación mononuclear y figuras mitóticas; suele preceder a la afectación visceral y ganglionar. Las máculas planas con linfocitos, células plasmáticas y macrófagos son la primera fase y se confunden con tejido de granulación. Las placas elevadas con conductos vasculares irregulares revestidos por células fusiformes son la segunda fase. Las pápulas rojas pequeñas y asintomáticas describen el comienzo del angiosarcoma cutáneo.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap11",
+        "vasos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Clase 11, diapo 64 (VASOS SANGUINEOS.pptx)",
+      "diapo": "Clase 11, diapo 64",
+      "respuesta_modelo": "Láminas de células fusiformes rechonchas con vasos en hendidura, hemorragia, hemosiderina y mitosis.",
+      "palabra_clave": "fase nodular, células fusiformes",
+      "trampa": "Elegir la descripción de la placa, que también tiene células fusiformes pero conserva conductos vasculares.",
+      "subtema": "Sarcoma de Kaposi"
     }
   ]
 }

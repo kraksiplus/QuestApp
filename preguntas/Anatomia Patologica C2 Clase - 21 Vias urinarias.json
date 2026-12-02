@@ -477,6 +477,174 @@
       "palabra_clave": "carcinoma verrugoso, basaloide, VPH",
       "trampa": "Suponer que todas las variantes del carcinoma epidermoide de pene son VPH positivas.",
       "subtema": "Pene: carcinoma epidermoide"
+    },
+    {
+      "id": "ap-c2c-385",
+      "enunciado": "La cistitis aguda y la cistitis crónica afectan la misma mucosa vesical, pero difieren en el infiltrado inflamatorio. ¿Qué describe el cuadro histológico de cada una?",
+      "alternativas": [
+        "Aguda con linfocitos y folículos; crónica con neutrófilos",
+        "Aguda con neutrófilos y exudado; crónica con mononucleares",
+        "Aguda con eosinófilos y edema; crónica con macrófagos espumosos",
+        "Aguda con células gigantes; crónica con neutrófilos y exudado",
+        "Aguda con macrófagos y detritos; crónica con linfocitos"
+      ],
+      "respuesta": 1,
+      "pista": "Distingue el leucocito que predomina en la fase aguda del que persiste en la fase crónica.",
+      "argumento": "La cistitis aguda muestra hiperemia de la mucosa con infiltrado neutrófilo, a veces acompañado de exudado; cuando la infección bacteriana persiste, se instala una cistitis crónica con infiltrados mononucleares. La opción que pone linfocitos y folículos en la aguda invierte los cuadros y describe además la cistitis folicular, con folículos linfoides en la mucosa. La que pone eosinófilos y edema en la aguda describe la cistitis eosinófila, forma especial no infecciosa. Las células gigantes en la aguda no corresponden a ninguna cistitis. La última opción traslada los macrófagos con detritos de la malacoplaquia a la cistitis aguda.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap21",
+        "vias_urinarias"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P2",
+      "fuente": "Clase 21, diapo 7 (VÍAS URINARIAS INFERIORES.pptx)",
+      "diapo": "Clase 21, diapo 7",
+      "respuesta_modelo": "La aguda cursa con hiperemia e infiltrado neutrófilo, con exudado ocasional; la crónica, con infiltrados mononucleares por persistencia bacteriana.",
+      "palabra_clave": "cistitis aguda, cistitis crónica, infiltrado",
+      "trampa": "Invertir los infiltrados porque ambas formas comparten hiperemia y síntomas irritativos.",
+      "subtema": "Vejiga: cistitis aguda y crónica"
+    },
+    {
+      "id": "ap-c2c-386",
+      "enunciado": "En la malacoplaquia vesical la mucosa muestra placas amarillentas sobreelevadas y la histología agregados de macrófagos espumosos con células gigantes multinucleadas. ¿Qué son las concreciones laminadas que contienen esos macrófagos y de qué dependen?",
+      "alternativas": [
+        "Cuerpos de Mallory, por acumulación de queratina",
+        "Gránulos de hemosiderina, por hemorragia previa",
+        "Cuerpos de Michaelis-Gutmann, por calcio en lisosomas",
+        "Cuerpos de psammoma, por depósito de calcio en papilas",
+        "Cristales de Charcot-Leyden, por degranulación eosinófila"
+      ],
+      "respuesta": 2,
+      "pista": "Piensa en concreciones de calcio dentro de lisosomas agrandados de un macrófago.",
+      "argumento": "La malacoplaquia se compone de agregados de grandes macrófagos espumosos con citoplasma granular, células gigantes multinucleadas y linfocitos ocasionales; los macrófagos acumulan fagolisosomas con detritos bacterianos por función defectuosa del fagolisosoma, y el depósito de calcio en los lisosomas agrandados genera las concreciones laminadas llamadas cuerpos de Michaelis-Gutmann, que son PAS positivas. Los cuerpos de Mallory son inclusiones de queratina del hepatocito; la hemosiderina indica hemorragia previa; los cuerpos de psammoma son calcificaciones en papilas tumorales; y los cristales de Charcot-Leyden provienen de la degranulación de eosinófilos. La lesión se ha descrito también en colon, encéfalo, pulmón, hueso, endometrio, riñón, próstata y epidídimo.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap21",
+        "vias_urinarias"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 21, diapo 8 (VÍAS URINARIAS INFERIORES.pptx)",
+      "diapo": "Clase 21, diapo 8",
+      "respuesta_modelo": "Son cuerpos de Michaelis-Gutmann, concreciones laminadas por depósito de calcio en lisosomas agrandados de los macrófagos.",
+      "palabra_clave": "malacoplaquia, Michaelis-Gutmann, fagolisosoma",
+      "trampa": "Atribuir el hallazgo a la hemosiderina, porque la placa amarillenta sugiere sangrado antiguo.",
+      "subtema": "Vejiga: malacoplaquia"
+    },
+    {
+      "id": "ap-c2c-387",
+      "enunciado": "En la clasificación de las lesiones del pene que usa la clase, estas se ordenan en anomalías congénitas, inflamación y tumores benignos o malignos. ¿Dónde se ubican la hipospadias y la enfermedad de Peyronie?",
+      "alternativas": [
+        "Hipospadias con las congénitas; Peyronie con los malignos",
+        "Balanopostitis con las congénitas; fimosis con los benignos",
+        "Fimosis con las congénitas; balanopostitis con los benignos",
+        "Hipospadias con las congénitas; Peyronie con los benignos",
+        "Epispadias con la inflamación; Peyronie con los malignos"
+      ],
+      "respuesta": 3,
+      "pista": "Sigue el orden del índice: qué nace malformado, qué inflama y qué crece como masa.",
+      "argumento": "La hipospadias, junto con la epispadias y la fimosis, figura entre las anomalías congénitas del pene; la enfermedad de Peyronie, junto con el condiloma acuminado, se agrupa con los tumores benignos y las afecciones similares a tumores. La balanopostitis es la entidad inflamatoria del grupo, de modo que ubicarla entre las congénitas, entre los benignos o entre los malignos es falso. Invertir fimosis y balanopostitis traslada una malformación a la inflamación y una inflamación a los tumores. La última opción pone la epispadias en la inflamación y convierte a Peyronie en una lesión maligna.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap21",
+        "vias_urinarias"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P3",
+      "fuente": "Clase 21, diapo 18 (VÍAS URINARIAS INFERIORES.pptx)",
+      "diapo": "Clase 21, diapo 18",
+      "respuesta_modelo": "La hipospadias es una anomalía congénita y la enfermedad de Peyronie se agrupa con los tumores benignos y afecciones similares a tumores.",
+      "palabra_clave": "hipospadias, Peyronie, clasificación del pene",
+      "trampa": "Suponer que toda masa del pene es maligna y ubicar a Peyronie entre los carcinomas.",
+      "subtema": "Pene: clasificación de las lesiones"
+    },
+    {
+      "id": "ap-c2c-388",
+      "enunciado": "Sobre las lesiones del testículo y del epidídimo:  I) En la criptorquidia los túbulos conservan células de Sertoli pero no muestran espermatogenia.  II) La epididimitis gonocócica aguda puede reemplazar el epidídimo por un absceso.  III) La torsión testicular produce infarto hemorrágico por compromiso vascular.  IV) La orquitis granulomatosa es una lesión supurativa por gonococo.  ¿Qué combinación de afirmaciones es correcta?",
+      "alternativas": [
+        "I y II",
+        "I, II y III",
+        "II y III",
+        "III y IV",
+        "Todas son correctas"
+      ],
+      "respuesta": 1,
+      "pista": "Separa atrofia con células de Sertoli, supuración gonocócica, infarto vascular y granuloma autoinmunitario.",
+      "argumento": "I es verdadera: en la criptorquidia los túbulos muestran células de Sertoli sin espermatogenia, con engrosamiento de las membranas basales y aparente aumento de las células de Leydig. II es verdadera: la epididimitis aguda por gonococo puede reemplazar el epidídimo por un absceso, con el testículo adyacente normal. III es verdadera: la torsión es un trastorno vascular que produce hemorragia e infarto, con decoloración oscura difusa del testículo. IV es falsa: la orquitis granulomatosa es autoinmunitaria, no supurativa; la supuración por gonococo corresponde a la infección gonocócica. Por eso la combinación correcta es I, II y III, y las opciones que omiten un numeral verdadero o incluyen IV son falsas.",
+      "tipo": "suficiencia",
+      "tags": [
+        "c2c",
+        "cap21",
+        "vias_urinarias"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 21, diapo 25 (VÍAS URINARIAS INFERIORES.pptx)",
+      "diapo": "Clase 21, diapo 25",
+      "respuesta_modelo": "Son verdaderas I, II y III: atrofia con células de Sertoli sin espermatogenia, epididimitis gonocócica abscesificante e infarto por torsión; la orquitis granulomatosa es autoinmunitaria, no supurativa.",
+      "palabra_clave": "criptorquidia, epididimitis, torsión",
+      "trampa": "Aceptar que la orquitis granulomatosa es supurativa porque varias orquitis de la lista son infecciosas.",
+      "subtema": "Testículo y epidídimo: criptorquidia, inflamación y torsión"
+    },
+    {
+      "id": "ap-c2c-389",
+      "enunciado": "En el cordón espermático y la región paratesticular, la clase separa tumores benignos, como el adenomatoide y el lipoma, de malignos. ¿Qué tumor maligno corresponde a los niños y cuál a los adultos?",
+      "alternativas": [
+        "Liposarcoma en niños; rabdomiosarcoma en adultos",
+        "Lipoma en niños; tumor adenomatoide en adultos",
+        "Tumor adenomatoide en niños; lipoma en adultos",
+        "Rabdomiosarcoma y liposarcoma en ambos grupos",
+        "Rabdomiosarcoma en niños; liposarcoma en adultos"
+      ],
+      "respuesta": 4,
+      "pista": "El sarcoma pediátrico deriva del músculo estriado; el del adulto, del tejido adiposo.",
+      "argumento": "En el cordón espermático y la región paratesticular los tumores benignos son el tumor adenomatoide y el lipoma, en tanto que los malignos son el rabdomiosarcoma en los niños y el liposarcoma en los adultos. Invertir los grupos de edad es el error más frecuente. Las opciones que enumeran solo lesiones benignas no responden cuál es el tumor maligno de cada edad. La que atribuye ambos sarcomas a los dos grupos borra la diferencia etaria que la clase destaca.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap21",
+        "vias_urinarias"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Clase 21, diapo 28 (VÍAS URINARIAS INFERIORES.pptx)",
+      "diapo": "Clase 21, diapo 28",
+      "respuesta_modelo": "El rabdomiosarcoma es el tumor maligno paratesticular de los niños y el liposarcoma el de los adultos.",
+      "palabra_clave": "paratesticular, rabdomiosarcoma, liposarcoma",
+      "trampa": "Intercambiar los sarcomas porque ambos son malignos y comparten la región anatómica.",
+      "subtema": "Cordón espermático y tumores paratesticulares"
+    },
+    {
+      "id": "ap-c2c-390",
+      "enunciado": "En el corte transversal de una próstata con hiperplasia nodular benigna, los nódulos varían en color y consistencia según su contenido celular. ¿Qué aspecto corresponde a un nódulo predominantemente fibromuscular?",
+      "alternativas": [
+        "Gris pálido y duro, sin exudar líquido al corte",
+        "Amarillo rosado y blando, con líquido lechoso",
+        "Amarillo anaranjado y blando, con detritos caseosos",
+        "Blanco grisáceo y friable, con hemorragia y necrosis",
+        "Pardo rojizo y esponjoso, con cavidades quísticas"
+      ],
+      "respuesta": 0,
+      "pista": "El estroma fibromuscular no produce líquido prostático; pregúntate por su dureza.",
+      "argumento": "La hiperplasia benigna aumenta el peso de la próstata de 3 a 5 veces, hasta 60 a 100 g, y se asienta en la zona de transición, donde puede comprimir la uretra hasta dejar un orificio en hendidura. Los nódulos glandulares son amarillo rosados, blandos y exudan líquido prostático blanco lechoso; los compuestos principalmente por estroma fibromuscular son gris pálido y duros. La opción amarillo rosado con líquido lechoso describe el nódulo glandular. La de detritos caseosos alude a una lesión necrotizante caseosa. La blanca grisácea friable con hemorragia y necrosis describe un tumor, y la parda esponjosa con cavidades no corresponde a la hiperplasia.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap21",
+        "vias_urinarias"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 21, diapo 43 (VÍAS URINARIAS INFERIORES.pptx)",
+      "diapo": "Clase 21, diapo 43",
+      "respuesta_modelo": "El nódulo fibromuscular es gris pálido y duro, y no exuda líquido prostático al corte.",
+      "palabra_clave": "hiperplasia nodular, estroma fibromuscular, nódulo",
+      "trampa": "Elegir el nódulo amarillo rosado y blando, que es el glandular, porque suena a secreción prostática normal.",
+      "subtema": "Próstata: hiperplasia nodular benigna"
     }
   ]
 }

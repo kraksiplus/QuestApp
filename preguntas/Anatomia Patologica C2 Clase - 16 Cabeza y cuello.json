@@ -589,6 +589,230 @@
       "palabra_clave": "sialoadenitis, glándula salival, inflamación",
       "trampa": "Confundir la sialoadenitis con el mucocele, que se produce por obstrucción ductal y filtración de saliva.",
       "subtema": "sialoadenitis"
+    },
+    {
+      "id": "ap-c2c-346",
+      "enunciado": "Señale cuál(es) de las siguientes afirmaciones sobre la cavidad oral es/son correcta(s).  I) La caries es desmineralización focal del esmalte y la dentina por ácidos bacterianos.  II) La gingivitis compromete el hueso alveolar y no revierte.  III) La periodontitis afecta ligamento periodontal, hueso alveolar y cemento.  IV) La gingivitis se debe a la acumulación de placa dental y cálculos.",
+      "alternativas": [
+        "Solo I y III",
+        "Solo II y IV",
+        "Solo I, III y IV",
+        "Solo I, II y III",
+        "Todas son correctas"
+      ],
+      "respuesta": 2,
+      "pista": "Compare qué estructuras compromete cada proceso y si la lesión gingival retrocede al retirar el irritante.",
+      "argumento": "I es verdadera: la caries es la desmineralización focal del esmalte y la dentina por los productos ácidos de la fermentación bacteriana del azúcar. II es falsa: la gingivitis es la inflamación de la mucosa que rodea los dientes por acumulación de placa y cálculos, se limita a esa mucosa y es reversible. III es verdadera: la periodontitis es el proceso inflamatorio que afecta los ligamentos periodontales, el hueso alveolar y el cemento. IV es verdadera: la causa de la gingivitis es la acumulación de placa dental y cálculos. Por eso la combinación correcta es I, III y IV. La opción 'Solo I y III' omite el numeral IV; 'Solo II y IV' incluye el numeral falso; 'Solo I, II y III' incluye el numeral falso y omite el IV; 'Todas son correctas' incluye el numeral falso.",
+      "tipo": "suficiencia",
+      "tags": [
+        "c2c",
+        "cap16",
+        "cabeza_cuello"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 16, diapo 2 (CABEZA Y CUELLO.pptx)",
+      "diapo": "Clase 16, diapo 2",
+      "respuesta_modelo": "I, III y IV son correctas; II es falsa porque la gingivitis es reversible y no alcanza el hueso alveolar.",
+      "palabra_clave": "caries, gingivitis, periodontitis",
+      "trampa": "Aceptar que la gingivitis destruye el hueso alveolar, cuando ese daño define a la periodontitis.",
+      "subtema": "caries y enfermedad periodontal"
+    },
+    {
+      "id": "ap-c2c-347",
+      "enunciado": "En la cavidad oral, la leucoeritoplasia moteada corresponde a:",
+      "alternativas": [
+        "Forma intermedia entre leucoplasia y eritroplasia",
+        "Una leucoplasia vellosa propia de la inmunosupresión",
+        "Una candidiasis seudomembranosa que se desprende",
+        "Una hiperqueratosis simple de la encía adherida",
+        "Un carcinoma in situ que ya infiltró el estroma"
+      ],
+      "respuesta": 0,
+      "pista": "La lesión combina el blanco de una placa y el rojo de la otra, y de ahí su nombre.",
+      "argumento": "La leucoeritoplasia moteada es la forma intermedia entre la leucoplasia, que es una placa blanca, y la eritroplasia, que es un área roja aterciopelada. La leucoplasia vellosa es una lesión del borde lateral de la lengua causada por el virus de Epstein Barr en inmunocomprometidos, no una forma mixta de las anteriores. La candidiasis seudomembranosa forma una membrana que se desprende. La hiperqueratosis simple corresponde al extremo ordenado del espectro de la leucoplasia y carece del componente rojo. El carcinoma in situ es un hallazgo histológico de displasia de espesor total, no el nombre clínico de la forma moteada.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap16",
+        "cabeza_cuello"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 16, diapo 11 (CABEZA Y CUELLO.pptx)",
+      "diapo": "Clase 16, diapo 11",
+      "respuesta_modelo": "A la forma intermedia entre leucoplasia y eritroplasia, con áreas blancas y rojas en la mucosa.",
+      "palabra_clave": "leucoeritoplasia, leucoplasia, eritroplasia",
+      "trampa": "Confundirla con la leucoplasia vellosa, que es una lesión por VEB en inmunodeprimidos.",
+      "subtema": "lesiones precancerosas"
+    },
+    {
+      "id": "ap-c2c-348",
+      "enunciado": "Cerca del 95% de los tumores malignos de cabeza y cuello son carcinoma epidermoide. El 5% restante corresponde principalmente a:",
+      "alternativas": [
+        "Melanomas de la mucosa nasal",
+        "Adenocarcinomas de glándulas salivales",
+        "Linfomas extraganglionares de células NK",
+        "Sarcomas del músculo esquelético",
+        "Carcinomas nasofaríngeos indiferenciados"
+      ],
+      "respuesta": 1,
+      "pista": "El resto nace en un órgano glandular de la misma región y no es de estirpe escamosa.",
+      "argumento": "La clase señala que aproximadamente el 95% de los tumores malignos de cabeza y cuello son carcinoma epidermoide y que el resto corresponde principalmente a adenocarcinomas originados en las glándulas salivales. Los melanomas mucosos, los linfomas NK/T y los sarcomas existen en la región, pero no forman el grupo principal de ese 5%. El carcinoma nasofaríngeo indiferenciado es una variante de carcinoma escamoso, de modo que ya está incluido en el 95% y no explica el remanente.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap16",
+        "cabeza_cuello"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 16, diapo 14 (CABEZA Y CUELLO.pptx)",
+      "diapo": "Clase 16, diapo 14",
+      "respuesta_modelo": "A adenocarcinomas originados en las glándulas salivales.",
+      "palabra_clave": "carcinoma epidermoide, adenocarcinomas salivales, cabeza y cuello",
+      "trampa": "Elegir el carcinoma nasofaríngeo, que es escamoso y ya está contado en el 95%.",
+      "subtema": "carcinoma epidermoide"
+    },
+    {
+      "id": "ap-c2c-349",
+      "enunciado": "En la nariz y las vías respiratorias superiores, ¿cuál de estas entidades integra el grupo de lesiones necrosantes?",
+      "alternativas": [
+        "La rinitis alérgica estacional",
+        "El pólipo nasal inflamatorio eosinofílico",
+        "La sinusitis crónica bacteriana",
+        "La granulomatosis con polivascularitis",
+        "La faringitis y amigdalitis aguda"
+      ],
+      "respuesta": 3,
+      "pista": "El grupo reúne infecciones fúngicas agudas, una vasculitis y un linfoma, no las rinitis habituales.",
+      "argumento": "La clase agrupa como lesiones necrosantes de la nariz y las vías respiratorias superiores las infecciones fúngicas agudas, la granulomatosis con polivascularitis, antes llamada granulomatosis de Wegener, y el linfoma extraganglionar de linfocitos NK/T de tipo nasal. La rinitis alérgica, el pólipo nasal, la sinusitis crónica y la faringoamigdalitis aguda pertenecen a las lesiones inflamatorias no necrosantes de la misma clase y no destruyen tejido.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap16",
+        "cabeza_cuello"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Clase 16, diapo 24 (CABEZA Y CUELLO.pptx)",
+      "diapo": "Clase 16, diapo 24",
+      "respuesta_modelo": "La granulomatosis con polivascularitis, junto con las infecciones fúngicas agudas y el linfoma nasal NK/T.",
+      "palabra_clave": "granulomatosis con polivascularitis, linfoma NK/T, lesión necrosante",
+      "trampa": "Incluir el pólipo nasal como lesión necrosante por ser una masa obstructiva.",
+      "subtema": "vías respiratorias superiores"
+    },
+    {
+      "id": "ap-c2c-350",
+      "enunciado": "La mayoría de los pacientes con carcinoma de la línea media NUT sobrevive:",
+      "alternativas": [
+        "Menos de un año desde el diagnóstico",
+        "Alrededor de dos años en promedio",
+        "De tres a cinco años en la mayoría",
+        "Cinco años en el 40 a 90% de los casos",
+        "Más de diez años tras la resección"
+      ],
+      "respuesta": 0,
+      "pista": "Compárelo con el estesioneuroblastoma, que tiene mejor supervivencia a cinco años.",
+      "argumento": "La clase señala que la mayoría de los pacientes con carcinoma de la línea media NUT sobrevive menos de un año, lo que concuerda con su comportamiento agresivo, su parecido morfológico con el carcinoma escamoso y su asociación con translocaciones. La supervivencia de 40 a 90% a cinco años corresponde al neuroblastoma olfativo o estesioneuroblastoma, no a este tumor. Las cifras de dos años, de tres a cinco años y de más de diez años no aparecen en el material y sobreestiman el pronóstico.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap16",
+        "cabeza_cuello"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Clase 16, diapo 33 (CABEZA Y CUELLO.pptx)",
+      "diapo": "Clase 16, diapo 33",
+      "respuesta_modelo": "Menos de un año en la mayoría de los casos.",
+      "palabra_clave": "carcinoma NUT, línea media, supervivencia",
+      "trampa": "Asignarle el pronóstico del estesioneuroblastoma, que sobrevive cinco años en 40 a 90%.",
+      "subtema": "carcinoma NUT"
+    },
+    {
+      "id": "ap-c2c-351",
+      "enunciado": "El papiloma escamoso de la laringe forma proliferaciones exofíticas blandas que raramente superan:",
+      "alternativas": [
+        "Un centímetro de diámetro",
+        "Dos centímetros de diámetro",
+        "Tres centímetros de diámetro",
+        "Cinco centímetros de diámetro",
+        "Ocho centímetros de diámetro"
+      ],
+      "respuesta": 0,
+      "pista": "Son lesiones pequeñas y blandas de la cuerda vocal verdadera, no masas voluminosas.",
+      "argumento": "La clase describe el papiloma escamoso y la papilomatosis como neoplasias benignas localizadas en las cuerdas vocales verdaderas, con proliferaciones exofíticas blandas que raramente superan 1 cm de diámetro. Las cifras de dos, tres, cinco y ocho centímetros sobreestiman el tamaño del papiloma y corresponden a otros tumores del capítulo, como el adenoma pleomorfo, que rara vez supera los 6 cm, y el carcinoma mucoepidermoide, que puede crecer hasta 8 cm.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap16",
+        "cabeza_cuello"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P2",
+      "fuente": "Clase 16, diapo 39 (CABEZA Y CUELLO.pptx)",
+      "diapo": "Clase 16, diapo 39",
+      "respuesta_modelo": "Raramente superan 1 cm de diámetro.",
+      "palabra_clave": "papiloma escamoso, laringe, tamaño",
+      "trampa": "Trasladar al papiloma el tamaño de otros tumores benignos y malignos de cabeza y cuello.",
+      "subtema": "papiloma laríngeo"
+    },
+    {
+      "id": "ap-c2c-352",
+      "enunciado": "La pared del quiste del conducto tirogloso se reconoce porque incluye:",
+      "alternativas": [
+        "Agregados linfoides o restos tiroideos",
+        "Centros germinales y contenido acuoso claro",
+        "Epitelio escamoso con folículos y glándulas sebáceas",
+        "Cartílago hialino y hueso laminar maduro",
+        "Músculo estriado y grasa unilocular"
+      ],
+      "respuesta": 0,
+      "pista": "El quiste sigue el trayecto de descenso de la glándula tiroides y conserva sus tejidos.",
+      "argumento": "El quiste del conducto tirogloso está revestido por epitelio escamoso estratificado o cilíndrico seudoestratificado y su pared incluye agregados linfoides o restos tiroideos, porque deriva del descenso incompleto del primordio tiroideo desde el orificio ciego de la base de la lengua. Los centros germinales prominentes con contenido acuoso o mucinoso corresponden al quiste branquial, que deriva del segundo arco. El epitelio escamoso con folículos pilosos y glándulas sebáceas describe un quiste dermoide. El cartílago hialino, el hueso laminar y el músculo estriado no son componentes descritos de estos quistes cervicales.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap16",
+        "cabeza_cuello"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Clase 16, diapo 47 (CABEZA Y CUELLO.pptx)",
+      "diapo": "Clase 16, diapo 47",
+      "respuesta_modelo": "Agregados linfoides o restos tiroideos en su pared, junto con epitelio escamoso o cilíndrico seudoestratificado.",
+      "palabra_clave": "quiste del conducto tirogloso, restos tiroideos, línea media",
+      "trampa": "Atribuirle la pared linfoide con centros germinales, que pertenece al quiste branquial.",
+      "subtema": "quistes del cuello"
+    },
+    {
+      "id": "ap-c2c-353",
+      "enunciado": "La sialoadenitis y el mucocele asientan en la glándula salival, pero se diferencian en que:",
+      "alternativas": [
+        "La sialoadenitis es inflamación; el mucocele es fuga de saliva",
+        "La sialoadenitis es un seudoquiste; el mucocele es una neoplasia",
+        "La sialoadenitis es neoplásica; el mucocele es autoinmunitario",
+        "La sialoadenitis es viral; el mucocele es una malformación",
+        "La sialoadenitis es obstructiva; el mucocele es infeccioso"
+      ],
+      "respuesta": 0,
+      "pista": "Una compromete el parénquima glandular y la otra es una cavidad llena de mucina tras romperse un conducto.",
+      "argumento": "La sialoadenitis es la inflamación de las glándulas salivales, causada por traumatismo, infección o enfermedad autoinmunitaria, y compromete el parénquima. El mucocele resulta de un traumatismo o de un bloqueo del conducto que permite la filtración de saliva al tejido conjuntivo, y forma una cavidad quística llena de material mucinoso y revestida por tejido de granulación, típica del labio inferior. Ninguna de las dos es una neoplasia ni una malformación, y el seudoquiste es el mucocele, no la sialoadenitis.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap16",
+        "cabeza_cuello"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Clase 16, diapo 53 (CABEZA Y CUELLO.pptx)",
+      "diapo": "Clase 16, diapo 53",
+      "respuesta_modelo": "La sialoadenitis es una inflamación glandular; el mucocele es una fuga de saliva que forma un seudoquiste.",
+      "palabra_clave": "sialoadenitis, mucocele, filtración de saliva",
+      "trampa": "Invertir los mecanismos y llamar seudoquiste a la sialoadenitis.",
+      "subtema": "glándulas salivales"
     }
   ]
 }

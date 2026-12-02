@@ -785,6 +785,258 @@
       "palabra_clave": "preeclampsia, glomeruloendoteliosis, riñón",
       "trampa": "Elegir la necrosis cortical, que aparece solo en casos avanzados con trombosis generalizada.",
       "subtema": "Preeclampsia y eclampsia"
+    },
+    {
+      "id": "ap-c2c-391",
+      "enunciado": "En un frotis cervical, las células infectadas se vuelven multinucleadas y muestran inclusiones intranucleares con aspecto de vidrio esmerilado. ¿Qué agente produce este efecto citopático?",
+      "alternativas": [
+        "El virus del molusco contagioso",
+        "Candida albicans",
+        "El virus del herpes simple",
+        "Trichomonas vaginalis",
+        "Chlamydia trachomatis"
+      ],
+      "respuesta": 2,
+      "pista": "Distinga si la inclusión es intranuclear o intracitoplásmica y si la célula es multinucleada.",
+      "argumento": "El frotis de la figura 22.2 muestra el efecto citopático del virus del herpes simple: células multinucleadas con inclusiones víricas intranucleares de aspecto en vidrio esmerilado. El molusco contagioso produce una pápula en cúpula con centro hundido e inclusiones intracitoplásmicas, no intranucleares. Candida, Trichomonas y Chlamydia figuran en la lista de infecciones del aparato genital inferior, pero la diapositiva no les atribuye este efecto citopático.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap22",
+        "genital_femenino"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 22, diapo 3 (APARATO GENITAL FEMENINO.pptx)",
+      "diapo": "Clase 22, diapo 3",
+      "respuesta_modelo": "El virus del herpes simple produce células multinucleadas con inclusiones intranucleares en vidrio esmerilado.",
+      "palabra_clave": "virus del herpes simple, efecto citopático, inclusión intranuclear",
+      "trampa": "Atribuir el hallazgo al molusco contagioso, cuyas inclusiones son intracitoplásmicas.",
+      "subtema": "Infecciones del aparato genital inferior"
+    },
+    {
+      "id": "ap-c2c-392",
+      "enunciado": "La enfermedad inflamatoria pélvica es una infección que comienza en la vulva o la vagina y asciende hasta comprometer la mayoría de las estructuras genitales. ¿Qué manifestaciones describe la clase?",
+      "alternativas": [
+        "Dolor pélvico y anexial, fiebre y secreción vaginal",
+        "Dolor torácico, tos y expectoración purulenta",
+        "Prurito vulvar aislado, sin fiebre ni secreción",
+        "Ascitis, ictericia y encefalopatía de origen hepático",
+        "Hidronefrosis bilateral con anuria"
+      ],
+      "respuesta": 0,
+      "pista": "El cuadro compromete la pelvis y los anexos, con repercusión sistémica.",
+      "argumento": "La diapositiva define la enfermedad inflamatoria pélvica como una infección que comienza en la vulva o la vagina y asciende hasta afectar la mayoría de las estructuras genitales, con dolor pélvico y anexial, fiebre y secreción vaginal; menciona a Neisseria gonorrhoeae y Chlamydia trachomatis como causas frecuentes. El dolor torácico con expectoración sugiere un cuadro respiratorio, el prurito vulvar aislado no incluye fiebre ni secreción, la ascitis con ictericia y encefalopatía es un cuadro hepático y la hidronefrosis con anuria es una consecuencia obstructiva urinaria.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap22",
+        "genital_femenino"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 22, diapo 5 (APARATO GENITAL FEMENINO.pptx)",
+      "diapo": "Clase 22, diapo 5",
+      "respuesta_modelo": "Dolor pélvico y anexial, fiebre y secreción vaginal, por gonococo o clamidia.",
+      "palabra_clave": "enfermedad inflamatoria pélvica, dolor anexial, gonococo",
+      "trampa": "Quedarse con la secreción vaginal y olvidar el dolor pélvico y la fiebre.",
+      "subtema": "Enfermedad inflamatoria pélvica"
+    },
+    {
+      "id": "ap-c2c-393",
+      "enunciado": "En el rabdomiosarcoma embrionario de la vagina, también llamado sarcoma botrioideo, ¿qué rasgos describen la clase?",
+      "alternativas": [
+        "Células basaloides inmaduras, en mujeres posmenopáusicas",
+        "Células de Sertoli-Leydig, en lactantes varones",
+        "Células claras con glucógeno, en adultas jóvenes",
+        "Sincitio y citotrofoblasto, en el posparto",
+        "Rabdomioblastos en raqueta, en menores de 5 años"
+      ],
+      "respuesta": 4,
+      "pista": "El nombre botrioideo alude a los racimos de uvas; relacione además la edad con la vagina.",
+      "argumento": "El rabdomiosarcoma embrionario, llamado sarcoma botrioideo, aparece sobre todo en lactantes y niñas menores de 5 años como masas polipoideas voluminosas semejantes a racimos de uvas. Sus células son pequeñas, con núcleos ovales y una discreta protrusión citoplasmática que les confiere aspecto de raqueta de tenis, y rara vez muestran estriaciones. Las células basaloides corresponden a lesiones vulvares o cervicales asociadas a VPH; Sertoli-Leydig, células claras y el componente de sincitio y citotrofoblasto pertenecen a tumores ováricos o trofoblásticos de otras edades.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap22",
+        "genital_femenino"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Clase 22, diapo 16 (APARATO GENITAL FEMENINO.pptx)",
+      "diapo": "Clase 22, diapo 16",
+      "respuesta_modelo": "Rabdomioblastos pequeños con protrusión citoplasmática en raqueta, en niñas menores de 5 años.",
+      "palabra_clave": "sarcoma botrioideo, rabdomioblasto, vagina",
+      "trampa": "Confundirlo con el carcinoma basaloide, propio de edades mayores y que no forma racimos.",
+      "subtema": "Rabdomiosarcoma embrionario"
+    },
+    {
+      "id": "ap-c2c-394",
+      "enunciado": "¿Cómo define la clase la endometriosis?",
+      "alternativas": [
+        "Glándulas endometriales dentro del miometrio uterino",
+        "Glándulas y estroma endometrial fuera del útero",
+        "Hiperplasia glandular con estroma interpuesto",
+        "Tejido trofoblástico en la cavidad uterina",
+        "Estroma ovárico con células tecales"
+      ],
+      "respuesta": 1,
+      "pista": "El criterio es la localización del tejido endometrial respecto del útero.",
+      "argumento": "La diapositiva define la endometriosis como glándulas y estroma endometrial fuera del útero, tejido ectópico que puede sufrir hemorragias cíclicas y causar dismenorrea, dolor pélvico e infertilidad. La presencia de glándulas endometriales dentro del miometrio no cumple el criterio de tejido fuera del útero; la hiperplasia glandular con estroma describe una alteración del endometrio en su sitio; el tejido trofoblástico pertenece a la gestación; y el estroma ovárico con células tecales se relaciona con la hipertecosis estromal.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap22",
+        "genital_femenino"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P1",
+      "fuente": "Clase 22, diapo 33 (APARATO GENITAL FEMENINO.pptx)",
+      "diapo": "Clase 22, diapo 33",
+      "respuesta_modelo": "Presencia de glándulas y estroma endometrial fuera del útero.",
+      "palabra_clave": "endometriosis, tejido endometrial ectópico",
+      "trampa": "Elegir la localización intrauterina, que no cumple el criterio de tejido ectópico.",
+      "subtema": "Endometriosis"
+    },
+    {
+      "id": "ap-c2c-395",
+      "enunciado": "En la salpingitis supurativa, ¿qué agentes menciona la clase como responsables de la mayoría de los casos?",
+      "alternativas": [
+        "Estreptococo en más del 60% y estafilococo en la mayoría del resto",
+        "Micobacterias en más del 60% y hongos en el resto",
+        "Virus del herpes en más del 60% y VPH en el resto",
+        "Gonococo en más del 60% y clamidia en muchos del resto",
+        "Tricomonas en más del 60% y gardnerella en el resto"
+      ],
+      "respuesta": 3,
+      "pista": "Dos bacterias de transmisión sexual se reparten la mayoría de los casos.",
+      "argumento": "En la salpingitis supurativa, la diapositiva señala al gonococo como causante de más del 60% de los casos y a Chlamydia como responsable de muchos de los restantes. Estreptococo, estafilococo, hongos, virus, tricomonas y gardnerella no se mencionan en este contexto. La salpingitis tuberculosa es una entidad aparte que la misma diapositiva enumera, de modo que las micobacterias no explican la mayoría de la forma supurativa.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap22",
+        "genital_femenino"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Clase 22, diapo 46 (APARATO GENITAL FEMENINO.pptx)",
+      "diapo": "Clase 22, diapo 46",
+      "respuesta_modelo": "El gonococo causa más del 60% y Chlamydia muchos de los casos restantes.",
+      "palabra_clave": "salpingitis supurativa, gonococo, Chlamydia",
+      "trampa": "Confundir la salpingitis tuberculosa, entidad aparte, con la causa mayoritaria de la supurativa.",
+      "subtema": "Trompas de Falopio"
+    },
+    {
+      "id": "ap-c2c-396",
+      "enunciado": "Según la clase, ¿cómo se distribuyen los tumores ováricos por comportamiento y edad?",
+      "alternativas": [
+        "80% malignos en jóvenes; benignos después de los 65 años",
+        "50% borderline en jóvenes; malignos antes de los 20 años",
+        "80% benignos en jóvenes; malignos entre los 45 y 65 años",
+        "20% benignos en ancianas; malignos durante la infancia",
+        "Todos malignos, con igual frecuencia en cualquier edad"
+      ],
+      "respuesta": 2,
+      "pista": "La mayoría de los tumores ováricos es benigna y la malignidad se desplaza a edades mayores.",
+      "argumento": "La diapositiva indica que cerca del 80% de los tumores ováricos son benignos y aparecen principalmente entre los 20 y 45 años, que los tumores borderline se producen en edades ligeramente mayores y que los malignos son más frecuentes entre los 45 y 65 años. Invertir la proporción, llevar la malignidad a la infancia o declarar que todos son malignos contradice esa distribución etaria.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap22",
+        "genital_femenino"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P2",
+      "fuente": "Clase 22, diapo 48 (APARATO GENITAL FEMENINO.pptx)",
+      "diapo": "Clase 22, diapo 48",
+      "respuesta_modelo": "Cerca del 80% son benignos, en mujeres de 20 a 45 años, y los malignos predominan entre los 45 y 65 años.",
+      "palabra_clave": "tumores ováricos, benignidad, edad",
+      "trampa": "Invertir la proporción y suponer que la mayoría de los tumores ováricos es maligna.",
+      "subtema": "Introducción a los tumores del ovario"
+    },
+    {
+      "id": "ap-c2c-397",
+      "enunciado": "¿Cuáles son los tres tipos histológicos principales de los tumores epiteliales del ovario, según la diferenciación del epitelio neoplásico?",
+      "alternativas": [
+        "Seroso, Brenner y teratoma",
+        "Mucinoso, teratoma y disgerminoma",
+        "Endometrioide, coriocarcinoma y Brenner",
+        "Células claras, granulosa y Sertoli",
+        "Seroso, mucinoso y endometrioide"
+      ],
+      "respuesta": 4,
+      "pista": "Los tres nombres aluden a epitelios müllerianos con diferenciación serosa, mucinosa o endometrial.",
+      "argumento": "La diapositiva señala que la mayoría de las neoplasias ováricas primarias se origina en el epitelio de Müller y que, según la diferenciación del epitelio neoplásico, hay tres tipos histológicos principales: serosos, mucinosos y endometrioides, cada uno clasificable en benigno, borderline y maligno. El tumor de Brenner es de células transicionales, el teratoma, el disgerminoma y el coriocarcinoma son germinales, y aunque el carcinoma de células claras es epitelial, no figura entre los tres tipos principales; la granulosa y Sertoli-Leydig son tumores del estroma.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap22",
+        "genital_femenino"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 22, diapo 50 (APARATO GENITAL FEMENINO.pptx)",
+      "diapo": "Clase 22, diapo 50",
+      "respuesta_modelo": "Serosos, mucinosos y endometrioides, según la diferenciación del epitelio mülleriano.",
+      "palabra_clave": "tumores epiteliales, epitelio de Müller, seroso mucinoso endometrioide",
+      "trampa": "Incluir el tumor de Brenner o los germinales por ser también tumores ováricos frecuentes.",
+      "subtema": "Tumores epiteliales del ovario"
+    },
+    {
+      "id": "ap-c2c-398",
+      "enunciado": "¿Qué proporción de las neoplasias ováricas representan los tumores mucinosos y cuál es su comportamiento habitual?",
+      "alternativas": [
+        "20-25%, en su mayoría benignos o borderline",
+        "50-60%, en su mayoría malignos e invasores",
+        "5-10%, casi todos carcinomas primarios",
+        "Menos del 1%, exclusivamente borderline",
+        "30-40%, con igual proporción benigna y maligna"
+      ],
+      "respuesta": 0,
+      "pista": "Es un grupo frecuente, pero la inmensa mayoría es benigna o borderline.",
+      "argumento": "Los tumores mucinosos representan aproximadamente un 20-25% de todas las neoplasias ováricas, se producen sobre todo hacia la mitad de la etapa adulta y la inmensa mayoría son benignos o borderline; los carcinomas mucinosos primarios son infrecuentes y constituyen cerca del 3% de todos los cánceres de ovario. Las cifras de 50-60%, 5-10%, menos del 1% y 30-40% no corresponden, y la afirmación de que casi todos son carcinomas primarios o exclusivamente borderline contradice el predominio benigno.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap22",
+        "genital_femenino"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Clase 22, diapo 56 (APARATO GENITAL FEMENINO.pptx)",
+      "diapo": "Clase 22, diapo 56",
+      "respuesta_modelo": "Representan un 20-25% de las neoplasias ováricas y la inmensa mayoría es benigna o borderline.",
+      "palabra_clave": "tumor mucinoso, frecuencia, borderline",
+      "trampa": "Suponer que un grupo tan frecuente es mayoritariamente maligno.",
+      "subtema": "Tumores epiteliales del ovario"
+    },
+    {
+      "id": "ap-c2c-399",
+      "enunciado": "¿Qué define la clase como embarazo ectópico y cuál es su localización más frecuente?",
+      "alternativas": [
+        "Implantación en el fondo uterino; cerca del 90% en el cuerno",
+        "Implantación fuera del útero; cerca del 90% en la trompa",
+        "Gestación que termina antes de la semana 20; en el cérvix",
+        "Implantación en el ovario; cerca del 90% en el estroma",
+        "Implantación en el abdomen; cerca del 90% en el epiplón"
+      ],
+      "respuesta": 1,
+      "pista": "La definición alude al sitio de implantación y la frecuencia se refiere a la porción extrauterina de la trompa.",
+      "argumento": "La diapositiva define el embarazo ectópico como la implantación del embrión en un lugar distinto de la localización intrauterina normal y señala que el sitio más frecuente es la porción extrauterina de la trompa de Falopio, con cerca del 90% de los casos. La opción que habla de terminación antes de la semana 20 describe el aborto espontáneo, y las localizaciones en el cuerno uterino, el estroma ovárico o el epiplón no son las descritas como más frecuentes.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap22",
+        "genital_femenino"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P2",
+      "fuente": "Clase 22, diapo 82 (APARATO GENITAL FEMENINO.pptx)",
+      "diapo": "Clase 22, diapo 82",
+      "respuesta_modelo": "Implantación del embrión fuera de la cavidad uterina, cerca del 90% en la trompa de Falopio.",
+      "palabra_clave": "embarazo ectópico, trompa de Falopio, aborto espontáneo",
+      "trampa": "Mezclar la definición de aborto espontáneo, antes de la semana 20, con la de embarazo ectópico.",
+      "subtema": "Trastornos de la gestación"
     }
   ]
 }

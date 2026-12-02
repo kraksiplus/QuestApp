@@ -841,6 +841,286 @@
       "palabra_clave": "apendicitis aguda, necrosis gangrenosa",
       "trampa": "Quedarse en la obstrucción luminal inicial y no en el compromiso vascular que gangrena la pared.",
       "subtema": "apendicitis"
+    },
+    {
+      "id": "ap-c2c-354",
+      "enunciado": "En el cáncer de esófago, el adenocarcinoma se ubica en la porción distal, a menudo con compromiso del cardias, mientras que el carcinoma epidermoide se encuentra en el tercio medio, donde produce estenosis. ¿Qué organización histológica define al adenocarcinoma?",
+      "alternativas": [
+        "Nidos de células escamosas con puentes intercelulares",
+        "Islotes uniformes con cromatina en sal y pimienta",
+        "Glándulas adosadas revestidas por células malignas",
+        "Sábanas de linfocitos que infiltran las glándulas",
+        "Haces de células fusiformes sobre un estroma denso"
+      ],
+      "respuesta": 2,
+      "pista": "Piense en el epitelio del que deriva cada tumor: uno conserva una arquitectura glandular y el otro, escamosa.",
+      "argumento": "El adenocarcinoma esofágico se organiza en glándulas adosadas revestidas por células malignas, porque deriva de la mucosa metaplásica de Barrett. Los nidos de células escamosas con puentes intercelulares corresponden al carcinoma epidermoide, que recuerda al epitelio de origen. Los islotes uniformes con cromatina en sal y pimienta describen una neoplasia neuroendocrina. Las sábanas de linfocitos que infiltran glándulas son las lesiones linfoepiteliales del linfoma MALT. Los haces de células fusiformes sobre estroma denso corresponden a un tumor del estroma gastrointestinal.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 17, diapo 12 (TUBO DIGESTIVO.pptx)",
+      "diapo": "Clase 17, diapo 12",
+      "respuesta_modelo": "El adenocarcinoma esofágico forma glándulas adosadas tapizadas por células malignas, mientras que el epidermoide forma nidos escamosos.",
+      "palabra_clave": "adenocarcinoma esofágico, glándulas adosadas, carcinoma epidermoide",
+      "trampa": "Elegir los nidos escamosos porque el esófago normal está revestido por epitelio escamoso y se olvida que el adenocarcinoma nace de Barrett.",
+      "subtema": "tumores esofágicos"
+    },
+    {
+      "id": "ap-c2c-355",
+      "enunciado": "En la tabla de complicaciones de la úlcera péptica, una de ellas concentra dos tercios de las muertes relacionadas con la úlcera, en tanto que la hemorragia explica un cuarto de esas muertes. ¿De qué complicación se trata?",
+      "alternativas": [
+        "La hemorragia digestiva recurrente y mortal",
+        "La obstrucción del conducto pilórico",
+        "La penetración hacia el páncreas adherido",
+        "La perforación hacia la cavidad peritoneal",
+        "La estenosis fibrosa de la salida gástrica"
+      ],
+      "respuesta": 3,
+      "pista": "Distinga la complicación más frecuente de la que reúne la mayor proporción de muertes; no son la misma.",
+      "argumento": "La perforación aparece hasta en el 5% de los pacientes y explica dos tercios de las muertes por úlcera, por lo que se presenta como urgencia quirúrgica con aire libre subdiafragmático. La hemorragia es la complicación más frecuente, aparece en el 15 a 20% y solo explica el 25% de las muertes, de modo que la opción que la nombra invierte los dos datos. La obstrucción ocurre en cerca del 2% y se debe a edema o cicatrización, no a la mortalidad citada. La penetración al páncreas describe la profundización de la úlcera, no la complicación de la tabla. La estenosis fibrosa es el mecanismo de la obstrucción y tampoco reúne esos dos tercios.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 17, diapo 24 (TUBO DIGESTIVO.pptx)",
+      "diapo": "Clase 17, diapo 24",
+      "respuesta_modelo": "La perforación a la cavidad peritoneal aparece hasta en el 5% y concentra dos tercios de las muertes por úlcera.",
+      "palabra_clave": "perforación, hemorragia, complicaciones de la úlcera",
+      "trampa": "Elegir la hemorragia por ser la complicación más frecuente y asumir que también es la que más mata.",
+      "subtema": "úlcera péptica"
+    },
+    {
+      "id": "ap-c2c-356",
+      "enunciado": "Entre las gastropatías hipertróficas, el síndrome de Zollinger-Ellison cursa con hipersecreción ácida sostenida y úlceras recurrentes. ¿Qué lo produce?",
+      "alternativas": [
+        "Hiperplasia difusa de células parietales oxínticas",
+        "Tumores neuroendocrinos que secretan gastrina",
+        "Infección crónica del antro por H. pylori",
+        "Anticuerpos contra las células parietales",
+        "Uso prolongado de inhibidores de bomba"
+      ],
+      "respuesta": 1,
+      "pista": "El estímulo está en un tumor productor de una hormona que ordena secretar ácido, no en la célula que responde.",
+      "argumento": "El síndrome de Zollinger-Ellison se debe a tumores neuroendocrinos secretores de gastrina, que estimulan de forma continua a las células parietales. La hiperplasia de células parietales describe el hallazgo de la gastritis atrófica autoinmunitaria en su fase de hiperplasia endocrina, no la causa del síndrome. La infección por H. pylori produce gastritis crónica y úlcera, pero no hipersecreción por gastrina. Los anticuerpos contra células parietales pertenecen a la gastritis atrófica autoinmunitaria, donde hay hipoclorhidria y no hiperacidez. Los inhibidores de bomba reducen la acidez y se asocian a pólipos de glándulas fúndicas, no a este síndrome.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P1",
+      "fuente": "Clase 17, diapo 26 (TUBO DIGESTIVO.pptx)",
+      "diapo": "Clase 17, diapo 26",
+      "respuesta_modelo": "El síndrome de Zollinger-Ellison es producido por tumores neuroendocrinos secretores de gastrina.",
+      "palabra_clave": "Zollinger-Ellison, gastrina, gastropatía hipertrófica",
+      "trampa": "Atribuirlo a la hiperplasia de células parietales, que es el efector estimulado y no el origen del exceso de gastrina.",
+      "subtema": "gastropatías hipertróficas"
+    },
+    {
+      "id": "ap-c2c-357",
+      "enunciado": "En la pieza de gastrectomía, la pared gástrica está rígida y engrosada, con aplanamiento difuso de los pliegues y sin una masa dominante; la histología muestra células en anillo de sello aisladas. ¿Qué nombre recibe ese aspecto macroscópico?",
+      "alternativas": [
+        "Adenocarcinoma de tipo intestinal con masa exofítica",
+        "Gastritis quística con glándulas dilatadas",
+        "Enfermedad de Ménétrier con pliegues gruesos",
+        "Linfoma MALT con infiltrado linfoide denso",
+        "Linitis plástica por infiltración tumoral difusa"
+      ],
+      "respuesta": 4,
+      "pista": "La rigidez difusa sin masa se debe a la infiltración y a la reacción desmoplásica, no a una lesión que crece hacia la luz.",
+      "argumento": "El aplanamiento de los pliegues con una pared rígida y engrosada, sin masa dominante, corresponde a la linitis plástica o estómago en botella de cuero, propia del carcinoma difuso que infiltra y produce desmoplasia. El adenocarcinoma de tipo intestinal forma una masa voluminosa, exofítica o ulcerada, que sí se aprecia como lesión dominante. La gastritis quística dilata glándulas y no rígida la pared de este modo. La enfermedad de Ménétrier engruesa los pliegues del cuerpo y el fondo, pero por hiperplasia foveolar y con antro respetado. El linfoma MALT infiltra la lámina propia y no produce esta fibrosis transmural.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 17, diapo 35 (TUBO DIGESTIVO.pptx)",
+      "diapo": "Clase 17, diapo 35",
+      "respuesta_modelo": "El aspecto es la linitis plástica, estómago en botella de cuero, por infiltración difusa del carcinoma y desmoplasia.",
+      "palabra_clave": "linitis plástica, carcinoma difuso, botella de cuero",
+      "trampa": "Elegir el adenocarcinoma intestinal porque es el subtipo gástrico más recordado, pese a que forma una masa y no una pared rígida difusa.",
+      "subtema": "cáncer gástrico"
+    },
+    {
+      "id": "ap-c2c-358",
+      "enunciado": "En la biopsia gástrica de un linfoma MALT se ve un infiltrado linfocitario denso en la lámina propia que invade las glándulas y produce lesiones linfoepiteliales. ¿Qué perfil inmunohistoquímico apoya ese diagnóstico?",
+      "alternativas": [
+        "CD19+ y CD20+, con CD5− y CD10−",
+        "CD20+ y CD10+, con CD5− y CD19+",
+        "CD3+ y CD8+, con CD20− y CD19−",
+        "CD20+ con CD5+ y CD43− y CD10+",
+        "CD19+ con CD5+ y CD43+ y CD10+"
+      ],
+      "respuesta": 0,
+      "pista": "Es un tumor de linfocitos B maduros, así que busque marcadores B conservados y los dos marcadores que la clase señala como ausentes.",
+      "argumento": "El MALToma expresa marcadores de linfocitos B maduros, CD19 y CD20, y no expresa CD5 ni CD10; CD43 puede ser positivo en cerca de un cuarto de los casos como dato útil. La opción con CD5 y CD10 positivos, junto con CD20 positivo y CD19 positivo, describe un perfil que el MALToma no tiene. La combinación CD3 y CD8 con CD20 y CD19 negativos corresponde a linfocitos T, no a este linfoma B. Las dos últimas opciones agregan CD5 o CD10 positivos, que son precisamente los marcadores ausentes en el MALToma.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Clase 17, diapo 39 (TUBO DIGESTIVO.pptx)",
+      "diapo": "Clase 17, diapo 39",
+      "respuesta_modelo": "El linfoma MALT es CD19 y CD20 positivo, con CD5 y CD10 negativos, y puede ser CD43 positivo.",
+      "palabra_clave": "linfoma MALT, CD19, CD20, CD5, CD10",
+      "trampa": "Suponer que todo linfoma B expresa CD5 y CD10, como ocurre en otras neoplasias linfoides y no en el MALToma.",
+      "subtema": "linfoma MALT"
+    },
+    {
+      "id": "ap-c2c-359",
+      "enunciado": "Una masa carnosa, solitaria y bien delimitada de la pared gástrica, con mucosa suprayacente ulcerada y patrón arremolinado al corte, está formada por células fusiformes y epitelioides. ¿Qué marcador es el más útil para confirmar el diagnóstico?",
+      "alternativas": [
+        "Sinaptofisina y cromogranina A, neuroendocrinos",
+        "CD20, marcador de linfocitos B maduros",
+        "KIT (CD117), positivo en el 95% de los casos",
+        "CD5 y CD10, marcadores del linfoma MALT",
+        "Citokeratina, marcador de adenocarcinoma"
+      ],
+      "respuesta": 2,
+      "pista": "El tumor deriva de las células intersticiales de Cajal y comparte con ellas su marcador de membrana.",
+      "argumento": "El tumor del estroma gastrointestinal expresa KIT (CD117) en el 95% de los casos gástricos y también en las células de Cajal, por lo que es el marcador diagnóstico más útil. La sinaptofisina y la cromogranina A identifican gránulos endocrinos y corresponden a las neoplasias neuroendocrinas. El CD20 marca linfocitos B y serviría para un linfoma. El CD5 y el CD10 se usan en el perfil del linfoma MALT, que además no los expresa. La citokeratina es un marcador epitelial propio del adenocarcinoma.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 17, diapo 45 (TUBO DIGESTIVO.pptx)",
+      "diapo": "Clase 17, diapo 45",
+      "respuesta_modelo": "El marcador más útil es KIT (CD117), detectable en el 95% de los GIST gástricos y en las células de Cajal.",
+      "palabra_clave": "GIST, KIT, CD117, células de Cajal",
+      "trampa": "Elegir la citokeratina por el componente epitelioide, que puede simular un adenocarcinoma metastásico.",
+      "subtema": "tumor del estroma gastrointestinal"
+    },
+    {
+      "id": "ap-c2c-360",
+      "enunciado": "En una biopsia de colon obtenida durante un brote de diarrea sanguinolenta, la mucosa muestra atrofia y erosión del epitelio superficial, con una morfología que recuerda a la isquemia. ¿Qué agente produce ese patrón?",
+      "alternativas": [
+        "Escherichia coli enteroinvasiva, autolimitada",
+        "Escherichia coli enterohemorrágica O157:H7",
+        "Campylobacter jejuni, con abscesos crípticos",
+        "Salmonella typhi, con placas de Peyer",
+        "Vibrio cholerae, con denudación mucosa"
+      ],
+      "respuesta": 1,
+      "pista": "Distinga la colitis que imita la isquemia de las colitis agudas que respetan la arquitectura o producen abscesos.",
+      "argumento": "E. coli enterohemorrágica O157:H7 produce una morfología similar a la isquemia, con atrofia y erosión de la superficie. E. coli enteroinvasiva se parece a otras colitis agudas autolimitadas y conserva la arquitectura de las criptas. Campylobacter jejuni da una colitis aguda con neutrófilos y abscesos crípticos. Salmonella typhi engruesa las placas de Peyer del íleon terminal y forma úlceras ovaladas. Vibrio cholerae no produce esta lesión erosiva; su efecto es secretor, sin el patrón isquémico descrito.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 17, diapo 57 (TUBO DIGESTIVO.pptx)",
+      "diapo": "Clase 17, diapo 57",
+      "respuesta_modelo": "El patrón se debe a E. coli enterohemorrágica O157:H7, cuya lesión imita la isquemia con atrofia y erosión superficial.",
+      "palabra_clave": "E. coli O157:H7, enterocolitis, isquemia",
+      "trampa": "Elegir E. coli enteroinvasiva por el nombre parecido, aunque su lesión es la de una colitis aguda habitual.",
+      "subtema": "infecciones intestinales"
+    },
+    {
+      "id": "ap-c2c-361",
+      "enunciado": "En la colitis seudomembranosa por Clostridioides difficile, el colon aparece cubierto por seudomembranas de color marrón, formadas por neutrófilos, células epiteliales muertas y restos. ¿Qué rasgo histológico se considera patognomónico de esta colitis?",
+      "alternativas": [
+        "Células escamosas multinucleadas con inclusiones virales",
+        "Necrosis coagulativa de la muscular propia",
+        "Granulomas no necrosantes en la submucosa",
+        "Exudado que emerge en volcán de criptas dañadas",
+        "Infiltrado de eosinófilos en la lámina propia"
+      ],
+      "respuesta": 3,
+      "pista": "Las seudomembranas por sí solas no son específicas; busque el patrón de salida del exudado desde la cripta.",
+      "argumento": "El exudado mucopurulento que surge de las criptas dañadas y forma lesiones en volcán, que luego se fusionan en seudomembranas, es el rasgo patognomónico de la colitis por C. difficile. Las seudomembranas aisladas son inespecíficas y también aparecen en la isquemia o en infecciones necrosantes. Las células escamosas multinucleadas con inclusiones virales corresponden a la esofagitis herpética. La necrosis coagulativa de la muscular propia es propia del infarto intestinal transparietal. Los granulomas no necrosantes pertenecen a la enfermedad de Crohn. El infiltrado de eosinófilos se describe en la gastroenteritis parasitaria.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 17, diapo 59 (TUBO DIGESTIVO.pptx)",
+      "diapo": "Clase 17, diapo 59",
+      "respuesta_modelo": "El rasgo patognomónico es el exudado mucopurulento que emana de las criptas dañadas en lesiones en volcán.",
+      "palabra_clave": "colitis seudomembranosa, C. difficile, lesión en volcán",
+      "trampa": "Elegir la sola presencia de seudomembranas, que también se ve en la isquemia y en infecciones necrosantes.",
+      "subtema": "colitis seudomembranosa"
+    },
+    {
+      "id": "ap-c2c-362",
+      "enunciado": "En un corte transversal de colon sigmoide se observa mucosa y submucosa que protruyen a través de la muscular propia hacia el tejido adiposo, formando sacos llenos de heces. ¿Qué es esa estructura?",
+      "alternativas": [
+        "Un seudodivertículo por pulsión de la mucosa",
+        "Un divertículo verdadero con todas las capas",
+        "Una invaginación de la mucosa en la luz",
+        "Una hernia de la serosa a través del músculo",
+        "Un quiste de retención mucoso en la pared"
+      ],
+      "respuesta": 0,
+      "pista": "Fíjese en qué capas atraviesa la evaginación y en cuál queda fuera de ella.",
+      "argumento": "El divertículo del colon es un seudodivertículo por pulsión: la mucosa y la submucosa hernian a través de la muscular propia, pero la pared del saco no incluye esa capa muscular. Un divertículo verdadero contendría todas las capas de la pared, lo que aquí no ocurre. La invaginación de la mucosa hacia la luz describe el mecanismo de la invaginación intestinal, no un saco fuera de la pared. La hernia de la serosa invertiría la dirección de la protrusión. El quiste de retención es una glándula dilatada dentro de la pared y no una evaginación transmural.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Clase 17, diapo 79 (TUBO DIGESTIVO.pptx)",
+      "diapo": "Clase 17, diapo 79",
+      "respuesta_modelo": "Es un seudodivertículo por pulsión, en el que mucosa y submucosa protruyen a través de la muscular propia.",
+      "palabra_clave": "enfermedad diverticular, seudodivertículo, pulsión",
+      "trampa": "Llamarlo divertículo verdadero por tener mucosa, cuando lo que falta es justamente la muscular propia en su pared.",
+      "subtema": "enfermedad diverticular"
+    },
+    {
+      "id": "ap-c2c-363",
+      "enunciado": "En el carcinoma colorrectal, los tumores del colon proximal crecen como masas exofíticas que rara vez obstruyen, en tanto que los del colon distal tienden a estrechar la luz. ¿Qué forma adopta el tumor distal?",
+      "alternativas": [
+        "Masa polipoidea voluminosa que crece hacia la luz",
+        "Úlcera profunda con bordes sobreelevados",
+        "Placa plana que infiltra la submucosa",
+        "Nódulo submucoso recubierto por mucosa sana",
+        "Lesión anular que estrecha la luz como un anillo"
+      ],
+      "respuesta": 4,
+      "pista": "El colon distal tiene una luz más estrecha y pared menos distensible, así que el tumor crece concéntrico.",
+      "argumento": "Los carcinomas del colon distal son lesiones anulares que producen estenosis en anillo de servilleta y estrechamiento luminal, a veces hasta la obstrucción. La masa polipoidea voluminosa que crece hacia la luz corresponde al colon proximal, donde la luz amplia impide la obstrucción temprana. La úlcera de bordes sobreelevados describe el adenocarcinoma gástrico de tipo intestinal y no la forma del colon distal. La placa plana que infiltra la submucosa no es la morfología descrita. El nódulo submucoso recubierto por mucosa sana corresponde a una neoplasia neuroendocrina o a un tumor del estroma.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap17",
+        "tubo_digestivo"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 17, diapo 95 (TUBO DIGESTIVO.pptx)",
+      "diapo": "Clase 17, diapo 95",
+      "respuesta_modelo": "El tumor distal adopta la forma de una lesión anular que estrecha la luz en anillo de servilleta.",
+      "palabra_clave": "adenocarcinoma de colon, lesión anular, anillo de servilleta",
+      "trampa": "Elegir la masa polipoidea porque es la imagen más frecuente del cáncer colorrectal, sin considerar que corresponde al colon proximal.",
+      "subtema": "cáncer colorrectal"
     }
   ]
 }

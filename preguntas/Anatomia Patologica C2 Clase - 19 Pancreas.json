@@ -281,6 +281,118 @@
       "palabra_clave": "cuerpo y cola, ictericia",
       "trampa": "Trasladar a cuerpo y cola el comportamiento obstructivo propio de la cabeza del páncreas.",
       "subtema": "Morfología del carcinoma pancreático"
+    },
+    {
+      "id": "ap-c2c-374",
+      "enunciado": "¿Cuál es la anomalía congénita más frecuente del páncreas?",
+      "alternativas": [
+        "Páncreas anular",
+        "Páncreas dividido",
+        "Páncreas ectópico",
+        "Agenesia pancreática",
+        "Quistes congénitos uniloculares"
+      ],
+      "respuesta": 1,
+      "pista": "Es la única de las cuatro que se explica por la falta de fusión de los sistemas ductales fetales.",
+      "argumento": "El páncreas dividido es la alteración congénita más frecuente de la glándula: los sistemas ductales fetales no se fusionan y la mayor parte del parénquima, que corresponde al primordio dorsal, drena por la papila menor. El páncreas anular es una banda de tejido que rodea la segunda porción del duodeno y puede obstruirla; el ectópico es tejido pancreático situado fuera del órgano, en la pared gástrica o duodenal; la agenesia es excepcional y se asocia a mutaciones de PDX1. Los quistes congénitos son lesiones quísticas de pared delgada por desarrollo anómalo de los conductos, no una anomalía de la forma o la posición de la glándula.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap19",
+        "pancreas"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Clase 19, diapo 2 (PANCREAS.pptx)",
+      "diapo": "Clase 19, diapo 2",
+      "respuesta_modelo": "El páncreas dividido, por falta de fusión de los sistemas ductales fetales, con el primordio dorsal drenando por la papila menor. El anular, el ectópico y la agenesia son mucho menos frecuentes.",
+      "palabra_clave": "páncreas dividido, anomalía congénita",
+      "trampa": "Elegir el páncreas anular por ser el más conocido por su obstrucción duodenal, cuando la clase da como más frecuente al dividido.",
+      "subtema": "Anomalías congénitas"
+    },
+    {
+      "id": "ap-c2c-375",
+      "enunciado": "La pancreatitis crónica se define por inflamación prolongada con destrucción irreversible del parénquima exocrino y fibrosis. ¿Qué se agrega en las fases avanzadas?",
+      "alternativas": [
+        "Pérdida del parénquima endocrino",
+        "Necrosis grasa peripancreática",
+        "Hemorragia intersticial y necrosis vascular",
+        "Infiltrado linfoplasmocitario con IgG4",
+        "Tapones proteicos y calcificaciones"
+      ],
+      "respuesta": 0,
+      "pista": "Distinga lo que define a la enfermedad de lo que define a la aguda: la reversibilidad y el orden en que se pierden los compartimentos.",
+      "argumento": "La definición de la clase encadena tres elementos: inflamación prolongada, destrucción irreversible del parénquima exocrino con fibrosis y, solo en las fases avanzadas, pérdida del parénquima endocrino. La necrosis grasa y la hemorragia con necrosis vascular son hallazgos de la pancreatitis aguda, donde la lesión es reversible. El infiltrado linfoplasmocitario con IgG4 corresponde a la pancreatitis autoinmunitaria, que tiene mecanismo propio. Los tapones proteicos con calcificaciones intraluminales son un cambio ductal de la forma alcohólica, no la pérdida de un compartimento.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap19",
+        "pancreas"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 19, diapo 9 (PANCREAS.pptx)",
+      "diapo": "Clase 19, diapo 9",
+      "respuesta_modelo": "La pérdida del parénquima endocrino. La enfermedad empieza por el componente exocrino, con fibrosis y atrofia acinar, y solo en fases avanzadas compromete los islotes.",
+      "palabra_clave": "fase avanzada, parénquima endocrino",
+      "trampa": "Quedarse con los cambios ductales de la forma alcohólica o con la necrosis grasa de la pancreatitis aguda.",
+      "subtema": "Definición de pancreatitis crónica"
+    },
+    {
+      "id": "ap-c2c-376",
+      "enunciado": "Los quistes congénitos del páncreas son uniloculares y de pared delgada. ¿Cómo se originan?",
+      "alternativas": [
+        "Desarrollo anómalo de los conductos pancreáticos",
+        "Necrosis grasa tabicada por fibrosis",
+        "Dilatación retentiva por obstrucción ductal",
+        "Proliferación de epitelio mucinoso con estroma ovárico",
+        "Fibrosis quística con tapones proteicos"
+      ],
+      "respuesta": 0,
+      "pista": "La pared delgada y la falta de un episodio previo de necrosis apuntan a un defecto del desarrollo y no a una secuela.",
+      "argumento": "Los quistes congénitos son uniloculares, de pared delgada y se forman probablemente por un desarrollo anómalo de los conductos pancreáticos. La necrosis grasa tabicada por fibrosis y tejido de granulación es el mecanismo del seudoquiste, que carece de revestimiento epitelial y sigue a una pancreatitis aguda o a un traumatismo. La dilatación retentiva por obstrucción corresponde a un quiste de retención, no a la lesión congénita. El epitelio mucinoso con estroma de tipo ovárico define la neoplasia quística mucinosa. La fibrosis quística con tapones proteicos es una enfermedad genética que produce pancreatitis crónica, no quistes de pared delgada.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap19",
+        "pancreas"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Clase 19, diapo 12 (PANCREAS.pptx)",
+      "diapo": "Clase 19, diapo 12",
+      "respuesta_modelo": "Por un desarrollo anómalo de los conductos pancreáticos, que deja cavidades uniloculares de pared delgada. El seudoquiste, en cambio, nace de necrosis grasa tabicada por fibrosis.",
+      "palabra_clave": "quiste congénito, desarrollo ductal",
+      "trampa": "Atribuirles el origen del seudoquiste, es decir, necrosis grasa tabicada, cuando el congénito deriva de un defecto del desarrollo ductal.",
+      "subtema": "Quistes no neoplásicos"
+    },
+    {
+      "id": "ap-c2c-377",
+      "enunciado": "Señale cuál(es) de las siguientes afirmaciones sobre las neoplasias pancreáticas es/son correcta(s).  I) Los cánceres invasivos derivan de lesiones precursoras no infiltrantes llamadas PanIN.  II) Los carcinomas de cabeza, cuerpo y cola son histológicamente indiferenciables entre sí.  III) El carcinoma de células acinares forma gránulos de cimógeno y secreta tripsina y lipasa.  IV) El pancreatoblastoma tiene peor supervivencia que el adenocarcinoma ductal.",
+      "alternativas": [
+        "Solo I y III",
+        "Solo II y III",
+        "Únicamente I y II",
+        "Solo I, II y III",
+        "Todas son correctas"
+      ],
+      "respuesta": 3,
+      "pista": "Revise los tres últimos numerales: uno de ellos invierte un dato de pronóstico.",
+      "argumento": "I) Verdadero: los cánceres pancreáticos invasivos se desarrollan a partir de lesiones precursoras no infiltrantes agrupadas como neoplasia intraepitelial pancreática, la PanIN. II) Verdadero: histológicamente los carcinomas de cabeza, cuerpo y cola son indiferenciables; lo que cambia es la topografía y su relación con la vía biliar, no el patrón histológico. III) Verdadero: el carcinoma de células acinares conserva el fenotipo del acino, con gránulos de cimógeno y producción de enzimas exocrinas como tripsina y lipasa. IV) Falso: el pancreatoblastoma es maligno, pero su supervivencia es mayor que la del adenocarcinoma ductal. Por eso la respuesta es Solo I, II y III: las opciones que omiten un numeral verdadero quedan incompletas, y Todas son correctas exigiría que el pronóstico del pancreatoblastoma fuera peor, que es justamente el error.",
+      "tipo": "suficiencia",
+      "tags": [
+        "c2c",
+        "cap19",
+        "pancreas"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Clase 19, diapo 24 (PANCREAS.pptx)",
+      "diapo": "Clase 19, diapo 24",
+      "respuesta_modelo": "I, II y III son verdaderas. La PanIN es la lesión precursora no infiltrante, el carcinoma ductal es histológicamente el mismo en cabeza, cuerpo y cola, y el carcinoma acinar conserva gránulos de cimógeno y enzimas exocrinas. IV es falsa: el pancreatoblastoma tiene mejor supervivencia que el adenocarcinoma ductal.",
+      "palabra_clave": "PanIN, carcinoma acinar, pancreatoblastoma",
+      "trampa": "Aceptar el numeral sobre la supervivencia del pancreatoblastoma e inclinarse por Todas son correctas.",
+      "subtema": "Carcinoma pancreático y otros tumores"
     }
   ]
 }

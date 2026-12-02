@@ -505,6 +505,202 @@
       "palabra_clave": "solitario, unilateral, polos",
       "trampa": "trasladar la multifocalidad y bilateralidad del carcinoma papilar al de células claras.",
       "subtema": "Neoplasias renales"
+    },
+    {
+      "id": "ap-c2c-378",
+      "enunciado": "En la clasificación de las glomerulopatías que distingue las primarias, las sistémicas con afectación glomerular y los trastornos hereditarios, ¿cuál de las siguientes entidades pertenece al grupo hereditario?",
+      "alternativas": [
+        "Nefropatía IgA",
+        "Glomerulonefritis lúpica",
+        "Síndrome de Alport",
+        "Púrpura de Schönlein-Henoch",
+        "Síndrome de Goodpasture"
+      ],
+      "respuesta": 2,
+      "pista": "Separe las entidades por su origen genético y no por el mecanismo inmunitario que las produce.",
+      "argumento": "La tabla de glomerulopatías divide las primarias, las sistémicas con afectación glomerular y los trastornos hereditarios; en este último grupo están el síndrome de Alport, la nefropatía de la membrana basal delgada y la enfermedad de Fabry. La nefropatía IgA es una glomerulopatía primaria. La glomerulonefritis lúpica pertenece a las sistémicas por lupus eritematoso sistémico, y la púrpura de Schönlein-Henoch y el síndrome de Goodpasture también figuran entre las sistémicas, por vasculitis y por anticuerpos anti-membrana basal, respectivamente.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap20",
+        "rinon"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P1",
+      "fuente": "Clase 20, diapo 4 (RIÑON.pptx)",
+      "diapo": "Clase 20, diapo 4",
+      "respuesta_modelo": "El síndrome de Alport, junto con la nefropatía de la membrana basal delgada y la enfermedad de Fabry.",
+      "palabra_clave": "Alport, hereditarias, clasificación",
+      "trampa": "Elegir la nefropatía IgA por ser la glomerulopatía primaria más frecuente y no porque sea hereditaria.",
+      "subtema": "Clasificación de las glomerulopatías"
+    },
+    {
+      "id": "ap-c2c-379",
+      "enunciado": "Señale cuál(es) de las siguientes afirmaciones sobre las nefropatías tubulointersticiales es/son correcta(s).  I) La lesión tubular aguda se caracteriza por insuficiencia renal aguda y necrosis de las células epiteliales tubulares, por isquemia o por toxicidad directa.  II) La nefritis tubulointersticial se distingue de las glomerulopatías por la ausencia de síndrome nefrítico o nefrótico y por defectos de la función tubular.  III) El mieloma múltiple, el rechazo del trasplante y la sarcoidosis figuran entre sus causas.  IV) La nefropatía por analgésicos con fenacetina mantiene hoy una incidencia alta, similar a la previa a su retirada.",
+      "alternativas": [
+        "Solo I y II",
+        "Solo II y III",
+        "Solo I y IV",
+        "I, II y III",
+        "Solo III y IV"
+      ],
+      "respuesta": 3,
+      "pista": "Evalúe por separado la definición de la lesión tubular aguda, los marcadores clínicos de la nefritis tubulointersticial y el destino actual de la fenacetina.",
+      "argumento": "I es verdadera: la lesión tubular aguda cursa con insuficiencia renal aguda y necrosis de las células epiteliales tubulares, por isquemia o por lesión tóxica directa. II es verdadera: la nefritis tubulointersticial se separa de las glomerulopatías por la ausencia de síndrome nefrítico o nefrótico y por defectos de la función tubular, como poliuria, nicturia, pérdida de sal y acidosis metabólica. III es verdadera: la tabla de causas incluye el mieloma múltiple por cilindros de cadenas ligeras, el rechazo del trasplante, el síndrome de Sjögren y la sarcoidosis. IV es falsa: la nefropatía por analgésicos con fenacetina perdió importancia después de retirar o limitar el fármaco, de modo que su incidencia disminuyó y no se mantiene alta.",
+      "tipo": "suficiencia",
+      "tags": [
+        "c2c",
+        "cap20",
+        "rinon"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P1",
+      "fuente": "Clase 20, diapo 10 (RIÑON.pptx)",
+      "diapo": "Clase 20, diapo 10",
+      "respuesta_modelo": "I, II y III son verdaderas; IV es falsa porque la incidencia de la nefropatía por fenacetina disminuyó tras la retirada del fármaco.",
+      "palabra_clave": "lesión tubular aguda, nefritis tubulointersticial, causas",
+      "trampa": "Dar por verdadera la afirmación de la fenacetina por asociarla a los analgésicos, sin recordar que su incidencia cayó tras la retirada.",
+      "subtema": "Nefritis tubulointersticial"
+    },
+    {
+      "id": "ap-c2c-380",
+      "enunciado": "La pielonefritis xantogranulomatosa es una forma rara de pielonefritis crónica. ¿Qué células se acumulan en ella, entremezcladas con células plasmáticas, linfocitos y polimorfonucleares?",
+      "alternativas": [
+        "Macrófagos espumosos y células gigantes",
+        "Neutrófilos con necrosis caseosa",
+        "Eosinófilos con granulomas no necrosantes",
+        "Células cúbicas con cilindros coloides",
+        "Fibroblastos con hialinización arteriolar"
+      ],
+      "respuesta": 0,
+      "pista": "El prefijo del nombre alude al aspecto cargado de lípido de las células que predominan en la lesión.",
+      "argumento": "La pielonefritis xantogranulomatosa se caracteriza por la acumulación de macrófagos espumosos entremezclados con células plasmáticas, linfocitos, leucocitos polimorfonucleares y células gigantes ocasionales. Se asocia a infecciones por Proteus y a obstrucción, y sus nódulos amarillentos o naranja pueden confundirse macroscópicamente con un carcinoma de células renales. Los neutrófilos con necrosis caseosa describen una inflamación granulomatosa caseificante, que no es esta forma. Los eosinófilos con granulomas no necrosantes son de la nefritis intersticial medicamentosa. Los túbulos dilatados con cilindros coloides corresponden a la tiroidización de la pielonefritis crónica común, y la hialinización arteriolar es una lesión vascular de la nefroesclerosis.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap20",
+        "rinon"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Clase 20, diapo 26 (RIÑON.pptx)",
+      "diapo": "Clase 20, diapo 26",
+      "respuesta_modelo": "Macrófagos espumosos, con células plasmáticas, linfocitos, polimorfonucleares y células gigantes ocasionales; se asocia a Proteus y a obstrucción.",
+      "palabra_clave": "xantogranulomatosa, macrófagos espumosos, Proteus",
+      "trampa": "Confundirla con la nefritis intersticial por fármacos, que da granulomas no necrosantes pero no macrófagos espumosos.",
+      "subtema": "Pielonefritis crónica"
+    },
+    {
+      "id": "ap-c2c-381",
+      "enunciado": "En la nefritis tubulointersticial inducida por fármacos, ¿qué mecanismo de lesión renal corresponde al cuadro producido por la meticilina?",
+      "alternativas": [
+        "Reacción intersticial inmunitaria",
+        "Necrosis tubular aguda tóxica",
+        "Lesión tubular acumulativa subclínica",
+        "Obstrucción tubular por cristales",
+        "Depósito glomerular de inmunocomplejos"
+      ],
+      "respuesta": 0,
+      "pista": "La clase describe tres formas de daño por fármacos: una inmunitaria, una necrótica y una acumulativa de curso lento.",
+      "argumento": "La nefritis por fármacos y toxinas es la segunda causa de lesión renal aguda y actúa por tres vías: una reacción intersticial inmunitaria, una necrosis tubular aguda y una lesión tubular subclínica pero acumulativa que tarda años en llevar a nefropatía crónica. La meticilina, junto con la ampicilina, es el ejemplo de la primera: la nefritis aguda por hipersensibilidad, descrita desde el uso de sulfonamidas. La necrosis tubular aguda tóxica es la segunda vía y no la de la hipersensibilidad; la lesión acumulativa subclínica es la tercera; la obstrucción por cristales y el depósito glomerular de inmunocomplejos no figuran entre las tres formas, y este último es un mecanismo glomerular y no tubulointersticial.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap20",
+        "rinon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 20, diapo 28 (RIÑON.pptx)",
+      "diapo": "Clase 20, diapo 28",
+      "respuesta_modelo": "Una reacción intersticial inmunitaria, la nefritis aguda por hipersensibilidad.",
+      "palabra_clave": "meticilina, hipersensibilidad, reacción intersticial",
+      "trampa": "Asignarle necrosis tubular aguda por ser el patrón más frecuente del daño renal por tóxicos.",
+      "subtema": "Nefritis tubulointersticial por fármacos"
+    },
+    {
+      "id": "ap-c2c-382",
+      "enunciado": "La nefroesclerosis es la patología renal asociada a la esclerosis de las arteriolas y pequeñas arterias renales. Respecto de la hipertensión, la clase señala que:",
+      "alternativas": [
+        "Puede ser causa o consecuencia de la nefroesclerosis",
+        "Es solo una consecuencia tardía de la nefroesclerosis",
+        "Es solo la causa de la nefroesclerosis",
+        "Es un hallazgo independiente de la nefroesclerosis",
+        "Define la forma maligna de la nefroesclerosis"
+      ],
+      "respuesta": 0,
+      "pista": "Repase la definición de nefroesclerosis y el papel que la clase atribuye a la hipertensión en ella.",
+      "argumento": "La definición de la clase indica que la nefroesclerosis se asocia estrechamente a la hipertensión, la que puede ser tanto causa como consecuencia de la nefroesclerosis. Por eso son falsas las dos lecturas unidireccionales: no es solo consecuencia ni solo causa. Tampoco es un hallazgo independiente, porque la asociación es estrecha. La presencia de hipertensión no define la forma maligna, ya que también acompaña a la nefroesclerosis benigna.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap20",
+        "rinon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Clase 20, diapo 32 (RIÑON.pptx)",
+      "diapo": "Clase 20, diapo 32",
+      "respuesta_modelo": "La hipertensión puede ser tanto causa como consecuencia de la nefroesclerosis.",
+      "palabra_clave": "nefroesclerosis, hipertensión, causa y consecuencia",
+      "trampa": "Elegir la relación unidireccional, que la hipertensión solo causa la lesión o solo deriva de ella.",
+      "subtema": "Vasculopatías renales"
+    },
+    {
+      "id": "ap-c2c-383",
+      "enunciado": "La agenesia renal, la hipoplasia, los riñones ectópicos y el riñón en herradura forman, en la clase, el grupo de:",
+      "alternativas": [
+        "Nefropatías quísticas hereditarias",
+        "Anomalías congénitas y del desarrollo",
+        "Trastornos obstructivos de la vía urinaria",
+        "Vasculopatías renales del desarrollo",
+        "Nefritis tubulointersticiales crónicas"
+      ],
+      "respuesta": 1,
+      "pista": "El criterio del grupo es la formación y la posición del órgano, no el tipo de lesión del parénquima.",
+      "argumento": "La diapositiva de anomalías congénitas y del desarrollo enumera la agenesia renal, la hipoplasia, los riñones ectópicos y los riñones en herradura. Ninguna de las cuatro es una enfermedad quística, una obstrucción, una vasculopatía ni una inflamación tubulointersticial: esas categorías corresponden a otros apartados de la clase, como la tabla de nefropatías quísticas, la uropatía obstructiva o las vasculopatías.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap20",
+        "rinon"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P3",
+      "fuente": "Clase 20, diapo 37 (RIÑON.pptx)",
+      "diapo": "Clase 20, diapo 37",
+      "respuesta_modelo": "Anomalías congénitas y del desarrollo: agenesia renal, hipoplasia, riñones ectópicos y riñón en herradura.",
+      "palabra_clave": "agenesia, hipoplasia, riñón en herradura",
+      "trampa": "Incluir la displasia multiquística o la nefronoptisis por ser enfermedades del desarrollo, cuando la clase las ubica entre las nefropatías quísticas.",
+      "subtema": "Anomalías congénitas y del desarrollo"
+    },
+    {
+      "id": "ap-c2c-384",
+      "enunciado": "En la poliquistosis autosómica dominante del adulto, ¿de dónde se originan los quistes, lo que explica su revestimiento epitelial variable?",
+      "alternativas": [
+        "De túbulos a lo largo de toda la nefrona",
+        "De los conductos colectores, con epitelio cúbico",
+        "Del epitelio de la pelvis y los cálices",
+        "Del mesangio y la cápsula de Bowman",
+        "Del intersticio medular y los vasos rectos"
+      ],
+      "respuesta": 0,
+      "pista": "Compare con la forma recesiva, cuyos quistes derivan de un solo segmento y tienen un revestimiento uniforme.",
+      "argumento": "En la poliquistosis autosómica dominante los quistes se originan a partir de los túbulos en toda la longitud de la nefrona, por lo que su revestimiento epitelial es variable y en ocasiones se proyectan formaciones papilares y pólipos hacia la luz. El origen exclusivo en los conductos colectores, con revestimiento uniforme de células cúbicas, corresponde a la forma autosómica recesiva. La pelvis, los cálices, el mesangio, la cápsula de Bowman y el intersticio medular no son el sitio de origen descrito.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap20",
+        "rinon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 20, diapo 41 (RIÑON.pptx)",
+      "diapo": "Clase 20, diapo 41",
+      "respuesta_modelo": "De los túbulos a lo largo de toda la longitud de la nefrona, por lo que el revestimiento epitelial es variable.",
+      "palabra_clave": "origen tubular, revestimiento variable, nefrona",
+      "trampa": "Trasladar a la forma dominante el origen en los conductos colectores que tiene la forma recesiva.",
+      "subtema": "Poliquistosis autosómica dominante"
     }
   ]
 }

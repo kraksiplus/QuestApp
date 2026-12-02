@@ -561,6 +561,230 @@
       "palabra_clave": "parvovirus B19, aplasia eritrocítica pura",
       "trampa": "Elegir uno de los virus de la tabla de anemia aplásica, que es otra entidad y otra lista.",
       "subtema": "Anemias por descenso de la eritropoyesis"
+    },
+    {
+      "id": "ap-c2c-326",
+      "enunciado": "La anemia por pérdida de sangre crónica se debe al agotamiento progresivo de los depósitos de hierro. ¿Qué alteración del hemograma produce ese mecanismo?",
+      "alternativas": [
+        "Macrocitosis con neutrófilos hipersegmentados",
+        "Esferocitos hipercrómicos sin zona pálida central",
+        "Microcitosis con hipocromía por ferropenia",
+        "Normocitosis con reticulocitosis compensadora",
+        "Pancitopenia con médula ósea hipocelular"
+      ],
+      "respuesta": 2,
+      "pista": "La pérdida sostenida arrastra hierro y compromete la síntesis de hemoglobina; mire el tamaño y el color del eritrocito.",
+      "argumento": "La clase separa la pérdida de sangre aguda de la crónica y, al describir la ferropenia, la atribuye a hemorragias crónicas con síntesis insuficiente de hemoglobina, lo que da eritrocitos microcíticos e hipocrómicos: la palidez central supera un tercio del diámetro y quedan células en lápiz. La macrocitosis con neutrófilos hipersegmentados corresponde a la anemia megaloblástica por déficit de B12 o folato. Los esferocitos hipercrómicos sin zona pálida central son el signo del defecto de membrana de la esferocitosis hereditaria. La normocitosis con reticulocitosis compensadora describe la respuesta a la hemólisis o a la pérdida aguda, antes de que se agote el hierro. La pancitopenia con médula hipocelular es la anemia aplásica.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap14",
+        "eritrocitos"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P1",
+      "fuente": "Clase 14, diapo 4 (TRASTORNOS DE LOS ERITROCITOS Y TRASTORNOS HEMORRAGICOS.pptx)",
+      "diapo": "Clase 14, diapo 4",
+      "respuesta_modelo": "Microcitosis con hipocromía, porque el hierro insuficiente limita la síntesis de hemoglobina.",
+      "palabra_clave": "pérdida crónica, ferropenia, microcitosis",
+      "trampa": "Suponer que toda pérdida de sangre da anemia normocítica; solo la forma crónica llega a agotar el hierro.",
+      "subtema": "Anemia por pérdida de sangre"
+    },
+    {
+      "id": "ap-c2c-327",
+      "enunciado": "La hemólisis intravascular destruye el eritrocito dentro de los vasos por lesión mecánica, fijación de complemento, parásitos intracelulares o toxinas. ¿Cuál de los siguientes hallazgos corresponde a la hemólisis extravascular y no a la intravascular?",
+      "alternativas": [
+        "Hemoglobinuria por hemoglobina libre en orina",
+        "Hemosiderinuria por reabsorción tubular del hierro",
+        "Esplenomegalia por atrapamiento en el bazo",
+        "Hemoglobinemia por hemólisis dentro del vaso",
+        "Ictericia por sobrecarga de bilirrubina"
+      ],
+      "respuesta": 2,
+      "pista": "Busque el hallazgo que depende del bazo; los marcadores urinarios y la hemoglobina libre pertenecen al otro mecanismo.",
+      "argumento": "La diapositiva de hemólisis extravascular la explica por alteraciones que hacen los eritrocitos menos deformables, con anemia, esplenomegalia e ictericia: la célula queda atrapada en los cordones esplénicos y allí es fagocitada. La forma intravascular, en cambio, se debe a lesión mecánica, fijación de complemento, parásitos intracelulares o toxinas, y produce anemia, hemoglobinemia, hemoglobinuria, hemosiderinuria e ictericia, sin esplenomegalia como rasgo. La hemoglobinuria por hemoglobina libre, la hemosiderinuria por reabsorción tubular del hierro y la hemoglobinemia por lisis dentro del vaso son los marcadores del mecanismo intravascular. La ictericia aparece en las dos formas, así que no sirve para separarlas.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap14",
+        "eritrocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 14, diapo 6 (TRASTORNOS DE LOS ERITROCITOS Y TRASTORNOS HEMORRAGICOS.pptx)",
+      "diapo": "Clase 14, diapo 6",
+      "respuesta_modelo": "La esplenomegalia por atrapamiento esplénico, que la clase atribuye a la hemólisis extravascular.",
+      "palabra_clave": "hemólisis extravascular, esplenomegalia, hemoglobinuria",
+      "trampa": "Marcar la ictericia, que está descrita en ambas formas y por lo tanto no discrimina.",
+      "subtema": "Anemias hemolíticas"
+    },
+    {
+      "id": "ap-c2c-328",
+      "enunciado": "En la esferocitosis hereditaria: I) El signo más específico del frotis son eritrocitos pequeños, hipercrómicos y sin zona pálida central.  II) La esferocitosis es patognomónica de la esferocitosis hereditaria.  III) La reticulocitosis, la hiperplasia eritroide medular y la hemosiderosis son comunes a todas las anemias hemolíticas.  IV) La colelitiasis pigmentada aparece entre el 40 y el 50% de los adultos afectados.  ¿Cuál(es) es/son correcta(s)?",
+      "alternativas": [
+        "Solo II, III y IV",
+        "Solo I, III y IV",
+        "Solo I y II",
+        "Solo II y IV",
+        "Todas son correctas"
+      ],
+      "respuesta": 1,
+      "pista": "Revise el numeral que convierte el hallazgo distintivo en exclusivo: la clase lo niega expresamente.",
+      "argumento": "I: V. La morfología describe esferocitos como eritrocitos anormalmente pequeños, de tinción oscura o hipercrómica, que carecen de la zona más pálida central. II: F. La clase advierte que la esferocitosis es distintiva pero no patognomónica, porque también hay esferocitos en otras anemias hemolíticas con pérdida de membrana, como la autoinmunitaria. III: V. La reticulocitosis, la hiperplasia medular eritroide, la hemosiderosis y la ictericia leve son comunes a todas las anemias hemolíticas. IV: V. La colelitiasis pigmentada se presenta entre el 40 y el 50% de los adultos afectados. La combinación correcta es I, III y IV; las demás incluyen el numeral falso o dejan fuera algún numeral verdadero.",
+      "tipo": "suficiencia",
+      "tags": [
+        "c2c",
+        "cap14",
+        "eritrocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Clase 14, diapo 12 (TRASTORNOS DE LOS ERITROCITOS Y TRASTORNOS HEMORRAGICOS.pptx)",
+      "diapo": "Clase 14, diapo 12",
+      "respuesta_modelo": "I, III y IV son verdaderas; II es falsa porque el esferocito también aparece en otras anemias hemolíticas.",
+      "palabra_clave": "esferocitos, patognomónico, colelitiasis",
+      "trampa": "Aceptar que el esferocito es exclusivo de la esferocitosis hereditaria.",
+      "subtema": "Esferocitosis hereditaria"
+    },
+    {
+      "id": "ap-c2c-329",
+      "enunciado": "Según la clasificación clínica y genética de las talasemias: I) El portador silente α ha perdido un gen α y no muestra anomalías eritrocitarias.  II) La enfermedad HbH se debe a la pérdida de tres genes α y es grave, similar a la β-talasemia intermedia.  III) La β-talasemia menor es homocigótica y requiere transfusiones periódicas.  IV) La hidropesía fetal, por pérdida de los cuatro genes α, es letal dentro del útero.  ¿Cuál(es) es/son correcta(s)?",
+      "alternativas": [
+        "Solo I y II",
+        "Solo II y IV",
+        "Solo II, III y IV",
+        "Solo I, II y IV",
+        "Todas son correctas"
+      ],
+      "respuesta": 3,
+      "pista": "Ordene los síndromes α por número de genes perdidos y revise cuál de las formas β es la que necesita transfusiones.",
+      "argumento": "I: V. La tabla ubica al portador silente con pérdida de un gen α y lo describe como asintomático, sin anomalías de los eritrocitos. II: V. La enfermedad HbH corresponde a la pérdida de tres genes α, es grave y se parece a la β-talasemia intermedia. III: F. La β-talasemia menor es heterocigótica, asintomática o con anemia leve; la que requiere transfusiones es la β-talasemia mayor, homocigótica. IV: V. La hidropesía fetal por pérdida de los cuatro genes α es letal dentro del útero si no se transfunde. La combinación correcta es I, II y IV; la opción que agrega III incluye el error de asignar la clínica de la β mayor a la β menor.",
+      "tipo": "suficiencia",
+      "tags": [
+        "c2c",
+        "cap14",
+        "eritrocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 14, diapo 21 (TRASTORNOS DE LOS ERITROCITOS Y TRASTORNOS HEMORRAGICOS.pptx)",
+      "diapo": "Clase 14, diapo 21",
+      "respuesta_modelo": "I, II y IV son verdaderas; III es falsa porque la β-talasemia menor es heterocigótica y no requiere transfusiones.",
+      "palabra_clave": "HbH, portador silente, hidropesía fetal",
+      "trampa": "Confundir la β-talasemia menor, heterocigótica, con la mayor, que es la transfundida.",
+      "subtema": "Talasemias"
+    },
+    {
+      "id": "ap-c2c-330",
+      "enunciado": "Sobre la anemia megaloblástica: I) El factor común de sus causas es la alteración de la síntesis de ADN, que lleva a hematopoyesis ineficaz.  II) La infestación por Diphyllobothrium produce déficit de B12 por captación parasitaria competitiva.  III) El embarazo es causa de déficit de folato por aumento de los requerimientos.  IV) El metotrexato produce megaloblastia por déficit de hierro.  ¿Cuál(es) es/son correcta(s)?",
+      "alternativas": [
+        "Solo I y II",
+        "Solo II y III",
+        "Solo I, II y III",
+        "Solo I y IV",
+        "Todas son correctas"
+      ],
+      "respuesta": 2,
+      "pista": "En la tabla de causas, ubique el mecanismo de cada déficit; el último numeral cambia el nutriente comprometido.",
+      "argumento": "I: V. La clase define la anemia megaloblástica por la alteración de la síntesis de ADN, que conduce a hematopoyesis ineficaz y a precursores de mayor tamaño. II: V. La tabla de causas pone la infestación por Diphyllobothrium entre los mecanismos de captación parasitaria competitiva de vitamina B12. III: V. El embarazo figura entre las causas de déficit de folato por aumento de los requerimientos, junto con la infancia, el cáncer diseminado y el incremento importante de la hematopoyesis. IV: F. El metotrexato es un inhibidor metabólico de la síntesis de ADN y del metabolismo de los folatos, no un causa de déficit de hierro; el hierro corresponde a la anemia ferropénica. La combinación correcta es I, II y III.",
+      "tipo": "suficiencia",
+      "tags": [
+        "c2c",
+        "cap14",
+        "eritrocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 14, diapo 27 (TRASTORNOS DE LOS ERITROCITOS Y TRASTORNOS HEMORRAGICOS.pptx)",
+      "diapo": "Clase 14, diapo 27",
+      "respuesta_modelo": "I, II y III son verdaderas; IV es falsa porque el metotrexato bloquea el metabolismo del folato y no produce déficit de hierro.",
+      "palabra_clave": "síntesis de ADN, Diphyllobothrium, folato",
+      "trampa": "Atribuir el metotrexato a ferropenia por tratarse de un fármaco y no de una vitamina.",
+      "subtema": "Anemias por descenso de la eritropoyesis"
+    },
+    {
+      "id": "ap-c2c-331",
+      "enunciado": "La anemia perniciosa se debe a un ataque autoinmunitario contra la mucosa gástrica. ¿Qué alteración histológica produce?",
+      "alternativas": [
+        "Gastritis hipertrófica con conservación de parietales",
+        "Infiltrado granulomatoso con glándulas conservadas",
+        "Gastritis atrófica con hiperplasia de células parietales",
+        "Metaplasia escamosa de la mucosa fúndica",
+        "Gastritis atrófica con pérdida de células parietales"
+      ],
+      "respuesta": 4,
+      "pista": "La glándula del cuerpo y el fondo pierde la célula que produce el factor intrínseco, y su lugar lo ocupan células caliciformes.",
+      "argumento": "La diapositiva describe una gastritis atrófica con pérdida de células parietales, infiltrado prominente de linfocitos y células plasmáticas y cambios megaloblásticos en las células de la mucosa; la atrofia de las glándulas del fondo compromete además a las células principales, de modo que las parietales quedan prácticamente ausentes y el epitelio se reemplaza por células caliciformes secretoras de moco, la intestinalización. Decir hipertrófica o con conservación de parietales invierte la lesión, que es atrófica y destructiva. La hiperplasia de células parietales contradice la ausencia descrita. El infiltrado es linfocitario y plasmocitario, no granulomatoso. La metaplasia es intestinal, con células caliciformes, y no escamosa.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap14",
+        "eritrocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Clase 14, diapo 31 (TRASTORNOS DE LOS ERITROCITOS Y TRASTORNOS HEMORRAGICOS.pptx)",
+      "diapo": "Clase 14, diapo 31",
+      "respuesta_modelo": "Gastritis atrófica con pérdida de células parietales e intestinalización de la mucosa fúndica.",
+      "palabra_clave": "gastritis atrófica, células parietales, intestinalización",
+      "trampa": "Elegir la opción que conserva las células parietales, cuando la clase las describe como prácticamente ausentes.",
+      "subtema": "Anemias por descenso de la eritropoyesis"
+    },
+    {
+      "id": "ap-c2c-332",
+      "enunciado": "En la púrpura trombocitopénica inmunitaria crónica, causada por autoanticuerpos contra antígenos plaquetarios, ¿qué se espera encontrar en la médula ósea y en el bazo?",
+      "alternativas": [
+        "Megacariocitos disminuidos y bazo de tamaño normal",
+        "Megacariocitos aumentados y bazo de tamaño normal",
+        "Megacariocitos aumentados y esplenomegalia marcada",
+        "Médula hipocelular con adipocitos y bazo normal",
+        "Médula infiltrada por linfocitos y bazo normal"
+      ],
+      "respuesta": 1,
+      "pista": "La plaqueta se destruye en la periferia, así que la médula intenta compensar; el bazo no es el sitio de destrucción descrito.",
+      "argumento": "La morfología de la púrpura trombocitopénica señala un bazo de tamaño normal, con congestión de sinusoides y folículos aumentados, y una médula con incremento discreto del número de megacariocitos, algunos inmaduros con núcleos grandes y no lobulados; esos cambios reflejan trombopoyesis acelerada y son inespecíficos. Megacariocitos disminuidos corresponderían a una falla de producción, que es la rama opuesta de la clasificación. La esplenomegalia marcada pertenece al secuestro por hiperesplenismo. La médula hipocelular con adipocitos es la anemia aplásica. La infiltración medular por linfocitos orienta a una neoplasia y es justamente lo que la biopsia busca descartar.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap14",
+        "eritrocitos"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Clase 14, diapo 52 (TRASTORNOS DE LOS ERITROCITOS Y TRASTORNOS HEMORRAGICOS.pptx)",
+      "diapo": "Clase 14, diapo 52",
+      "respuesta_modelo": "Megacariocitos aumentados con bazo de tamaño normal, por trombopoyesis acelerada compensadora.",
+      "palabra_clave": "megacariocitos, bazo normal, trombopoyesis",
+      "trampa": "Suponer esplenomegalia porque el bazo participa en otras trombocitopenias.",
+      "subtema": "Trombocitopenias y microangiopatías trombóticas"
+    },
+    {
+      "id": "ap-c2c-333",
+      "enunciado": "Sobre las complicaciones de las transfusiones: I) La reacción febril no hemolítica es la más frecuente.  II) En la lesión pulmonar aguda asociada a la transfusión, factores del hemoderivado activan los neutrófilos de la microvasculatura pulmonar.  III) La lesión pulmonar aguda asociada a la transfusión es una complicación leve y autolimitada.  IV) La reacción febril no hemolítica se explica por la hemólisis de los eritrocitos transfundidos.  ¿Cuál(es) es/son correcta(s)?",
+      "alternativas": [
+        "Solo I y II",
+        "Solo II y III",
+        "Solo I, II y III",
+        "Solo III y IV",
+        "Todas son correctas"
+      ],
+      "respuesta": 0,
+      "pista": "Distinga la fiebre sin hemólisis de la hemólisis verdadera, y revise la gravedad que la diapositiva atribuye al compromiso pulmonar.",
+      "argumento": "I: V. La diapositiva de complicaciones de las transfusiones señala que la reacción febril no hemolítica es la más frecuente. II: V. En la lesión pulmonar aguda asociada a la transfusión, los factores del hemoderivado desencadenan la activación de los neutrófilos en la microvasculatura pulmonar. III: F. La clase la describe como una complicación grave, a menudo mortal, no leve ni autolimitada. IV: F. La reacción es febril y no hemolítica: si se explicara por hemólisis correspondería a una reacción hemolítica, que es otra categoría de la lista. La combinación correcta es I y II.",
+      "tipo": "suficiencia",
+      "tags": [
+        "c2c",
+        "cap14",
+        "eritrocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Clase 14, diapo 64 (TRASTORNOS DE LOS ERITROCITOS Y TRASTORNOS HEMORRAGICOS.pptx)",
+      "diapo": "Clase 14, diapo 64",
+      "respuesta_modelo": "I y II son verdaderas; III es falsa por la gravedad y IV es falsa porque la reacción febril no hemolítica no se debe a hemólisis.",
+      "palabra_clave": "reacción febril, TRALI, gravedad",
+      "trampa": "Dar por leve la lesión pulmonar aguda asociada a la transfusión por su nombre de lesión.",
+      "subtema": "Complicaciones de las transfusiones"
     }
   ]
 }

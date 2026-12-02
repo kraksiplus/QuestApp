@@ -841,6 +841,286 @@
       "palabra_clave": "timoma, comportamiento, carcinoma del timo",
       "trampa": "Quedarse con la citología y olvidar que un timoma citológicamente benigno puede ser invasivo.",
       "subtema": "timo"
+    },
+    {
+      "id": "ap-c2c-316",
+      "enunciado": "En el esquema de diferenciación de las células sanguíneas, la célula madre hematopoyética se define por autorrenovación y por ser Sca-1 y c-KIT positiva y LIN negativa. Señale cuál(es) de las siguientes afirmaciones es/son correcta(s).  I) LIN negativo indica ausencia de marcadores específicos de estirpe.  II) Sus receptores de factores de crecimiento son independientes de la estirpe.  III) Los precursores comprometidos conservan la autorrenovación indefinida.  IV) Da origen a progenitores con potencial linfoide y mieloide.",
+      "alternativas": [
+        "I, II y IV",
+        "I y II solamente",
+        "I, II y III",
+        "II, III y IV",
+        "Todas son correctas"
+      ],
+      "respuesta": 0,
+      "pista": "Piense en qué propiedad funcional se pierde cuando la célula se compromete con una estirpe.",
+      "argumento": "I es verdadera: LIN negativo significa que la célula no expresa marcadores específicos de estirpe, como indica la leyenda de la figura. II es verdadera: sus receptores de factores de crecimiento son independientes de la estirpe, de modo que responde a señales generales y no a un factor único. III es falsa: la autorrenovación indefinida es atributo de la célula madre; los precursores comprometidos proliferan y maduran hacia una estirpe definida. IV es verdadera: el progenitor multipotente origina progenitores con potencial linfoide y mieloide, que después se restringen. Por eso la respuesta es I, II y IV; toda opción que incluya III supone que el precursor conserva la autorrenovación indefinida.",
+      "tipo": "suficiencia",
+      "tags": [
+        "c2c",
+        "cap13",
+        "leucocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Clase 13, diapo 2 (ENFERMEDADES DE LOS LEUCOCITOS, GANGLIOS LINFATICOS,.pptx)",
+      "diapo": "Clase 13, diapo 2",
+      "respuesta_modelo": "La célula madre hematopoyética se autorrenueva, es LIN negativa, responde a factores de crecimiento independientes de la estirpe y origina progenitores linfoides y mieloides.",
+      "palabra_clave": "célula madre hematopoyética, LIN negativo, autorrenovación",
+      "trampa": "Dar por hecho que los precursores comprometidos mantienen la autorrenovación indefinida.",
+      "subtema": "hematopoyesis normal"
+    },
+    {
+      "id": "ap-c2c-317",
+      "enunciado": "En el esquema de los trastornos de los leucocitos, la esplenomegalia aparece entre las causas de leucopenia. ¿Por qué mecanismo reduce los neutrófilos circulantes?",
+      "alternativas": [
+        "Por supresión de la célula madre hematopoyética",
+        "Por destrucción y confinamiento de neutrófilos",
+        "Por granulocitopoyesis ineficaz con médula hipercelular",
+        "Por supresión de los precursores granulocíticos",
+        "Por aumento de la producción medular de granulocitos"
+      ],
+      "respuesta": 1,
+      "pista": "El bazo no fabrica menos neutrófilos: los retira de la circulación.",
+      "argumento": "La esplenomegalia pertenece a la rama periférica del esquema, por aumento de la destrucción o del confinamiento de neutrófilos en la periferia. La supresión de la célula madre hematopoyética corresponde a la quimioterapia y a las aplasias. La granulocitopoyesis ineficaz cursa con médula hipercelular por maduración defectuosa, como en la anemia megaloblástica y el síndrome mielodisplásico; la médula hipercelular no es el mecanismo del bazo grande. La supresión de precursores comprometidos explica la agranulocitosis por fármacos. El aumento de la producción medular genera leucocitosis, no leucopenia.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap13",
+        "leucocitos"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P1",
+      "fuente": "Clase 13, diapo 3 (ENFERMEDADES DE LOS LEUCOCITOS, GANGLIOS LINFATICOS,.pptx)",
+      "diapo": "Clase 13, diapo 3",
+      "respuesta_modelo": "La esplenomegalia produce neutropenia por aumento de la destrucción y del confinamiento periférico de los neutrófilos.",
+      "palabra_clave": "leucopenia, esplenomegalia, confinamiento periférico",
+      "trampa": "Atribuir la neutropenia del bazo grande a una falla de producción en la médula.",
+      "subtema": "leucopenias"
+    },
+    {
+      "id": "ap-c2c-318",
+      "enunciado": "En la linfadenitis aguda inespecífica causada por microorganismos piógenos, ¿qué hallazgo ganglionar describe la clase?",
+      "alternativas": [
+        "Células de Reed-Sternberg en un fondo linfoide rico",
+        "Inmunoblastos que borran los folículos de linfocitos B",
+        "Centros germinales con necrosis y neutrófilos prominentes",
+        "Macrófagos intrasinusoidales que distorsionan los senos",
+        "Nódulos monótonos sin zona del manto ni polarización"
+      ],
+      "respuesta": 2,
+      "pista": "El estímulo es bacteriano y piógeno, con neutrófilos en el ganglio.",
+      "argumento": "En la linfadenitis aguda por piógenos los neutrófilos son prominentes, infiltran los folículos y los centros germinales presentan necrosis; en los casos intensos todo el ganglio se convierte en pus. Además, los macrófagos contienen restos bacterianos y de células necróticas y el endotelio de los senos se activa. Las células de Reed-Sternberg corresponden al linfoma de Hodgkin. Los inmunoblastos que borran los folículos B definen la hiperplasia paracortical. Los macrófagos intrasinusoidales con distorsión de los senos definen la histiocitosis sinusal. Los nódulos monótonos sin manto ni polarización son del linfoma folicular.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap13",
+        "leucocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 13, diapo 8 (ENFERMEDADES DE LOS LEUCOCITOS, GANGLIOS LINFATICOS,.pptx)",
+      "diapo": "Clase 13, diapo 8",
+      "respuesta_modelo": "La linfadenitis aguda piógena muestra necrosis de los centros germinales con neutrófilos prominentes.",
+      "palabra_clave": "linfadenitis aguda, piógenos, necrosis folicular",
+      "trampa": "Elegir el patrón de otra entidad, como la hiperplasia paracortical o la histiocitosis sinusal.",
+      "subtema": "linfadenitis aguda"
+    },
+    {
+      "id": "ap-c2c-319",
+      "enunciado": "En el centro germinal de una hiperplasia folicular reactiva, ¿qué diferencia a la zona oscura de la zona clara?",
+      "alternativas": [
+        "La zona oscura contiene centrocitos y la clara centroblastos",
+        "Ambas zonas están ocupadas por linfocitos T con inmunoblastos",
+        "La zona clara concentra los macrófagos de cuerpo tingible",
+        "La zona oscura contiene centroblastos y la clara centrocitos",
+        "La zona oscura corresponde al manto de linfocitos vírgenes"
+      ],
+      "respuesta": 3,
+      "pista": "La zona oscura concentra las mitosis; la clara, los núcleos hendidos.",
+      "argumento": "El centro germinal reactivo se polariza: la zona oscura contiene centroblastos, linfocitos B en proliferación con figuras mitóticas, y la zona clara contiene centrocitos, linfocitos B con núcleos irregulares o hendidos. Invertir ambas zonas es el error más frecuente. Los linfocitos T ocupan la zona interfolicular, no el centro germinal, y los inmunoblastos pertenecen a la hiperplasia paracortical. Los macrófagos de cuerpo tingible se dispersan entre las células del centro germinal y en la figura se reconocen mejor en la zona oscura. El manto es el collar de linfocitos B vírgenes que rodea al folículo, no la zona oscura.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap13",
+        "leucocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 13, diapo 10 (ENFERMEDADES DE LOS LEUCOCITOS, GANGLIOS LINFATICOS,.pptx)",
+      "diapo": "Clase 13, diapo 10",
+      "respuesta_modelo": "La zona oscura contiene centroblastos en proliferación y la zona clara centrocitos con núcleos hendidos.",
+      "palabra_clave": "centro germinal, centroblastos, centrocitos",
+      "trampa": "Invertir las dos zonas del centro germinal.",
+      "subtema": "linfadenitis crónica"
+    },
+    {
+      "id": "ap-c2c-320",
+      "enunciado": "Sobre la linfadenitis crónica inespecífica, señale cuál(es) de las siguientes afirmaciones es/son correcta(s).  I) La hiperplasia paracortical responde a estímulos mediados por linfocitos T, como las infecciones víricas agudas.  II) En la hiperplasia paracortical los inmunoblastos pueden borrar los folículos de linfocitos B.  III) La histiocitosis sinusal se debe a una dilatación de los senos por linfocitos T.  IV) La histiocitosis sinusal es prominente en ganglios que drenan carcinoma de mama.",
+      "alternativas": [
+        "I, II y III",
+        "I y II",
+        "II y III",
+        "III y IV",
+        "I, II y IV"
+      ],
+      "respuesta": 4,
+      "pista": "Separe el patrón T del patrón sinusal y revise qué células aumentan en cada uno.",
+      "argumento": "I es verdadera: la hiperplasia paracortical depende de respuestas mediadas por linfocitos T, como la mononucleosis infecciosa. II es verdadera: las zonas T expandidas invaden y pueden borrar los folículos B, sobre todo en reacciones exuberantes. III es falsa: la histiocitosis sinusal, también llamada hiperplasia reticular, se caracteriza por aumento del tamaño y del número de células endoteliales que revisten los sinusoides y por más macrófagos intrasinusoidales, que expanden y distorsionan los senos, no por linfocitos T. IV es verdadera: es particularmente prominente en ganglios que drenan carcinomas, como el de mama.",
+      "tipo": "suficiencia",
+      "tags": [
+        "c2c",
+        "cap13",
+        "leucocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Clase 13, diapo 13 (ENFERMEDADES DE LOS LEUCOCITOS, GANGLIOS LINFATICOS,.pptx)",
+      "diapo": "Clase 13, diapo 13",
+      "respuesta_modelo": "La hiperplasia paracortical es T y puede borrar folículos B; la histiocitosis sinusal afecta endotelio y macrófagos de los senos.",
+      "palabra_clave": "hiperplasia paracortical, histiocitosis sinusal, inmunoblastos",
+      "trampa": "Aceptar que la histiocitosis sinusal es un infiltrado de linfocitos T.",
+      "subtema": "linfadenitis crónica"
+    },
+    {
+      "id": "ap-c2c-321",
+      "enunciado": "En la tricoleucemia, señale cuál(es) de las siguientes afirmaciones es/son correcta(s).  I) La médula muestra un infiltrado intersticial difuso de células con núcleos reniformes.  II) Las células quedan embebidas en una malla de reticulina que impide aspirarlas.  III) La pulpa blanca del bazo queda expandida y la pulpa roja respetada.  IV) Deriva de linfocitos T maduros con mutación de BRAF.",
+      "alternativas": [
+        "I y II",
+        "III solamente",
+        "I, II y III",
+        "I y IV",
+        "Todas son correctas"
+      ],
+      "respuesta": 0,
+      "pista": "Recuerde de qué estirpe deriva el tumor y qué pulpa esplénica infiltra.",
+      "argumento": "I es verdadera: la médula se afecta por un infiltrado intersticial difuso de células con núcleos alargados o reniformes, cromatina condensada y citoplasma pálido. II es verdadera: esas células están embebidas en una matriz de fibrillas de reticulina, por lo que no se pueden aspirar y solo se ven en la biopsia medular, el llamado aspirado seco. III es falsa: la pulpa roja está intensamente infiltrada, con obliteración de la pulpa blanca y aspecto macroscópico rojo carnoso. IV es falsa: es una neoplasia de linfocitos B maduros, aunque la mutación de la serina/treonina cinasa BRAF sí es característica.",
+      "tipo": "suficiencia",
+      "tags": [
+        "c2c",
+        "cap13",
+        "leucocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 13, diapo 48 (ENFERMEDADES DE LOS LEUCOCITOS, GANGLIOS LINFATICOS,.pptx)",
+      "diapo": "Clase 13, diapo 48",
+      "respuesta_modelo": "La tricoleucemia infiltra de forma intersticial difusa la médula y la pulpa roja del bazo, con células atrapadas en reticulina.",
+      "palabra_clave": "tricoleucemia, reticulina, pulpa roja",
+      "trampa": "Aceptar el origen T por la mutación de BRAF o suponer que la pulpa roja se respeta.",
+      "subtema": "tricoleucemia"
+    },
+    {
+      "id": "ap-c2c-322",
+      "enunciado": "En la biopsia de médula ósea del linfoma linfoplasmocítico, ¿qué infiltrado describe la clase?",
+      "alternativas": [
+        "Células plasmáticas aisladas con núcleos excéntricos",
+        "Linfocitos, plasmocitoides y células plasmáticas",
+        "Centroblastos y centrocitos en folículos polarizados",
+        "Blastos mieloides con gránulos azurófilos finos",
+        "Linfocitos T con pérdida de CD3 y de CD5 en el intersticio"
+      ],
+      "respuesta": 1,
+      "pista": "El tumor mezcla tres grados de diferenciación B y se acompaña de mastocitos.",
+      "argumento": "La médula contiene un infiltrado de linfocitos pequeños, células plasmáticas y linfocitos plasmocitoides en proporciones variables, acompañado a menudo por hiperplasia de los mastocitos; algunos tumores agregan células linfoides mayores con cromatina vesicular y nucléolos prominentes. Con PAS se ven inclusiones de Ig, los cuerpos de Russell citoplásmicos y los de Dutcher nucleares. Las células plasmáticas aisladas con núcleo excéntrico describen el mieloma. Los centroblastos y centrocitos polarizados son del centro germinal reactivo o del linfoma folicular. Los blastos con gránulos azurófilos finos pertenecen a la leucemia mieloide aguda. La pérdida de CD3 y CD5 corresponde a un perfil de neoplasia T, no a un linfoma B con diferenciación plasmocítica.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap13",
+        "leucocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Clase 13, diapo 65 (ENFERMEDADES DE LOS LEUCOCITOS, GANGLIOS LINFATICOS,.pptx)",
+      "diapo": "Clase 13, diapo 65",
+      "respuesta_modelo": "El linfoma linfoplasmocítico infiltra la médula con linfocitos, plasmocitoides y células plasmáticas, junto con mastocitos.",
+      "palabra_clave": "linfoma linfoplasmocítico, plasmocitoides, mastocitos",
+      "trampa": "Confundirlo con el mieloma, que infiltra con una población plasmocítica más monótona.",
+      "subtema": "linfoma linfoplasmocítico"
+    },
+    {
+      "id": "ap-c2c-323",
+      "enunciado": "En el mieloma múltiple, ¿qué secuencia describe el avance de la lesión ósea?",
+      "alternativas": [
+        "Comienza en el periostio y deja intacta la cavidad medular",
+        "Comienza en la cortical y deja intacto el hueso esponjoso",
+        "Comienza en la cavidad medular y erosiona el hueso esponjoso",
+        "Comienza en el cartílago articular y erosiona la epífisis ósea",
+        "Comienza en la diáfisis y produce reacción perióstica en capas"
+      ],
+      "respuesta": 2,
+      "pista": "Siga el trayecto de la lesión desde el interior del hueso hacia afuera.",
+      "argumento": "Las lesiones comienzan en la cavidad medular, erosionan el hueso esponjoso y destruyen de forma progresiva la corteza, lo que produce fracturas patológicas, más frecuentes en la columna vertebral. Los huesos afectados, en orden de frecuencia, son columna, costillas, cráneo, pelvis, fémur, clavícula y escápula. El inicio en el periostio, en la cortical con respeto del esponjoso, en el cartílago articular o en la diáfisis con reacción perióstica en capas describe otros tumores óseos, no el mieloma.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap13",
+        "leucocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 13, diapo 60 (ENFERMEDADES DE LOS LEUCOCITOS, GANGLIOS LINFATICOS,.pptx)",
+      "diapo": "Clase 13, diapo 60",
+      "respuesta_modelo": "En el mieloma la lesión nace en la cavidad medular y erosiona primero el hueso esponjoso.",
+      "palabra_clave": "mieloma múltiple, cavidad medular, fractura patológica",
+      "trampa": "Ubicar el inicio en la cortical o en el periostio, como en los tumores óseos primarios.",
+      "subtema": "células plasmáticas y mieloma"
+    },
+    {
+      "id": "ap-c2c-324",
+      "enunciado": "¿Qué criterio cuantitativo exige el diagnóstico de leucemia mieloide aguda y en qué subtipo son particularmente numerosos los cuerpos de Auer?",
+      "alternativas": [
+        "10% de blastos; en la LMA con t(15;17)",
+        "20% de blastos; en la LMA monocítica",
+        "30% de blastos; en la LMA sin maduración",
+        "20% de blastos; en la LMA con t(15;17)",
+        "50% de blastos; en la LMA megacariocítica"
+      ],
+      "respuesta": 3,
+      "pista": "El umbral separa la leucemia aguda del síndrome mielodisplásico.",
+      "argumento": "El diagnóstico de LMA se basa en al menos 20% de blastos mieloides en la médula ósea. Los cuerpos de Auer son gránulos azurófilos aciculares y son particularmente numerosos en la LMA con t(15;17), la leucemia promielocítica aguda, que además muestra gránulos groseros y núcleos bilobulados. El 10% y el 30% no son el umbral descrito. La LMA monocítica presenta monoblastos con núcleos plegados o lobulados, sin cuerpos de Auer y con esterasa inespecífica positiva. El subtipo sin maduración y el megacariocítico no son los de mayor número de bastones de Auer.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap13",
+        "leucocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Clase 13, diapo 80 (ENFERMEDADES DE LOS LEUCOCITOS, GANGLIOS LINFATICOS,.pptx)",
+      "diapo": "Clase 13, diapo 80",
+      "respuesta_modelo": "Se requieren al menos 20% de blastos mieloides, y los cuerpos de Auer abundan en la LMA con t(15;17).",
+      "palabra_clave": "LMA, 20% de blastos, cuerpos de Auer",
+      "trampa": "Elegir el subtipo monocítico, que carece de cuerpos de Auer, o confundir el umbral de blastos.",
+      "subtema": "neoplasias mieloides"
+    },
+    {
+      "id": "ap-c2c-325",
+      "enunciado": "En la histiocitosis de células de Langerhans, ¿qué aspecto tienen las células tumorales al microscopio de luz?",
+      "alternativas": [
+        "Núcleos redondos con cromatina densa y citoplasma escaso",
+        "Núcleos bilobulados con gránulos azurófilos gruesos",
+        "Células multinucleadas con inclusiones nucleares",
+        "Células en raqueta de tenis con túbulos pentalaminares",
+        "Núcleos vesiculosos con surcos y citoplasma vacuolado"
+      ],
+      "respuesta": 4,
+      "pista": "El rasgo de luz está en el núcleo; el de la microscopía electrónica, en el citoplasma.",
+      "argumento": "Las células de Langerhans tienen citoplasma abundante, a menudo con vacuolas, y núcleos vesiculosos con surcos o pliegues lineales, y se mezclan con eosinófilos. La imagen en raqueta de tenis corresponde al gránulo de Birbeck en la microscopía electrónica, un túbulo pentalaminar con extremo terminal dilatado que contiene langerina, no a la forma de la célula completa. Los núcleos bilobulados con gránulos azurófilos gruesos son de la leucemia promielocítica. Las células multinucleadas con inclusiones nucleares aparecen en el mieloma. El núcleo redondo con cromatina densa y citoplasma escaso describe un linfocito maduro.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap13",
+        "leucocitos"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 13, diapo 94 (ENFERMEDADES DE LOS LEUCOCITOS, GANGLIOS LINFATICOS,.pptx)",
+      "diapo": "Clase 13, diapo 94",
+      "respuesta_modelo": "Las células de Langerhans muestran núcleos con surcos o pliegues y citoplasma pálido vacuolado, mezcladas con eosinófilos.",
+      "palabra_clave": "células de Langerhans, núcleos con surcos, gránulo de Birbeck",
+      "trampa": "Confundir el gránulo de Birbeck en raqueta de tenis con la forma de la célula entera.",
+      "subtema": "histiocitosis de células de Langerhans"
     }
   ]
 }

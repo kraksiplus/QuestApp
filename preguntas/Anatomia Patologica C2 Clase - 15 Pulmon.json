@@ -981,6 +981,342 @@
       "palabra_clave": "mesotelioma, epitelioide, proporción",
       "trampa": "Intercambiar las cifras del tipo epitelioide con las del sarcomatoide o el bifásico.",
       "subtema": "Pleura"
+    },
+    {
+      "id": "ap-c2c-334",
+      "enunciado": "¿Qué dos rasgos definen al secuestro pulmonar entre las anomalías congénitas que enumera la clase?",
+      "alternativas": [
+        "Sin conexión con la vía aérea e irrigación anómala desde la aorta",
+        "Conexión con el árbol bronquial e irrigación desde la arteria pulmonar",
+        "Quiste broncogénico con comunicación hacia el árbol bronquial",
+        "Sobreinsuflación lobular congénita con colapso del lóbulo",
+        "Hipoplasia lobular con drenaje venoso a la vena cava"
+      ],
+      "respuesta": 0,
+      "pista": "Distinga la malformación que no comunica con el árbol bronquial y recibe sangre de un vaso sistémico.",
+      "argumento": "La diapositiva 2 define el secuestro pulmonar por dos rasgos: carece de conexión con las vías respiratorias y su irrigación sanguínea es anómala, originada en la aorta o en sus ramas. La opción de conexión con el árbol bronquial e irrigación desde la arteria pulmonar describe lo contrario, que es el error habitual. El quiste broncogénico es otra anomalía del intestino embrionario anterior y no se define por una irrigación aórtica. La sobreinsuflación lobular congénita, o enfisema congénito, es una entidad aparte. La hipoplasia pulmonar es el desarrollo incompleto del pulmón y no incluye drenaje venoso anómalo como rasgo definitorio.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap15",
+        "pulmon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Clase 15, diapo 2 (PULMON.pptx)",
+      "diapo": "Clase 15, diapo 2",
+      "respuesta_modelo": "El secuestro pulmonar carece de conexión con las vías respiratorias y recibe irrigación de una arteria anómala nacida de la aorta o de sus ramas.",
+      "palabra_clave": "secuestro pulmonar, irrigación sistémica, anomalía congénita",
+      "trampa": "Suponer que el secuestro se irriga desde la arteria pulmonar, como el resto del parénquima.",
+      "subtema": "Anomalías congénitas"
+    },
+    {
+      "id": "ap-c2c-335",
+      "enunciado": "De las tres formas de atelectasia adquirida, ¿qué mecanismo corresponde a la contracción?",
+      "alternativas": [
+        "Obstrucción bronquial con reabsorción del aire distal",
+        "Fibrosis que retrae y reduce el volumen pulmonar",
+        "Derrame o neumotórax que comprime el lóbulo",
+        "Pérdida de surfactante con colapso alveolar difuso",
+        "Obstrucción linfática con edema intersticial"
+      ],
+      "respuesta": 1,
+      "pista": "Piense en un pulmón que se retrae por cicatriz, no en uno que pierde aire por obstrucción.",
+      "argumento": "La diapositiva 3 separa la atelectasia adquirida en resorción, compresión y contracción. La contracción se debe a fibrosis que retrae el pulmón y reduce su volumen. La obstrucción bronquial con reabsorción del aire distal corresponde a la atelectasia por resorción, que puede ser focal o difusa. El derrame o el neumotórax que comprime el lóbulo es la atelectasia por compresión. La pérdida de surfactante no figura entre las tres formas de la diapositiva. La obstrucción linfática produce edema, no colapso.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap15",
+        "pulmon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Clase 15, diapo 3 (PULMON.pptx)",
+      "diapo": "Clase 15, diapo 3",
+      "respuesta_modelo": "La atelectasia por contracción se debe a fibrosis que retrae el pulmón y reduce su volumen.",
+      "palabra_clave": "atelectasia, contracción, fibrosis",
+      "trampa": "Confundir la contracción por fibrosis con la resorción por obstrucción bronquial.",
+      "subtema": "Atelectasia"
+    },
+    {
+      "id": "ap-c2c-336",
+      "enunciado": "Según la clase, ¿cuál es la característica histopatológica diagnóstica de la sarcoidosis?",
+      "alternativas": [
+        "Granulomas caseificantes con células de Langhans",
+        "Infiltrado neutrófilo intraalveolar con fibrina",
+        "Granulomas no necrosantes en varios tejidos",
+        "Fibrosis en panal con focos fibroblásticos",
+        "Bronquiolitis obliterante con granulomas laxos"
+      ],
+      "respuesta": 2,
+      "pista": "El granuloma sarcoideo tiene células gigantes, pero su centro no presenta necrosis.",
+      "argumento": "La diapositiva 72 señala que la sarcoidosis es una enfermedad multisistémica de etiología desconocida y que su característica histopatológica diagnóstica son los granulomas no necrosantes en varios tejidos. La diapositiva 68 agrega que están formados por macrófagos epitelioides densamente agrupados con células gigantes, que la necrosis central es poco frecuente y que los cuerpos de Schaumann y los asteroides, aunque característicos, también aparecen en otras granulomatosis como la tuberculosis. El granuloma caseificante con células de Langhans corresponde a la tuberculosis. El infiltrado neutrófilo intraalveolar con fibrina es la neumonía bacteriana. La fibrosis en panal con focos fibroblásticos pertenece a la neumonía intersticial habitual y a la fase crónica de la neumonitis por hipersensibilidad. La bronquiolitis obliterante con granulomas laxos describe la neumonitis por hipersensibilidad.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap15",
+        "pulmon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 15, diapo 72 (PULMON 2.pptx)",
+      "diapo": "Clase 15, diapo 72",
+      "respuesta_modelo": "Granulomas no necrosantes bien formados, de macrófagos epitelioides y células gigantes, distribuidos en varios tejidos.",
+      "palabra_clave": "sarcoidosis, granuloma no necrosante, cuerpos de Schaumann",
+      "trampa": "Elegir el granuloma caseificante, que es el patrón de la tuberculosis.",
+      "subtema": "Sarcoidosis"
+    },
+    {
+      "id": "ap-c2c-337",
+      "enunciado": "La neumonitis por hipersensibilidad, también llamada alveolitis alérgica extrínseca, ¿qué mecanismo y qué tipo de antígeno la definen?",
+      "alternativas": [
+        "Infeccioso, por hongos dimórficos inhalados",
+        "Tóxico, por polvos minerales inorgánicos",
+        "Alérgico, por fármacos administrados por vía oral",
+        "Inmunitario, por antígenos orgánicos inhalados",
+        "Autoinmunitario, por anticuerpos antimembrana basal"
+      ],
+      "respuesta": 3,
+      "pista": "El antígeno no es un microorganismo que infecta, sino materia orgánica inhalada que despierta una respuesta inmunitaria.",
+      "argumento": "La diapositiva 73 define la neumonitis por hipersensibilidad como un espectro de trastornos pulmonares de mecanismo inmunitario, predominantemente intersticiales, causados por la exposición intensa y a menudo prolongada a antígenos orgánicos inhalados; su sinónimo es alveolitis alérgica extrínseca. La opción infecciosa confunde el pulmón del granjero o del criador de pájaros con una micosis. La opción tóxica por polvos minerales describe las neumoconiosis. Los fármacos administrados por vía oral no son antígenos inhalados. Los anticuerpos antimembrana basal pertenecen al síndrome de Goodpasture. La diapositiva 74 agrega que en la fase subaguda predomina un infiltrado de linfocitos, células plasmáticas y macrófagos, con eosinófilos escasos y granulomas no necrosantes.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap15",
+        "pulmon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Clase 15, diapo 73 (PULMON 2.pptx)",
+      "diapo": "Clase 15, diapo 73",
+      "respuesta_modelo": "Un espectro de trastornos de mecanismo inmunitario, predominantemente intersticiales, por exposición intensa y a menudo prolongada a antígenos orgánicos inhalados.",
+      "palabra_clave": "neumonitis por hipersensibilidad, antígenos orgánicos, alveolitis",
+      "trampa": "Atribuirla a una infección por hongos y no a una respuesta inmunitaria contra materia orgánica inhalada.",
+      "subtema": "Neumonitis por hipersensibilidad"
+    },
+    {
+      "id": "ap-c2c-338",
+      "enunciado": "En la neumonía intersticial descamativa, ¿cuál es el hallazgo histológico más llamativo?",
+      "alternativas": [
+        "Membranas hialinas rosadas que tapizan los alvéolos",
+        "Nódulos silicóticos con fibras de amianto y calcificación",
+        "Neumocitos descamados en el interior del alvéolo",
+        "Exudado fibrinoso con abundantes neutrófilos",
+        "Macrófagos con pigmento marrón en el espacio aéreo"
+      ],
+      "respuesta": 4,
+      "pista": "El nombre sugiere células epiteliales desprendidas, pero lo que llena el alvéolo es otra célula.",
+      "argumento": "La diapositiva 77 describe como hallazgo más llamativo la acumulación de numerosos macrófagos con citoplasma abundante y pigmento marrón pulverulento, los macrófagos del fumador, en los espacios aéreos. Algunos contienen cuerpos laminares de surfactante dentro de vacuolas fagocíticas, los tabiques están engrosados por un infiltrado escaso y revestidos por neumocitos cúbicos, y la fibrosis intersticial es leve. Esto desmiente la lectura literal del nombre: no son neumocitos descamados los que ocupan el alvéolo. Las membranas hialinas corresponden al daño alveolar difuso. Los nódulos silicóticos con fibras de amianto mezclan dos neumoconiosis. El exudado fibrinoso con neutrófilos es la neumonía bacteriana.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap15",
+        "pulmon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 15, diapo 77 (PULMON 2.pptx)",
+      "diapo": "Clase 15, diapo 77",
+      "respuesta_modelo": "La acumulación de numerosos macrófagos con pigmento marrón pulverulento en los espacios aéreos, con fibrosis intersticial leve.",
+      "palabra_clave": "neumonía intersticial descamativa, macrófagos del fumador, tabaquismo",
+      "trampa": "Tomar al pie de la letra el término descamativa y elegir neumocitos desprendidos.",
+      "subtema": "Enfermedades intersticiales por tabaco"
+    },
+    {
+      "id": "ap-c2c-339",
+      "enunciado": "En la proteinosis alveolar pulmonar, ¿qué mecanismo explica la acumulación de surfactante en los espacios alveolares?",
+      "alternativas": [
+        "Falla de señalización del GM-CSF sobre el macrófago",
+        "Proliferación de neumocitos de tipo II con fibrosis",
+        "Exposición intensa y prolongada a antígenos orgánicos",
+        "Reflujo linfático hacia los espacios alveolares",
+        "Déficit congénito de la síntesis de surfactante"
+      ],
+      "respuesta": 0,
+      "pista": "El surfactante se produce bien; lo que falla es la célula que debe retirarlo.",
+      "argumento": "La diapositiva 80 explica la proteinosis alveolar pulmonar por defectos en la función de los macrófagos pulmonares debidos a deficiencias en la señalización del factor estimulante de colonias de granulocitos-macrófagos, lo que causa acumulación de surfactante en los espacios intraalveolares y bronquiolares; la forma autoinmunitaria representa el 90% de los casos. La diapositiva 81 muestra el resultado: precipitados intraalveolares rosados y homogéneos, positivos con ácido peryódico de Schiff, con hendiduras de colesterol y paredes alveolares normales. La proliferación de neumocitos de tipo II con fibrosis no es el mecanismo descrito: el defecto está en el macrófago y las paredes alveolares se conservan normales. La exposición a antígenos orgánicos define la neumonitis por hipersensibilidad. El reflujo linfático no figura en la patogenia. El déficit de síntesis de surfactante es un mecanismo distinto, propio de los trastornos por disfunción del surfactante.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap15",
+        "pulmon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Clase 15, diapo 80 (PULMON 2.pptx)",
+      "diapo": "Clase 15, diapo 80",
+      "respuesta_modelo": "Una deficiencia en la señalización del factor estimulante de colonias de granulocitos-macrófagos que altera la función macrofágica y permite que el surfactante se acumule.",
+      "palabra_clave": "proteinosis alveolar, GM-CSF, surfactante",
+      "trampa": "Pensar en un déficit de producción de surfactante y no en un fallo de su remoción macrofágica.",
+      "subtema": "Proteinosis alveolar"
+    },
+    {
+      "id": "ap-c2c-340",
+      "enunciado": "En la embolia de pulmón, ¿de dónde provienen habitualmente los émbolos que ocluyen las arterias pulmonares grandes?",
+      "alternativas": [
+        "Aurícula derecha durante una fibrilación auricular",
+        "Venas profundas de la parte distal de la pierna",
+        "Venas renales por un carcinoma de riñón",
+        "Arterias bronquiales con trombosis local",
+        "Válvulas cardíacas izquierdas con endocarditis"
+      ],
+      "respuesta": 1,
+      "pista": "El trombo no nace en el pulmón: viaja desde un territorio venoso de presión baja.",
+      "argumento": "La diapositiva 87 afirma que prácticamente todos los trombos de las arterias pulmonares grandes son de origen embólico y se originan, normalmente, en las venas profundas de la parte distal de la pierna. Los factores de riesgo son el reposo prolongado, la cirugía de la pierna, el traumatismo grave, la insuficiencia cardíaca congestiva, los anticonceptivos orales, el cáncer diseminado y las formas hereditarias de hipercoagulabilidad. El corazón derecho y las válvulas izquierdas son fuentes de émbolos en otros contextos, no la habitual. Las venas renales por un carcinoma remiten a la diseminación tumoral. Las arterias bronquiales pertenecen a la circulación sistémica que irriga el pulmón y no generan émbolos hacia la arteria pulmonar.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap15",
+        "pulmon"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P1",
+      "fuente": "Clase 15, diapo 87 (PULMON 2.pptx)",
+      "diapo": "Clase 15, diapo 87",
+      "respuesta_modelo": "De las venas profundas de la parte distal de la pierna, desde donde el trombo se desprende y viaja hasta la circulación pulmonar.",
+      "palabra_clave": "embolia pulmonar, trombosis venosa profunda, émbolo en silla de montar",
+      "trampa": "Buscar el origen en el corazón derecho o en el propio pulmón en vez de en el territorio venoso de la pierna.",
+      "subtema": "Enfermedades vasculares"
+    },
+    {
+      "id": "ap-c2c-341",
+      "enunciado": "¿Por qué la oclusión de una arteria pulmonar no siempre produce infarto de pulmón?",
+      "alternativas": [
+        "La ventilación colateral llega por los poros de Kohn",
+        "Las arterias pulmonares se recanalizan en horas",
+        "La circulación bronquial conserva el parénquima distal",
+        "El parénquima tolera la isquemia por su reserva de O₂",
+        "El surfactante evita el colapso y mantiene la perfusión"
+      ],
+      "respuesta": 2,
+      "pista": "El pulmón tiene una segunda circulación, y su papel depende de cómo esté el corazón.",
+      "argumento": "La diapositiva 84 explica que, cuando la función cardiovascular es adecuada, el aporte de las arterias bronquiales mantiene el parénquima pulmonar, de modo que puede haber hemorragia sin infarto; en los pacientes con enfermedad cardíaca o pulmonar previa el infarto es más probable. En conjunto, solo el 10% de los émbolos causa infarto. El infarto es clásicamente hemorrágico, rojo-azulado al inicio, con forma de cuña y vértice hacia el hilio, afecta sobre todo los lóbulos inferiores y se organiza desde los márgenes hacia una cicatriz. Los poros de Kohn comunican alvéolos vecinos y no aportan sangre. La recanalización es lenta y no explica la protección. El parénquima no tiene reserva de oxígeno y el surfactante no participa en la perfusión.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap15",
+        "pulmon"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P1",
+      "fuente": "Clase 15, diapo 84 (PULMON 2.pptx)",
+      "diapo": "Clase 15, diapo 84",
+      "respuesta_modelo": "Porque la circulación bronquial mantiene el parénquima cuando la función cardiovascular es adecuada; el infarto aparece sobre todo si ya está comprometida.",
+      "palabra_clave": "infarto pulmonar, circulación bronquial, émbolo",
+      "trampa": "Atribuir la protección a la ventilación colateral o a la recanalización del vaso ocluido.",
+      "subtema": "Enfermedades vasculares"
+    },
+    {
+      "id": "ap-c2c-342",
+      "enunciado": "Según la clase, ¿desde qué presión arterial pulmonar media se define la hipertensión pulmonar?",
+      "alternativas": [
+        "15 mmHg o más en reposo",
+        "35 mmHg o más en reposo",
+        "45 mmHg o más en reposo",
+        "25 mmHg o más en reposo",
+        "25 mmHg o más durante el ejercicio"
+      ],
+      "respuesta": 3,
+      "pista": "La definición usa una presión media, no la sistólica, y se mide con el paciente en reposo.",
+      "argumento": "La diapositiva 88 define la hipertensión pulmonar como una presión arterial pulmonar media igual o mayor a 25 mmHg en reposo, y recuerda que la OMS la clasifica en cinco grupos: arterial pulmonar, por insuficiencia cardíaca izquierda, por enfermedades pulmonares o hipoxemia, tromboembólica crónica y por mecanismos poco claros o multifactoriales. Las cifras de 15, 35 y 45 mmHg no corresponden al umbral. La opción que traslada el umbral al ejercicio altera la condición de medida que fija la definición. La diapositiva 89 agrega que todas las formas cursan con hipertrofia de la media de las arterias musculares y elásticas e hipertrofia ventricular derecha, y que la lesión plexiforme marca el extremo avanzado del espectro.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap15",
+        "pulmon"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P1",
+      "fuente": "Clase 15, diapo 88 (PULMON 2.pptx)",
+      "diapo": "Clase 15, diapo 88",
+      "respuesta_modelo": "Una presión arterial pulmonar media igual o mayor a 25 mmHg en reposo.",
+      "palabra_clave": "hipertensión pulmonar, 25 mmHg, grupos de la OMS",
+      "trampa": "Trasladar el umbral al ejercicio o confundir la presión media con la sistólica.",
+      "subtema": "Enfermedades vasculares"
+    },
+    {
+      "id": "ap-c2c-343",
+      "enunciado": "En el síndrome de Goodpasture, ¿contra qué blanco dirigen los autoanticuerpos circulantes?",
+      "alternativas": [
+        "La cadena α3 del colágeno tipo I de la membrana basal glomerular",
+        "El dominio globular de la cadena α1 del colágeno IV",
+        "La proteína surfactante A de la membrana alveolar",
+        "El receptor de acetilcolina de la placa motora",
+        "El dominio no colágeno de la cadena α3 del colágeno IV"
+      ],
+      "respuesta": 4,
+      "pista": "El antígeno está en el colágeno de la membrana basal, en una cadena y un dominio concretos.",
+      "argumento": "La diapositiva 91 define el síndrome de Goodpasture como una enfermedad autoinmunitaria poco frecuente en la que las lesiones pulmonares y renales se deben a autoanticuerpos circulantes frente al dominio no colágeno de la cadena α3 del colágeno IV. La diapositiva 92 describe pulmones pesados con consolidación pardo-rojiza, necrosis focal de las paredes alveolares, hemorragias intraalveolares y macrófagos con hemosiderina; la inmunofluorescencia muestra depósitos lineales de inmunoglobulinas a lo largo de las membranas basales, y el riñón presenta glomerulonefritis proliferativa focal o con semilunas. Cambiar la cadena o el dominio vuelve falsa la opción. La proteína surfactante y el receptor de acetilcolina pertenecen a otras enfermedades, y la membrana basal glomerular no es de colágeno tipo I.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap15",
+        "pulmon"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P1",
+      "fuente": "Clase 15, diapo 91 (PULMON 2.pptx)",
+      "diapo": "Clase 15, diapo 91",
+      "respuesta_modelo": "Contra el dominio no colágeno de la cadena α3 del colágeno IV de la membrana basal.",
+      "palabra_clave": "Goodpasture, colágeno IV, membrana basal",
+      "trampa": "Cambiar la cadena o el dominio del colágeno, o confundir el blanco con un antígeno alveolar.",
+      "subtema": "Enfermedades vasculares"
+    },
+    {
+      "id": "ap-c2c-344",
+      "enunciado": "Entre los hongos que causan neumonía crónica, ¿qué forma presenta Coccidioides immitis en los tejidos?",
+      "alternativas": [
+        "Esférulas de 20 a 60 µm llenas de endosporas",
+        "Levaduras de 5 a 15 µm con gemación de base amplia",
+        "Levaduras intracelulares con gemación de base fina",
+        "Hifas tabicadas con conidios en forma de pera",
+        "Pseudoesporas agrupadas en racimos sobre el epitelio"
+      ],
+      "respuesta": 0,
+      "pista": "No hay gemación: una estructura redonda grande que se rompe para liberar numerosas unidades.",
+      "argumento": "La diapositiva 116 describe Coccidioides immitis como esférulas de doble pared de 20 a 60 µm de diámetro, que no se reproducen por gemación y que suelen estar llenas de endosporas pequeñas; al romperse las esférulas para liberar las endosporas se produce una reacción piógena superpuesta, y la respuesta inflamatoria puede ser granulomatosa, piógena o mixta. La levadura de 5 a 15 µm con gemación de base amplia, pared gruesa de doble contorno y núcleos visibles es Blastomyces dermatitidis, descrita en la diapositiva 114. Las levaduras intracelulares con gemación de base fina en forma de pera corresponden a Histoplasma capsulatum. Las hifas tabicadas con conidios y las pseudoesporas no son la forma tisular de estos hongos dimórficos.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap15",
+        "pulmon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Clase 15, diapo 116 (PULMON 2.pptx)",
+      "diapo": "Clase 15, diapo 116",
+      "respuesta_modelo": "Esférulas de doble pared de 20 a 60 µm, sin gemación, rellenas de endosporas pequeñas.",
+      "palabra_clave": "coccidioidomicosis, esférula, endosporas",
+      "trampa": "Atribuir a Coccidioides la gemación de base amplia, que es propia de Blastomyces.",
+      "subtema": "Micosis pulmonares"
+    },
+    {
+      "id": "ap-c2c-345",
+      "enunciado": "¿Cuál es la correlación morfológica principal del rechazo crónico de un aloinjerto pulmonar?",
+      "alternativas": [
+        "Infiltrado linfocitario perivascular y en la submucosa bronquial",
+        "Bronquiolitis obliterante con fibrosis de vías pequeñas",
+        "Membranas hialinas que revisten los alvéolos y los conductos",
+        "Granulomas no necrosantes peribronquiolares y perivasculares",
+        "Fibrosis subpleural con panal de abeja en la periferia"
+      ],
+      "respuesta": 1,
+      "pista": "El blanco del rechazo crónico son las vías respiratorias pequeñas, que se ocluyen por fibrosis.",
+      "argumento": "La diapositiva 119 señala que el trasplante de pulmón sufre dos complicaciones principales, infección y rechazo, y que este último puede ser agudo o crónico. La diapositiva 120 indica que el rechazo agudo consiste en infiltrados de linfocitos, células plasmáticas y escasos neutrófilos y eosinófilos alrededor de los vasos pequeños o en la submucosa de las vías respiratorias, mientras que la correlación morfológica del rechazo crónico es la bronquiolitis obliterante, con oclusión parcial o completa de las vías respiratorias pequeñas por fibrosis, con o sin inflamación activa. Esa lesión sigue una distribución parcheada, por lo que es difícil diagnosticarla con biopsia transbronquial, y a largo plazo puede producir bronquiectasias y fibrosis pulmonar. El infiltrado perivascular es el patrón agudo. Las membranas hialinas pertenecen al daño alveolar difuso. Los granulomas y el panal subpleural corresponden a otras enfermedades intersticiales.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap15",
+        "pulmon"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 15, diapo 120 (PULMON 2.pptx)",
+      "diapo": "Clase 15, diapo 120",
+      "respuesta_modelo": "La bronquiolitis obliterante, con oclusión parcial o completa de las vías respiratorias pequeñas por fibrosis.",
+      "palabra_clave": "trasplante pulmonar, rechazo crónico, bronquiolitis obliterante",
+      "trampa": "Elegir el infiltrado perivascular, que corresponde al rechazo agudo y no al crónico.",
+      "subtema": "Trasplante de pulmón"
     }
   ]
 }

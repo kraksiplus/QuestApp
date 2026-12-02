@@ -981,6 +981,286 @@
       "palabra_clave": "fecal-oral, ADN parcialmente bicatenario",
       "trampa": "Poner al VHD entre los de transmisión fecal-oral: el VHD es parenteral.",
       "subtema": "Hepatitis vírica"
+    },
+    {
+      "id": "ap-c2c-364",
+      "enunciado": "Sobre la insuficiencia hepática y sus causas, señale qué afirmaciones son correctas.  I) La insuficiencia aguda sobre crónica aparece en una hepatopatía crónica previamente bien compensada.  II) En la mnemotecnia de causas, la letra A reúne paracetamol, hepatitis A y hepatitis autoinmunitaria.  III) El síndrome de Budd-Chiari y la enfermedad de Wilson se agrupan en la letra D.  IV) El cambio graso microvesicular del embarazo y el valproato corresponden a la letra F.",
+      "alternativas": [
+        "I y II",
+        "I, II y IV",
+        "II y III",
+        "III y IV",
+        "I, II, III y IV"
+      ],
+      "respuesta": 1,
+      "pista": "Dos letras de la mnemotecnia agrupan enfermedades poco frecuentes: una vascular y otra metabólica.",
+      "argumento": "I es verdadera: la insuficiencia aguda sobre crónica es la descompensación repentina de una hepatopatía crónica que estaba estable y bien compensada. II es verdadera: la mnemotecnia asigna a la letra A el paracetamol, la hepatitis A y la hepatitis autoinmunitaria. III es falsa: el síndrome de Budd-Chiari y la enfermedad de Wilson figuran en la letra E, que reúne las otras causas; la letra D corresponde a fármacos y toxinas y a la hepatitis D. IV es verdadera: el cambio graso microvesicular, como el del hígado graso del embarazo, el valproato, las tetraciclinas y el síndrome de Reye, ocupa la letra F. Por eso la combinación correcta es I, II y IV.",
+      "tipo": "suficiencia",
+      "tags": [
+        "c2c",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 18, diapo 13 (HIGADO Y VIAS BILIARES.pptx)",
+      "diapo": "Clase 18, diapo 13",
+      "respuesta_modelo": "La insuficiencia aguda sobre crónica descompensa una hepatopatía crónica compensada; en la mnemotecnia, A son paracetamol, hepatitis A y autoinmunitaria, D son fármacos y hepatitis D, E son Wilson y Budd-Chiari, y F es el cambio graso microvesicular.",
+      "palabra_clave": "aguda sobre crónica, mnemotecnia A-F",
+      "trampa": "Ubicar Wilson y Budd-Chiari en la letra D: la D es fármacos y hepatitis D, y ambas van en la E de otras causas.",
+      "subtema": "Insuficiencia hepática aguda sobre crónica"
+    },
+    {
+      "id": "ap-c2c-365",
+      "enunciado": "En la hepatitis vírica aguda, ¿qué rasgo histológico la distingue de la hepatitis crónica?",
+      "alternativas": [
+        "Infiltrado mononuclear denso con hepatitis de interfase",
+        "Fibrosis portal y en puente con reacción ductulillar",
+        "Inflamación lobulillar con apoptosis de hepatocitos",
+        "Vidrio deslustrado y folículos linfoides portales",
+        "Nódulos regenerativos rodeados de bandas fibrosas"
+      ],
+      "respuesta": 2,
+      "pista": "El esquema comparativo ubica la lesión aguda en el lóbulo y la crónica en el espacio porta.",
+      "argumento": "En la figura comparativa de la clase, la hepatitis aguda se define por inflamación lobulillar y lesión hepatocelular, con apoptosis y agregados de macrófagos, mientras el espacio porta muestra escaso infiltrado mononuclear y no hay fibrosis. El infiltrado mononuclear denso con hepatitis de interfase y la fibrosis portal y en puente pertenecen a la hepatitis crónica, que además presenta reacción ductulillar. El vidrio deslustrado es un marcador del subtipo B crónico y los folículos linfoides del subtipo C crónico, no rasgos de la fase aguda. Los nódulos regenerativos con bandas fibrosas corresponden a la cirrosis.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 18, diapo 18 (HIGADO Y VIAS BILIARES.pptx)",
+      "diapo": "Clase 18, diapo 18",
+      "respuesta_modelo": "La hepatitis aguda muestra inflamación lobulillar con lesión y apoptosis de hepatocitos y sin fibrosis; el infiltrado portal denso, la hepatitis de interfase y la fibrosis son de la forma crónica.",
+      "palabra_clave": "lobulillar, sin fibrosis",
+      "trampa": "Trasladar a la fase aguda el infiltrado portal denso, que es el sello de la hepatitis crónica.",
+      "subtema": "Hepatitis vírica aguda"
+    },
+    {
+      "id": "ap-c2c-366",
+      "enunciado": "¿En qué se basa el diagnóstico de la hepatitis autoinmunitaria?",
+      "alternativas": [
+        "Autoanticuerpos, IgM elevada, biopsia típica y serología viral positiva",
+        "AMA positivo, IgG elevada, granulomas periductales y ductopenia",
+        "ANA positivo, IgG normal, esteatosis macrovesicular y respuesta a la abstinencia",
+        "Autoanticuerpos, IgG elevada, biopsia compatible y exclusión de otras causas",
+        "ASMA positivo, IgG elevada, rosetas hepáticas y esteatosis"
+      ],
+      "respuesta": 3,
+      "pista": "Son cuatro elementos y uno de ellos es negativo: descartar las otras etiologías.",
+      "argumento": "El diagnóstico se basa en la combinación de autoanticuerpos, elevación de la IgG sérica, hallazgos histológicos compatibles y exclusión de otras etiologías, en particular la hepatitis vírica y los fármacos. La opción que sube la IgM e incluye serología viral positiva contradice ese último requisito. El AMA positivo con granulomas periductales y ductopenia describe la colangitis biliar primaria. El ANA positivo con IgG normal, esteatosis macrovesicular y respuesta a la abstinencia mezcla un dato de la hepatitis autoinmunitaria con el perfil de la hepatopatía alcohólica. El ASMA positivo con rosetas y esteatosis omite la IgG elevada y agrega un hallazgo que no define la enfermedad.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Clase 18, diapo 25 (HIGADO Y VIAS BILIARES.pptx)",
+      "diapo": "Clase 18, diapo 25",
+      "respuesta_modelo": "La hepatitis autoinmunitaria se diagnostica por la suma de autoanticuerpos, IgG sérica elevada, histología compatible y exclusión de hepatitis vírica y fármacos.",
+      "palabra_clave": "IgG elevada, exclusión",
+      "trampa": "Aceptar una serología viral positiva como parte del cuadro: la exclusión de la hepatitis vírica es un criterio.",
+      "subtema": "Hepatitis autoinmunitaria"
+    },
+    {
+      "id": "ap-c2c-367",
+      "enunciado": "¿Qué fármacos producen esteatosis microvesicular por disfunción mitocondrial?",
+      "alternativas": [
+        "Tetraciclina, ácido valproico y zidovudina",
+        "Amiodarona, tamoxifeno e irinotecán",
+        "Metotrexato, enalapril y vitamina A",
+        "Isoniacida, metildopa y fenitoína",
+        "Anticonceptivos orales y esteroides anabolizantes"
+      ],
+      "respuesta": 0,
+      "pista": "El patrón son gotas pequeñas y difusas, propio del daño a la mitocondria.",
+      "argumento": "La disfunción mitocondrial por tetraciclina, ácido valproico y zidovudina produce esteatosis microvesicular, con gotas pequeñas difusas. La amiodarona, el tamoxifeno y el irinotecán generan un patrón de esteatohepatitis con hialina de Mallory. El metotrexato, el enalapril y la vitamina A producen fibrosis periportal y pericelular. La isoniacida causa hepatitis crónica, y la metildopa y la fenitoína necrosis hepatocelular irregular. Los anticonceptivos orales y los esteroides anabolizantes dan colestasis hepatocelular leve, además de adenoma y peliosis.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Clase 18, diapo 28 (HIGADO Y VIAS BILIARES.pptx)",
+      "diapo": "Clase 18, diapo 28",
+      "respuesta_modelo": "Tetraciclina, ácido valproico y zidovudina lesionan la mitocondria y producen esteatosis microvesicular de gotas pequeñas difusas.",
+      "palabra_clave": "microvesicular, mitocondria",
+      "trampa": "Confundir el patrón de esteatohepatitis con Mallory de amiodarona y tamoxifeno con la esteatosis microvesicular.",
+      "subtema": "Lesión hepática por fármacos"
+    },
+    {
+      "id": "ap-c2c-368",
+      "enunciado": "Sobre las hepatopatías metabólicas hereditarias, señale qué afirmaciones son correctas.  I) La hemocromatosis hereditaria se debe a mutaciones con pérdida de función de HFE.  II) La enfermedad de Wilson anula ATP7B e impide la excreción biliar de cobre.  III) La deficiencia de α1-antitripsina tiene como consecuencia principal el enfisema pulmonar.  IV) La hemocromatosis produce inflamación portal desde las fases iniciales.",
+      "alternativas": [
+        "I y II",
+        "I, II y III",
+        "II y III",
+        "I, II, III y IV",
+        "III y IV"
+      ],
+      "respuesta": 1,
+      "pista": "Distinga el mecanismo de cada proteína: regulador del hierro, transportador de cobre y plegamiento proteico.",
+      "argumento": "I es verdadera: la hemocromatosis hereditaria se debe a mutaciones con pérdida de función de HFE, cuyo producto regula la captación intestinal de hierro al aumentar la hepcidina. II es verdadera: Wilson anula el transportador ATP7B, impide la excreción biliar de cobre y la incorporación del cobre a la ceruloplasmina. III es verdadera: la deficiencia de α1-antitripsina deja la elastasa sin control y su principal consecuencia es el enfisema pulmonar. IV es falsa: el hierro es una hepatotoxina directa y el depósito inicial cursa sin inflamación. Por eso la combinación correcta es I, II y III.",
+      "tipo": "suficiencia",
+      "tags": [
+        "c2c",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Clase 18, diapo 51 (HIGADO Y VIAS BILIARES.pptx)",
+      "diapo": "Clase 18, diapo 51",
+      "respuesta_modelo": "HFE regula el hierro, ATP7B excreta cobre por la bilis y la α1-antitripsina mal plegada deja la elastasa libre; la hemocromatosis no inflama en sus fases iniciales.",
+      "palabra_clave": "HFE, ATP7B, elastasa",
+      "trampa": "Atribuir inflamación a la hemocromatosis inicial: el hierro es tóxico directo y no inflamatorio al comienzo.",
+      "subtema": "Hepatopatía hereditaria"
+    },
+    {
+      "id": "ap-c2c-369",
+      "enunciado": "Sobre la hepatolitiasis primaria y la colestasis de la sepsis, señale qué afirmaciones son correctas.  I) La hepatolitiasis primaria forma cálculos de bilirrubinato cálcico en conductos intrahepáticos dilatados.  II) La hepatolitiasis primaria se acompaña de obstrucción de los conductos extrahepáticos.  III) En la sepsis, las concreciones biliares se depositan en conductos de Hering dilatados.  IV) En la sepsis, el daño hepático se explica solo por isquemia por hipotensión.",
+      "alternativas": [
+        "I y IV",
+        "II y III",
+        "I y III",
+        "II y IV",
+        "I, II y III"
+      ],
+      "respuesta": 2,
+      "pista": "Una de las dos entidades respeta los conductos extrahepáticos y la otra nace de la respuesta a la infección.",
+      "argumento": "I es verdadera: la hepatolitiasis primaria forma cálculos de bilirrubinato cálcico en conductos intrahepáticos dilatados, con inflamación crónica, fibrosis mural e hiperplasia de glándulas peribiliares. II es falsa: justamente no hay obstrucción de los conductos extrahepáticos, y ese dato la separa de la litiasis del colédoco. III es verdadera: en la colestasis de la sepsis aparecen concreciones oscuras en los conductos de Hering dilatados. IV es falsa: la sepsis daña el hígado por infección bacteriana intrahepática, por isquemia asociada a hipotensión y por la circulación de productos microbianos, no solo por isquemia. La combinación correcta es I y III.",
+      "tipo": "suficiencia",
+      "tags": [
+        "c2c",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "dificil",
+      "prioridad": "P2",
+      "fuente": "Clase 18, diapo 61 (HIGADO Y VIAS BILIARES.pptx)",
+      "diapo": "Clase 18, diapo 61",
+      "respuesta_modelo": "La hepatolitiasis primaria forma cálculos de bilirrubinato cálcico en conductos intrahepáticos dilatados, sin obstrucción extrahepática; la sepsis produce concreciones en los conductos de Hering y daña por infección, isquemia y productos microbianos.",
+      "palabra_clave": "bilirrubinato, conductos de Hering",
+      "trampa": "Suponer que la hepatolitiasis obstruye la vía extrahepática: la obstrucción extrahepática está ausente por definición.",
+      "subtema": "Colestasis intrahepática"
+    },
+    {
+      "id": "ap-c2c-370",
+      "enunciado": "¿Qué caracteriza al complejo de von Meyenburg, un hamartoma de las vías biliares?",
+      "alternativas": [
+        "Conductos biliares dilatados e irregulares de contornos curvilíneos",
+        "Amplias bandas de fibrosis con restos dilatados de la placa ductal",
+        "Dilatación quística congénita del colédoco con unión anómala",
+        "Múltiples quistes biliares intra y extrahepáticos dispersos",
+        "Dilatación de los conductos intrahepáticos con cálculos pigmentarios"
+      ],
+      "respuesta": 0,
+      "pista": "Es un hamartoma: conductos dilatados e irregulares, sin bandas de fibrosis.",
+      "argumento": "El complejo de von Meyenburg es un hamartoma de las vías biliares formado por conductos irregulares dilatados de contornos curvilíneos, que parecen representar la formación de placas ductales. Las amplias bandas de fibrosis con restos dilatados de la placa ductal corresponden a la fibrosis hepática congénita. La dilatación quística congénita del colédoco es el quiste de colédoco, y los quistes biliares múltiples intra y extrahepáticos pertenecen a la enfermedad fibropoliquística. La dilatación de conductos intrahepáticos con cálculos pigmentarios es la hepatolitiasis primaria.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "media",
+      "prioridad": "P3",
+      "fuente": "Clase 18, diapo 77 (HIGADO Y VIAS BILIARES.pptx)",
+      "diapo": "Clase 18, diapo 77",
+      "respuesta_modelo": "El complejo de von Meyenburg es un hamartoma biliar con conductos irregulares dilatados de contornos curvilíneos, atribuidos a la formación de placas ductales.",
+      "palabra_clave": "von Meyenburg, hamartoma biliar",
+      "trampa": "Confundirlo con la fibrosis hepática congénita, que sí muestra bandas amplias de fibrosis.",
+      "subtema": "Anomalías estructurales del árbol biliar"
+    },
+    {
+      "id": "ap-c2c-371",
+      "enunciado": "¿Qué explica el aspecto en nuez moscada del hígado en la congestión pasiva aguda?",
+      "alternativas": [
+        "Necrosis coagulativa periportal con depósitos de fibrina",
+        "Fibrosis perisinusoidal centrolobulillar con tabiques fibrosos en puente",
+        "Congestión sinusoidal difusa con infiltrado portal",
+        "Necrosis hemorrágica centrolobulillar con espacios porta intactos",
+        "Necrosis masiva con islotes de hepatocitos en regeneración"
+      ],
+      "respuesta": 3,
+      "pista": "Hipotensión y congestión retrógrada actúan juntas sobre la zona 3.",
+      "argumento": "La insuficiencia cardíaca izquierda o el shock producen hipoperfusión, y la congestión retrógrada se suma a ella; ambas actúan de forma sinérgica y causan necrosis hemorrágica centrolobulillar, con los espacios porta y el parénquima periportal intactos. Ese moteado rojo y pálido es el hígado de nuez moscada. La necrosis coagulativa periportal con depósitos de fibrina es de la preeclampsia. La fibrosis perisinusoidal centrolobulillar con tabiques en puente corresponde a la esclerosis cardíaca de la congestión crónica. La congestión difusa con infiltrado portal no describe el patrón característico, y la necrosis masiva con islotes regenerativos es propia de la insuficiencia hepática aguda.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "media",
+      "prioridad": "P1",
+      "fuente": "Clase 18, diapo 86 (HIGADO Y VIAS BILIARES.pptx)",
+      "diapo": "Clase 18, diapo 86",
+      "respuesta_modelo": "La hipoperfusión y la congestión retrógrada producen necrosis hemorrágica centrolobulillar con espacios porta intactos, lo que da el moteado en nuez moscada.",
+      "palabra_clave": "nuez moscada, zona 3",
+      "trampa": "Ubicar la lesión en la región periportal: el daño de la congestión es centrolobulillar.",
+      "subtema": "Trastornos circulatorios del hígado"
+    },
+    {
+      "id": "ap-c2c-372",
+      "enunciado": "¿Qué hallazgo de biopsia define el hígado graso agudo del embarazo?",
+      "alternativas": [
+        "Necrosis coagulativa periportal con depósitos de fibrina",
+        "Esteatosis macrovesicular centrolobulillar con balonización",
+        "Colestasis periportal con ductopenia e inflamación",
+        "Necrosis hemorrágica centrolobulillar con congestión",
+        "Esteatosis microvesicular difusa de los hepatocitos"
+      ],
+      "respuesta": 4,
+      "pista": "Piense en gotas pequeñas y difusas, no en gotas grandes que desplazan el núcleo.",
+      "argumento": "El diagnóstico se basa en la biopsia, que muestra esteatosis microvesicular difusa en los hepatocitos; en casos graves hay trastorno lobulillar, colapso de la reticulina e inflamación portal, lo que dificulta distinguirla de una hepatitis vírica. La necrosis coagulativa periportal con depósitos de fibrina corresponde a la preeclampsia, donde además puede formarse un hematoma subcapsular. La esteatosis macrovesicular centrolobulillar con balonización es del patrón alcohólico o de la esteatohepatitis no alcohólica. La colestasis periportal con ductopenia es de la colangitis biliar primaria, y la necrosis hemorrágica centrolobulillar es de la congestión pasiva.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "media",
+      "prioridad": "P2",
+      "fuente": "Clase 18, diapo 91 (HIGADO Y VIAS BILIARES.pptx)",
+      "diapo": "Clase 18, diapo 91",
+      "respuesta_modelo": "El hígado graso agudo del embarazo se define por esteatosis microvesicular difusa de los hepatocitos; en casos graves hay trastorno lobulillar y colapso de la reticulina.",
+      "palabra_clave": "microvesicular difusa, embarazo",
+      "trampa": "Esperar gotas grandes: el patrón del embarazo es microvesicular y difuso.",
+      "subtema": "Hepatopatía del embarazo"
+    },
+    {
+      "id": "ap-c2c-373",
+      "enunciado": "Sobre las metástasis hepáticas, ¿qué afirmación es correcta?",
+      "alternativas": [
+        "Provienen casi siempre de neoplasias del tubo digestivo alto",
+        "Forman una masa única que respeta el parénquima vecino",
+        "Derivan sobre todo de sarcomas y tumores neuroendocrinos",
+        "Se acompañan de cirrosis en la mayoría de los casos",
+        "Son más frecuentes que las neoplasias hepáticas primarias"
+      ],
+      "respuesta": 4,
+      "pista": "Compare la frecuencia de las metástasis con la de los tumores primarios del hígado.",
+      "argumento": "La afectación metastásica del hígado es mucho más frecuente que las neoplasias hepáticas primarias. Las fuentes primarias más comunes son el colon, la mama, el pulmón y el páncreas, aunque prácticamente todas las neoplasias pueden diseminarse al hígado; por eso limitarlas al tubo digestivo alto o a sarcomas y tumores neuroendocrinos es incorrecto. En general se encuentran múltiples metástasis nodulares que causan hepatomegalia llamativa y reemplazan gran parte del parénquima, de modo que ni forman una masa única que respeta el parénquima ni se acompañan de cirrosis en la mayoría de los casos.",
+      "tipo": "directa",
+      "tags": [
+        "c2c",
+        "cap18",
+        "higado"
+      ],
+      "dificultad": "facil",
+      "prioridad": "P1",
+      "fuente": "Clase 18, diapo 107 (HIGADO Y VIAS BILIARES.pptx)",
+      "diapo": "Clase 18, diapo 107",
+      "respuesta_modelo": "Las metástasis hepáticas son mucho más frecuentes que los tumores primarios del hígado; las fuentes más comunes son colon, mama, pulmón y páncreas, y suelen ser múltiples nódulos.",
+      "palabra_clave": "metástasis, más frecuentes",
+      "trampa": "Invertir la frecuencia y suponer que el tumor primario hepático es más común que la metástasis.",
+      "subtema": "Metástasis hepáticas"
     }
   ]
 }
