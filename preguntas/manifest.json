@@ -1,6 +1,12 @@
 {
   "quizzes": [
     {
+      "archivo": "Epidemiología C2 - Cuestionario.json",
+      "titulo": "Epidemiología y Salud Pública — Certamen 2 (C2)",
+      "total": 45,
+      "descartadas": 0
+    },
+    {
       "archivo": "Altman - Cuestionario.json",
       "titulo": "Joseph Altman y la neurogénesis adulta — El dogma de «no hay neuronas nuevas»",
       "total": 20,

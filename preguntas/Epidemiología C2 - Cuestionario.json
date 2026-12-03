@@ -1,0 +1,996 @@
+{
+  "version": 1,
+  "titulo": "Epidemiología y Salud Pública — Certamen 2 (C2)",
+  "preguntas": [
+    {
+      "id": "c2-01",
+      "enunciado": "Según la Carta de Ottawa (1986), la promoción de la salud es el proceso que proporciona a las poblaciones los medios necesarios para:",
+      "alternativas": [
+        "Ejercer un mayor control sobre su propia salud",
+        "Exigir al Estado la construcción de nuevos hospitales",
+        "Cumplir las metas sanitarias fijadas por el ministerio",
+        "Acceder a la atención primaria y a los medicamentos",
+        "Recibir educación sanitaria en los controles de salud"
+      ],
+      "respuesta": 0,
+      "pista": "Fíjate en la palabra control: la definición no habla de acceso a servicios ni de cumplimiento de metas, sino de la relación de las personas con su propia salud.",
+      "argumento": "La Carta de Ottawa (1986) define la promoción de la salud como el proceso que proporciona a las poblaciones los medios necesarios para ejercer un mayor control sobre su propia salud y así mejorarla [diapo 6, 10]. Las tres definiciones que revisa la clase, OMS, Ottawa y MINSAL, comparten la estructura de proceso y el objetivo de aumentar el control, en escala individual y colectiva. La opción del acceso a la atención primaria y a los medicamentos describe una función de los servicios de salud, no la definición. La de recibir educación sanitaria confunde una de las estrategias, la educación para la salud, con la definición completa. La de exigir hospitales al Estado alude a infraestructura, y la de cumplir metas del ministerio describe una obligación de gestión.",
+      "tipo": "directa",
+      "tags": [
+        "promocion",
+        "definiciones",
+        "ottawa"
+      ],
+      "dificultad": "facil",
+      "fuente": "Guía C2 §4"
+    },
+    {
+      "id": "c2-02",
+      "enunciado": "¿Qué aportó la Declaración de Alma-Ata (1978) al desarrollo de la promoción de la salud?",
+      "alternativas": [
+        "El marco de la salud en todas las políticas",
+        "Las cinco líneas de acción de la Carta de Ottawa",
+        "El primer llamado global a la salud para todos",
+        "La creación del Reglamento Sanitario Internacional",
+        "La definición operativa de los determinantes sociales"
+      ],
+      "respuesta": 2,
+      "pista": "Ubica cada aporte en su conferencia: Alma-Ata es el punto de partida, Ottawa el hito fundacional y Helsinki el de la salud en todas las políticas.",
+      "argumento": "Alma-Ata (1978) fue el primer llamado global a la Salud para Todos, con enfoque comunitario e intersectorial, y fijó la meta de salud para todos al año 2000 para enfrentar las inequidades de la época [diapo 4-5]. La definición operativa de los determinantes sociales es un desarrollo posterior, incorporado en Chile recién en 2005 [diapo 8]. Las cinco líneas de acción corresponden a la Carta de Ottawa de 1986 [diapo 6]. El Reglamento Sanitario Internacional es de 2005 y de la OMS [diapo 20]. La salud en todas las políticas es el aporte de Helsinki, en 2013 [diapo 7].",
+      "tipo": "directa",
+      "tags": [
+        "promocion",
+        "historia",
+        "alma-ata"
+      ],
+      "dificultad": "media",
+      "fuente": "Guía C2 §1"
+    },
+    {
+      "id": "c2-03",
+      "enunciado": "Entre las conferencias mundiales de promoción de la salud, la de Adelaida (1988) se distinguió por poner el acento en:",
+      "alternativas": [
+        "Las alianzas y el empoderamiento de las comunidades",
+        "La salud en todas las políticas y sus factores externos",
+        "La inversión y la infraestructura de los servicios",
+        "Las políticas públicas y la responsabilidad de los gobiernos",
+        "Los ambientes favorables y el entorno físico y social"
+      ],
+      "respuesta": 3,
+      "pista": "Recuerda la progresión de la clase: primero las políticas, después el entorno, luego las alianzas y finalmente lo que ocurre fuera del sector salud.",
+      "argumento": "Adelaida (1988) puso el acento en las políticas públicas saludables y en la responsabilidad de los gobiernos por las consecuencias en salud de sus políticas [diapo 7]. Sundsvall (1991) se centró en los ambientes favorables, es decir, en el entorno físico, socioeconómico y político. Jakarta (1997) aportó las prioridades de responsabilidad social, inversión, alianzas, empoderamiento e infraestructura, de modo que la opción de las alianzas y el empoderamiento pertenece a esa conferencia. La salud en todas las políticas es el eje de Helsinki (2013). La inversión y la infraestructura también son prioridades de Jakarta, no de Adelaida.",
+      "tipo": "directa",
+      "tags": [
+        "promocion",
+        "conferencias",
+        "adelaida"
+      ],
+      "dificultad": "media",
+      "fuente": "Guía C2 §2"
+    },
+    {
+      "id": "c2-04",
+      "enunciado": "La promoción de la salud es la FESP N° 9. ¿Qué agrega esa función esencial al trabajo sobre las habilidades individuales?",
+      "alternativas": [
+        "La formación de especialistas en salud pública",
+        "El empoderamiento comunitario sobre los determinantes",
+        "La fiscalización sanitaria del agua y los alimentos",
+        "La rectoría y el financiamiento de la red asistencial",
+        "La vigilancia de los brotes y de las enfermedades ENO"
+      ],
+      "respuesta": 1,
+      "pista": "El punto fino de la función esencial es que no se queda en la educación individual: piensa en qué actor adicional incorpora.",
+      "argumento": "La promoción de la salud es la FESP N° 9 de las once funciones esenciales de la OMS, y su sello es complementar el fortalecimiento de habilidades individuales con el empoderamiento comunitario sobre los determinantes sociales [diapo 11]. La fiscalización del agua y los alimentos corresponde a la protección de la salud y a otras funciones esenciales. La vigilancia de brotes y ENO es la función de vigilancia epidemiológica. La rectoría y el financiamiento de la red son funciones de gobernanza y de servicios. La formación de especialistas es producción de recursos humanos, no la función descrita.",
+      "tipo": "directa",
+      "tags": [
+        "promocion",
+        "fesp",
+        "empoderamiento"
+      ],
+      "dificultad": "media",
+      "fuente": "Guía C2 §5"
+    },
+    {
+      "id": "c2-05",
+      "enunciado": "¿Qué relación existe entre la abogacía, la educación para la salud y la participación comunitaria?",
+      "alternativas": [
+        "Son modalidades de la vigilancia de base comunitaria",
+        "Son enfoques que se eligen según el grupo etario",
+        "Son funciones privativas de los equipos de salud",
+        "Son estrategias complementarias e intersectoriales",
+        "Son etapas sucesivas de un proceso lineal"
+      ],
+      "respuesta": 3,
+      "pista": "La clase insiste en que no se excluyen entre sí: piensa en cómo se combinan frente a un mismo problema.",
+      "argumento": "La clase presenta la abogacía y políticas públicas saludables, la educación y comunicación para la salud y la participación comunitaria y el empoderamiento como estrategias complementarias e intersectoriales, no como alternativas excluyentes [diapo 16, 52]. No son etapas sucesivas de un proceso lineal, porque se aplican en paralelo según el problema y el espacio. Tampoco se eligen por grupo etario: los enfoques transversales son los que se adaptan a la población, no las estrategias. No son privativas de los equipos de salud, porque requieren actores intersectoriales y comunidad organizada. Y no son modalidades de vigilancia, que pertenecen a otra función de salud pública.",
+      "tipo": "directa",
+      "tags": [
+        "promocion",
+        "estrategias",
+        "intersectorialidad"
+      ],
+      "dificultad": "media",
+      "fuente": "Guía C2 §6"
+    },
+    {
+      "id": "c2-06",
+      "enunciado": "¿Cuál de las siguientes afirmaciones describe el papel de los enfoques transversales de la promoción?",
+      "alternativas": [
+        "Reemplazan a la educación para la salud en la atención primaria",
+        "Cruzan todas las estrategias y todos los espacios de acción",
+        "Se aplican solo en el espacio de municipios y comunas",
+        "Constituyen una cuarta estrategia metodológica propia",
+        "Se eligen según el territorio urbano o rural de la comuna"
+      ],
+      "respuesta": 1,
+      "pista": "Distingue un lente de análisis de una estrategia o de un espacio: el enfoque no se elige, se aplica siempre.",
+      "argumento": "Los cinco enfoques transversales son desarrollo humano, derechos en salud, equidad en salud, equidad de género e interculturalidad, y su función es cruzar todas las estrategias y todos los espacios [diapo 17]. No son una estrategia metodológica adicional, porque las estrategias siguen siendo tres. No se aplican solo en municipios y comunidades, ya que atraviesan también escuelas, instituciones de educación superior y lugares de trabajo. No reemplazan a la educación para la salud, que es una de las tres estrategias. Y no se eligen por territorio urbano o rural: la territorialidad es un criterio del marco operativo, no un enfoque transversal.",
+      "tipo": "directa",
+      "tags": [
+        "promocion",
+        "enfoques-transversales",
+        "equidad"
+      ],
+      "dificultad": "media",
+      "fuente": "Guía C2 §7"
+    },
+    {
+      "id": "c2-07",
+      "enunciado": "En el modelo socioecológico aplicado a la alimentación saludable, el desayuno en primera hora y los kioscos saludables del proyecto educativo corresponden al nivel:",
+      "alternativas": [
+        "Organizacional, del proyecto educativo",
+        "Político, de las ordenanzas municipales",
+        "Individual, de la consejería en APS",
+        "Interpersonal, de las familias",
+        "Comunitario, de las redes del barrio"
+      ],
+      "respuesta": 0,
+      "pista": "Pregúntate quién ejecuta la medida: si es el propio establecimiento a través de su proyecto educativo, el nivel no es el de las políticas ni el de las familias.",
+      "argumento": "En el modelo socioecológico de la OMS que la clase aplica a la alimentación saludable, el nivel organizacional incluye contenidos de alimentación en el proyecto educativo, el desayuno en primera hora y los kioscos escolares saludables [diapo 42-43]. El nivel comunitario corresponde a escuelas de gestores sociales y huertos comunitarios. El interpersonal incluye los huertos familiares. El individual corresponde al Programa Vida Sana en APS. El nivel de políticas corresponde a las ordenanzas que restringen la venta de alimentos no saludables cerca de colegios.",
+      "tipo": "directa",
+      "tags": [
+        "promocion",
+        "entornos",
+        "socioecologico"
+      ],
+      "dificultad": "dificil",
+      "fuente": "Guía C2 §10"
+    },
+    {
+      "id": "c2-08",
+      "enunciado": "Señale cuál(es) de las siguientes afirmaciones sobre los espacios de promoción de la salud es/son correcta(s).  I) El LTPS protege a los trabajadores de riesgos físicos, ambientales y psicológicos.  II) El PCPS se formula con el gobierno local y la comunidad.  III) El EEPS se limita a los establecimientos de educación básica y media.  IV) El IESPS reemplaza al PCPS en las comunas que tienen universidades.",
+      "alternativas": [
+        "Solo III y IV",
+        "Solo I",
+        "Solo I y II",
+        "Solo II",
+        "Solo II y III"
+      ],
+      "respuesta": 2,
+      "pista": "Revisa la definición de cada espacio y su alcance: dos numerales describen correctamente el espacio y dos le atribuyen un límite o un reemplazo que la clase no plantea.",
+      "argumento": "Valor de verdad de cada numeral: I) VERDADERO. El LTPS promueve el bienestar de los trabajadores protegiendo riesgos físicos, ambientales y psicológicos [diapo 29-30]. II) VERDADERO. El Plan Comunal de Promoción de Salud es un instrumento técnico-social de creación colectiva, preparado con el gobierno local y la comunidad [diapo 35]. III) FALSO. El EEPS abarca a la comunidad educativa y la clase no lo restringe a básica y media; de hecho, el PCPS operacionaliza el entorno educacional en básica, media, técnica y universidades [diapo 38]. IV) FALSO. El IESPS y el PCPS son espacios distintos y coexistentes, no sustitutos [diapo 19]. Por eso solo I y II son verdaderos.",
+      "tipo": "suficiencia",
+      "tags": [
+        "promocion",
+        "espacios",
+        "eeps"
+      ],
+      "dificultad": "media",
+      "fuente": "Guía C2 §9"
+    },
+    {
+      "id": "c2-09",
+      "enunciado": "Señale cuál(es) de las siguientes afirmaciones sobre las buenas prácticas en promoción es/son correcta(s).  I) El primer paso es identificar el problema con la comunidad.  II) La evaluación y la sistematización se realizan antes de implementar.  III) La replicabilidad permite aplicarlas en otros espacios.  IV) La innovación exige que la experiencia sea inédita a nivel mundial.",
+      "alternativas": [
+        "Solo III",
+        "Solo I y III",
+        "Solo I y IV",
+        "Solo II y IV",
+        "Solo I"
+      ],
+      "respuesta": 1,
+      "pista": "Ordena los cinco pasos y revisa qué significa innovación en el contexto local: eso basta para descartar dos numerales.",
+      "argumento": "Valor de verdad de cada numeral: I) VERDADERO. El primer paso es identificar el problema mediante un diagnóstico participativo con la comunidad [diapo 50]. II) FALSO. Evaluar y sistematizar es el quinto y último paso, no uno previo a la implementación. III) VERDADERO. La replicabilidad es una de las seis características, porque la práctica puede aplicarse en otros espacios [diapo 48]. IV) FALSO. La innovación significa aportar algo nuevo en el contexto local, no ser inédita a nivel mundial. Las opciones con II o IV suman un numeral falso, y las que excluyen I descartan un paso que la guía señala como primero.",
+      "tipo": "suficiencia",
+      "tags": [
+        "promocion",
+        "buenas-practicas",
+        "pasos"
+      ],
+      "dificultad": "media",
+      "fuente": "Guía C2 §11"
+    },
+    {
+      "id": "c2-10",
+      "enunciado": "Respecto de las buenas prácticas en APS, ¿cuál de las siguientes afirmaciones es correcta?",
+      "alternativas": [
+        "Exigen pertinencia local y evidencia de resultados",
+        "Deben ser sustentables y replicables en otros espacios",
+        "Incorporan la participación activa de la comunidad",
+        "Se formulan a partir de un problema identificado",
+        "Todas las anteriores"
+      ],
+      "respuesta": 4,
+      "pista": "Recuerda las seis características de una buena práctica y el primer paso de su formulación: todas las afirmaciones apuntan en la misma dirección.",
+      "argumento": "Las seis características de una buena práctica en APS son pertinencia local, innovación, participación comunitaria, sustentabilidad, evidencia de resultados y replicabilidad [diapo 48]. Los cinco pasos comienzan identificando el problema con la comunidad y definiendo objetivos medibles [diapo 50]. Por eso las cuatro afirmaciones son verdaderas: exigen pertinencia local y evidencia, deben ser sustentables y replicables, incorporan la participación de la comunidad y se formulan a partir de un problema identificado. Al ser todas verdaderas, la opción que las incluye a todas es la correcta.",
+      "tipo": "todas-ninguna",
+      "tags": [
+        "promocion",
+        "buenas-practicas",
+        "caracteristicas"
+      ],
+      "dificultad": "media",
+      "fuente": "Guía C2 §11"
+    },
+    {
+      "id": "c2-11",
+      "enunciado": "Respecto del concepto de promoción de la salud, ¿cuál de las siguientes afirmaciones es correcta?",
+      "alternativas": [
+        "Se limita al fortalecimiento de habilidades individuales",
+        "Se define como una intervención puntual y acotada",
+        "Depende exclusivamente del sector salud",
+        "Su objetivo es aumentar el control sobre la salud",
+        "Ninguna de las anteriores"
+      ],
+      "respuesta": 3,
+      "pista": "Las tres definiciones que revisa la clase comparten algo: no es un hecho aislado, no es solo individual y no es exclusivo del sector salud.",
+      "argumento": "Las definiciones de la OMS, de Ottawa y del MINSAL comparten tres rasgos: son proceso y no intervención puntual, buscan aumentar el control y trabajan en escala individual y colectiva [diapo 10]. Por eso es correcto que el objetivo sea aumentar el control sobre la salud y sus determinantes. Una intervención puntual y acotada contradice el carácter de proceso. Limitarse a las habilidades individuales omite el empoderamiento comunitario que la FESP N° 9 agrega explícitamente [diapo 11]. Depender solo del sector salud ignora el carácter intersectorial y político de la promoción. Como hay una afirmación verdadera, la opción de ninguna de las anteriores es falsa.",
+      "tipo": "todas-ninguna",
+      "tags": [
+        "promocion",
+        "definiciones",
+        "proceso"
+      ],
+      "dificultad": "media",
+      "fuente": "Guía C2 §4"
+    },
+    {
+      "id": "c2-12",
+      "enunciado": "Respecto del enfoque de entornos saludables, ¿cuál de las siguientes afirmaciones es correcta?",
+      "alternativas": [
+        "Se limita a las escuelas y a los lugares de trabajo",
+        "Concentra sus acciones en los grupos de mayores ingresos",
+        "Busca llegar también a la población más vulnerable",
+        "Excluye los entornos digitales por no ser territoriales",
+        "Ninguna de las anteriores"
+      ],
+      "respuesta": 2,
+      "pista": "Piensa en la lista de entornos que nombra la clase, que es más amplia que los espacios de promoción, y en a quién pretende alcanzar.",
+      "argumento": "El enfoque de entornos saludables abarca escuelas, universidades, viviendas, lugares de trabajo, mercados, espacios comunes urbanos y rurales y entornos digitales [diapo 21]. Su fundamento es que intervenir en todos esos entornos, considerando la diversidad y la multiculturalidad, permite llegar a toda la población, incluidas las personas en mayor vulnerabilidad [diapo 22]. Por eso es correcto que busque llegar también a la población más vulnerable. Limitarse a escuelas y trabajos deja fuera viviendas, mercados y entornos digitales. Excluir los entornos digitales contradice la lista de la clase. Concentrarse en los grupos de mayores ingresos invierte el propósito declarado.",
+      "tipo": "todas-ninguna",
+      "tags": [
+        "promocion",
+        "entornos",
+        "vulnerabilidad"
+      ],
+      "dificultad": "media",
+      "fuente": "Guía C2 §10"
+    },
+    {
+      "id": "c2-13",
+      "enunciado": "¿Cuál es el objetivo central del Diagnóstico de Situación de Salud?",
+      "alternativas": [
+        "Fiscalizar el cumplimiento de las normas sanitarias",
+        "Calcular la proyección presupuestaria del servicio",
+        "Acreditar a los equipos de atención primaria municipal",
+        "Evaluar el desempeño de los hospitales de la red",
+        "Identificar necesidades de salud y priorizarlas"
+      ],
+      "respuesta": 4,
+      "pista": "Distingue un diagnóstico poblacional de una tarea de gestión, fiscalización o acreditación: ¿cuál de ellas usa mortalidad, morbilidad y factores de riesgo?",
+      "argumento": "El DSS es el proceso que permite conocer la realidad de un territorio y determinar las características del nivel de salud de su población, sus determinantes y tendencias, con el fin de identificar necesidades y establecer prioridades [diapo 3]. Sus cuatro utilidades son conocer, comparar, priorizar y planificar [diapo 4]. Evaluar el desempeño hospitalario corresponde a la gestión de la red. Fiscalizar normas sanitarias es una función de la autoridad sanitaria. La proyección presupuestaria pertenece a la programación financiera. La acreditación de equipos de APS es un proceso de calidad y no el objetivo del DSS.",
+      "tipo": "directa",
+      "tags": [
+        "diagnostico",
+        "dss",
+        "utilidad"
+      ],
+      "dificultad": "facil",
+      "fuente": "Guía C2 §1"
+    },
+    {
+      "id": "c2-14",
+      "enunciado": "¿Cuál de los siguientes es un componente del DSS y no una de sus fuentes de información?",
+      "alternativas": [
+        "Los estilos de vida y los factores de riesgo",
+        "El Registro Social de Hogares y la ENS",
+        "La vigilancia epidemiológica y sus brotes",
+        "El diagnóstico participativo de la comunidad",
+        "El Censo de Población y Vivienda del INE"
+      ],
+      "respuesta": 0,
+      "pista": "Separa las dos listas de la clase: una dice qué se describe y la otra, de dónde se obtienen los datos.",
+      "argumento": "Los seis componentes son contexto territorial, determinantes sociales, estilos de vida y factores de riesgo, morbilidad, mortalidad y daño en salud, y oferta y demanda sanitaria [diapo 5]. Los estilos de vida y los factores de riesgo son el tercer componente. El Registro Social de Hogares, la ENS, el Censo del INE, la vigilancia epidemiológica y el diagnóstico participativo aparecen en la tabla de fuentes de información [diapo 6], que es otra categoría del diagnóstico. La pregunta pide un componente, y solo una opción pertenece a esa lista.",
+      "tipo": "directa",
+      "tags": [
+        "diagnostico",
+        "componentes",
+        "fuentes"
+      ],
+      "dificultad": "media",
+      "fuente": "Guía C2 §2"
+    },
+    {
+      "id": "c2-15",
+      "enunciado": "En un DSS se describe la mortalidad de una comuna y luego se la compara con el promedio nacional. ¿Qué etapas se aplicaron, en ese orden?",
+      "alternativas": [
+        "Descripción y luego apreciación",
+        "Apreciación y luego pronóstico",
+        "Apreciación y luego descripción",
+        "Descripción y luego explicación",
+        "Explicación y luego pronóstico"
+      ],
+      "respuesta": 0,
+      "pista": "Ubica el momento en que aparece el juicio de valor: ese es el límite entre las dos primeras etapas.",
+      "argumento": "La descripción caracteriza el nivel de salud y sus determinantes en un lugar y tiempo definidos sin emitir juicio de valor; la apreciación compara esa situación con un referente, como el promedio nacional, para emitir un juicio [diapo 8-9]. Por eso la secuencia del enunciado es descripción y luego apreciación. Invertir el orden confunde el momento en que aparece el juicio. La explicación busca relaciones causales y el pronóstico proyecta escenarios, de modo que esas combinaciones no corresponden a lo descrito. La última opción también invierte la secuencia.",
+      "tipo": "directa",
+      "tags": [
+        "diagnostico",
+        "etapas",
+        "apreciacion"
+      ],
+      "dificultad": "media",
+      "fuente": "Guía C2 §4"
+    },
+    {
+      "id": "c2-16",
+      "enunciado": "¿Qué busca la etapa de explicación del DSS?",
+      "alternativas": [
+        "Ordenar los datos por fuente e indicador",
+        "Comparar la comuna con el promedio nacional",
+        "Sistematizar la información recogida en terreno",
+        "Relacionar el nivel de salud con sus determinantes",
+        "Proyectar la situación de salud a futuro"
+      ],
+      "respuesta": 3,
+      "pista": "Pregúntate cuál de las etapas responde por qué ocurre lo descrito, y no solo qué ocurre o qué pasará.",
+      "argumento": "La explicación establece las relaciones entre el nivel de salud y sus determinantes, incluida la atención de salud, y responde por qué ocurre lo descrito, incorporando la mirada intersectorial [diapo 10]. Comparar con el promedio nacional es la apreciación. Proyectar la situación futura es el pronóstico. Ordenar datos por fuente e indicador es parte de la descripción. Sistematizar la información recogida es un requisito de organización de datos, no una etapa de análisis causal.",
+      "tipo": "directa",
+      "tags": [
+        "diagnostico",
+        "etapas",
+        "explicacion"
+      ],
+      "dificultad": "media",
+      "fuente": "Guía C2 §4"
+    },
+    {
+      "id": "c2-17",
+      "enunciado": "Según la guía, ¿cuál de los seis requisitos de un DSS suele omitirse y deja el diagnóstico como una colección de datos?",
+      "alternativas": [
+        "Los instrumentos y las fuentes de financiamiento",
+        "El lugar, el tiempo y los objetivos del estudio",
+        "Los responsables y la organización de los datos",
+        "Los objetivos y las metas de mediano plazo",
+        "Los indicadores y los instrumentos de medición"
+      ],
+      "respuesta": 2,
+      "pista": "Piensa en qué falta cuando el informe existe pero nadie lo usa: no es un dato, es quién lo hace y cómo se ordena.",
+      "argumento": "Los seis requisitos son lugar y tiempo, objetivos, responsables, indicadores, instrumentos y organización de datos [diapo 12]. La guía advierte que los que suelen omitirse son los responsables y la organización de los datos, y que sin ellos el diagnóstico queda como una colección de datos sin uso. Las otras opciones combinan requisitos que sí se declaran habitualmente, como el lugar y el tiempo o los indicadores y los instrumentos, o agregan elementos que no figuran en la lista, como las metas de mediano plazo y el financiamiento.",
+      "tipo": "directa",
+      "tags": [
+        "diagnostico",
+        "requisitos",
+        "datos"
+      ],
+      "dificultad": "media",
+      "fuente": "Guía C2 §5"
+    },
+    {
+      "id": "c2-18",
+      "enunciado": "El índice de vejez y el índice de dependencia son indicadores:",
+      "alternativas": [
+        "De oferta, de recursos asistenciales",
+        "De morbimortalidad, de daño en salud",
+        "De calidad, de desempeño de la red",
+        "Socioeconómicos, de nivel de ingreso",
+        "Demográficos, de estructura poblacional"
+      ],
+      "respuesta": 4,
+      "pista": "Fíjate en que ambos describen la composición por edad de la población, no el daño ni los recursos.",
+      "argumento": "Los indicadores demográficos incluyen población, natalidad, índice de vejez, índice de dependencia e índice de masculinidad [diapo 13]. Los socioeconómicos son pobreza, escolaridad, ocupación, vivienda, pueblos originarios y migración. Los de morbimortalidad son tasas de mortalidad, egresos hospitalarios y AVPP. Los de oferta y recursos son producción asistencial, dotación de recursos humanos y afiliación previsional. El índice de vejez y el de dependencia describen la estructura de la población.",
+      "tipo": "directa",
+      "tags": [
+        "diagnostico",
+        "indicadores",
+        "demograficos"
+      ],
+      "dificultad": "facil",
+      "fuente": "Guía C2 §6"
+    },
+    {
+      "id": "c2-19",
+      "enunciado": "¿Qué aporta el diagnóstico participativo que no entregan los registros estadísticos?",
+      "alternativas": [
+        "La comparación con el promedio nacional",
+        "La percepción y las prioridades de la comunidad",
+        "La medición exacta de las tasas de mortalidad",
+        "La validez estadística de los indicadores",
+        "La proyección de escenarios a mediano plazo"
+      ],
+      "respuesta": 1,
+      "pista": "Distingue lo que aporta la comunidad de lo que aportan los registros: son dimensiones distintas y complementarias.",
+      "argumento": "El diagnóstico participativo complementa los datos estadísticos con la percepción y el saber de la propia comunidad sobre sus problemas, prioridades y recursos locales [diapo 14]. Con eso fortalece la legitimidad y la pertinencia cultural de las decisiones sanitarias. Las tasas de mortalidad y su comparación con promedios provienen de registros y estadísticas vitales. La proyección de escenarios es la etapa de pronóstico. La validez estadística es una propiedad de los instrumentos de medición y no un aporte de la participación.",
+      "tipo": "directa",
+      "tags": [
+        "diagnostico",
+        "participativo",
+        "comunidad"
+      ],
+      "dificultad": "media",
+      "fuente": "Guía C2 §7"
+    },
+    {
+      "id": "c2-20",
+      "enunciado": "Señale cuál(es) de las siguientes afirmaciones sobre las etapas del DSS es/son correcta(s).  I) La descripción caracteriza el nivel de salud sin emitir juicio de valor.  II) La apreciación compara la situación local con un referente externo.  III) El pronóstico explica las causas del daño observado.  IV) El DSS termina en el informe y no se vincula con la planificación.",
+      "alternativas": [
+        "Solo II y III",
+        "Solo III y IV",
+        "Solo I y II",
+        "Solo II",
+        "Solo I"
+      ],
+      "respuesta": 2,
+      "pista": "Asigna a cada etapa su verbo: describir, comparar, explicar y proyectar. Con eso los cuatro numerales se resuelven rápido.",
+      "argumento": "Valor de verdad de cada numeral: I) VERDADERO. La descripción solo ordena los datos y no emite juicio de valor; el juicio aparece en la apreciación [diapo 8-9]. II) VERDADERO. La apreciación compara la situación descrita con un modelo o referente, como el promedio nacional o regional. III) FALSO. Explicar las causas corresponde a la explicación; el pronóstico proyecta escenarios futuros según si los factores se mantienen, mejoran o empeoran [diapo 11]. IV) FALSO. El DSS es el punto de partida de la priorización y del plan regional o comunal, y luego se evalúa y ajusta [diapo 24].",
+      "tipo": "suficiencia",
+      "tags": [
+        "diagnostico",
+        "etapas",
+        "descripcion"
+      ],
+      "dificultad": "media",
+      "fuente": "Guía C2 §4"
+    },
+    {
+      "id": "c2-21",
+      "enunciado": "Señale cuál(es) de las siguientes afirmaciones sobre las fuentes del DSS es/son correcta(s).  I) El Censo del INE entrega la estructura demográfica de la población.  II) El DEIS aporta egresos hospitalarios y defunciones.  III) La ENS reemplaza a los registros locales en la estimación de la mortalidad.  IV) Ninguna fuente basta por sí sola para caracterizar el nivel de salud.",
+      "alternativas": [
+        "Solo II, III y IV",
+        "Solo I, II y IV",
+        "Solo I y II",
+        "Solo I y IV",
+        "Todas son correctas"
+      ],
+      "respuesta": 1,
+      "pista": "Revisa qué aporta cada fuente y si alguna puede sustituir a otra: la clase insiste en que se complementan.",
+      "argumento": "Valor de verdad de cada numeral: I) VERDADERO. El Censo del INE aporta la estructura demográfica y los determinantes sociales [diapo 6]. II) VERDADERO. El DEIS entrega egresos, defunciones y natalidad. III) FALSO. La ENS aporta factores de riesgo, no reemplaza a los registros locales en la estimación de la mortalidad, que provienen de estadísticas vitales y fichas clínicas. IV) VERDADERO. Ninguna fuente basta sola, porque los registros dan magnitud, las encuestas dan factores de riesgo y el diagnóstico participativo da percepción y prioridades locales.",
+      "tipo": "suficiencia",
+      "tags": [
+        "diagnostico",
+        "fuentes",
+        "deis"
+      ],
+      "dificultad": "media",
+      "fuente": "Guía C2 §3"
+    },
+    {
+      "id": "c2-22",
+      "enunciado": "Señale cuál(es) de las siguientes afirmaciones sobre el diagnóstico de Ñuble es/son correcta(s).  I) La escolaridad promedio es de 10 años, bajo el promedio nacional.  II) El 18% de las viviendas carece de red pública de agua potable.  III) El hacinamiento supera el promedio nacional.  IV) La mortalidad general fue mayor en mujeres que en hombres.",
+      "alternativas": [
+        "Solo I y II",
+        "Solo III y IV",
+        "Solo II",
+        "Solo I",
+        "Solo II y III"
+      ],
+      "respuesta": 0,
+      "pista": "Recuerda las dos comparaciones que la guía destaca: una está peor que el país y la otra está algo mejor. Revisa también la brecha por sexo.",
+      "argumento": "Valor de verdad de cada numeral: I) VERDADERO. La escolaridad promedio de Ñuble es de 10,0 años, la más baja del país junto al Maule y 1,7 años bajo el promedio nacional [diapo 17]. II) VERDADERO. El 18% de las viviendas no tiene red pública de agua potable, frente a 7% nacional, y 91% de ellas están en zonas rurales. III) FALSO. El hacinamiento es de 6%, bajo el promedio nacional de 7%, es decir, está algo mejor. IV) FALSO. La mortalidad general fue de 718,7 en hombres y 598,7 en mujeres, de modo que fue mayor en hombres [diapo 20].",
+      "tipo": "suficiencia",
+      "tags": [
+        "diagnostico",
+        "nuble",
+        "determinantes"
+      ],
+      "dificultad": "dificil",
+      "fuente": "Guía C2 §8"
+    },
+    {
+      "id": "c2-23",
+      "enunciado": "Respecto del paso del diagnóstico a la planificación, ¿cuál de las siguientes afirmaciones es correcta?",
+      "alternativas": [
+        "La priorización se hace antes de describir la situación",
+        "La evaluación del plan se hace antes de implementarlo",
+        "El DSS es un fin en sí mismo y no conduce a decisiones",
+        "El diagnóstico orienta dónde intervenir y con qué urgencia",
+        "Ninguna de las anteriores"
+      ],
+      "respuesta": 3,
+      "pista": "Repasa la secuencia de cuatro pasos que cierra la clase y fíjate en el lugar que ocupa cada uno.",
+      "argumento": "La secuencia es DSS en cuatro etapas, priorización de problemas, plan regional o comunal, y evaluación y ajuste [diapo 24]. El diagnóstico es el punto de partida para decidir dónde intervenir y con qué urgencia. Decir que es un fin en sí mismo contradice esa secuencia. Priorizar antes de describir invierte el orden metodológico. Que el plan comunal reemplace al diagnóstico regional confunde instrumentos de distinto nivel. Evaluar antes de implementar es imposible, porque la evaluación mide los resultados de la implementación.",
+      "tipo": "todas-ninguna",
+      "tags": [
+        "diagnostico",
+        "priorizacion",
+        "planificacion"
+      ],
+      "dificultad": "media",
+      "fuente": "Guía C2 §9"
+    },
+    {
+      "id": "c2-24",
+      "enunciado": "En el diagnóstico de Ñuble, la mortalidad general de 2020 fue de 651,1 por 100.000 habitantes, con 718,7 en hombres y 598,7 en mujeres. ¿Qué etapa del DSS busca interpretar el origen de esa brecha?",
+      "alternativas": [
+        "El pronóstico, que proyecta escenarios futuros",
+        "La priorización, que selecciona las intervenciones",
+        "La apreciación, que compara con un referente",
+        "La descripción, que ordena los datos observados",
+        "La explicación, que vincula salud y determinantes"
+      ],
+      "respuesta": 4,
+      "pista": "Una brecha ya descrita deja de ser un dato y pasa a ser una pregunta: ¿cuál de las etapas responde por qué?",
+      "argumento": "La explicación busca las relaciones entre el nivel de salud y sus determinantes y responde por qué ocurre lo descrito [diapo 10]. La diferencia de mortalidad entre hombres y mujeres es un dato que la descripción registra como brecha y que la explicación debe interpretar [diapo 20]. La descripción solo ordena los datos, sin interpretarlos. La apreciación compara con un referente externo, pero no explica el origen de la diferencia. El pronóstico proyecta escenarios futuros y la priorización selecciona intervenciones, sin establecer relaciones causales.",
+      "tipo": "directa",
+      "tags": [
+        "diagnostico",
+        "nuble",
+        "mortalidad"
+      ],
+      "dificultad": "dificil",
+      "fuente": "Guía C2 §8"
+    },
+    {
+      "id": "c2-25",
+      "enunciado": "¿Qué tres características definen a la vigilancia epidemiológica?",
+      "alternativas": [
+        "Universal, gratuita y de cobertura nacional",
+        "Descriptiva, puntual y de carácter normativo",
+        "Selectiva, anual y centrada en la mortalidad",
+        "Sistemática, continua y orientada a la acción",
+        "Oportuna, confidencial y de base hospitalaria"
+      ],
+      "respuesta": 3,
+      "pista": "Piensa en las tres palabras que la clase repite: cómo se recoge, cada cuánto y para qué sirve.",
+      "argumento": "La vigilancia epidemiológica es sistemática, porque usa métodos, definiciones de caso y plazos estandarizados; continua, porque es permanente y permite ver tendencias; y para la acción, porque si no lleva a decisiones no es vigilancia [diapo 5]. La confidencialidad es una obligación legal del DS N°7/2019, no una de las tres palabras clave. La cobertura nacional y la gratuidad describen atributos del sistema sanitario. La periodicidad anual contradice el carácter continuo. El carácter normativo y puntual describe una norma o un estudio, no la vigilancia.",
+      "tipo": "directa",
+      "tags": [
+        "vigilancia",
+        "concepto",
+        "accion"
+      ],
+      "dificultad": "facil",
+      "fuente": "Guía C2 §1"
+    },
+    {
+      "id": "c2-26",
+      "enunciado": "¿Con qué elemento se cierra el ciclo de la vigilancia y por qué importa?",
+      "alternativas": [
+        "Con la notificación inmediata a la OPS",
+        "Con la dictación de una nueva norma técnica",
+        "Con la retroalimentación a quienes notifican",
+        "Con la publicación del boletín epidemiológico",
+        "Con la investigación del brote en terreno"
+      ],
+      "respuesta": 2,
+      "pista": "El ciclo no termina cuando el informe se publica: piensa en qué necesita recibir quien notificó para seguir haciéndolo.",
+      "argumento": "El ciclo es recolección, análisis, interpretación, difusión y acción, y se cierra con la retroalimentación a quienes notifican y a la comunidad, tras lo cual se reinicia [diapo 6-7]. Sin esa retroalimentación el notificador pierde el incentivo para seguir notificando. El boletín es un instrumento de difusión dentro del ciclo, no el cierre. Una norma técnica nueva es un producto normativo. La notificación a la OPS es un flujo de nivel internacional. La investigación en terreno es una acción de control.",
+      "tipo": "directa",
+      "tags": [
+        "vigilancia",
+        "ciclo",
+        "retroalimentacion"
+      ],
+      "dificultad": "media",
+      "fuente": "Guía C2 §2"
+    },
+    {
+      "id": "c2-27",
+      "enunciado": "Ante un brote de sarampión, el equipo de vigilancia revisa registros y visita hogares para encontrar casos no notificados. ¿Qué modalidad aplica?",
+      "alternativas": [
+        "La vigilancia activa, porque el equipo busca casos",
+        "La vigilancia centinela, porque hay un centro designado",
+        "La vigilancia sindrómica, porque vigila un síndrome",
+        "La vigilancia de laboratorio, porque confirma el agente",
+        "La vigilancia pasiva, porque el establecimiento avisa"
+      ],
+      "respuesta": 0,
+      "pista": "Fíjate en quién toma la iniciativa: si el equipo sale a buscar los casos, la modalidad cambia de nombre.",
+      "argumento": "En la vigilancia activa el equipo de vigilancia busca los casos mediante revisión de registros, visitas, llamadas y búsqueda en terreno, como en un brote de sarampión [diapo 13-14]. En la pasiva es el establecimiento el que notifica según la norma, y su debilidad es la subnotificación. La centinela se apoya en establecimientos seleccionados que notifican semanalmente con datos de calidad. La sindrómica vigila síndromes antes del diagnóstico. La de laboratorio confirma agentes y caracteriza cepas a través del ISP.",
+      "tipo": "directa",
+      "tags": [
+        "vigilancia",
+        "modalidades",
+        "activa"
+      ],
+      "dificultad": "media",
+      "fuente": "Guía C2 §5"
+    },
+    {
+      "id": "c2-28",
+      "enunciado": "¿Por qué la vigilancia sindrómica detecta señales antes que la basada en diagnósticos?",
+      "alternativas": [
+        "Porque se apoya en la confirmación del laboratorio",
+        "Porque capta rumores y noticias de los medios",
+        "Porque concentra la notificación en pocos hospitales",
+        "Porque exige muestras semanales enviadas al ISP",
+        "Porque vigila síntomas sin esperar el diagnóstico"
+      ],
+      "respuesta": 4,
+      "pista": "Compara el momento en que cada modalidad obtiene su información: una necesita el nombre de la enfermedad y la otra no.",
+      "argumento": "La vigilancia sindrómica vigila síndromes como fiebre, diarrea o síntomas respiratorios antes de que exista diagnóstico etiológico, y por eso detecta señales más temprano [diapo 15-16]. La de laboratorio depende de la confirmación y por eso llega después. La centinela gana calidad a cambio de cobertura, no anticipación. La basada en eventos capta rumores y medios, que es otra vía y no la razón de la anticipación sindrómica. El envío semanal de muestras al ISP corresponde a la vigilancia de laboratorio.",
+      "tipo": "directa",
+      "tags": [
+        "vigilancia",
+        "modalidades",
+        "sindromica"
+      ],
+      "dificultad": "media",
+      "fuente": "Guía C2 §5"
+    },
+    {
+      "id": "c2-29",
+      "enunciado": "¿Cuáles son las cuatro categorías de notificación que establece el DS N°7/2019?",
+      "alternativas": [
+        "Urgente, semanal, mensual y vigilancia anual",
+        "Inmediata, 24 horas, centinela y otros eventos",
+        "Inmediata, dentro de 24 horas, semanal y anual",
+        "Inmediata, 48 horas, centinela y brotes",
+        "Sospechosa, probable, confirmada y descartada"
+      ],
+      "respuesta": 1,
+      "pista": "Una de las categorías no es un plazo sino un tipo de evento: eso descarta las combinaciones que solo usan plazos.",
+      "argumento": "El DS N°7/2019 define cuatro categorías: notificación inmediata, con 25 eventos; dentro de 24 horas, con 22; centinela, con 4 eventos semanales; y otros eventos de notificación inmediata, con 5 [diapo 23-24]. La opción de 48 horas no existe en el reglamento. Las categorías no son urgentes, semanales, mensuales y anuales. La combinación que reemplaza centinela y otros eventos por semanal y anual omite dos categorías. Sospechoso, probable y confirmado son clasificaciones del caso en el formulario ENO, no categorías de notificación [diapo 40].",
+      "tipo": "directa",
+      "tags": [
+        "vigilancia",
+        "ds-7",
+        "categorias"
+      ],
+      "dificultad": "facil",
+      "fuente": "Guía C2 §8"
+    },
+    {
+      "id": "c2-30",
+      "enunciado": "Un adulto tiene tuberculosis pulmonar confirmada por baciloscopía. ¿Cuándo corresponde notificarla?",
+      "alternativas": [
+        "Cuando el ISP confirme la cepa bacteriana",
+        "Dentro de 24 horas desde la confirmación",
+        "Solo si el establecimiento es centinela",
+        "En la semana epidemiológica siguiente",
+        "De inmediato, ante la sola sospecha clínica"
+      ],
+      "respuesta": 1,
+      "pista": "Clasifica primero la tuberculosis en una de las cuatro categorías y recién después pregúntate desde cuándo corre el plazo.",
+      "argumento": "La tuberculosis figura entre los 22 eventos de notificación dentro de 24 horas desde la confirmación o clasificación final del diagnóstico [diapo 23-24, 59-62]. Por eso la notificación corresponde una vez confirmada por baciloscopía. La notificación inmediata ante la sospecha se reserva para los 25 eventos de esa categoría, como sarampión o hantavirus. La semana epidemiológica siguiente corresponde a la categoría centinela. La exigencia de ser establecimiento centinela se aplica a los cuatro eventos centinela, no a la tuberculosis. Esperar al ISP retrasa un plazo que ya corre desde la confirmación local.",
+      "tipo": "directa",
+      "tags": [
+        "vigilancia",
+        "ds-7",
+        "tuberculosis"
+      ],
+      "dificultad": "media",
+      "fuente": "Guía C2 §8"
+    },
+    {
+      "id": "c2-31",
+      "enunciado": "Señale cuál(es) de las siguientes afirmaciones sobre las categorías del DS N°7/2019 es/son correcta(s).  I) La notificación inmediata se activa ante la sospecha clínica.  II) La notificación de 24 horas se cuenta desde la confirmación diagnóstica.  III) La notificación centinela es semanal y la realizan todos los establecimientos.  IV) Los brotes de cualquier etiología se notifican en la categoría de 24 horas.",
+      "alternativas": [
+        "Solo I y II",
+        "Solo II y III",
+        "Solo I",
+        "Solo II",
+        "Solo I, II y IV"
+      ],
+      "respuesta": 0,
+      "pista": "El punto crítico está en la palabra todos y en el plazo de los brotes: revisa quién notifica de forma centinela y en qué categoría entran los brotes.",
+      "argumento": "Valor de verdad de cada numeral: I) VERDADERO. La notificación inmediata se dispara ante la sospecha clínica, sin esperar el resultado, por la vía más expedita [diapo 23, 25]. II) VERDADERO. La categoría de 24 horas se cuenta desde la confirmación o clasificación final del diagnóstico. III) FALSO. La notificación centinela es semanal, pero solo la realizan los establecimientos definidos por la SEREMI, no todos [diapo 29]. IV) FALSO. Los brotes de cualquier etiología, incluidos ETA e IAAS, se notifican de forma inmediata como otros eventos [diapo 30].",
+      "tipo": "suficiencia",
+      "tags": [
+        "vigilancia",
+        "ds-7",
+        "plazos"
+      ],
+      "dificultad": "media",
+      "fuente": "Guía C2 §8"
+    },
+    {
+      "id": "c2-32",
+      "enunciado": "Señale cuál(es) de las siguientes afirmaciones sobre los eventos de notificación inmediata es/son correcta(s).  I) El sarampión y la rubéola se notifican ante la sospecha.  II) El hantavirus y el cólera están en esa categoría.  III) La tuberculosis y la sífilis se notifican de forma inmediata.  IV) La parálisis flácida aguda se notifica dentro de 24 horas.",
+      "alternativas": [
+        "Solo I, II y III",
+        "Solo II y IV",
+        "Solo I y II",
+        "Solo I",
+        "Solo II"
+      ],
+      "respuesta": 2,
+      "pista": "Recuerda qué eventos son de 24 horas desde la confirmación: hay dos numerales que los ubican en la categoría equivocada.",
+      "argumento": "Valor de verdad de cada numeral: I) VERDADERO. El sarampión y la rubéola están entre los 25 eventos de notificación inmediata [diapo 25-26]. II) VERDADERO. El hantavirus y el cólera también figuran en esa lista, junto con botulismo, rabia, dengue y fiebre amarilla. III) FALSO. La tuberculosis y la sífilis son eventos de notificación dentro de 24 horas desde la confirmación [diapo 27-28]. IV) FALSO. La parálisis flácida aguda, vigilada por la sospecha de poliomielitis, es de notificación inmediata, no de 24 horas.",
+      "tipo": "suficiencia",
+      "tags": [
+        "vigilancia",
+        "ds-7",
+        "inmediata"
+      ],
+      "dificultad": "dificil",
+      "fuente": "Guía C2 §8"
+    },
+    {
+      "id": "c2-33",
+      "enunciado": "Señale cuál(es) de las siguientes afirmaciones sobre los atributos de un sistema de vigilancia es/son correcta(s).  I) La sensibilidad mide la capacidad de detectar los casos reales.  II) El valor predictivo positivo mide si los notificados son casos reales.  III) La oportunidad mide el costo de operar el sistema.  IV) La flexibilidad mide la capacidad de adaptarse a eventos nuevos.",
+      "alternativas": [
+        "Solo I, III y IV",
+        "Solo I y II",
+        "Solo II y IV",
+        "Solo I, II y IV",
+        "Todas son correctas"
+      ],
+      "respuesta": 3,
+      "pista": "Cada atributo responde una pregunta distinta: separa la que habla de tiempo, la que habla de costo y las que hablan de casos detectados.",
+      "argumento": "Valor de verdad de cada numeral: I) VERDADERO. La sensibilidad responde a la pregunta de si el sistema detecta los casos reales [diapo 52-54]. II) VERDADERO. El valor predictivo positivo responde a si los notificados son casos reales. III) FALSO. La oportunidad mide si la información llega a tiempo para actuar; el costo y la facilidad de operación corresponden a la simplicidad. IV) VERDADERO. La flexibilidad mide la capacidad de adaptarse a eventos nuevos, como ocurrió con COVID-19.",
+      "tipo": "suficiencia",
+      "tags": [
+        "vigilancia",
+        "atributos",
+        "sensibilidad"
+      ],
+      "dificultad": "media",
+      "fuente": "Guía C2 §15"
+    },
+    {
+      "id": "c2-34",
+      "enunciado": "Respecto de las modalidades de vigilancia, ¿cuál de las siguientes afirmaciones es correcta?",
+      "alternativas": [
+        "La vigilancia pasiva es más oportuna que la activa",
+        "La centinela amplía la cobertura a todo el país",
+        "La sindrómica requiere confirmar el agente causal",
+        "La de laboratorio reemplaza a la notificación clínica",
+        "Ninguna de las anteriores"
+      ],
+      "respuesta": 4,
+      "pista": "Revisa ventajas y desventajas de cada modalidad: hay tres afirmaciones que invierten una desventaja y una que atribuye un reemplazo que no existe.",
+      "argumento": "En la vigilancia pasiva el establecimiento notifica y su desventaja es la subnotificación y la menor oportunidad; la activa es más completa y oportuna, pero más costosa [diapo 13-14]. La centinela gana calidad de datos a cambio de cobertura, porque solo participan establecimientos seleccionados. La sindrómica vigila síndromes sin esperar la confirmación del agente. La de laboratorio confirma y caracteriza cepas, pero no reemplaza la notificación clínica, que es una obligación del médico [diapo 32]. Al ser falsas las cuatro afirmaciones, la respuesta es ninguna de las anteriores.",
+      "tipo": "todas-ninguna",
+      "tags": [
+        "vigilancia",
+        "modalidades",
+        "pasiva"
+      ],
+      "dificultad": "media",
+      "fuente": "Guía C2 §5"
+    },
+    {
+      "id": "c2-35",
+      "enunciado": "Respecto de los brotes y de la subnotificación, ¿cuál de las siguientes afirmaciones es correcta?",
+      "alternativas": [
+        "Un brote exige al menos diez casos relacionados",
+        "Un caso no notificado existe igual para el sistema",
+        "El control se aplica solo al terminar la investigación",
+        "En sarampión y poliomielitis basta un solo caso",
+        "Ninguna de las anteriores"
+      ],
+      "respuesta": 3,
+      "pista": "Recuerda la definición numérica de brote y su excepción, y la regla sobre cuándo se aplican las medidas de control.",
+      "argumento": "Un brote es la presencia de dos o más casos relacionados epidemiológicamente, y en sarampión o poliomielitis un solo caso basta [diapo 47]. Las medidas de control no esperan al final de la investigación, de modo que la afirmación que las posterga es falsa. La subnotificación implica lo contrario de lo que dice la opción respectiva: un caso no notificado no existe para el sistema [diapo 58]. La opción de los diez casos inventa un umbral que la definición no exige. Como hay una afirmación verdadera, ninguna de las anteriores es falsa.",
+      "tipo": "todas-ninguna",
+      "tags": [
+        "vigilancia",
+        "brotes",
+        "subnotificacion"
+      ],
+      "dificultad": "dificil",
+      "fuente": "Guía C2 §14"
+    },
+    {
+      "id": "c2-36",
+      "enunciado": "¿Quién es personalmente responsable de notificar una enfermedad de declaración obligatoria?",
+      "alternativas": [
+        "El director del establecimiento asistencial",
+        "El delegado de epidemiología del servicio",
+        "El equipo de estadística del nivel central",
+        "El laboratorio que confirma la muestra",
+        "El médico cirujano que atiende al paciente"
+      ],
+      "respuesta": 4,
+      "pista": "La obligación es personal y no se delega en el establecimiento: pregúntate quién atiende al paciente.",
+      "argumento": "La obligación es personal del médico cirujano que atiende a un paciente con una ENO, y no se delega en el establecimiento [diapo 32]. El director vela por la notificación y nombra al delegado de epidemiología, pero no notifica en lugar del médico. El delegado valida y consolida la información del establecimiento [diapo 33]. El laboratorio clínico comunica los resultados de las ENO al delegado, obligación distinta de la notificación clínica [diapo 32]. El equipo de estadística del nivel central consolida y publica, sin ser el responsable primario.",
+      "tipo": "directa",
+      "tags": [
+        "vigilancia",
+        "notificacion",
+        "delegado"
+      ],
+      "dificultad": "facil",
+      "fuente": "Guía C2 §9"
+    },
+    {
+      "id": "c2-37",
+      "enunciado": "Al elaborar el DSS de una comuna, ¿qué fuente aporta la notificación de enfermedades transmisibles y de brotes?",
+      "alternativas": [
+        "El Censo de población y vivienda del INE",
+        "La Encuesta Nacional de Salud aplicada",
+        "La vigilancia epidemiológica y sus registros",
+        "El índice de dependencia demográfica",
+        "El Registro Social de Hogares municipal"
+      ],
+      "respuesta": 2,
+      "pista": "Busca la fuente cuyo insumo principal es la notificación obligatoria, no la que describe la población ni la que mide factores de riesgo.",
+      "argumento": "Entre las fuentes del DSS, la vigilancia epidemiológica aporta la notificación obligatoria de enfermedades transmisibles y de brotes [diapo 6]. El Censo del INE aporta estructura demográfica y determinantes sociales. La ENS aporta factores de riesgo de la población adulta. El Registro Social de Hogares aporta condición socioeconómica. El índice de dependencia es un indicador demográfico construido a partir de la estructura de la población, no una fuente de notificación.",
+      "tipo": "directa",
+      "tags": [
+        "integrador",
+        "fuentes",
+        "dss"
+      ],
+      "dificultad": "media",
+      "fuente": "Guía C2 §3"
+    },
+    {
+      "id": "c2-38",
+      "enunciado": "El canal endémico de una enfermedad muestra que los casos del año actual están sobre el cuartil 3. ¿Qué lectura corresponde?",
+      "alternativas": [
+        "Zona de epidemia: más casos de lo esperado",
+        "Zona de éxito: menos casos de lo habitual",
+        "Zona endémica: no hay casos en el período",
+        "Zona de alarma: aumento que exige vigilancia",
+        "Zona de seguridad: comportamiento esperado"
+      ],
+      "respuesta": 0,
+      "pista": "Ordena las cuatro zonas por cuartiles: bajo el cuartil 1, hasta la mediana, hasta el cuartil 3 y sobre el cuartil 3.",
+      "argumento": "El canal endémico compara los casos del año actual con la distribución histórica por semana epidemiológica y define cuatro zonas por cuartiles [diapo 50]. Sobre el cuartil 3 se ubica la zona de epidemia, donde hay más casos de lo esperado y se configura un brote o epidemia. Entre el cuartil 1 y la mediana está la zona de seguridad. Entre la mediana y el cuartil 3 está la alarma, que exige vigilancia pero aún no es exceso. Bajo el cuartil 1 está la zona de éxito. La decisión se toma por la zona, no por el número absoluto de casos.",
+      "tipo": "directa",
+      "tags": [
+        "integrador",
+        "canal-endemico",
+        "brotes"
+      ],
+      "dificultad": "dificil",
+      "fuente": "Guía C2 §14"
+    },
+    {
+      "id": "c2-39",
+      "enunciado": "¿Qué diferencia de fondo separa la vigilancia de las ECNT de la de las enfermedades transmisibles?",
+      "alternativas": [
+        "La obligatoriedad legal de notificar los casos",
+        "La existencia de una norma técnica específica",
+        "El tipo de profesional que realiza la notificación",
+        "El uso de encuestas frente a registros clínicos",
+        "La escala temporal: años frente a horas"
+      ],
+      "respuesta": 4,
+      "pista": "Piensa en cuánto tarda en cambiar lo que se vigila: el contagio es inmediato, la exposición poblacional no.",
+      "argumento": "La diferencia de fondo es la escala temporal: en una enfermedad transmisible la acción se mide en horas porque el contagio es inmediato, y en una crónica se mide en años porque lo que cambia es la exposición poblacional [diapo 44-45]. El profesional que notifica es el médico en ambos casos. La obligatoriedad legal no distingue las dos lógicas, porque las ECNT se vigilan con leyes y programas como la Ley 21.258 y el GES. Ambas usan registros y encuestas. La norma técnica existe en los dos ámbitos.",
+      "tipo": "directa",
+      "tags": [
+        "integrador",
+        "ecnt",
+        "escala-temporal"
+      ],
+      "dificultad": "media",
+      "fuente": "Guía C2 §13"
+    },
+    {
+      "id": "c2-40",
+      "enunciado": "El diagnóstico participativo del DSS y la participación comunitaria de la promoción comparten el supuesto de que:",
+      "alternativas": [
+        "La autoridad sanitaria decide sin consultar a los vecinos",
+        "La comunidad conoce su territorio y sus prioridades",
+        "Las encuestas nacionales reemplazan el trabajo local",
+        "Los equipos técnicos bastan para priorizar los problemas",
+        "Los datos estadísticos son insuficientes y deben descartarse"
+      ],
+      "respuesta": 1,
+      "pista": "Ambos enfoques suman la voz de la comunidad a la técnica, sin eliminar ninguna de las dos.",
+      "argumento": "El diagnóstico participativo complementa los datos estadísticos con la percepción y el saber de la comunidad sobre sus problemas, prioridades y recursos locales, bajo la idea de que nadie conoce mejor el territorio que quienes lo habitan [diapo 14]. La participación comunitaria de la promoción persigue el mismo supuesto: que la comunidad controle los factores que determinan su salud [diapo 16]. No se trata de descartar los datos estadísticos, sino de complementarlos. La autoridad que decide sin consultar contradice ambos enfoques. Las encuestas nacionales no reemplazan el trabajo local, y los equipos técnicos solos no bastan.",
+      "tipo": "directa",
+      "tags": [
+        "integrador",
+        "participacion",
+        "dss"
+      ],
+      "dificultad": "media",
+      "fuente": "Guía C2 §7"
+    },
+    {
+      "id": "c2-41",
+      "enunciado": "Doce estudiantes de una escuela presentan vómitos y diarrea seis horas después del almuerzo escolar. Según el DS N°7/2019, ¿cómo se notifica?",
+      "alternativas": [
+        "De inmediato, como brote de cualquier etiología",
+        "Solo si el ISP identifica el agente causal",
+        "Dentro de 24 horas, desde la confirmación",
+        "No se notifica, porque no es una ENO",
+        "Semanalmente, si la escuela es centinela"
+      ],
+      "respuesta": 0,
+      "pista": "Un brote no necesita esperar el agente: revisa en qué categoría del reglamento entran los brotes de cualquier causa.",
+      "argumento": "Los brotes de cualquier etiología transmisible, incluidos los de enfermedad transmitida por alimentos, son otros eventos de notificación inmediata [diapo 30]. El caso descrito es un brote de ETA con doce personas afectadas, y las medidas de control no esperan al final de la investigación [diapo 47]. La categoría de 24 horas se reserva para los 22 eventos que se notifican desde la confirmación. La vía centinela es semanal y solo para los cuatro eventos definidos. Exigir la identificación del agente retrasa una notificación que se activa ante la sospecha. Un brote es un evento de notificación obligatoria aunque no corresponda a una ENO individual.",
+      "tipo": "directa",
+      "tags": [
+        "integrador",
+        "brote",
+        "eta"
+      ],
+      "dificultad": "facil",
+      "fuente": "Guía C2 §8"
+    },
+    {
+      "id": "c2-42",
+      "enunciado": "Señale cuál(es) de las siguientes afirmaciones que cruzan las tres clases es/son correcta(s).  I) Los determinantes sociales son objeto de la promoción y componente del DSS.  II) La participación comunitaria es estrategia de la promoción y base del diagnóstico participativo.  III) La vigilancia entrega datos que alimentan el DSS comunal.  IV) El DSS reemplaza a la vigilancia en la detección de brotes.",
+      "alternativas": [
+        "Solo II, III y IV",
+        "Solo I y II",
+        "Solo I y III",
+        "Solo I, II y III",
+        "Todas son correctas"
+      ],
+      "respuesta": 3,
+      "pista": "Busca el numeral que atribuye a un instrumento la función de otro: la detección de brotes tiene un dueño claro.",
+      "argumento": "Valor de verdad de cada numeral: I) VERDADERO. Los determinantes sociales son el objeto de la promoción y, a la vez, el componente 2 del DSS [diapo 5, 17]. II) VERDADERO. La participación comunitaria es una de las tres estrategias de la promoción y la base metodológica del diagnóstico participativo [diapo 14, 16]. III) VERDADERO. La vigilancia entrega datos de morbilidad y brotes que alimentan el diagnóstico comunal [diapo 6]. IV) FALSO. El DSS y la vigilancia son funciones complementarias: la vigilancia detecta el brote y el DSS lo interpreta en el contexto del territorio, sin sustituirse.",
+      "tipo": "suficiencia",
+      "tags": [
+        "integrador",
+        "determinantes",
+        "participacion"
+      ],
+      "dificultad": "media",
+      "fuente": "Guía C2 §1"
+    },
+    {
+      "id": "c2-43",
+      "enunciado": "Señale cuál(es) de las siguientes afirmaciones sobre la respuesta ante un caso sospechoso de sarampión es/son correcta(s).  I) Se notifica de inmediato, sin esperar la confirmación.  II) Corresponden el bloqueo y la vacunación de contactos.  III) Se espera el resultado del ISP antes de notificar.  IV) Un solo caso basta para considerarlo brote.",
+      "alternativas": [
+        "Solo I y II",
+        "Solo I y IV",
+        "Solo I, II y IV",
+        "Solo II, III y IV",
+        "Todas son correctas"
+      ],
+      "respuesta": 2,
+      "pista": "El sarampión está en eliminación: piensa en qué implica eso para el plazo, para los contactos y para el número de casos que activa la alarma.",
+      "argumento": "Valor de verdad de cada numeral: I) VERDADERO. El sarampión es un evento de notificación inmediata, que se activa ante la sospecha clínica sin esperar la confirmación [diapo 25, 59]. II) VERDADERO. Al ser una enfermedad en eliminación, un caso sospechoso activa bloqueo y vacunación de contactos [diapo 55-56]. III) FALSO. Esperar el resultado del ISP antes de notificar contradice el sentido de la notificación inmediata. IV) VERDADERO. Un solo caso basta para considerarlo brote en sarampión y poliomielitis [diapo 47].",
+      "tipo": "suficiencia",
+      "tags": [
+        "integrador",
+        "sarampion",
+        "brote"
+      ],
+      "dificultad": "dificil",
+      "fuente": "Guía C2 §8"
+    },
+    {
+      "id": "c2-44",
+      "enunciado": "¿Cuál de las siguientes afirmaciones sobre el uso de la información en salud pública es correcta?",
+      "alternativas": [
+        "La notificación es responsabilidad del establecimiento",
+        "Un dato que no se analiza ni se usa no es vigilancia",
+        "El DSS y la vigilancia son sistemas independientes",
+        "Los registros administrativos bastan para priorizar",
+        "Ninguna de las anteriores"
+      ],
+      "respuesta": 1,
+      "pista": "Vuelve a la idea que ordena toda la clase de vigilancia: la información existe para decidir, y eso también vale para el diagnóstico.",
+      "argumento": "La vigilancia es información para la acción: si el dato no se analiza ni se usa para decidir, es solo un registro [diapo 5]. El DSS y la vigilancia no son sistemas independientes, porque la vigilancia aporta datos al diagnóstico y este orienta la priorización [diapo 6]. La notificación es responsabilidad personal del médico, no del establecimiento, aunque el director vele por ella [diapo 32]. Los registros administrativos dan magnitud, pero por sí solos no permiten priorizar: requieren encuestas y diagnóstico participativo [diapo 6]. Como la primera afirmación es verdadera, ninguna de las anteriores es falsa.",
+      "tipo": "todas-ninguna",
+      "tags": [
+        "integrador",
+        "informacion",
+        "accion"
+      ],
+      "dificultad": "media",
+      "fuente": "Guía C2 §1"
+    },
+    {
+      "id": "c2-45",
+      "enunciado": "Respecto del abordaje de las enfermedades crónicas no transmisibles, ¿cuál de las siguientes afirmaciones es correcta?",
+      "alternativas": [
+        "Se vigilan con encuestas y estadísticas vitales",
+        "Se vigilan con notificación inmediata en EPIVIGILA",
+        "Su vigilancia mide casos individuales en horas",
+        "Se abordan solo con acciones del sector salud",
+        "Ninguna de las anteriores"
+      ],
+      "respuesta": 0,
+      "pista": "Piensa en las fuentes de la vigilancia de ECNT y en la escala temporal: no se parece a la de una enfermedad transmisible.",
+      "argumento": "Las ECNT se vigilan con encuestas poblacionales como la ENS y la ENCAVI, con estadísticas vitales del DEIS, con registros de cáncer y egresos, y con programas como el PSCV [diapo 43]. La notificación inmediata en EPIVIGILA corresponde a las enfermedades transmisibles, no a las crónicas. La vigilancia de ECNT mide factores de riesgo, prevalencia y mortalidad en series de años, no casos individuales en horas [diapo 44-45]. El abordaje requiere políticas, programas y regulación intersectorial, como el etiquetado, y no solo acciones del sector salud. Por eso la primera afirmación es la única verdadera.",
+      "tipo": "todas-ninguna",
+      "tags": [
+        "integrador",
+        "ecnt",
+        "encuestas"
+      ],
+      "dificultad": "dificil",
+      "fuente": "Guía C2 §13"
+    }
+  ]
+}
