@@ -991,6 +991,960 @@
       ],
       "dificultad": "dificil",
       "fuente": "Guía C2 §13"
+    },
+    {
+      "id": "c2-46",
+      "enunciado": "En una comuna, los casos de tuberculosis aumentaron de 60 a 80 entre 2024 y 2026, mientras la población creció de 30.000 a 50.000 habitantes. ¿Qué concluye el análisis correcto de esos datos?",
+      "alternativas": [
+        "Que la tasa de tuberculosis se duplicó en el período",
+        "Que el riesgo relativo de tuberculosis disminuyó",
+        "Que el riesgo absoluto de tuberculosis aumentó",
+        "Que la incidencia se mantuvo constante en el período",
+        "Que el número absoluto de casos nuevos se redujo"
+      ],
+      "respuesta": 1,
+      "pista": "Antes de comparar los casos, relacione cada cifra con la población de la que proviene y observe qué pasó con el cociente.",
+      "argumento": "El cálculo correcto relaciona casos con población: 60/30.000 = 0,0020, es decir 20 por 10.000 en 2024, y 80/50.000 = 0,0016, es decir 16 por 10.000 en 2026; la tasa bajó aunque los casos absolutos subieran, porque la población creció más que los casos [diapo 36-40]. Los números absolutos dimensionan el evento, pero no permiten inferir riesgo [diapo 33, 35]. La opción del riesgo absoluto aumentado confunde el alza de casos con un alza de riesgo; la de incidencia constante ignora el cambio del denominador; la de casos nuevos reducidos es falsa, porque subieron de 60 a 80; la de tasa duplicada invierte la lectura, ya que la tasa disminuyó.",
+      "tipo": "directa",
+      "tags": [
+        "indicadores",
+        "numeros-absolutos",
+        "tasas"
+      ],
+      "dificultad": "media",
+      "fuente": "Guía C2 §3"
+    },
+    {
+      "id": "c2-47",
+      "enunciado": "Según el material de la clase, ¿cuál de los siguientes tipos de medida es el único que permite cuantificar el riesgo de un evento en salud?",
+      "alternativas": [
+        "Los números absolutos de casos",
+        "Las tasas de incidencia y de mortalidad",
+        "Las razones entre dos cantidades",
+        "Las proporciones calculadas sobre el total",
+        "Los porcentajes acumulados del total"
+      ],
+      "respuesta": 1,
+      "pista": "Distinga las medidas que describen una parte del total de aquellas que incorporan el tiempo y la población en riesgo.",
+      "argumento": "El material es explícito: solamente las tasas miden riesgos [diapo 108]. Las razones o índices son cuocientes entre cantidades de igual o distinta naturaleza y no incorporan población a riesgo [diapo 76]; las proporciones y los porcentajes describen una parte del total y su valor es inferior a la unidad [diapo 45]; los números absolutos solo dimensionan el evento y no permiten inferir riesgo [diapo 35]. Ninguna de esas cuatro medidas cuantifica riesgo, aunque todas sean útiles para describir.",
+      "tipo": "directa",
+      "tags": [
+        "indicadores",
+        "tasas"
+      ],
+      "dificultad": "facil",
+      "fuente": "Guía C2 §4"
+    },
+    {
+      "id": "c2-48",
+      "enunciado": "Al calcular la razón de mortalidad materna, el material indica que la base de multiplicación habitual es:",
+      "alternativas": [
+        "1.000",
+        "100.000",
+        "100",
+        "1.000.000",
+        "10.000"
+      ],
+      "respuesta": 4,
+      "pista": "Recuerde que el material asigna una base distinta a las tasas brutas, a la mortalidad materna y a las tasas chicas.",
+      "argumento": "El material ordena las bases así: tasas brutas por 1.000, mortalidad materna por 10.000 y tasas chicas por 100.000 [diapo 108]. Por eso 10.000 es la base de la mortalidad materna. La base 1.000 corresponde a las tasas brutas, como la mortalidad general [diapo 54, 109]; 100.000 corresponde a las tasas chicas [diapo 108]; 100 es la base del porcentaje y no se usa para mortalidad materna [diapo 44]; 1.000.000 no aparece como base en el material.",
+      "tipo": "directa",
+      "tags": [
+        "indicadores",
+        "tasas",
+        "mortalidad-materna"
+      ],
+      "dificultad": "facil",
+      "fuente": "Guía C2 §4"
+    },
+    {
+      "id": "c2-49",
+      "enunciado": "En Chile se registran 1.683 muertes de menores de 1 año y 245.406 nacidos vivos en un año. ¿Cuál es la tasa de mortalidad infantil?",
+      "alternativas": [
+        "6,9 por 1.000 nacidos vivos",
+        "0,7 por 1.000 nacidos vivos",
+        "13,6 por 1.000 nacidos vivos",
+        "68,5 por 1.000 nacidos vivos",
+        "1,7 por 1.000 nacidos vivos"
+      ],
+      "respuesta": 0,
+      "pista": "El numerador son las muertes del primer año y el denominador los nacidos vivos; revise qué base de multiplicación corresponde.",
+      "argumento": "La tasa de mortalidad infantil es muertos menores de 1 año sobre nacidos vivos en un año, multiplicada por una base; con los datos del material, 1.683/245.406 x 1.000 = 6,9 por 1.000 nacidos vivos [diapo 68-69]. La cifra 0,7 aparece si se omite la base o se usa 100; 13,6 es la tasa cruda de natalidad del mismo período, no la infantil [diapo 66]; 68,5 y 1,7 no se obtienen de la fórmula y confunden el orden de la división o la base.",
+      "tipo": "directa",
+      "tags": [
+        "indicadores",
+        "tasas",
+        "mortalidad-infantil"
+      ],
+      "dificultad": "media",
+      "fuente": "Guía C2 §4"
+    },
+    {
+      "id": "c2-50",
+      "enunciado": "Se sigue durante dos años a seis personas sanas y tres de ellas desarrollan la enfermedad. ¿Qué medida corresponde y cuál es su valor?",
+      "alternativas": [
+        "Incidencia acumulada de 50% en dos años",
+        "Densidad de incidencia de 50% por año",
+        "Incidencia acumulada de 33% en dos años",
+        "Densidad de incidencia de 3 casos por año",
+        "Prevalencia puntual de 50% al final del estudio"
+      ],
+      "respuesta": 0,
+      "pista": "Pregúntese si el denominador son las seis personas a riesgo o los años-persona aportados por ellas.",
+      "argumento": "Con seis individuos a riesgo seguidos dos años y tres casos nuevos, la incidencia acumulada es 3/6 = 50% en dos años, una proporción que siempre debe declararse con su período [diapo 83]. La densidad de incidencia se usa cuando los tiempos en riesgo difieren y su denominador son personas-tiempo, como en el ejemplo 5/90 = 0,056 año⁻¹ [diapo 85, 87]; por eso las opciones de densidad no corresponden a estos datos. El 33% usaría un denominador de nueve personas, inexistente; los 3 casos por año confunden el numerador con una tasa; la prevalencia puntual cuenta casos existentes, no casos nuevos, y no es la medida del ejemplo.",
+      "tipo": "directa",
+      "tags": [
+        "indicadores",
+        "incidencia"
+      ],
+      "dificultad": "media",
+      "fuente": "Guía C2 §6"
+    },
+    {
+      "id": "c2-51",
+      "enunciado": "En una enfermedad crónica, la incidencia se mantiene estable, pero un nuevo tratamiento prolonga la sobrevida de los enfermos. ¿Qué se espera de la prevalencia?",
+      "alternativas": [
+        "Se mantiene, porque la incidencia no cambia",
+        "Disminuye, porque aumenta la letalidad",
+        "Aumenta, porque la incidencia se duplica",
+        "Aumenta, porque la duración se prolonga",
+        "Disminuye, porque bajan los casos nuevos"
+      ],
+      "respuesta": 3,
+      "pista": "Recuerde la fórmula que relaciona prevalencia, incidencia y duración, y piense qué componente cambia con el tratamiento.",
+      "argumento": "La prevalencia se aproxima a incidencia por duración de la enfermedad; la incidencia la alimenta y la curación y la mortalidad la drenan [diapo 94-95]. Si la incidencia no cambia y el tratamiento alarga la sobrevida, la duración aumenta y la prevalencia sube. La opción de disminución por menos casos nuevos es falsa, porque la incidencia se mantiene; la de prevalencia constante ignora el efecto de la duración; la de disminución por mayor letalidad contradice el enunciado, ya que la sobrevida aumenta; la de aumento por incidencia duplicada atribuye el cambio a un componente que no varió.",
+      "tipo": "directa",
+      "tags": [
+        "indicadores",
+        "prevalencia"
+      ],
+      "dificultad": "dificil",
+      "fuente": "Guía C2 §7"
+    },
+    {
+      "id": "c2-52",
+      "enunciado": "La letalidad por SIDA en Chile cayó de 66,6% en 1984 a 13,1% en 2003. ¿Qué mide ese indicador?",
+      "alternativas": [
+        "La prevalencia de SIDA en ese período",
+        "La proporción de enfermos que fallece",
+        "El riesgo de morir en la población general",
+        "La proporción de muertes por SIDA en el total",
+        "La incidencia de SIDA en la población"
+      ],
+      "respuesta": 1,
+      "pista": "El denominador de este indicador son las personas que tienen la enfermedad, no la población total.",
+      "argumento": "La letalidad es la mortalidad relacionada con igual patología, es decir, la proporción de personas con la enfermedad que fallece por ella; por eso es propia de una patología específica y mejora con el tratamiento, como muestra la caída del SIDA [diapo 98-99]. El riesgo de morir en la población general es la mortalidad general, que se calcula sobre el total de habitantes [diapo 109]; la proporción de muertes por SIDA en el total es una importancia relativa, no letalidad; la incidencia cuenta casos nuevos y la prevalencia casos existentes, y ninguna de las dos usa el fallecimiento como numerador [diapo 79, 89].",
+      "tipo": "directa",
+      "tags": [
+        "indicadores",
+        "letalidad"
+      ],
+      "dificultad": "media",
+      "fuente": "Guía C2 §8"
+    },
+    {
+      "id": "c2-53",
+      "enunciado": "Se mide la glicemia a adultos con factores de riesgo para detectar diabetes en fase asintomática y tratarla precozmente. ¿Qué nivel de prevención se aplica?",
+      "alternativas": [
+        "Promoción de la salud",
+        "Prevención secundaria",
+        "Prevención primaria",
+        "Prevención terciaria",
+        "Prevención cuaternaria"
+      ],
+      "respuesta": 1,
+      "pista": "Ubique la acción en la historia natural: no evita el factor de riesgo, sino que busca un diagnóstico temprano.",
+      "argumento": "La prevención secundaria actúa mediante el diagnóstico precoz para detectar y tratar tempranamente la enfermedad [diapo 102]. La primaria actúa sobre el factor de riesgo en el sano y evita que la enfermedad aparezca; la terciaria corresponde al tratamiento y la rehabilitación para reducir secuelas; la cuaternaria actúa sobre los efectos del sistema de salud; la promoción es la base transversal del esquema y no un nivel de detección. El tamizaje descrito ya busca enfermedad establecida en fase asintomática, por lo que es secundaria.",
+      "tipo": "directa",
+      "tags": [
+        "indicadores",
+        "prevencion"
+      ],
+      "dificultad": "facil",
+      "fuente": "Guía C2 §9"
+    },
+    {
+      "id": "c2-54",
+      "enunciado": "Señale cuál(es) de las siguientes afirmaciones sobre las tasas es/son correcta(s).  I) Toda tasa debe declararse con tiempo, lugar y persona.  II) Las tasas brutas se amplifican habitualmente por 1.000.  III) Las proporciones permiten inferir riesgo igual que las tasas.  IV) La mortalidad materna se amplifica habitualmente por 10.000.",
+      "alternativas": [
+        "Solo I y II",
+        "Solo II y IV",
+        "Solo I, III y IV",
+        "Todas son correctas",
+        "Solo I, II y IV"
+      ],
+      "respuesta": 4,
+      "pista": "Revise cada numeral por separado: uno de ellos atribuye a las proporciones una propiedad que el material reserva solo a las tasas.",
+      "argumento": "I es verdadera: toda tasa debe referirse al momento en que se calcula, al grupo humano y al lugar, es decir, tiempo, lugar y persona [diapo 61]. II es verdadera: las tasas brutas se multiplican por 1.000 [diapo 108]. III es falsa: solamente las tasas miden riesgos; las proporciones describen una parte del total [diapo 45, 108]. IV es verdadera: la mortalidad materna usa base 10.000 [diapo 108]. Por eso la respuesta es solo I, II y IV. La opción solo I y II omite el numeral IV, que es verdadero; solo II y IV omite el I; solo I, III y IV incluye el numeral III falso; todas son correctas incluye también el III falso.",
+      "tipo": "suficiencia",
+      "tags": [
+        "indicadores",
+        "tasas"
+      ],
+      "dificultad": "media",
+      "fuente": "Guía C2 §4"
+    },
+    {
+      "id": "c2-55",
+      "enunciado": "Señale cuál(es) de las siguientes afirmaciones sobre prevalencia e incidencia es/son correcta(s).  I) La prevalencia incluye casos antiguos y nuevos.  II) La incidencia requiere seguimiento en el tiempo.  III) La prevalencia es la mejor medida para enfermedades agudas.  IV) La prevalencia se aproxima a incidencia por duración.",
+      "alternativas": [
+        "Solo I, II y III",
+        "Todas son correctas",
+        "Solo I, II y IV",
+        "Solo I y IV",
+        "Solo II y III"
+      ],
+      "respuesta": 2,
+      "pista": "Compare los numeradores de ambas medidas y recuerde para qué tipo de enfermedad se recomienda cada una.",
+      "argumento": "I es verdadera: la prevalencia cuenta casos antiguos y nuevos [diapo 89, 97]. II es verdadera: la incidencia solo cuenta casos nuevos y necesita seguimiento en el tiempo [diapo 97]. III es falsa: la prevalencia es poco útil para enfermedades agudas y se prefiere para estimar la carga de enfermedades crónicas [diapo 97]. IV es verdadera: prevalencia = incidencia por duración [diapo 95]. Por eso corresponde solo I, II y IV. Solo I y IV omite el numeral II verdadero; solo II y III incluye el III falso y omite el I; solo I, II y III incluye el III falso; todas son correctas incluye el III falso.",
+      "tipo": "suficiencia",
+      "tags": [
+        "indicadores",
+        "prevalencia-incidencia"
+      ],
+      "dificultad": "media",
+      "fuente": "Guía C2 §7"
+    },
+    {
+      "id": "c2-56",
+      "enunciado": "Señale cuál(es) de las siguientes afirmaciones sobre las medidas de incidencia es/son correcta(s).  I) La incidencia acumulada es una proporción que mide riesgo.  II) La densidad de incidencia mide la velocidad de aparición de casos.  III) La densidad de incidencia usa personas-tiempo en el denominador.  IV) La incidencia acumulada puede calcularse sin definir un período.",
+      "alternativas": [
+        "Solo I, III y IV",
+        "Todas son correctas",
+        "Solo I, II y III",
+        "Solo I y II",
+        "Solo II y III"
+      ],
+      "respuesta": 2,
+      "pista": "Distinga riesgo de velocidad y recuerde que una proporción de incidencia siempre se declara con su período.",
+      "argumento": "I es verdadera: la incidencia acumulada es una proporción que expresa el riesgo del suceso [diapo 82]. II es verdadera: la densidad de incidencia mide la velocidad de aparición de casos respecto del tamaño de la población [diapo 82]. III es verdadera: cuando los tiempos de observación difieren, el denominador son las personas-tiempo en riesgo, como en 5/90 años-persona [diapo 85, 87]. IV es falsa: la incidencia acumulada siempre debe declararse con su período, por ejemplo 50% en dos años [diapo 83]. Por eso la respuesta es solo I, II y III. Las opciones que excluyen I o II omiten numerales verdaderos, y solo I, III y IV incluye el IV falso.",
+      "tipo": "suficiencia",
+      "tags": [
+        "indicadores",
+        "incidencia"
+      ],
+      "dificultad": "media",
+      "fuente": "Guía C2 §6"
+    },
+    {
+      "id": "c2-57",
+      "enunciado": "Señale cuál(es) de las siguientes afirmaciones sobre la estructura de la población es/son correcta(s).  I) El índice de masculinidad se calcula como hombres sobre mujeres por 100.  II) Una base ancha y una cumbre angosta caracterizan a una población joven.  III) El índice de juventud mide la proporción de ancianos sobre el total.  IV) Chile en 1970 correspondía a una población en transición.",
+      "alternativas": [
+        "Solo I y III",
+        "Solo II y IV",
+        "Solo III y IV",
+        "Todas son correctas",
+        "Solo I, II y IV"
+      ],
+      "respuesta": 4,
+      "pista": "Recuerde qué grupo etario mide cada índice y qué forma de pirámide se asocia a cada etapa demográfica.",
+      "argumento": "I es verdadera: el índice de masculinidad es (número de hombres / número de mujeres) x 100 [diapo 76]. II es verdadera: la pirámide de población joven tiene base ancha y marcado angostamiento hacia la cumbre, por alta natalidad y mortalidad [diapo 77]. III es falsa: el índice de juventud mide cuántos jóvenes hay respecto de la población total; el que mide ancianos es el índice de vejez [diapo 74]. IV es verdadera: Chile en 1970 se presenta como población en transición, con rectángulos de primeras edades menores que los siguientes [diapo 77]. Por eso corresponde solo I, II y IV. Solo I y III incluye el III falso; solo II y IV omite el I verdadero; solo III y IV incluye el III falso y omite los dos primeros; todas incluye el III falso.",
+      "tipo": "suficiencia",
+      "tags": [
+        "indicadores",
+        "estructura-poblacion"
+      ],
+      "dificultad": "dificil",
+      "fuente": "Guía C2 §5"
+    },
+    {
+      "id": "c2-58",
+      "enunciado": "Respecto del uso de números absolutos en epidemiología, ¿cuál de las siguientes afirmaciones es correcta?",
+      "alternativas": [
+        "Ninguna de las anteriores es correcta",
+        "Solo dimensionan el evento, sin medir riesgo",
+        "Permiten calcular el riesgo en poblaciones grandes",
+        "Equivalen a una tasa cuando se anualizan",
+        "Comparan poblaciones de distinto tamaño"
+      ],
+      "respuesta": 1,
+      "pista": "Piense si un recuento de casos, por sí solo, dice algo sobre la probabilidad de enfermar.",
+      "argumento": "Los números absolutos solo dimensionan un evento en términos absolutos y no permiten inferir riesgo, porque no se relacionan con el tamaño de la población de la que provienen [diapo 33, 35]. La afirmación de que permiten calcular riesgo en poblaciones grandes es falsa: el tamaño no reemplaza la relación con el denominador. La de que equivalen a una tasa al anualizarse es falsa: una tasa exige numerador, denominador y base, no solo un período. La de que comparan poblaciones de distinto tamaño es falsa: para compararlas hay que transformar los absolutos en tasas, razones o proporciones [diapo 33]. Por eso ninguna de las anteriores es correcta no aplica: la primera opción es verdadera.",
+      "tipo": "todas-ninguna",
+      "tags": [
+        "indicadores",
+        "numeros-absolutos"
+      ],
+      "dificultad": "facil",
+      "fuente": "Guía C2 §3"
+    },
+    {
+      "id": "c2-59",
+      "enunciado": "Respecto de la interpretación de las tasas, ¿cuál de las siguientes afirmaciones es correcta?",
+      "alternativas": [
+        "El numerador de una tasa es la población",
+        "Las tasas no requieren declarar el lugar",
+        "Todas las anteriores son correctas",
+        "Una TMI baja indica mejor nivel de vida",
+        "Una tasa bruta compara grupos de edad"
+      ],
+      "respuesta": 3,
+      "pista": "Recuerde qué indicador se usa como medida del nivel de vida y qué elementos debe declarar toda tasa.",
+      "argumento": "La tasa de mortalidad infantil es uno de los indicadores de nivel de vida más usados: cuanto menor es, mejores son el desarrollo o las prestaciones sanitarias de la población [diapo 71]. La afirmación de que una tasa bruta compara grupos de edad es falsa, porque la bruta mide riesgos globales y la que considera edad es la específica [diapo 54, 67]. La de que el numerador es la población es falsa: el numerador son los eventos y el denominador la población [diapo 108]. La de que no requieren declarar el lugar es falsa: toda tasa debe declararse con tiempo, lugar y persona [diapo 61]. Por eso todas las anteriores son correctas es falsa.",
+      "tipo": "todas-ninguna",
+      "tags": [
+        "indicadores",
+        "tasas"
+      ],
+      "dificultad": "facil",
+      "fuente": "Guía C2 §4"
+    },
+    {
+      "id": "c2-60",
+      "enunciado": "Respecto de la letalidad, ¿cuál de las siguientes afirmaciones es correcta?",
+      "alternativas": [
+        "Mide la gravedad de una patología específica",
+        "Equivale a la mortalidad general de la población",
+        "Se calcula con casos nuevos sobre la población",
+        "Aumenta siempre al mejorar el tratamiento",
+        "Ninguna de las anteriores es correcta"
+      ],
+      "respuesta": 0,
+      "pista": "Fíjese en cuál es el denominador de la letalidad y qué pasó con la letalidad del SIDA entre 1984 y 2003.",
+      "argumento": "La letalidad es la mortalidad relacionada con igual patología, de modo que mide la gravedad de una enfermedad específica y mejora con el tratamiento, como la caída del SIDA de 66,6% a 13,1% [diapo 98-99]. No equivale a la mortalidad general, que se calcula sobre toda la población [diapo 109]. No se calcula con casos nuevos sobre la población: esa es la forma de la incidencia [diapo 79]. No aumenta al mejorar el tratamiento, sino que disminuye, como muestra el ejemplo del SIDA. Por eso la opción de ninguna de las anteriores es incorrecta: la primera afirmación es verdadera.",
+      "tipo": "todas-ninguna",
+      "tags": [
+        "indicadores",
+        "letalidad"
+      ],
+      "dificultad": "media",
+      "fuente": "Guía C2 §8"
+    },
+    {
+      "id": "c2-61",
+      "enunciado": "Un estudio en el que el investigador no asigna la exposición y no incluye grupo de comparación se clasifica como:",
+      "alternativas": [
+        "Estudio analítico observacional",
+        "Estudio experimental controlado",
+        "Estudio cuasiexperimental",
+        "Ensayo de campo comunitario",
+        "Estudio descriptivo simple"
+      ],
+      "respuesta": 4,
+      "pista": "Aplique las dos preguntas de clasificación: una decide si es experimental y la otra si es analítico.",
+      "argumento": "El material clasifica con dos preguntas: si el investigador asigna la exposición, el estudio es experimental y, si no la asigna, es observacional; si hay grupo de comparación, es analítico, y si no lo hay, es descriptivo [diapo 4]. Aquí no hay asignación ni comparación, por lo que es descriptivo. Un estudio analítico observacional requiere comparación de grupos, aunque no asigne la exposición. El experimental controlado y el cuasiexperimental implican intervención del investigador. El ensayo de campo es un tipo de experimental y, además, asigna la exposición [diapo 25].",
+      "tipo": "directa",
+      "tags": [
+        "disenos",
+        "clasificacion"
+      ],
+      "dificultad": "facil",
+      "fuente": "Guía C2 §2"
+    },
+    {
+      "id": "c2-62",
+      "enunciado": "En 1981, el Boletín Semanal de los CDC describió a cinco hombres jóvenes previamente sanos de Los Ángeles con neumonía por Pneumocystis. ¿Qué diseño fue y qué permitió?",
+      "alternativas": [
+        "Estudio ecológico; comparó poblaciones enteras",
+        "Transversal; estimó la prevalencia del cuadro",
+        "Cohorte; siguió a los expuestos en el tiempo",
+        "Ensayo clínico; evaluó un tratamiento",
+        "Serie de casos; alertó de una enfermedad nueva"
+      ],
+      "respuesta": 4,
+      "pista": "Piense cuántos pacientes se describen, si había grupo de comparación y qué se puede hacer con esos datos.",
+      "argumento": "La serie de casos agrupa varios pacientes con el mismo cuadro y lo que tienen en común; su fortaleza es detectar enfermedades nuevas o efectos adversos de forma rápida, y su límite es que, sin grupo de comparación ni denominador, no permite calcular tasas [diapo 6]. El reporte de 1981 con cinco hombres jóvenes previamente sanos y neumonía por Pneumocystis es el ejemplo clásico de esa función [diapo 5-6]. Un estudio ecológico compara grupos con datos agregados; un transversal mide prevalencia en una muestra; una cohorte sigue expuestos y no expuestos; un ensayo clínico asigna una intervención. Ninguno de esos rasgos está en el relato.",
+      "tipo": "directa",
+      "tags": [
+        "disenos",
+        "serie-de-casos",
+        "vih"
+      ],
+      "dificultad": "facil",
+      "fuente": "Guía C2 §3"
+    },
+    {
+      "id": "c2-63",
+      "enunciado": "Un estudio muestra que los países con mayor consumo de chocolate tienen más premios Nobel. Si se concluye que comer chocolate hace ganar premios, ¿qué error se comete?",
+      "alternativas": [
+        "Confusión por indicación",
+        "Error de clasificación",
+        "Falacia ecológica",
+        "Sesgo de prevalencia",
+        "Sesgo de memoria"
+      ],
+      "respuesta": 2,
+      "pista": "La comparación es entre países, no entre personas: pregúntese si el hallazgo grupal se puede trasladar a cada individuo.",
+      "argumento": "El estudio ecológico compara poblaciones y su riesgo propio es la falacia ecológica: una asociación observada entre grupos puede no existir en las personas, porque lo cierto para la población no es necesariamente cierto para el individuo [diapo 8]. El ejemplo del chocolate y los premios Nobel ilustra exactamente eso: no sabemos si quienes comen chocolate son quienes ganan el premio [diapo 7-8]. El sesgo de prevalencia y el de memoria son problemas del transversal y del caso-control, respectivamente; la confusión por indicación y el error de clasificación no son el nombre que el material da a este fenómeno.",
+      "tipo": "directa",
+      "tags": [
+        "disenos",
+        "ecologicos",
+        "falacia"
+      ],
+      "dificultad": "facil",
+      "fuente": "Guía C2 §4"
+    },
+    {
+      "id": "c2-64",
+      "enunciado": "En un estudio transversal sobre infarto, los pacientes que fallecieron antes de la medición no aparecen en la muestra. ¿Qué límite del diseño ilustra esta situación?",
+      "alternativas": [
+        "Pérdida de seguimiento",
+        "Sesgo de prevalencia",
+        "Falacia ecológica",
+        "Sesgo de memoria",
+        "Falta de aleatorización"
+      ],
+      "respuesta": 1,
+      "pista": "Pregúntese quiénes son los que quedan disponibles para ser medidos en una fotografía tomada hoy.",
+      "argumento": "El sesgo de prevalencia consiste en que solo vemos a quienes siguen enfermos el día de la medición, es decir, a los sobrevivientes; en un estudio de infarto, los que murieron no aparecen en la foto, y eso puede hacer parecer protector un factor que solo alarga la enfermedad [diapo 16]. La falacia ecológica pertenece a los estudios de grupos, no al transversal individual. El sesgo de memoria es propio del caso-control retrospectivo. La falta de aleatorización y la pérdida de seguimiento no describen el problema: el transversal no sigue a los sujetos y su muestra se selecciona sin conocer exposición ni enfermedad [diapo 12].",
+      "tipo": "directa",
+      "tags": [
+        "disenos",
+        "transversal",
+        "sesgos"
+      ],
+      "dificultad": "media",
+      "fuente": "Guía C2 §6"
+    },
+    {
+      "id": "c2-65",
+      "enunciado": "En el desarrollo de un fármaco, ¿qué fase del ensayo clínico evalúa la seguridad en pocos voluntarios, a menudo sanos?",
+      "alternativas": [
+        "Fase IV, de farmacovigilancia",
+        "Fase previa, de laboratorio",
+        "Fase I, de seguridad",
+        "Fase II, de eficacia y dosis",
+        "Fase III, comparativa"
+      ],
+      "respuesta": 2,
+      "pista": "Ordene las fases por tamaño y pregunta: primero seguridad, después dosis y eficacia, luego comparación y finalmente vigilancia en uso.",
+      "argumento": "La fase I pregunta si el fármaco es seguro y se realiza en pocos voluntarios, a menudo sanos [diapo 23]. La fase II evalúa si funciona y qué dosis, en cientos de pacientes; la fase III es el ensayo comparativo en miles de pacientes que sustenta la aprobación; la fase IV es la farmacovigilancia cuando el medicamento ya está en uso, para detectar efectos adversos raros [diapo 23]. La fase previa de laboratorio no es una de las cuatro fases del ensayo clínico descritas en el material.",
+      "tipo": "directa",
+      "tags": [
+        "disenos",
+        "experimental",
+        "fases"
+      ],
+      "dificultad": "facil",
+      "fuente": "Guía C2 §7"
+    },
+    {
+      "id": "c2-66",
+      "enunciado": "¿Cuál es la función principal de la aleatorización en un ensayo clínico?",
+      "alternativas": [
+        "Garantizar el ciego del investigador",
+        "Eliminar la necesidad de un placebo",
+        "Repartir la confusión entre los grupos",
+        "Aumentar el tamaño de la muestra estudiada",
+        "Evitar que el paciente abandone el estudio"
+      ],
+      "respuesta": 2,
+      "pista": "Piense qué problema resuelve asignar al azar, como lanzar una moneda, en lugar de dejar que el médico elija el tratamiento.",
+      "argumento": "La aleatorización asigna al azar y reparte por igual los factores de confusión, conocidos y desconocidos; el azar hace comparables los grupos [diapo 21]. No aumenta el tamaño muestral, que se define antes; no evita las pérdidas de seguimiento, que dependen del plan del estudio; no garantiza por sí sola el ciego, que es una herramienta distinta y se apoya en el placebo [diapo 21]; y no elimina la necesidad de un grupo control, porque el ensayo compara intervención con control o placebo [diapo 19].",
+      "tipo": "directa",
+      "tags": [
+        "disenos",
+        "experimental",
+        "aleatorizacion"
+      ],
+      "dificultad": "media",
+      "fuente": "Guía C2 §7"
+    },
+    {
+      "id": "c2-67",
+      "enunciado": "Se asigna al azar a comunidades completas para recibir fluoración del agua potable y se compara la caries dental. ¿Qué tipo de ensayo es?",
+      "alternativas": [
+        "Ensayo comunitario",
+        "Ensayo clínico",
+        "Ensayo de campo",
+        "Estudio ecológico",
+        "Cuasiexperimento"
+      ],
+      "respuesta": 0,
+      "pista": "Fíjese en la unidad que se asigna: no son pacientes ni personas sanas, sino comunidades enteras.",
+      "argumento": "El ensayo comunitario asigna comunidades y evalúa una intervención poblacional; el ejemplo del material es la fluoración del agua potable [diapo 25]. El ensayo clínico asigna pacientes para evaluar tratamientos; el ensayo de campo asigna personas sanas para evaluar prevención, como una vacuna [diapo 25]. El estudio ecológico también compara poblaciones, pero es observacional y no asigna la intervención [diapo 4, 8]. El cuasiexperimento no tiene asignación aleatoria, y aquí la asignación es al azar.",
+      "tipo": "directa",
+      "tags": [
+        "disenos",
+        "experimental",
+        "ensayo-comunitario"
+      ],
+      "dificultad": "media",
+      "fuente": "Guía C2 §7"
+    },
+    {
+      "id": "c2-68",
+      "enunciado": "Señale cuál(es) de las siguientes afirmaciones sobre los diseños es/son correcta(s).  I) El ensayo clínico pertenece a los diseños experimentales.  II) El transversal analítico es observacional y compara grupos.  III) El estudio ecológico analiza individuos.  IV) La serie de casos carece de grupo de comparación.",
+      "alternativas": [
+        "Solo II y IV",
+        "Solo I, III y IV",
+        "Todas son correctas",
+        "Solo I, II y IV",
+        "Solo I y II"
+      ],
+      "respuesta": 3,
+      "pista": "Distinga la unidad de análisis del estudio ecológico y recuerde qué convierte a un diseño en analítico.",
+      "argumento": "I es verdadera: los experimentales son ensayo clínico, ensayo de campo y ensayo comunitario [diapo 4]. II es verdadera: el transversal analítico es observacional y compara prevalencias entre grupos [diapo 4, 14]. III es falsa: el estudio ecológico tiene como unidad de análisis el grupo, no el individuo; compara países, regiones o comunas [diapo 8]. IV es verdadera: la serie de casos describe pacientes sin grupo de comparación y solo genera hipótesis [diapo 6]. Por eso corresponde solo I, II y IV. Solo I y II omite el IV verdadero; solo II y IV omite el I; solo I, III y IV incluye el III falso; todas incluye el III falso.",
+      "tipo": "suficiencia",
+      "tags": [
+        "disenos",
+        "clasificacion"
+      ],
+      "dificultad": "media",
+      "fuente": "Guía C2 §2"
+    },
+    {
+      "id": "c2-69",
+      "enunciado": "Señale cuál(es) de las siguientes afirmaciones sobre el estudio transversal es/son correcta(s).  I) Mide exposición y enfermedad en una sola ocasión.  II) Permite establecer qué ocurrió primero.  III) Estima la prevalencia y puede comparar grupos.  IV) Es la mejor opción para enfermedades raras.",
+      "alternativas": [
+        "Todas son correctas",
+        "Solo I y III",
+        "Solo I y II",
+        "Solo II y IV",
+        "Solo I, II y III"
+      ],
+      "respuesta": 1,
+      "pista": "Recuerde que el transversal es una fotografía y pregúntese qué información temporal entrega una fotografía.",
+      "argumento": "I es verdadera: el transversal mide exposición y enfermedad a la vez, en una sola medición [diapo 12]. II es falsa: al medirlas juntas no hay temporalidad y no se sabe cuál fue primero [diapo 16]. III es verdadera: su resultado es la prevalencia y, en su versión analítica, compara prevalencias entre grupos mediante la razón de prevalencias [diapo 12, 14]. IV es falsa: el transversal no sirve para enfermedades raras ni de corta duración [diapo 17]. Por eso la respuesta es solo I y III. Solo I y II incluye el II falso; solo II y IV incluye dos falsos; solo I, II y III incluye el II falso; todas incluye el II y el IV falsos.",
+      "tipo": "suficiencia",
+      "tags": [
+        "disenos",
+        "transversal"
+      ],
+      "dificultad": "media",
+      "fuente": "Guía C2 §5"
+    },
+    {
+      "id": "c2-70",
+      "enunciado": "Señale cuál(es) de las siguientes afirmaciones sobre los estudios experimentales es/son correcta(s).  I) Son siempre prospectivos.  II) El enmascaramiento evita que las expectativas influyan.  III) La fase IV detecta efectos adversos raros.  IV) La aleatorización reemplaza al grupo control.",
+      "alternativas": [
+        "Solo I y II",
+        "Solo II y III",
+        "Solo I, III y IV",
+        "Todas son correctas",
+        "Solo I, II y III"
+      ],
+      "respuesta": 4,
+      "pista": "Revise qué herramienta reparte la confusión y qué herramienta evita que saber el grupo cambie el resultado; no son la misma.",
+      "argumento": "I es verdadera: el experimental es siempre prospectivo, porque sigue a los grupos hacia el futuro [diapo 19]. II es verdadera: el enmascaramiento evita que saber qué grupo recibe qué cambie el resultado y se apoya en el placebo [diapo 21]. III es verdadera: la fase IV es la vigilancia del medicamento en uso y detecta efectos adversos raros, que solo aparecen en miles de usuarios [diapo 23]. IV es falsa: la aleatorización reparte la confusión, pero el ensayo sigue necesitando un grupo control o placebo con el que comparar [diapo 19]. Por eso corresponde solo I, II y III; las opciones que incluyen el IV suman un numeral falso, y las que excluyen I o II omiten verdaderos.",
+      "tipo": "suficiencia",
+      "tags": [
+        "disenos",
+        "experimental"
+      ],
+      "dificultad": "media",
+      "fuente": "Guía C2 §7"
+    },
+    {
+      "id": "c2-71",
+      "enunciado": "Respecto del estudio transversal, ¿cuál de las siguientes afirmaciones es correcta?",
+      "alternativas": [
+        "Es el mejor diseño para enfermedades raras",
+        "Requiere seguimiento de los participantes",
+        "Ninguna de las anteriores es correcta",
+        "Permite establecer la secuencia temporal",
+        "Mide incidencia y riesgo de enfermedad"
+      ],
+      "respuesta": 2,
+      "pista": "Revise una por una: piense en una fotografía tomada una sola vez y en lo que esa fotografía puede y no puede mostrar.",
+      "argumento": "Las cuatro primeras afirmaciones son falsas. El transversal no permite establecer la secuencia temporal, porque exposición y enfermedad se miden juntas y no se sabe cuál fue primero [diapo 16]. No mide incidencia ni riesgo: estima prevalencia y no mide incidencia [diapo 17]. No es el mejor diseño para enfermedades raras ni breves, precisamente porque no sirve para ellas [diapo 17]. No requiere seguimiento: se mide una sola vez y se selecciona a los participantes sin conocer su exposición ni su enfermedad [diapo 12]. Por eso la afirmación correcta es que ninguna de las anteriores lo es.",
+      "tipo": "todas-ninguna",
+      "tags": [
+        "disenos",
+        "transversal"
+      ],
+      "dificultad": "media",
+      "fuente": "Guía C2 §6"
+    },
+    {
+      "id": "c2-72",
+      "enunciado": "Respecto de los estudios ecológicos, ¿cuál de las siguientes afirmaciones es correcta?",
+      "alternativas": [
+        "Establecen causalidad sin riesgo de falacia",
+        "Requieren seguimiento de cada persona",
+        "Ninguna de las anteriores es correcta",
+        "Su unidad de análisis es el grupo o población",
+        "Comparan individuos dentro de una muestra"
+      ],
+      "respuesta": 3,
+      "pista": "Piense qué se compara cuando el estudio usa datos agregados de países, regiones o comunas.",
+      "argumento": "En el estudio ecológico la unidad de análisis es el grupo, no el individuo: se comparan poblaciones como países, regiones o comunas usando datos agregados disponibles [diapo 8]. Por eso es falsa la afirmación de que compara individuos dentro de una muestra. También es falsa la de que establece causalidad sin falacia: su riesgo propio es la falacia ecológica y muestra correlación, no causalidad [diapo 8-9]. Es falsa la de que requiere seguimiento de cada persona: usa estadísticas ya disponibles y no sigue individuos [diapo 8]. Y es falsa la de ninguna de las anteriores, porque la primera afirmación es verdadera.",
+      "tipo": "todas-ninguna",
+      "tags": [
+        "disenos",
+        "ecologicos"
+      ],
+      "dificultad": "facil",
+      "fuente": "Guía C2 §4"
+    },
+    {
+      "id": "c2-73",
+      "enunciado": "El diseño de casos y controles se clasifica, dentro de las investigaciones epidemiológicas, como:",
+      "alternativas": [
+        "Observacional, analítico y prospectivo",
+        "Experimental, descriptivo y retrospectivo",
+        "Observacional, analítico y retrospectivo",
+        "Experimental, analítico y prospectivo",
+        "Observacional, descriptivo y transversal"
+      ],
+      "respuesta": 2,
+      "pista": "Pregúntese si el investigador asigna la exposición, si compara grupos y hacia dónde mira en el tiempo.",
+      "argumento": "El material ubica los casos y controles entre los estudios observacionales, analíticos y retrospectivos, con selección de sujetos a partir del efecto [diapo 3]. No son experimentales, porque el investigador no asigna la exposición; no son descriptivos, porque comparan casos con controles; y no son prospectivos, porque parten de la enfermedad y miran hacia atrás buscando la exposición [diapo 12, 14]. Las otras opciones fallan en al menos uno de esos tres atributos.",
+      "tipo": "directa",
+      "tags": [
+        "casos-controles",
+        "clasificacion"
+      ],
+      "dificultad": "facil",
+      "fuente": "Guía C2 §1"
+    },
+    {
+      "id": "c2-74",
+      "enunciado": "En la tabla 2x2 de tabaquismo y enfermedad coronaria, los casos son 112 fumadores y 88 no fumadores, y los controles 176 fumadores y 224 no fumadores. ¿Cuál es el OR?",
+      "alternativas": [
+        "2,62",
+        "1,26",
+        "0,80",
+        "1,62",
+        "0,62"
+      ],
+      "respuesta": 3,
+      "pista": "Multiplique en cruz las casillas concordantes y divida por el producto de las discordantes.",
+      "argumento": "Con a = 112, b = 176, c = 88 y d = 224, el OR es (a x d)/(b x c) = (112 x 224)/(176 x 88) = 25.088/15.488 = 1,62 [diapo 14, 16]. Un valor 0,62 sugiere invertir el cociente; 2,62 y 1,26 corresponden a errores aritméticos en los productos cruzados; 0,80 no se obtiene de ninguna combinación correcta de las casillas. El resultado se interpreta como 1,62 veces más riesgo de enfermedad coronaria en los fumadores, con p = 0,05 [diapo 16, 21].",
+      "tipo": "directa",
+      "tags": [
+        "casos-controles",
+        "odds-ratio"
+      ],
+      "dificultad": "media",
+      "fuente": "Guía C2 §5"
+    },
+    {
+      "id": "c2-75",
+      "enunciado": "Un estudio de casos y controles obtiene un OR de 0,60 con p < 0,05 entre consumo de frutas y cáncer colorrectal. ¿Cómo se interpreta?",
+      "alternativas": [
+        "Asociación negativa, compatible con factor protector",
+        "Asociación positiva, compatible con factor de riesgo",
+        "Ausencia de asociación entre las variables",
+        "Error de cálculo, porque el OR no baja de 1",
+        "Asociación positiva, pero de magnitud débil"
+      ],
+      "respuesta": 0,
+      "pista": "Recuerde los tres rangos del OR en torno a la unidad y qué lado corresponde a protección.",
+      "argumento": "Un OR menor que 1 indica asociación negativa respecto del daño, es decir, compatible con factor protector; el material lo expresa como asociación (-) al daño [diapo 23]. Un OR mayor que 1 indicaría asociación positiva con el daño, no un valor bajo como 0,60. La ausencia de asociación corresponde al OR igual a 1, el punto medio. El OR sí puede ser menor que 1: de hecho, ese es el rango de protección, por lo que no hay error de cálculo. La última opción se contradice: 0,60 no es una asociación positiva.",
+      "tipo": "directa",
+      "tags": [
+        "casos-controles",
+        "interpretacion-or"
+      ],
+      "dificultad": "media",
+      "fuente": "Guía C2 §7"
+    },
+    {
+      "id": "c2-76",
+      "enunciado": "Además de la fuerza de la asociación del OR, ¿qué otros dos criterios de causalidad exige el material para validar el resultado?",
+      "alternativas": [
+        "Sensibilidad y especificidad del instrumento",
+        "Validez y confiabilidad del indicador usado",
+        "Incidencia y prevalencia del daño medido",
+        "Significación e intervalos de confianza",
+        "Aleatorización y enmascaramiento del estudio"
+      ],
+      "respuesta": 3,
+      "pista": "Recuerde la prueba de docimasia más usada y los dos límites que delimitan la dirección de la asociación.",
+      "argumento": "El material exige tres criterios: fuerza de la asociación, que es el valor intrínseco del OR; significación estadística de la distribución, con la prueba de docimasia más usada, el Ji² o X²; y cálculo de los límites de confianza, inferior y superior [diapo 21-22]. La aleatorización y el enmascaramiento son herramientas del ensayo, no criterios de validación del OR. Sensibilidad y especificidad son características de un indicador o prueba. Validez y confiabilidad también son atributos de indicadores. Incidencia y prevalencia son medidas de frecuencia, no criterios de causalidad.",
+      "tipo": "directa",
+      "tags": [
+        "casos-controles",
+        "causalidad"
+      ],
+      "dificultad": "media",
+      "fuente": "Guía C2 §7"
+    },
+    {
+      "id": "c2-77",
+      "enunciado": "¿Por qué el diseño de casos y controles no permite calcular directamente tasas de incidencia?",
+      "alternativas": [
+        "Porque falta el denominador poblacional",
+        "Porque la exposición se mide después del daño",
+        "Porque los casos son siempre prevalentes",
+        "Porque el OR no es un estadígrafo válido",
+        "Porque falta aleatorizar a los grupos"
+      ],
+      "respuesta": 0,
+      "pista": "Piense qué datos exige una tasa de incidencia y cuáles de ellos no se conocen cuando se selecciona por enfermedad.",
+      "argumento": "Al no disponer de un denominador, en casos y controles no se pueden calcular directamente tasas de ataque ni incidencia de la enfermedad en expuestos y no expuestos; por eso no permite calcular riesgos directos y se usa el OR [diapo 39]. Que la exposición se mida después del daño es cierto y explica el carácter retrospectivo, pero no es la razón del impedimento matemático. Los casos no son siempre prevalentes: pueden ser incidentes, y mezclarlos con prevalentes altera el OR [diapo 29]. El OR sí es un estadígrafo válido y es el que se usa [diapo 16]. La aleatorización es propia del ensayo, no un requisito del cálculo de tasas.",
+      "tipo": "directa",
+      "tags": [
+        "casos-controles",
+        "limites"
+      ],
+      "dificultad": "dificil",
+      "fuente": "Guía C2 §6"
+    },
+    {
+      "id": "c2-78",
+      "enunciado": "¿Qué consecuencia tiene aparear los controles por una variable, por ejemplo la edad?",
+      "alternativas": [
+        "Se pierde la significación estadística",
+        "Disminuye la validez del OR calculado",
+        "Se anula el estudio de esa variable",
+        "Aumenta el tamaño muestral necesario",
+        "Se duplica el sesgo de memoria"
+      ],
+      "respuesta": 2,
+      "pista": "Si todos los controles se igualan a los casos en una característica, ¿queda alguna diferencia que medir en esa característica?",
+      "argumento": "Al restringir los controles a una característica igual a la de los casos se anula la posibilidad de estudiar si esa característica es diferente en casos y controles [diapo 37]. El apareamiento no aumenta por sí mismo el tamaño muestral, que depende del diseño general; tampoco duplica el sesgo de memoria ni elimina la significación estadística. No disminuye la validez del OR: es una herramienta para acercar el diferencial de exposición, aunque se advierte que no se debe abusar de ella incluyendo más variables de las necesarias [diapo 33, 36].",
+      "tipo": "directa",
+      "tags": [
+        "casos-controles",
+        "matching"
+      ],
+      "dificultad": "dificil",
+      "fuente": "Guía C2 §9"
+    },
+    {
+      "id": "c2-79",
+      "enunciado": "Señale cuál(es) de las siguientes afirmaciones sobre los estudios de casos y controles es/son correcta(s).  I) Son útiles para enfermedades raras o de latencia larga.  II) Permiten calcular directamente la incidencia en expuestos.  III) El OR se calcula como (a x d) / (b x c).  IV) Son rápidos, baratos y sin problemas éticos.",
+      "alternativas": [
+        "Solo II y III",
+        "Solo I, II y III",
+        "Todas son correctas",
+        "Solo I, III y IV",
+        "Solo I y III"
+      ],
+      "respuesta": 3,
+      "pista": "Separe las ventajas del diseño de su limitación para calcular riesgos directos.",
+      "argumento": "I es verdadera: entre las ventajas está ser útil para enfermedades raras o de latencia larga [diapo 40]. II es falsa: al no tener denominador, el diseño no permite calcular directamente la tasa de incidencia en expuestos ni en no expuestos [diapo 39]. III es verdadera: el OR es el producto cruzado de las casillas concordantes sobre el de las discordantes, (a x d)/(b x c) [diapo 16]. IV es verdadera: entre sus ventajas están requerir menor muestra, ser rápidos y baratos y no tener problemas de ética [diapo 40]. Por eso corresponde solo I, III y IV. Solo I y III omite el IV verdadero; solo II y III incluye el II falso; solo I, II y III incluye el II falso; todas incluye el II falso.",
+      "tipo": "suficiencia",
+      "tags": [
+        "casos-controles",
+        "ventajas"
+      ],
+      "dificultad": "media",
+      "fuente": "Guía C2 §11"
+    },
+    {
+      "id": "c2-80",
+      "enunciado": "Señale cuál(es) de las siguientes afirmaciones sobre los sesgos de los casos y controles es/son correcta(s).  I) El sesgo del observador aparece cuando el investigador conoce la hipótesis.  II) El sesgo del observado hace que los casos den más detalles de su exposición.  III) El sesgo de admisión depende de las políticas de ingreso hospitalario.  IV) El apareamiento excesivo amplía las variables que se pueden estudiar.",
+      "alternativas": [
+        "Solo I, III y IV",
+        "Todas son correctas",
+        "Solo I, II y III",
+        "Solo I y II",
+        "Solo II y III"
+      ],
+      "respuesta": 2,
+      "pista": "Distinga quién sesga la información, el que pregunta o el que responde, y recuerde qué le hace el apareamiento a una variable.",
+      "argumento": "I es verdadera: si el investigador conoce la hipótesis, puede interrogar más detalladamente a los casos y detectar falsamente mayor exposición [diapo 31]. II es verdadera: los casos tienden a dar más detalles de sus fuentes de exposición que los controles, por deseo de ayudar o por haber pensado más en los factores [diapo 32]. III es verdadera: el sesgo de admisión se debe a que algunos hospitales tienen políticas de ingreso, por ejemplo cirróticos graves [diapo 42]. IV es falsa: el apareamiento excesivo no amplía lo estudiable; al igualar una característica se anula la posibilidad de estudiarla [diapo 37]. Por eso corresponde solo I, II y III; las opciones con IV incluyen un numeral falso.",
+      "tipo": "suficiencia",
+      "tags": [
+        "casos-controles",
+        "sesgos"
+      ],
+      "dificultad": "dificil",
+      "fuente": "Guía C2 §10"
+    },
+    {
+      "id": "c2-81",
+      "enunciado": "Respecto del Odds Ratio, ¿cuál de las siguientes afirmaciones es correcta?",
+      "alternativas": [
+        "Un OR de 1 indica ausencia de asociación",
+        "Un OR menor que 1 indica factor de riesgo",
+        "El OR se calcula como (b x c) / (a x d)",
+        "El OR permite calcular tasas de incidencia",
+        "Todas las anteriores son correctas"
+      ],
+      "respuesta": 0,
+      "pista": "Recuerde el punto medio de la escala del OR y qué ocurre con el numerador de la fórmula cuando no hay asociación.",
+      "argumento": "El OR igual a 1 es el valor de no asociación, el punto medio de la escala [diapo 23]. Un OR menor que 1 indica asociación negativa o factor protector, no factor de riesgo [diapo 23]. La fórmula correcta es (a x d)/(b x c), de modo que la opción con (b x c)/(a x d) la invierte [diapo 16]. El OR no permite calcular tasas de incidencia, porque el diseño carece de denominador [diapo 39]. Por eso todas las anteriores son correctas es falsa: solo la primera afirmación es verdadera.",
+      "tipo": "todas-ninguna",
+      "tags": [
+        "casos-controles",
+        "odds-ratio"
+      ],
+      "dificultad": "facil",
+      "fuente": "Guía C2 §7"
+    },
+    {
+      "id": "c2-82",
+      "enunciado": "Respecto de la selección de controles, ¿cuál de las siguientes afirmaciones es correcta?",
+      "alternativas": [
+        "Deben tener siempre la exposición de interés",
+        "Deben ser siempre pacientes hospitalizados",
+        "Ninguna de las anteriores es correcta",
+        "Deben venir de la población de los casos",
+        "Pueden ser enfermos de otra patología relacionada"
+      ],
+      "respuesta": 3,
+      "pista": "Piense qué población representa el grupo control y qué condiciones no debe tener alguien para servir como control.",
+      "argumento": "Los controles deben ser lo más representativos posible de la población de referencia; cuando se han tomado todos los casos de una comunidad, se recomienda una muestra representativa de la población donde se originaron los casos [diapo 30-31]. No pueden ser enfermos de otra patología relacionada, porque no basta con ser no enfermo del daño: un diabético, obeso o hipertenso con glicemia normal no sirve como control [diapo 38]. No deben tener siempre la exposición: se supone que son los no expuestos y lo que interesa es el diferencial de exposición [diapo 30]. No se eligen después de conocer la exposición, porque la selección no debe depender de ella. Por eso ninguna de las anteriores es falsa: la primera es correcta.",
+      "tipo": "todas-ninguna",
+      "tags": [
+        "casos-controles",
+        "seleccion-controles"
+      ],
+      "dificultad": "media",
+      "fuente": "Guía C2 §3"
+    },
+    {
+      "id": "c2-83",
+      "enunciado": "Un estudio identifica a los sujetos según la presencia o ausencia de una exposición, verifica que estén libres de la enfermedad y los sigue en el tiempo. ¿Qué diseño es?",
+      "alternativas": [
+        "Estudio ecológico",
+        "Cohorte prospectiva",
+        "Casos y controles",
+        "Estudio transversal",
+        "Ensayo comunitario"
+      ],
+      "respuesta": 1,
+      "pista": "Fíjese en el punto de partida: aquí se parte de la exposición y se espera la aparición del efecto.",
+      "argumento": "El diseño de cohorte parte de la causa o exposición en busca del efecto, identifica a los individuos por presencia o ausencia de exposición, exige que estén libres de la enfermedad al inicio y los sigue en el tiempo [diapo 5, 16]. El caso-control parte del efecto y mira hacia atrás; el transversal mide una sola vez, sin seguimiento; el ensayo comunitario asigna la intervención, mientras aquí solo se observa; el ecológico compara grupos con datos agregados y no sigue individuos [diapo 8, 12]. Por eso corresponde a una cohorte.",
+      "tipo": "directa",
+      "tags": [
+        "cohortes",
+        "definicion"
+      ],
+      "dificultad": "facil",
+      "fuente": "Guía C2 §3"
+    },
+    {
+      "id": "c2-84",
+      "enunciado": "En una cohorte con expuestos y no expuestos seguidos en el tiempo, ¿cómo se calcula el riesgo relativo?",
+      "alternativas": [
+        "Incidencia en no expuestos sobre expuestos",
+        "Casos expuestos sobre el total de expuestos",
+        "Odds de expuestos sobre odds de no expuestos",
+        "Prevalencia en casos sobre la de controles",
+        "Incidencia en expuestos sobre no expuestos"
+      ],
+      "respuesta": 4,
+      "pista": "El numerador y el denominador son dos incidencias: una por grupo de exposición.",
+      "argumento": "En la tabla 2x2 de la cohorte, la incidencia en expuestos es a/(a+b) y la incidencia en no expuestos es c/(c+d); el riesgo relativo es el cociente entre ambas, es decir, incidencia en expuestos dividida por incidencia en no expuestos [diapo 21]. La opción invertida calcularía el recíproco y cambiaría la interpretación. Casos expuestos sobre el total de expuestos es solo la incidencia del grupo expuesto, no un cociente entre grupos. El odds de expuestos sobre odds de no expuestos corresponde al OR del caso-control, no al RR. La prevalencia en casos sobre la de controles es una razón de prevalencias del transversal [diapo 14].",
+      "tipo": "directa",
+      "tags": [
+        "cohortes",
+        "riesgo-relativo"
+      ],
+      "dificultad": "facil",
+      "fuente": "Guía C2 §6"
+    },
+    {
+      "id": "c2-85",
+      "enunciado": "Una cohorte obtiene un RR de 0,70 con IC 95% de 0,5 a 0,9 para una exposición. ¿Cómo se interpreta?",
+      "alternativas": [
+        "Asociación con un factor de riesgo",
+        "Asociación estadísticamente nula",
+        "Ausencia de asociación entre las variables",
+        "Error en el cálculo del riesgo relativo",
+        "Asociación con factor protector"
+      ],
+      "respuesta": 4,
+      "pista": "Mire de qué lado de la unidad está el RR y si el intervalo de confianza incluye o no el valor 1.",
+      "argumento": "Un RR menor que 1 denota asociación a un factor de protección [diapo 22]. Además, el IC 95% de 0,5 a 0,9 no incluye el 1, por lo que la asociación es estadísticamente significativa, como en el ejemplo del material, donde el IC 1,1 a 5,6 tampoco incluye el 1 [diapo 23]. Un RR mayor que 1 indicaría factor de riesgo, no 0,70. La asociación nula corresponde a un RR de 1, y la ausencia de asociación también. El valor es coherente con la fórmula y el intervalo, así que no hay error de cálculo.",
+      "tipo": "directa",
+      "tags": [
+        "cohortes",
+        "interpretacion-rr"
+      ],
+      "dificultad": "media",
+      "fuente": "Guía C2 §7"
+    },
+    {
+      "id": "c2-86",
+      "enunciado": "Según el material, el sesgo de confusión en un estudio de cohorte se ubica:",
+      "alternativas": [
+        "En la fase de reclutamiento de sujetos",
+        "Al momento de seleccionar los casos",
+        "Antes de definir la exposición de interés",
+        "Después de la recolección de datos",
+        "Antes de iniciar la recolección del estudio"
+      ],
+      "respuesta": 3,
+      "pista": "El material reparte tres sesgos según la etapa: antes de iniciar, durante la conducción y después de recoger los datos.",
+      "argumento": "El material ordena los sesgos de la cohorte por etapa: antes de iniciar el estudio aparece el sesgo de selección, durante la conducción el del entrevistador o reclutador, y después de la recolección de datos el sesgo de confusión [diapo 25]. La tabla de la diapo 27 agrega que los factores de confusión conocidos se controlan con el diseño o durante el análisis, por ejemplo con regresión [diapo 27]. Por eso las opciones que lo ubican antes de iniciar, en el reclutamiento o al seleccionar casos corresponden a otras etapas o a otro diseño; la última confunde la definición de la exposición con el momento del sesgo.",
+      "tipo": "directa",
+      "tags": [
+        "cohortes",
+        "sesgos"
+      ],
+      "dificultad": "media",
+      "fuente": "Guía C2 §8"
+    },
+    {
+      "id": "c2-87",
+      "enunciado": "En el ejemplo de salud ocupacional del material, ¿cuál de los siguientes pares de exposición y enfermedad se usa como ejemplo de cohorte?",
+      "alternativas": [
+        "Trabajadores del carbón y sordera",
+        "Trabajadores del lino y linosis",
+        "Trabajadores del carbón y asbestosis",
+        "Trabajadores del ruido y silicosis",
+        "Trabajadores del lino y silicosis"
+      ],
+      "respuesta": 1,
+      "pista": "Recuerde que el carbón se asocia a silicosis y el ruido a sordera; el lino tiene su propia enfermedad.",
+      "argumento": "El material usa la salud ocupacional como campo típico de la cohorte y enumera: trabajadores del carbón con riesgo de silicosis, trabajadores expuestos a ruido con riesgo de sordera, trabajadores de lino con riesgo de linosis y exposición a radiación [diapo 20]. Por eso el par correcto es lino y linosis. Carbón con asbestosis, ruido con silicosis, lino con silicosis y carbón con sordera cruzan exposición y enfermedad de manera equivocada; la asbestosis no aparece en el listado del material.",
+      "tipo": "directa",
+      "tags": [
+        "cohortes",
+        "salud-ocupacional"
+      ],
+      "dificultad": "facil",
+      "fuente": "Guía C2 §9"
+    },
+    {
+      "id": "c2-88",
+      "enunciado": "¿A qué pregunta responde el diseño de cohorte y cuál es su dirección temporal?",
+      "alternativas": [
+        "¿Qué pasará?; hacia el futuro",
+        "¿Qué pasó?; hacia el pasado",
+        "¿Cuántos hay?; en un momento",
+        "¿Funciona?; con asignación al azar",
+        "¿Cuál es la causa?; sin dirección"
+      ],
+      "respuesta": 0,
+      "pista": "El seguimiento de un grupo hacia adelante responde a una pregunta distinta de la del caso-control y del transversal.",
+      "argumento": "El diseño de cohorte responde a la pregunta qué pasará y su dirección en el tiempo es hacia el futuro; es analítico, observacional y prospectivo o de seguimiento [diapo 14, 17-19]. La pregunta qué pasó y la dirección hacia el pasado corresponden al caso-control retrospectivo [diapo 2, 10]. Cuántos hay en un momento es la pregunta del transversal, que mide prevalencia [diapo 9]. Funciona con asignación al azar es la pregunta del ensayo, que asigna la exposición [diapo 19]. La última opción no describe la direccionalidad propia de la cohorte.",
+      "tipo": "directa",
+      "tags": [
+        "cohortes",
+        "direccion-temporal"
+      ],
+      "dificultad": "facil",
+      "fuente": "Guía C2 §3"
+    },
+    {
+      "id": "c2-89",
+      "enunciado": "Señale cuál(es) de las siguientes afirmaciones sobre el diseño de cohorte es/son correcta(s).  I) Parte de la exposición y busca el efecto.  II) Exige que los sujetos estén libres de la enfermedad al inicio.  III) Permite calcular la incidencia en expuestos y no expuestos.  IV) El investigador asigna la exposición.",
+      "alternativas": [
+        "Solo I y II",
+        "Solo II y III",
+        "Solo I, III y IV",
+        "Todas son correctas",
+        "Solo I, II y III"
+      ],
+      "respuesta": 4,
+      "pista": "Distinga observar de intervenir: la cohorte sigue a los grupos, pero no decide quién se expone.",
+      "argumento": "I es verdadera: la cohorte parte de la causa o exposición en busca del efecto [diapo 5, 16]. II es verdadera: no se incluyen sujetos con el efecto al inicio del estudio [diapo 13]. III es verdadera: con la tabla 2x2 se calcula la incidencia en expuestos, a/(a+b), y en no expuestos, c/(c+d) [diapo 21]. IV es falsa: el investigador no asigna la exposición; la cohorte es observacional y, si asignara, sería un experimental [diapo 2]. Por eso corresponde solo I, II y III. Las opciones que incluyen el IV suman un numeral falso, y las que excluyen I o III omiten verdaderos.",
+      "tipo": "suficiencia",
+      "tags": [
+        "cohortes",
+        "definicion"
+      ],
+      "dificultad": "media",
+      "fuente": "Guía C2 §6"
+    },
+    {
+      "id": "c2-90",
+      "enunciado": "Respecto del riesgo relativo en un estudio de cohorte, ¿cuál de las siguientes afirmaciones es correcta?",
+      "alternativas": [
+        "Un RR mayor que 1 indica factor de riesgo",
+        "Un RR igual a 1 indica asociación fuerte",
+        "Un RR menor que 1 indica factor de riesgo",
+        "El RR se calcula con prevalencias puntuales",
+        "Todas las anteriores son correctas"
+      ],
+      "respuesta": 0,
+      "pista": "Ubique el valor de no asociación y recuerde qué incidencias entran en el cociente del RR.",
+      "argumento": "Los valores de RR mayores que 1 denotan asociación a un mayor riesgo de enfermedad [diapo 22]. El RR igual a 1 indica no asociación, no una asociación fuerte [diapo 22]. Un RR menor que 1 denota factor de protección, no factor de riesgo [diapo 22]. El RR se calcula como cociente de incidencias en expuestos y no expuestos, no con prevalencias puntuales [diapo 21]. Por eso todas las anteriores son correctas es falsa: solo la primera afirmación es verdadera.",
+      "tipo": "todas-ninguna",
+      "tags": [
+        "cohortes",
+        "riesgo-relativo"
+      ],
+      "dificultad": "facil",
+      "fuente": "Guía C2 §7"
     }
   ]
 }
