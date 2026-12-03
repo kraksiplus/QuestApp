@@ -1,0 +1,1326 @@
+{
+  "version": 1,
+  "titulo": "Purves — Cuestionario (canales iónicos y desarrollo temprano del encéfalo)",
+  "preguntas": [
+    {
+      "id": "pi-01",
+      "enunciado": "Según la guía, ¿dónde se localizan los canales de Na⁺ dependientes de voltaje en un axón mielinizado?",
+      "alternativas": [
+        "Solo en los nodos de Ranvier",
+        "A lo largo de todo el axón",
+        "Solo en los segmentos internodales",
+        "En el soma y en las dendritas",
+        "Dentro de la vaina de mielina"
+      ],
+      "respuesta": 0,
+      "pista": "Fíjate en qué regiones del axón carecen de vaina de mielina.",
+      "argumento": "La guía señala que los canales de Na⁺ dependientes de voltaje, necesarios para el potencial de acción, se encuentran solo en los nodos de Ranvier, y por eso la corriente solo atraviesa la membrana en esas regiones. La opción que los reparte a lo largo de todo el axón ignora el aislamiento de la mielina; la que los ubica solo en los segmentos internodales invierte la distribución real; la que los sitúa en el soma y las dendritas describe otro compartimento neuronal; y la que los coloca dentro de la vaina de mielina confunde el aislante con la membrana excitable.",
+      "tags": [
+        "nodos-ranvier",
+        "mielina",
+        "conduccion-saltatoria"
+      ],
+      "dificultad": "facil",
+      "fuente": "guía Parte I §1",
+      "tipo": "suficiencia"
+    },
+    {
+      "id": "pi-02",
+      "enunciado": "En la conducción saltatoria, ¿qué ocurre en el axón entre un nodo de Ranvier y el siguiente?",
+      "alternativas": [
+        "La corriente fluye pasivamente por el axón",
+        "La mielina regenera el potencial de acción",
+        "La señal se propaga por sinapsis químicas",
+        "Los canales de K⁺ internodales generan la señal",
+        "La corriente se extingue en cada segmento"
+      ],
+      "respuesta": 0,
+      "pista": "Recuerda que la membrana internodal está aislada por la mielina.",
+      "argumento": "Entre nodos no hay canales de Na⁺ dependientes de voltaje, de modo que la corriente generada en un nodo viaja pasivamente por el interior del axón y despolariza el nodo vecino, donde se regenera el potencial de acción. La mielina no regenera nada, pues actúa como aislante pasivo; la propagación no usa sinapsis químicas, porque ocurre dentro del mismo axón; los canales de K⁺ internodales no generan el potencial de acción; y la corriente no se extingue, ya que el ciclo se repite a lo largo del axón.",
+      "tags": [
+        "conduccion-saltatoria",
+        "nodos-ranvier"
+      ],
+      "dificultad": "media",
+      "fuente": "guía Parte I §1",
+      "tipo": "directa"
+    },
+    {
+      "id": "pi-03",
+      "enunciado": "Según el concepto clave de la guía, ¿cuál es el papel de la mielina en la conducción nerviosa?",
+      "alternativas": [
+        "Hace eficiente el potencial de acción, sin generarlo",
+        "Genera el potencial de acción en cada nodo de Ranvier",
+        "Conduce la señal por su superficie aislante",
+        "Bloquea la propagación del potencial de acción en el axón",
+        "Reduce la velocidad de conducción y ahorra energía"
+      ],
+      "respuesta": 0,
+      "pista": "Distingue entre generar la señal y hacerla más económica.",
+      "argumento": "La guía es explícita: la mielina no genera el potencial de acción, lo hace eficiente; al forzar el flujo de corriente por los nodos acelera la propagación y ahorra energía. Por eso es falsa la opción de que reduce la velocidad de conducción, porque en realidad la aumenta; la de que bloquea la propagación, porque la conserva; y las dos que le atribuyen conducción activa por su superficie o la generación del potencial de acción en cada nodo, que ocurre en los nodos y depende de canales de Na⁺ dependientes de voltaje.",
+      "tags": [
+        "mielina",
+        "conduccion-saltatoria"
+      ],
+      "dificultad": "media",
+      "fuente": "guía Parte I §1 (concepto clave)",
+      "tipo": "directa"
+    },
+    {
+      "id": "pi-04",
+      "enunciado": "Sobre la conducción saltatoria, señale cuál(es) de las siguientes afirmaciones es/son correcta(s).  I) Los canales de Na⁺ dependientes de voltaje se concentran en los nodos de Ranvier.  II) La corriente despolarizante viaja pasivamente por el axón entre un nodo y el siguiente.  III) La mielina genera el potencial de acción en cada nodo que aísla.  IV) La conducción saltatoria permite la transmisión neural a largas distancias.",
+      "alternativas": [
+        "Solo I y II",
+        "Solo I, II y IV",
+        "Solo II y IV",
+        "Solo I y III",
+        "Todas son correctas"
+      ],
+      "respuesta": 1,
+      "pista": "Evalúa cada numeral por separado: uno atribuye a la mielina algo que no hace.",
+      "argumento": "I: V, los canales de Na⁺ dependientes de voltaje se encuentran solo en los nodos de Ranvier. II: V, la corriente fluye pasivamente dentro del axón hasta el nodo vecino. III: F, la mielina no genera el potencial de acción, solo lo hace eficiente al aislar el axón. IV: V, la conducción saltatoria es lo que permite la transmisión neural a largas distancias. Por eso la correcta es 'Solo I, II y IV': las opciones 'Solo I y II', 'Solo II y IV' y 'Solo I y III' dejan fuera numerales verdaderos, y la opción 'Todas son correctas' incluye el numeral falso III.",
+      "tags": [
+        "conduccion-saltatoria",
+        "mielina",
+        "suficiencia"
+      ],
+      "dificultad": "media",
+      "fuente": "guía Parte I §1",
+      "tipo": "suficiencia"
+    },
+    {
+      "id": "pi-05",
+      "enunciado": "Según la guía, ¿en qué rango de edad se inicia típicamente la esclerosis múltiple?",
+      "alternativas": [
+        "Entre los 20 y los 40 años",
+        "Entre los 5 y los 15 años",
+        "Entre los 45 y los 60 años",
+        "Después de los 65 años",
+        "Sin predominio claro de edad"
+      ],
+      "respuesta": 0,
+      "pista": "La guía la describe como una enfermedad de inicio en el adulto joven.",
+      "argumento": "La tabla de la guía fija la edad de inicio de la esclerosis múltiple entre los 20 y los 40 años. El rango pediátrico y el de adulto mayor no corresponden a lo descrito, y la opción que niega todo predominio de edad contradice el dato de la tabla.",
+      "tags": [
+        "esclerosis-multiple",
+        "epidemiologia"
+      ],
+      "dificultad": "facil",
+      "fuente": "guía Parte I §2",
+      "tipo": "directa"
+    },
+    {
+      "id": "pi-06",
+      "enunciado": "En la esclerosis múltiple, ¿qué síntoma corresponde a la vía afectada que se indica?",
+      "alternativas": [
+        "Ceguera monocular por lesión del nervio óptico",
+        "Visión doble por lesión del fascículo longitudinal medial",
+        "Mareos por lesión de las vías vestibulares",
+        "Debilidad motora por lesión corticoespinal",
+        "Todas las anteriores son correctas"
+      ],
+      "respuesta": 4,
+      "pista": "Repasa la tabla que asocia cada síntoma con su vía y no descartes ninguna por su forma.",
+      "argumento": "Las cuatro asociaciones son verdaderas según la tabla de la guía: la ceguera monocular corresponde al nervio óptico, la visión doble al fascículo longitudinal medial, los mareos a las vías vestibulares y la debilidad o parálisis motora a las vías corticoespinales. Como cada una de las otras opciones es correcta, 'Todas las anteriores son correctas' es la respuesta; ninguna de las asociaciones contiene un error de vía.",
+      "tags": [
+        "esclerosis-multiple",
+        "sintomas",
+        "vias"
+      ],
+      "dificultad": "media",
+      "fuente": "guía Parte I §2",
+      "tipo": "todas-ninguna"
+    },
+    {
+      "id": "pi-07",
+      "enunciado": "¿Qué propone la hipótesis autoinmune principal sobre el origen de la esclerosis múltiple?",
+      "alternativas": [
+        "Un mimetismo molecular con la proteína contactina-2",
+        "Una infección viral persistente del sistema nervioso",
+        "Una mutación hereditaria de los canales de Na⁺",
+        "Una falla de las células gliales que producen mielina",
+        "Una inflamación crónica del axón sin causa conocida"
+      ],
+      "respuesta": 0,
+      "pista": "Piensa en una proteína de los nodos de Ranvier que el sistema inmune confunde con la de un microorganismo.",
+      "argumento": "La hipótesis principal sostiene que una persona genéticamente susceptible se infecta con un microorganismo que expresa una molécula estructuralmente similar a la contactina-2, proteína glial y axonal de los nodos de Ranvier, y la respuesta inmune destruye la mielina propia por mimetismo molecular. La opción de la infección viral persistente corresponde a la hipótesis alterna y la guía aclara que nunca se han presentado evidencias convincentes de un virus asociado a la EM; las mutaciones en canales de Na⁺ son canalopatías, no EM; y las dos últimas opciones describen el daño o sus consecuencias, no la causa propuesta.",
+      "tags": [
+        "esclerosis-multiple",
+        "autoinmunidad",
+        "contactina-2"
+      ],
+      "dificultad": "media",
+      "fuente": "guía Parte I §2 (hipótesis autoinmune)",
+      "tipo": "directa"
+    },
+    {
+      "id": "pi-08",
+      "enunciado": "Según la guía, ¿qué se observa en el líquido cefalorraquídeo de un paciente con esclerosis múltiple?",
+      "alternativas": [
+        "Células inflamatorias anormales y anticuerpos altos",
+        "Ausencia total de células y de proteínas normales",
+        "Presencia del retrovirus HTLV-1 en el líquido",
+        "Niveles elevados de glutamina por poliglutamina",
+        "Pérdida de contactina-2 en las células inflamatorias"
+      ],
+      "respuesta": 0,
+      "pista": "Busca el dato de laboratorio que acompaña al proceso inflamatorio descrito.",
+      "argumento": "La guía indica que en el líquido cefalorraquídeo hay un número anormal de células asociadas a inflamación y anticuerpos aumentados. La opción que niega la presencia de células y proteínas contradice ese hallazgo; el HTLV-1 corresponde a la paraparesia espástica tropical y no a la EM; la glutamina elevada por expansión de poliglutamina pertenece a la ataxia espinocerebelosa tipo 6; y la pérdida de contactina-2 es un mecanismo propuesto de daño, no un hallazgo del líquido.",
+      "tags": [
+        "esclerosis-multiple",
+        "liquido-cefalorraquideo"
+      ],
+      "dificultad": "dificil",
+      "fuente": "guía Parte I §2",
+      "tipo": "directa"
+    },
+    {
+      "id": "pi-09",
+      "enunciado": "¿En qué se basa principalmente el diagnóstico de la esclerosis múltiple, según la guía?",
+      "alternativas": [
+        "En un déficit que mejora y reaparece en otro sitio",
+        "En la fiebre alta junto con convulsiones breves",
+        "En una biopsia de nervio periférico desmielinizado",
+        "En el antecedente familiar directo de la enfermedad",
+        "Ninguna de las anteriores es correcta en este caso"
+      ],
+      "respuesta": 0,
+      "pista": "La guía destaca lo difícil del diagnóstico y el patrón temporal del déficit.",
+      "argumento": "El diagnóstico es difícil y se basa en un problema neurológico que disminuye y luego reaparece en un sitio no relacionado, con apoyo de RM o evidencia funcional. La fiebre alta con convulsiones breves sugiere la convulsión neonatal benigna familiar; la biopsia de nervio periférico no es el criterio descrito; y el antecedente familiar directo no aparece como base diagnóstica, aunque se admite susceptibilidad genética. Por eso la opción 'Ninguna de las anteriores es correcta en este caso' también falla, ya que la opción del déficit que mejora y reaparece en otro sitio sí describe el criterio de la guía.",
+      "tags": [
+        "esclerosis-multiple",
+        "diagnostico"
+      ],
+      "dificultad": "media",
+      "fuente": "guía Parte I §2",
+      "tipo": "todas-ninguna"
+    },
+    {
+      "id": "pi-10",
+      "enunciado": "Además de la pérdida de mielina, ¿qué hallazgo de la EM explica que los déficits se vuelvan progresivos?",
+      "alternativas": [
+        "La pérdida de los propios axones desmielinizados",
+        "La inflamación persistente de las células gliales",
+        "El aumento de anticuerpos en el líquido cefalorraquídeo",
+        "La falla de los canales de Na⁺ de los nodos",
+        "La degeneración de las células de Purkinje"
+      ],
+      "respuesta": 0,
+      "pista": "La microfotografía comentada en la guía muestra dos tipos de flechas.",
+      "argumento": "La guía subraya que en la EM no solo se pierde la vaina: los axones pueden romperse y un axón perdido no se recupera, lo que explica por qué los déficits se vuelven progresivos en las formas crónicas. La inflamación y los anticuerpos del líquido cefalorraquídeo son hallazgos asociados, pero no el sustrato de la progresión; los canales de Na⁺ nodales no fallan en el mecanismo descrito; y las células de Purkinje corresponden a las ataxias cerebelosas, no a la EM.",
+      "tags": [
+        "esclerosis-multiple",
+        "perdida-axonal",
+        "histologia"
+      ],
+      "dificultad": "dificil",
+      "fuente": "guía Parte I §2 (microfotografía de la EM)",
+      "tipo": "directa"
+    },
+    {
+      "id": "pi-11",
+      "enunciado": "Según el resumen del capítulo 3, los cambios de permeabilidad que explican todo el potencial de acción dependen de...",
+      "alternativas": [
+        "El tiempo y el voltaje de membrana",
+        "La concentración de Na⁺ del axoplasma",
+        "El número de canales abiertos del soma",
+        "La actividad de la bomba de Na⁺/K⁺",
+        "La temperatura y el calcio externo"
+      ],
+      "respuesta": 0,
+      "pista": "Piensa en las dos variables que modulan las conductancias iónicas.",
+      "argumento": "La evidencia experimental resumida indica que todo el potencial de acción se explica por cambios dependientes del tiempo y del voltaje en la permeabilidad de la membrana al Na⁺ y al K⁺. Las concentraciones iónicas del axoplasma no cambian de forma permanente durante el potencial de acción; el número de canales del soma no explica la conductancia del axón; la bomba de Na⁺/K⁺ restaura los gradientes pero no produce la despolarización; y la temperatura y el calcio externo no son las variables descritas en el resumen.",
+      "tags": [
+        "fijacion-de-voltaje",
+        "permeabilidad",
+        "potencial-de-accion"
+      ],
+      "dificultad": "facil",
+      "fuente": "guía Parte I §3 (resumen del capítulo 3)",
+      "tipo": "directa"
+    },
+    {
+      "id": "pi-12",
+      "enunciado": "Sobre la evidencia experimental del capítulo 3, señale cuál(es) de las siguientes afirmaciones es/son correcta(s).  I) La fijación de voltaje es un método de retroalimentación electrónica que fija el potencial de membrana y mide los flujos iónicos.  II) La conductancia al Na⁺ se activa rápido y se inactiva durante una despolarización sostenida.  III) La conductancia al K⁺ se activa rápido y se inactiva por completo durante la despolarización.  IV) El modelado matemático indica que estas conductancias, y solo ellas, explican los potenciales de acción todo o nada del axón del calamar.",
+      "alternativas": [
+        "Solo I y II",
+        "Solo II y IV",
+        "Solo I, II y IV",
+        "Solo I, III y IV",
+        "Todas son correctas"
+      ],
+      "respuesta": 2,
+      "pista": "Compara la fila del Na⁺ con la del K⁺ en la tabla de activación e inactivación.",
+      "argumento": "I: V, la fijación de voltaje es el método de retroalimentación electrónica descrito, que fija el potencial de membrana y permite medir los flujos. II: V, la conductancia al Na⁺ se activa rápidamente y sí se inactiva durante una despolarización sostenida. III: F, la conductancia al K⁺ se activa de forma retardada y no se inactiva. IV: V, el modelado muestra que estas conductancias, y solo ellas, explican los potenciales de acción todo o nada en el axón del calamar. 'Solo I y II' y 'Solo II y IV' omiten numerales verdaderos; 'Solo I, III y IV' y 'Todas son correctas' incluyen el numeral falso III.",
+      "tags": [
+        "fijacion-de-voltaje",
+        "conductancia",
+        "suficiencia"
+      ],
+      "dificultad": "media",
+      "fuente": "guía Parte I §3 (resumen del capítulo 3)",
+      "tipo": "suficiencia"
+    },
+    {
+      "id": "pi-13",
+      "enunciado": "Según las tres trazas experimentales de la guía, ¿qué puede provocar una mutación en un canal iónico?",
+      "alternativas": [
+        "Una ganancia o una pérdida de función del canal",
+        "Siempre una corriente mayor y más sostenida",
+        "Siempre la pérdida total de la corriente",
+        "Un aumento del número de canales en la membrana",
+        "Un cambio del ion que permea el poro del canal"
+      ],
+      "respuesta": 0,
+      "pista": "En los paneles (A) y (B) el canal hace de más; en el (C), de menos.",
+      "argumento": "La figura compara el canal normal o tipo silvestre con el mutado y muestra que una canalopatía puede ser por ganancia de función, como SCN9A en los paneles (A) y (B), o por pérdida de función, como CACNA1D en el panel (C). Las opciones que afirman que siempre hay más corriente o siempre pérdida total describen solo uno de los dos desenlaces posibles; las dos últimas añaden mecanismos, como más canales o el cambio del ion que permea, que la guía no atribuye a estas mutaciones.",
+      "tags": [
+        "canalopatias",
+        "ganancia-de-funcion",
+        "perdida-de-funcion"
+      ],
+      "dificultad": "facil",
+      "fuente": "guía Parte I §4 (Purves pág. 83)",
+      "tipo": "directa"
+    },
+    {
+      "id": "pi-14",
+      "enunciado": "En la eritromelalgia hereditaria, ¿qué efecto tiene la mutación del canal SCN9A sobre su compuerta?",
+      "alternativas": [
+        "Desplaza la activación hacia valores hiperpolarizados",
+        "Desplaza la activación hacia valores despolarizados",
+        "Impide la permeación de Na⁺ por el poro del canal",
+        "Vuelve al canal insensible a los cambios de voltaje",
+        "Ninguna de las anteriores es correcta en este caso"
+      ],
+      "respuesta": 0,
+      "pista": "Un desplazamiento hacia potenciales más negativos aumenta la corriente de Na⁺.",
+      "argumento": "La eritromelalgia hereditaria es una ganancia de función: la mutación desplaza la dependencia de voltaje de la compuerta hacia potenciales más hiperpolarizados, con lo que hay más corriente de Na⁺ y generación repetitiva de potenciales de acción, que se traduce en dolor ardiente intenso. El desplazamiento hacia potenciales despolarizados reduciría la corriente; impedir la permeación de Na⁺ sería una pérdida de función, como en la insensibilidad congénita al dolor; y volver al canal insensible al voltaje contradice el mecanismo descrito. Por eso 'Ninguna de las anteriores es correcta en este caso' es falsa: la opción del desplazamiento hacia valores hiperpolarizados sí describe el efecto.",
+      "tags": [
+        "dolor",
+        "scn9a",
+        "eritromelalgia"
+      ],
+      "dificultad": "media",
+      "fuente": "guía Parte I §4 (dolor)",
+      "tipo": "todas-ninguna"
+    },
+    {
+      "id": "pi-15",
+      "enunciado": "Sobre las canalopatías del dolor asociadas a SCN9A, señale cuál(es) de las siguientes afirmaciones es/son correcta(s).  I) La eritromelalgia hereditaria se debe a una ganancia de función del canal.  II) El trastorno de dolor extremo paroxístico afecta la inactivación del canal.  III) La insensibilidad congénita al dolor se debe a una pérdida de función.  IV) El canal SCN9A se expresa en las células ciliadas del oído interno.",
+      "alternativas": [
+        "Solo I y II",
+        "Solo II y III",
+        "Solo I, II y III",
+        "Solo I y III",
+        "Todas son correctas"
+      ],
+      "respuesta": 2,
+      "pista": "Distingue el SCN9A, propio de las neuronas nociceptivas, de los canales de las células ciliadas.",
+      "argumento": "I: V, la eritromelalgia hereditaria es una ganancia de función que desplaza la compuerta hacia potenciales hiperpolarizados y produce dolor ardiente. II: V, el trastorno de dolor extremo paroxístico afecta la inactivación, con corriente de Na⁺ de mayor duración. III: V, la insensibilidad congénita al dolor es una pérdida de función, en la que también participa SCN11A. IV: F, SCN9A se expresa en las neuronas nociceptivas de los ganglios de la raíz dorsal, no en las células ciliadas del oído interno. 'Solo I y II', 'Solo II y III' y 'Solo I y III' omiten numerales verdaderos, y 'Todas son correctas' incluye el numeral falso IV.",
+      "tags": [
+        "dolor",
+        "scn9a",
+        "suficiencia"
+      ],
+      "dificultad": "dificil",
+      "fuente": "guía Parte I §4 (dolor)",
+      "tipo": "suficiencia"
+    },
+    {
+      "id": "pi-16",
+      "enunciado": "Sobre las canalopatías epilépticas descritas en la guía, señale cuál(es) de las siguientes afirmaciones es/son correcta(s).  I) La epilepsia mioclónica grave de la infancia se asocia a SCN1A o SCN2A.  II) La convulsión neonatal benigna familiar se debe a mutaciones en KCNQ2 o KCNQ3.  III) La epilepsia generalizada con convulsiones febriles se debe a una aceleración de la inactivación del canal de Na⁺.  IV) La epilepsia mioclónica grave deteriora preferencialmente las interneuronas inhibitorias.",
+      "alternativas": [
+        "Solo I y II",
+        "Solo II y III",
+        "Solo I, II y III",
+        "Solo I, II y IV",
+        "Todas son correctas"
+      ],
+      "respuesta": 3,
+      "pista": "Revisa si la inactivación del canal de Na⁺ se acelera o se desacelera en las convulsiones febriles.",
+      "argumento": "I: V, la epilepsia mioclónica grave de la infancia se asocia a mutaciones missense o nonsense en SCN1A o SCN2A. II: V, la convulsión neonatal benigna familiar se debe a KCNQ2 y KCNQ3, con reducción del flujo de K⁺; las crisis son breves y frecuentes en la primera semana y desaparecen en pocos meses. III: F, en la epilepsia generalizada con convulsiones febriles hay desaceleración de la inactivación, no aceleración. IV: V, la reducción de la función del canal de Na⁺ deteriora preferencialmente las interneuronas inhibitorias. 'Solo I y II', 'Solo II y III' y 'Solo I, II y III' omiten numerales verdaderos, y 'Todas son correctas' incluye el numeral falso III.",
+      "tags": [
+        "epilepsia",
+        "canales-sodio",
+        "suficiencia"
+      ],
+      "dificultad": "media",
+      "fuente": "guía Parte I §4 (epilepsia)",
+      "tipo": "suficiencia"
+    },
+    {
+      "id": "pi-17",
+      "enunciado": "En la epilepsia mioclónica grave de la infancia, ¿por qué la pérdida de función del canal de Na⁺ aumenta la excitabilidad?",
+      "alternativas": [
+        "Porque deteriora las interneuronas inhibitorias",
+        "Porque aumenta la corriente de Na⁺ excitatoria",
+        "Porque impide la repolarización de las neuronas",
+        "Porque reduce la entrada de calcio sináptica",
+        "Porque impide la inactivación del canal de Na⁺"
+      ],
+      "respuesta": 0,
+      "pista": "Pregúntate qué tipo de neurona necesita disparar para frenar una red.",
+      "argumento": "Según la guía, la reducción de la función del canal de Na⁺ deteriora preferencialmente a las interneuronas inhibitorias, que no logran generar potenciales de acción, de modo que la red queda hiperexcitable. Aumentar la corriente de Na⁺ sería una ganancia de función; impedir la repolarización corresponde a las mutaciones de KCNA1 en la ataxia episódica tipo 1; la reducción de la entrada de calcio pertenece a las canalopatías de CACNA1A y CACNA1D; y el defecto de inactivación del canal de Na⁺ describe la epilepsia generalizada con convulsiones febriles, no la mioclónica grave.",
+      "tags": [
+        "epilepsia",
+        "interneuronas",
+        "scn1a"
+      ],
+      "dificultad": "media",
+      "fuente": "guía Parte I §4 (epilepsia)",
+      "tipo": "directa"
+    },
+    {
+      "id": "pi-18",
+      "enunciado": "Sobre las ataxias canalopáticas descritas en la guía, señale cuál(es) de las siguientes afirmaciones es/son correcta(s).  I) La ataxia episódica tipo 1 se debe a mutaciones en KCNA1 que deterioran la repolarización.  II) La ataxia episódica tipo 2 se debe a una reducción del flujo de Ca²⁺ por CACNA1A.  III) La ataxia espinocerebelosa tipo 6 resulta de una expansión de poliglutamina en CACNA1A.  IV) Las ataxias episódicas se deben a mutaciones en canales de Na⁺ dependientes de voltaje.",
+      "alternativas": [
+        "Solo I y II",
+        "Solo I, II y III",
+        "Solo II y III",
+        "Solo I y III",
+        "Todas son correctas"
+      ],
+      "respuesta": 1,
+      "pista": "Fíjate en qué tipos de canal aparecen citados en la tabla de ataxias.",
+      "argumento": "I: V, KCNA1 con mutaciones missense deteriora la repolarización del potencial de acción en la ataxia episódica tipo 1. II: V, CACNA1A reduce el flujo de Ca²⁺ en la ataxia episódica tipo 2, que cursa con movimientos anormales de extremidades, ataxia grave y a veces vértigo, náuseas y cefalea. III: V, en la espinocerebelosa tipo 6 CACNA1A codifica residuos adicionales de glutamina, con expansión de poliglutamina y degeneración progresiva de las células de Purkinje. IV: F, en las ataxias descritas participan canales de K⁺ y de Ca²⁺, no de Na⁺. 'Solo I y II', 'Solo II y III' y 'Solo I y III' omiten numerales verdaderos, y 'Todas son correctas' incluye el numeral falso IV.",
+      "tags": [
+        "ataxia",
+        "cacna1a",
+        "suficiencia"
+      ],
+      "dificultad": "dificil",
+      "fuente": "guía Parte I §4 (ataxia)",
+      "tipo": "suficiencia"
+    },
+    {
+      "id": "pi-19",
+      "enunciado": "¿Qué tipo de mutación en CACNA1A se asocia a la migraña hemipléjica familiar tipo 1?",
+      "alternativas": [
+        "Ganancia de función, con aumento de la corriente",
+        "Pérdida de función, con caída total de la corriente",
+        "Truncamiento de la proteína y menor liberación",
+        "Retardo de la inactivación del canal SCN1A",
+        "Falla de la permeación de K⁺ en la cóclea"
+      ],
+      "respuesta": 0,
+      "pista": "La guía distingue este caso del de las sorderas y cegueras por calcio.",
+      "argumento": "La guía indica que la migraña hemipléjica familiar tipo 1 se debe a mutaciones de ganancia de función en CACNA1A, que aumentan la corriente; una mutación en la región formadora de poros causa además ataxia cerebelosa progresiva. La pérdida de función corresponde a la ataxia episódica tipo 2, no a esta migraña; el truncamiento con menor liberación de transmisor es el mecanismo de la ceguera nocturna congénita por CACNA1F; el retardo de la inactivación se describe para las convulsiones febriles y no para CACNA1A, aunque SCN1A se asocia al tipo 3 de migraña; y la falla de permeación de K⁺ en la cóclea corresponde a las sorderas por canales de potasio.",
+      "tags": [
+        "migrana",
+        "cacna1a",
+        "ganancia-de-funcion"
+      ],
+      "dificultad": "media",
+      "fuente": "guía Parte I §4 (cefaleas migrañosas)",
+      "tipo": "directa"
+    },
+    {
+      "id": "pi-20",
+      "enunciado": "En la disfunción del nodo sinoauricular con sordera, ¿por qué la mutación de CACNA1D impide la audición?",
+      "alternativas": [
+        "Porque sin calcio falla la liberación de transmisor",
+        "Porque el canal de K⁺ de las células ciliadas se bloquea",
+        "Porque se pierde la mielina del nervio auditivo",
+        "Porque aumenta la corriente de Na⁺ en la cóclea",
+        "Porque la conexina-26 no forma uniones intercelulares"
+      ],
+      "respuesta": 0,
+      "pista": "El calcio es necesario en la célula ciliada para un proceso muy concreto.",
+      "argumento": "CACNA1D interrumpe la permeación de Ca²⁺: se elimina la entrada de calcio y falla la liberación de neurotransmisor dependiente de Ca²⁺ en las células ciliadas, además de fallar la generación de potenciales de acción cardíacos. El bloqueo de un canal de K⁺ de las células ciliadas describe a KCNQ4; la pérdida de mielina del nervio auditivo no corresponde a esta canalopatía; el aumento de corriente de Na⁺ es propio de las canalopatías de SCN9A; y la conexina-26 explica cerca del 40 % de la sordera no sindrómica, pero no es el mecanismo de CACNA1D.",
+      "tags": [
+        "sordera",
+        "cacna1d",
+        "canales-calcio"
+      ],
+      "dificultad": "media",
+      "fuente": "guía Parte I §4 (sordera)",
+      "tipo": "directa"
+    },
+    {
+      "id": "pi-21",
+      "enunciado": "¿Cuál de los siguientes canales corresponde al de K⁺ de las células ciliadas auditivas y vestibulares?",
+      "alternativas": [
+        "KCNQ4, canal de K⁺ de las células ciliadas",
+        "KCNQ2, canal de K⁺ de las neuronas del encéfalo",
+        "CACNA1D, canal de Ca²⁺ del nodo sinoauricular",
+        "CACNA1F, canal de Ca²⁺ de los fotorreceptores",
+        "SCN9A, canal de Na⁺ de los nociceptores"
+      ],
+      "respuesta": 0,
+      "pista": "Recuerda qué canal se asocia a la sordera neurosensorial no sindrómica tipo 2.",
+      "argumento": "La sordera neurosensorial no sindrómica tipo 2 se debe a KCNQ4, canal de K⁺ de las células ciliadas auditivas y vestibulares. KCNQ2 y KCNQ3 corresponden a la convulsión neonatal benigna familiar; CACNA1D al nodo sinoauricular y a la sordera por falla de la liberación de transmisor; CACNA1F a la ceguera nocturna congénita ligada al X; y SCN9A a las canalopatías del dolor en las neuronas nociceptivas.",
+      "tags": [
+        "sordera",
+        "kcnq4",
+        "canales-potasio"
+      ],
+      "dificultad": "media",
+      "fuente": "guía Parte I §4 (sordera)",
+      "tipo": "directa"
+    },
+    {
+      "id": "pi-22",
+      "enunciado": "¿Qué alteración molecular causa la ceguera nocturna congénita ligada al X según la guía?",
+      "alternativas": [
+        "Canales de Ca²⁺ truncados y corrientes menores",
+        "Canales de K⁺ ausentes en las células ciliadas",
+        "Canales de Na⁺ con inactivación desacelerada",
+        "Canales de Cl⁻ truncados en los fotorreceptores",
+        "Expansión de poliglutamina en los fotorreceptores"
+      ],
+      "respuesta": 0,
+      "pista": "Es un trastorno retiniano recesivo y el gen implicado es CACNA1F.",
+      "argumento": "La ceguera nocturna congénita ligada al X se debe a mutaciones en CACNA1F que producen canales de Ca²⁺ truncados, con corrientes de Ca²⁺ disminuidas y menor liberación de neurotransmisor de los fotorreceptores; el cuadro incluye ceguera nocturna, menor agudeza visual, miopía, nistagmo y estrabismo. Los canales de K⁺ ausentes en células ciliadas pertenecen a la sordera por KCNQ4; la inactivación desacelerada de canales de Na⁺ a la epilepsia con convulsiones febriles; los canales de Cl⁻ a la bartina del síndrome de Bartter tipo IV; y la expansión de poliglutamina a la ataxia espinocerebelosa tipo 6.",
+      "tags": [
+        "ceguera",
+        "cacna1f",
+        "retina"
+      ],
+      "dificultad": "dificil",
+      "fuente": "guía Parte I §4 (ceguera)",
+      "tipo": "directa"
+    },
+    {
+      "id": "c22a-01",
+      "enunciado": "¿Cuál es la diferencia central entre una célula madre y una célula progenitora?",
+      "alternativas": [
+        "La madre se autorrenueva y origina todas las clases celulares del tejido",
+        "La madre solo genera una clase de descendencia y agota su capacidad",
+        "La progenitora se autorrenueva sin límite y produce cualquier tejido corporal",
+        "Ambas se autorrenuevan igual y solo difieren en su origen embrionario",
+        "La progenitora es pluripotente y puede generar también los gametos"
+      ],
+      "respuesta": 0,
+      "pista": "Compara cuál de las dos mantiene su capacidad mitótica de forma continua y cuál se agota al diferenciarse.",
+      "argumento": "La célula madre se autorrenueva y, al dividirse y diferenciarse terminalmente, puede dar origen a todas las clases celulares del tejido: esa es la diferencia esencial. La progenitora no se autorrenueva de manera continua y por lo general origina una sola clase de descendencia (por ejemplo, una progenitora oligodendroglial que da oligodendrocitos hasta agotar su capacidad mitótica), de modo que atribuirle autorrenovación ilimitada, pluripotencia o capacidad de generar gametos invierte los términos: lo pluripotente es lo que puede generar todos los tipos celulares, tejidos y órganos, además de los gametos, y eso no describe a una progenitora restringida. La opción que dice que la célula madre solo genera una clase de descendencia es, literalmente, la definición de progenitora. La diferencia tampoco está en el origen embrionario, sino en la autorrenovación y en la variedad de la descendencia.",
+      "tags": [
+        "celulas-madre",
+        "progenitoras",
+        "cap22"
+      ],
+      "dificultad": "facil",
+      "fuente": "guía Parte II §1, definiciones (concepto 22-1); Purves cap. 22",
+      "tipo": "directa"
+    },
+    {
+      "id": "c22a-02",
+      "enunciado": "Las células de la cresta neural del tronco originan principalmente:",
+      "alternativas": [
+        "El esqueleto craneofacial, los dientes y la glándula tiroides",
+        "El sistema nervioso entérico y los ganglios parasimpáticos",
+        "Los ganglios sensoriales de la raíz dorsal y los ganglios simpáticos",
+        "La vesícula ótica y las células ciliadas del oído interno",
+        "Las neuronas del sistema nervioso entérico y los ganglios simpáticos sacros"
+      ],
+      "respuesta": 2,
+      "pista": "Ubica cada población de cresta neural según su nivel del eje anteroposterior y piensa qué ganglios acompañan a la médula espinal.",
+      "argumento": "La cresta neural del tronco recorre la mayor parte de la longitud de la médula espinal y da los ganglios sensoriales de la raíz dorsal, los ganglios simpáticos y las células cromafines de la médula suprarrenal. El esqueleto craneofacial, los dientes y la glándula tiroides corresponden a la población craneal, la más anterior. El sistema nervioso entérico y los ganglios parasimpáticos corresponden a la población vagal, en la unión de la médula espinal con el tronco encefálico, que además aporta músculo liso de aorta y grandes vasos. La vesícula ótica y las células ciliadas del oído interno no derivan de la cresta neural sino de la placoda ótica. Las neuronas del sistema nervioso entérico y los ganglios simpáticos posteriores corresponden a la población sacra, la más posterior, cerca de los esbozos de las extremidades posteriores. Además, las cuatro poblaciones originan células de Schwann y melanocitos.",
+      "tags": [
+        "cresta-neural",
+        "derivados",
+        "cap22"
+      ],
+      "dificultad": "facil",
+      "fuente": "guía Parte II §2, tabla de poblaciones de cresta neural (Fig. 22-5C); Purves cap. 22",
+      "tipo": "directa"
+    },
+    {
+      "id": "c22a-03",
+      "enunciado": "La vía canónica de Wnt transmite su señal mediante:",
+      "alternativas": [
+        "Patched y Smoothened, con entrada de Gli1 al núcleo",
+        "Receptores tirosina-cinasa y la cascada MAP cinasa-ras",
+        "Serina-cinasas receptoras que fosforilan SMAD 1, 5 y 8",
+        "Frizzled con LRP5/6 y estabilización de β-catenina",
+        "Receptores de retinoides que modulan la expresión génica"
+      ],
+      "respuesta": 3,
+      "pista": "Distingue a qué ligando pertenece cada receptor: hay cinco vías inductivas y cada una usa un mecanismo distinto.",
+      "argumento": "La vía canónica de Wnt usa Frizzled más el correceptor LRP5/6, lo que estabiliza β-catenina y activa los factores TCF/LEF; su papel incluye la proliferación, la adhesión y la migración inicial de la cresta neural. La opción de Patched y Smoothened con Gli1 corresponde a la vía de Shh, donde la señal desintegra el complejo inhibitorio y Gli1 entra al núcleo (mientras Gli3 reprime). Los receptores tirosina-cinasa con la cascada MAP cinasa-ras son de la vía FGF. Las serina-cinasas que fosforilan SMAD 1, 5 y 8 son de la vía BMP. Los receptores de retinoides pertenecen al ácido retinoico. La vía no canónica o PCP de Wnt, en cambio, usa Ca²⁺ intracelular o la vía Jnk, no β-catenina.",
+      "tags": [
+        "wnt",
+        "vias-de-senalizacion",
+        "cap22"
+      ],
+      "dificultad": "facil",
+      "fuente": "guía Parte II §3, tabla de las cinco vías inductivas; Purves cap. 22",
+      "tipo": "directa"
+    },
+    {
+      "id": "c22a-04",
+      "enunciado": "Yamanaka reprogramó fibroblastos hasta un estado pluripotente introduciendo los factores de transcripción:",
+      "alternativas": [
+        "Nanog, Nestina, GFAP y O4",
+        "Sox2, Oct4, Klf4 y c-Myc",
+        "Pax3, Pax6, Msx y Snail",
+        "Oct4, Sox2, Gli1 y β-catenina",
+        "Sox9, Sox10, RhoB y N-cadherina"
+      ],
+      "respuesta": 1,
+      "pista": "Recuerda que uno de los cuatro factores también funciona como marcador de células madre neurales.",
+      "argumento": "La receta completa de las células iPS son cuatro factores de transcripción —Sox2, Oct4, Klf4 y c-Myc— introducidos con retrovirus en células somáticas (por ejemplo, fibroblastos) para reprogramarlas a un estado equivalente al de las células ES. Nanog es un marcador de pluripotencia, Nestina un marcador de progenitoras neurales, y GFAP y O4 identifican astrocitos y oligodendrocitos; ninguno de ellos integra la receta. Pax3, Pax6, Msx y Snail son factores de la especificación regional o de la cresta neural. Gli1 y β-catenina son efectores de las vías Shh y Wnt, no factores exógenos de reprogramación. Sox9, Sox10, RhoB y N-cadherina son marcadores de cresta neural, ligados a adhesión y citoesqueleto. La reprogramación exige cambiar qué genes están activados o desactivados y la conformación general del DNA.",
+      "tags": [
+        "ips",
+        "reprogramacion",
+        "celulas-madre"
+      ],
+      "dificultad": "media",
+      "fuente": "guía Parte II §1, reprogramación (Fig. 22-2A); Purves cap. 22",
+      "tipo": "directa"
+    },
+    {
+      "id": "c22a-05",
+      "enunciado": "Sobre los organoides cerebrales obtenidos a partir de células ES o iPS, es correcto que:",
+      "alternativas": [
+        "Contienen una sola clase celular que crece en suspensión simple",
+        "Provienen de biopsias de autopsias humanas procesadas en cultivo",
+        "Son agregados multicelulares con varias clases celulares del tejido",
+        "Generan únicamente células gliales y nunca progenitores neurales",
+        "Se forman únicamente in vivo, tras el trasplante a un huésped ya adulto"
+      ],
+      "respuesta": 2,
+      "pista": "Piensa qué se gana cuando las células en diferenciación se agregan y forman estructuras tridimensionales con varios tipos celulares.",
+      "argumento": "Cuando las condiciones in vitro favorecen la agregación, las células en diferenciación forman organoides: entidades multicelulares con múltiples clases celulares del tejido de interés; a partir de células ES o iPS se han generado agregados con células de retina (fotorreceptores, células bipolares y ganglionares) y de cerebro anterior (progenitoras y neuronas corticales). Por eso no son cultivos de una sola clase celular, y tampoco provienen de autopsias: justamente su utilidad es obtener muestras de clases neuronales humanas a escala, ya que el tejido humano suele venir de autopsias, y además permiten analizar la patogénesis de enfermedades genéticas a partir de células de la piel del paciente. Se obtienen in vitro, siguiendo el protocolo de medios de inducción neural y de diferenciación, y producen más de un tipo celular, con progenitores incluidos.",
+      "tags": [
+        "organoides",
+        "celulas-madre",
+        "cap22"
+      ],
+      "dificultad": "media",
+      "fuente": "guía Parte II §1, organoides (Fig. 22-2B–D); Purves cap. 22",
+      "tipo": "directa"
+    },
+    {
+      "id": "c22a-06",
+      "enunciado": "¿Cuál de las siguientes afirmaciones sobre células madre y sus marcadores es correcta?",
+      "alternativas": [
+        "Nestina identifica a las células madre de los tejidos no neurales",
+        "NRSE/REST activa la transcripción de los genes neuronales",
+        "Sox2 marca células madre neurales y reprograma fibroblastos",
+        "El GFAP identifica oligodendrocitos y el O4 a los astrocitos",
+        "Ninguna de las anteriores es correcta"
+      ],
+      "respuesta": 2,
+      "pista": "Recuerda qué marcador es un factor de transcripción bHLH propio de la célula madre neural y qué hace el represor REST.",
+      "argumento": "Sox2 es un factor de transcripción bHLH, uno de los marcadores fundamentales de las células madre neurales y además uno de los cuatro factores de reprogramación: por eso su afirmación es la correcta. Nestina aparece en progenitoras neurales, no en células madre de tejidos no neurales. NRSE/REST es un represor: se une a secuencias corriente arriba de múltiples genes específicos de neuronas e impide su transcripción, y su expresión es mayor donde hay células madre de tejidos no neuronales y menor donde hay neuronas. GFAP identifica astrocitos y O4 oligodendrocitos, de modo que la opción que los intercambia es falsa. Y como una de las afirmaciones es verdadera, la opción que sostiene que ninguna de las anteriores es correcta también es falsa.",
+      "tags": [
+        "celulas-madre",
+        "marcadores",
+        "sox2"
+      ],
+      "dificultad": "media",
+      "fuente": "guía Parte II §1, marcadores de identidad y Fig. 22-3 (concepto 22-1); Purves cap. 22",
+      "tipo": "todas-ninguna"
+    },
+    {
+      "id": "c22a-07",
+      "enunciado": "¿Cuál de las siguientes afirmaciones sobre la gastrulación y la notocorda es correcta?",
+      "alternativas": [
+        "La notocorda es un cilindro de células ectodérmicas de la línea media",
+        "El movimiento del endodermo es el que inicia la gastrulación embrionaria",
+        "La notocorda permanece en el adulto como eje de sostén del cuerpo",
+        "La notocorda se genera en el nodo primitivo y envía señales",
+        "Ninguna de las anteriores es correcta"
+      ],
+      "respuesta": 3,
+      "pista": "Revisa de qué capa germinal proviene la notocorda, si sobrevive al desarrollo temprano y qué señales emite hacia el ectodermo.",
+      "argumento": "La notocorda se genera en el nodo primitivo o fosita, que luego se alarga formando el surco primitivo, y junto con las células de la fosita primitiva envía señales inductoras al ectodermo suprayacente: esa es la afirmación correcta. La notocorda es un cilindro de células mesodérmicas, no ectodérmicas, y se condensa en la línea media desde la cara medio-anterior hasta la posterior. La gastrulación se inicia por el movimiento del mesodermo, la capa media; decir que la inicia el endodermo confunde las capas germinales. Y la notocorda es una estructura transitoria: desaparece una vez completado el desarrollo temprano, de modo que no persiste como eje de sostén del adulto. Como hay una afirmación verdadera, la opción que dice que ninguna de las anteriores es correcta es falsa.",
+      "tags": [
+        "gastrulacion",
+        "notocorda",
+        "cap22"
+      ],
+      "dificultad": "media",
+      "fuente": "guía Parte II §2, gastrulación y notocorda (concepto 22-2); Purves cap. 22",
+      "tipo": "todas-ninguna"
+    },
+    {
+      "id": "c22a-08",
+      "enunciado": "Señale cuál(es) de las siguientes afirmaciones sobre la cresta neural y las placodas es/son correcta(s).  I) La cresta neural craneal origina el esqueleto craneofacial y los odontoblastos.  II) La cresta neural vagal origina el esqueleto craneofacial y la glándula tiroides.  III) La placoda ótica origina la porción neural de la retina.  IV) Las cuatro poblaciones de cresta neural originan melanocitos y células de Schwann.",
+      "alternativas": [
+        "Solo I",
+        "Solo I y II",
+        "Solo I y IV",
+        "Solo II, III y IV",
+        "Solo III y IV"
+      ],
+      "respuesta": 2,
+      "pista": "Separa los derivados de la población craneal y de la vagal, y recuerda de dónde proviene la porción neural de la retina.",
+      "argumento": "I: verdadera. La población craneal, la más anterior, da ganglios sensoriales craneales, esqueleto craneofacial, glándula tiroides y dientes (odontoblastos). II: falsa. El esqueleto craneofacial y la tiroides son de la población craneal; la vagal, en la unión de la médula con el tronco encefálico, aporta gran parte del sistema nervioso entérico, ganglios parasimpáticos y músculo liso de aorta y grandes vasos. III: falsa. La placoda ótica da la vesícula ótica y el órgano de Corti (células ciliadas del oído interno); la porción neural de la retina deriva de las vesículas ópticas del diencéfalo, y la placoda del cristalino aporta cristalino y córnea, pero no la retina neural. IV: verdadera. Además de sus derivados propios, las cuatro poblaciones de cresta neural originan células de Schwann y melanocitos, un repertorio de destinos neural y no neural. Por eso la combinación válida es I y IV.",
+      "tags": [
+        "cresta-neural",
+        "placodas",
+        "cap22"
+      ],
+      "dificultad": "media",
+      "fuente": "guía Parte II §2, tablas de cresta neural y placodas (Figs. 22-5C y 22-6); Purves cap. 22",
+      "tipo": "suficiencia"
+    },
+    {
+      "id": "c22a-09",
+      "enunciado": "Según las subdivisiones del tubo neural, el metencéfalo da origen a:",
+      "alternativas": [
+        "Bulbo raquídeo y médula espinal",
+        "Tálamo e hipotálamo diencefálicos",
+        "Colículos superiores e inferiores del mesencéfalo",
+        "Cerebelo y protuberancia del tronco",
+        "Corteza cerebral e hipocampo"
+      ],
+      "respuesta": 3,
+      "pista": "Reparte los derivados entre telencéfalo, diencéfalo, mesencéfalo, metencéfalo y mielencéfalo.",
+      "argumento": "El metencéfalo, una de las dos subdivisiones del rombencéfalo, da el cerebelo y la protuberancia. El bulbo raquídeo corresponde al mielencéfalo, la otra subdivisión del rombencéfalo, y la médula espinal queda caudal a la flexura cervical, fuera del rombencéfalo. El tálamo, el hipotálamo y las vesículas ópticas (porción neural de la retina) derivan del diencéfalo. Los colículos superiores e inferiores y el tegmento corresponden al mesencéfalo. La corteza cerebral, el hipocampo, los ganglios basales y el bulbo olfatorio derivan del telencéfalo. Los espacios encerrados en estas subdivisiones pasan a ser los ventrículos del encéfalo maduro.",
+      "tags": [
+        "subdivisiones",
+        "rombencefalo",
+        "cap22"
+      ],
+      "dificultad": "media",
+      "fuente": "guía Parte II §2, tabla de subdivisiones y derivados (Fig. 22-7); Purves cap. 22",
+      "tipo": "directa"
+    },
+    {
+      "id": "c22a-10",
+      "enunciado": "El rombencéfalo se organiza en ocho rombómeros, lo que significa que:",
+      "alternativas": [
+        "Cada uno origina una capa germinal distinta del embrión",
+        "Cada uno o su combinación da neuronas motoras y cresta craneal",
+        "Los ocho rombómeros carecen de relación con los nervios craneales",
+        "Los rombómeros solo existen en la médula espinal de los vertebrados",
+        "Cada rombómero se define por la ausencia total de genes Hox"
+      ],
+      "respuesta": 1,
+      "pista": "Relaciona la subdivisión del rombencéfalo con el orden anteroposterior de los nervios craneales y con el código Hox.",
+      "argumento": "Cada rombómero, o su combinación con el adyacente, da origen a las neuronas motoras de cada nervio motor craneal y a la cresta neural de cada ganglio sensorial craneal; la disposición anteroposterior de los nervios craneales refleja esa subdivisión inicial, y los límites de expresión de Hox se mantienen en las células madre neurales que generan cada núcleo motor craneal. Los rombómeros no son capas germinales: esas son ectodermo, mesodermo y endodermo, definidas en la gastrulación. No carecen de relación con los nervios craneales, precisamente por lo anterior. No son exclusivos de la médula espinal, sino del rombencéfalo. Y no se definen por ausencia de genes Hox: cada rombómero tiene una combinación propia de genes Hox, y el r4, por ejemplo, expresa HoxB-1.",
+      "tags": [
+        "rombomeros",
+        "hox",
+        "nervios-craneales"
+      ],
+      "dificultad": "media",
+      "fuente": "guía Parte II §3, rombómeros y código Hox (Fig. 22-9); Purves cap. 22",
+      "tipo": "directa"
+    },
+    {
+      "id": "c22a-11",
+      "enunciado": "Señale cuál(es) de las siguientes afirmaciones sobre el tubo neural es/son correcta(s).  I) La placa del suelo es ventral, se ubica sobre la notocorda y actúa como organizador.  II) La placa del techo es dorsal y facilita la diferenciación de los grupos dorsales.  III) La cresta neural se origina en la placa del techo y da origen a la médula espinal.  IV) Notocorda, placa del suelo y placa del techo son estructuras permanentes del adulto.",
+      "alternativas": [
+        "Solo I",
+        "Solo I y II",
+        "Solo II y III",
+        "Solo I y IV",
+        "Solo II, III y IV"
+      ],
+      "respuesta": 1,
+      "pista": "Ubica cada placa en la línea media ventral o dorsal y recuerda qué estructuras son transitorias.",
+      "argumento": "I: verdadera. La placa del suelo es la línea media ventral del tubo neural, sobre la notocorda, y funciona como organizador: señala la posición y el destino de los precursores de médula y cerebro posterior. II: verdadera. La placa del techo es la línea media dorsal y facilita la diferenciación de los grupos dorsales. III: falsa. La cresta neural deriva de los márgenes laterales de la placa neural cuando sus bordes se unen, y su destino principal es la mayor parte del sistema nervioso periférico, no la médula espinal. IV: falsa. Notocorda, placa del suelo y placa del techo son estructuras transitorias: proporcionan señales y desaparecen casi por completo al completarse el desarrollo inicial. Por eso la combinación válida es I y II.",
+      "tags": [
+        "neurulacion",
+        "placa-del-suelo",
+        "cresta-neural"
+      ],
+      "dificultad": "media",
+      "fuente": "guía Parte II §2, tabla de estructuras de la neurulación (concepto 22-2); Purves cap. 22",
+      "tipo": "suficiencia"
+    },
+    {
+      "id": "c22a-12",
+      "enunciado": "Señale cuál(es) de las siguientes afirmaciones sobre células madre y su obtención es/son correcta(s).  I) La transferencia de un núcleo somático a un ovocito enucleado generó una rana adulta completa.  II) Las células ES derivan de la masa celular interna del blastocisto.  III) Las células iPS se obtienen directamente de la masa celular interna del blastocisto.  IV) Los organoides cerebrales solo pueden derivarse de tejido obtenido en autopsias.",
+      "alternativas": [
+        "Solo I",
+        "Solo I y II",
+        "Solo II y III",
+        "Solo I y III",
+        "Solo II, III y IV"
+      ],
+      "respuesta": 1,
+      "pista": "Distingue de dónde vienen las células ES y de dónde vienen las iPS, y qué material exige la generación de organoides.",
+      "argumento": "I: verdadera. Se inyectó el núcleo de una célula somática (epitelio intestinal de rana) en un ovocito irradiado con UV y el híbrido generó una rana adulta completa y saludable (~10 de 750 intentos): los núcleos somáticos conservan el conjunto completo de instrucciones. II: verdadera. Las células ES provienen de la masa celular interna del blastocisto, autorrenovan sin límite in vitro y pueden dar todos los tejidos, incluida la línea germinal. III: falsa. Las iPS se obtienen reprogramando células somáticas (por ejemplo, fibroblastos) con cuatro factores de transcripción, no extrayéndolas del blastocisto. IV: falsa. Los organoides se generan a partir de células ES o iPS en cultivo, y su principal ventaja es justamente no depender del tejido humano de autopsia. Por eso la combinación válida es I y II.",
+      "tags": [
+        "celulas-madre",
+        "ips",
+        "organoides"
+      ],
+      "dificultad": "media",
+      "fuente": "guía Parte II §1, experimentos fundacionales y organoides (Figs. 22-1 y 22-2); Purves cap. 22",
+      "tipo": "suficiencia"
+    },
+    {
+      "id": "c22a-13",
+      "enunciado": "Señale cuál(es) de las siguientes afirmaciones sobre las vías de señalización inductiva es/son correcta(s).  I) La vía no canónica de Wnt estabiliza β-catenina y activa TCF/LEF.  II) BMP fosforila SMAD 1, 5 y 8 mediante receptores serina-cinasas.  III) Shh señaliza por Patched y Smoothened, con entrada de Gli1 al núcleo.  IV) FGF usa receptores de retinoides y modula la expresión génica.",
+      "alternativas": [
+        "Solo I y II",
+        "Solo I y III",
+        "Solo II y III",
+        "Solo II y IV",
+        "Solo I, II y III"
+      ],
+      "respuesta": 2,
+      "pista": "Asocia cada ligando con su receptor y su efector intracelular; ojo con lo que distingue a Wnt canónica de no canónica.",
+      "argumento": "I: falsa. La estabilización de β-catenina con activación de TCF/LEF es la vía canónica de Wnt (Frizzled más correceptor LRP5/6); la no canónica o PCP usa Ca²⁺ intracelular o la vía Jnk y participa en los movimientos que alargan la placa y el tubo neurales. II: verdadera. Los receptores serina-cinasas de la familia TGF-β fosforilan SMAD 1, 5 y 8, que actúan sobre elementos de respuesta BMP. III: verdadera. Shh actúa por Patched más Smoothened, lo que desintegra el complejo inhibitorio y permite la entrada de Gli1 al núcleo, mientras Gli3 reprime. IV: falsa. FGF usa receptores tirosina-cinasa y la cascada MAP cinasa-ras; los receptores de retinoides corresponden al ácido retinoico. Por eso la combinación válida es II y III.",
+      "tags": [
+        "vias-de-senalizacion",
+        "bmp",
+        "shh"
+      ],
+      "dificultad": "dificil",
+      "fuente": "guía Parte II §3, tabla de las cinco vías inductivas (concepto 22-3); Purves cap. 22",
+      "tipo": "suficiencia"
+    },
+    {
+      "id": "c22a-14",
+      "enunciado": "Sobre la expresión de los genes Hox a lo largo del tubo neural, es correcto que:",
+      "alternativas": [
+        "Cubre desde el prosencéfalo hasta el extremo caudal de la médula espinal completa",
+        "Se extiende por el rombencéfalo y no alcanza mesencéfalo ni prosencéfalo",
+        "Se limita al mesencéfalo, donde también actúan las familias DLX y PAX",
+        "Se expresa en los cuatro conjuntos Hox del mismo cromosoma",
+        "Su límite anterior coincide con la placa del suelo del mesencéfalo"
+      ],
+      "respuesta": 1,
+      "pista": "Recuerda qué regiones del tubo neural quedan fuera del dominio de los genes Hox y qué familias de factores operan en ellas.",
+      "argumento": "Los genes Hox no se extienden al mesencéfalo ni al prosencéfalo: su dominio principal es el rombencéfalo (con los ocho rombómeros) y la médula espinal, de modo que tampoco cubren todo el tubo desde el prosencéfalo. En el mesencéfalo y el prosencéfalo operan otros factores, de las familias DLX y PAX, homólogos de factores de Drosophila que influyen en apéndices, cabeza y órganos sensoriales. Los genes Hox de vertebrados se organizan en cuatro conjuntos —HoxA, HoxB, HoxC y HoxD— y cada uno está en un cromosoma distinto (7, 17, 12 y 2), no en un solo cromosoma. Además, su expresión sigue un orden anterior → posterior que se refleja en la posición 3'→5' dentro del conjunto, lo que se denomina colinealidad.",
+      "tags": [
+        "hox",
+        "especificacion-regional",
+        "colinealidad"
+      ],
+      "dificultad": "dificil",
+      "fuente": "guía Parte II §3, genes Hox y Fig. 22-8C; Purves cap. 22",
+      "tipo": "directa"
+    },
+    {
+      "id": "c22a-15",
+      "enunciado": "En los cortes del rombencéfalo, el rombómero 4 (r4) se identifica por la expresión de:",
+      "alternativas": [
+        "HoxA-2",
+        "HoxA-4",
+        "HoxB-1",
+        "HoxB-3",
+        "HoxC-4"
+      ],
+      "respuesta": 2,
+      "pista": "Cada rombómero tiene una combinación propia de genes Hox; en la figura, las bandas de expresión están rotuladas con números.",
+      "argumento": "En la figura 22-9, el rombómero 4 se identifica en el corte transversal por expresar HoxB-1, y allí se ve su relación con los ganglios adyacentes: el trigémino (gNCV), el facial (gNCVII) y la vesícula ótica (VO). HoxA-2, HoxA-4, HoxB-3 y HoxC-4 también aparecen en la leyenda como bandas de expresión de genes Hox en el rombencéfalo, pero no son la marca característica del r4 en ese corte: pertenecen a otras bandas del código Hox. Lo que hay que retener es que cada rombómero, o su combinación con el adyacente, origina las neuronas motoras de un nervio craneal y la cresta neural de un ganglio sensorial, y que los límites de expresión de Hox se mantienen en las células madre neurales correspondientes.",
+      "tags": [
+        "hox",
+        "rombomeros",
+        "codigo-hox"
+      ],
+      "dificultad": "dificil",
+      "fuente": "guía Parte II §3, Fig. 22-9 (rombómeros y código Hox); Purves cap. 22",
+      "tipo": "directa"
+    },
+    {
+      "id": "c22a-16",
+      "enunciado": "Trasplantar el organizador a otra ubicación del embrión puede generar:",
+      "alternativas": [
+        "Una placa del suelo ectópica en el tubo neural",
+        "Un embrión que pierde la cresta neural y sus derivados craneofaciales",
+        "La pérdida del tubo neural y la notocorda del huésped",
+        "Una notocorda secundaria y con ella un segundo sistema nervioso",
+        "Un tubo neural más corto, sin cambios de eje"
+      ],
+      "respuesta": 3,
+      "pista": "Piensa en el experimento que produce un renacuajo bicéfalo y en lo que demuestra sobre el origen de la identidad neural.",
+      "argumento": "El organizador (equivalente a la fosita primitiva o labio dorsal del blastoporo) es una pequeña población de células madre embrionarias epiteliales; trasplantado a otra ubicación puede generar una notocorda secundaria y, con ella, un segundo sistema nervioso en el ectodermo del huésped, lo que produce un renacuajo bicéfalo. Esto demuestra que la identidad neural depende de señales inductivas del entorno, no del destino intrínseco de la célula. La placa del suelo ectópica corresponde a otro experimento: trasplantar una notocorda a una ubicación ectópica, y en ese caso se especifican neuronas motoras en lugar de sensoriales. Las opciones que describen pérdida de cresta neural, pérdida del tubo neural del huésped o un tubo más corto sin cambios de eje no corresponden al resultado: el organizador induce estructuras adicionales, no elimina las del huésped.",
+      "tags": [
+        "organizador",
+        "induccion",
+        "notocorda"
+      ],
+      "dificultad": "media",
+      "fuente": "guía Parte II §3, el organizador y Fig. 22-10; Purves cap. 22",
+      "tipo": "directa"
+    },
+    {
+      "id": "c22a-17",
+      "enunciado": "Señale cuál(es) de las siguientes afirmaciones sobre los trastornos asociados a Sonic hedgehog es/son correcta(s).  I) La holoprosencefalia afecta a las células de la placa neural y puede causar ciclopía.  II) El meduloblastoma es el tumor cerebral más raro de la infancia y no se relaciona con Shh.  III) El carcinoma de células basales deriva de células epidérmicas basales.  IV) El síndrome de Gorlin se debe a mutaciones de ganancia de función en SMO.",
+      "alternativas": [
+        "Solo I",
+        "Solo I y III",
+        "Solo II y III",
+        "Solo III y IV",
+        "Solo I y IV"
+      ],
+      "respuesta": 1,
+      "pista": "Recuerda la tabla de los tres trastornos de Shh: en cada uno cambian la diana celular y el gen afectado.",
+      "argumento": "I: verdadera. La holoprosencefalia afecta a las células de la placa neural y es la malformación más común del cerebro anterior de mamíferos: falla total o parcial la separación de los hemisferios y lo más característico es la falta de división del primordio ocular (ciclopía). II: falsa. El meduloblastoma es el tumor cerebral más común en la infancia, aunque raro en términos absolutos (1/50 000 a 1/100 000 nacimientos), y sí depende de la señalización SHH: subvierte la neurogénesis y la migración cerebelosas, con niveles elevados de Gli1. III: verdadera. El carcinoma de células basales se origina en células epidérmicas basales, con mutaciones muy comunes en PTC. IV: falsa. El síndrome de Gorlin es autosómico dominante por mutaciones de pérdida de función en PTC, con alta incidencia de carcinoma basocelular y de meduloblastoma. Por eso la combinación válida es I y III.",
+      "tags": [
+        "shh",
+        "holoprosencefalia",
+        "meduloblastoma"
+      ],
+      "dificultad": "dificil",
+      "fuente": "guía Parte II §4, los tres trastornos de Sonic hedgehog; Purves cap. 22",
+      "tipo": "suficiencia"
+    },
+    {
+      "id": "c22a-18",
+      "enunciado": "¿Cuál de las siguientes afirmaciones sobre teratógenos del desarrollo neural es correcta?",
+      "alternativas": [
+        "El exceso y la deficiencia de vitamina A causan malformaciones",
+        "La isotretinoína se asoció a abortos y malformaciones",
+        "La insuficiencia de ácido fólico compromete el tubo neural",
+        "Alterar el metabolismo del colesterol afecta la señalización de Shh",
+        "Todas las anteriores son correctas"
+      ],
+      "respuesta": 4,
+      "pista": "Revisa si cada afirmación es compatible con lo que la guía dice sobre causas de malformaciones congénitas.",
+      "argumento": "Todas las afirmaciones son verdaderas, por lo que la respuesta es la opción que reúne a las cuatro. En los años 1930 ya se observó que tanto la deficiencia como el exceso de vitamina A durante el embarazo causan malformaciones: los retinoides son teratógenos. La isotretinoína (Accutane), introducida en los años 1980 para el acné, se asoció a más abortos espontáneos y a niños con malformaciones en las mujeres que la usaron embarazadas; el mecanismo quedó claro al descubrirse los receptores de ácido retinoico, un factor de transcripción que activa genes específicos y regula genes de otras señales, incluido Shh. La insuficiencia dietética materna de ácido fólico compromete la replicación del DNA, la división y la movilidad celular, y produce defectos del tubo neural. Por último, la alteración del metabolismo del colesterol compromete la señalización de Shh, porque el colesterol modifica a Shh. A esto se suman la exposición a alcohol y talidomida.",
+      "tags": [
+        "teratogenos",
+        "acido-folico",
+        "vitamina-a"
+      ],
+      "dificultad": "media",
+      "fuente": "guía Parte II §4, señales inductivas y teratógenos; Purves cap. 22",
+      "tipo": "todas-ninguna"
+    },
+    {
+      "id": "c22a-19",
+      "enunciado": "Respecto del cromosoma X y de los trastornos ligados a él, es correcto que:",
+      "alternativas": [
+        "La inactivación del cromosoma X vuelve a los hombres mosaicos genéticos",
+        "Los hombres son efectivamente homocigotos porque portan una sola copia",
+        "El síndrome del X frágil se debe a mutaciones del gen MECP2",
+        "El síndrome de Rett afecta casi exclusivamente a varones recién nacidos vivos",
+        "Ninguna de las anteriores es correcta"
+      ],
+      "respuesta": 1,
+      "pista": "Piensa en cuántas copias del X tiene cada sexo y en qué ocurre con una de esas copias en las células de las mujeres.",
+      "argumento": "Los hombres son efectivamente homocigotos para los genes del X, porque solo tienen una copia, la materna: esa es la afirmación correcta. La inactivación del cromosoma X ocurre en las mujeres y las hace mosaicos —unas células expresan la copia mutante y otras la normal—, lo que las vuelve menos susceptibles; atribuirla a los hombres invierte el mecanismo. El síndrome del X frágil se debe a la proteína frágil-X, que estabiliza prolongaciones dendríticas y sinapsis, y no a MECP2: MECP2 (regulación de la metilación del DNA) corresponde al síndrome de Rett. El síndrome de Rett es un trastorno similar al autismo, casi exclusivo de niñas, con regresión hacia los 2–3 años, y los hombres con MECP2 mutante no sobreviven al nacimiento, de modo que la opción que lo atribuye a varones recién nacidos es falsa. Como hay una afirmación verdadera, la opción que dice que ninguna de las anteriores es correcta es falsa.",
+      "tags": [
+        "cromosoma-x",
+        "rett",
+        "x-fragil"
+      ],
+      "dificultad": "media",
+      "fuente": "guía Parte II §4, el cromosoma X como zona crítica; Purves cap. 22",
+      "tipo": "todas-ninguna"
+    },
+    {
+      "id": "c22a-20",
+      "enunciado": "Las mutaciones autosómicas de PAX6 y PAX3 se asocian, respectivamente, a:",
+      "alternativas": [
+        "Síndrome de Rett y X frágil",
+        "Holoprosencefalia y ciclopía",
+        "Aniridia y síndrome de Waardenburg",
+        "Síndrome de Down y espina bífida",
+        "Síndrome de Gorlin por pérdida de función en PTC"
+      ],
+      "respuesta": 2,
+      "pista": "Distingue los trastornos autosómicos de los ligados al cromosoma X y de las aneuploidías.",
+      "argumento": "La guía asocia PAX6 con la aniridia (pérdida del iris con retraso mental leve) y PAX3 con el síndrome de Waardenburg (anomalías craneofaciales, espina bífida y pérdida de audición). El síndrome de Rett (MECP2) y el síndrome del X frágil (proteína frágil-X) están ligados al cromosoma X, no a genes PAX autosómicos. La holoprosencefalia y la ciclopía corresponden a la falla de separación del cerebro anterior, asociada a SHH, PTC y SMO. El síndrome de Down es la aneuploidía más conocida —trisomía 21, generalmente por un fallo de la meiosis en las etapas finales de la ovogénesis— y no se debe a PAX6 ni a PAX3; la espina bífida, en cambio, aparece en el síndrome de Waardenburg. El síndrome de Gorlin se debe a pérdida de función en PTC, no a PAX.",
+      "tags": [
+        "pax6",
+        "waardenburg",
+        "autosomico"
+      ],
+      "dificultad": "media",
+      "fuente": "guía Parte II §4, mutaciones autosómicas y aneuploidías; Purves cap. 22",
+      "tipo": "directa"
+    },
+    {
+      "id": "c22b-01",
+      "enunciado": "Según la guía, las células precursoras neurales se localizan principalmente en:",
+      "alternativas": [
+        "La zona marginal, por fuera de la superficie pial",
+        "La capa externa de células granulares del cerebelo en desarrollo",
+        "La zona ventricular, que rodea la luz del tubo neural",
+        "Los ganglios sensitivos, junto a la médula espinal",
+        "Las somitas adyacentes, junto a la cresta neural"
+      ],
+      "respuesta": 2,
+      "pista": "Piense en la capa más interna del neuroectodermo, la que bordea la cavidad del tubo neural.",
+      "argumento": "La guía indica que la neurogénesis comienza tras completarse el patrón inicial del tubo neural y que las precursoras están en la zona ventricular, la capa más interna del neuroectodermo que rodea la luz del tubo neural. La zona marginal y la superficie pial son el extremo opuesto del eje apical-basal, no el sitio de las precursoras. La capa externa de células granulares es una estructura del cerebelo en desarrollo donde se dividen precursores de células granulares, no la población precursora general. Los ganglios sensitivos y las somitas son estructuras del sistema nervioso periférico y del mesodermo asociadas a la migración de la cresta neural, no el nicho de las precursoras neurales.",
+      "tags": [
+        "neurogenesis",
+        "zona-ventricular",
+        "precursoras"
+      ],
+      "dificultad": "facil",
+      "fuente": "guía Parte II §5 (Purves cap. 22, concepto 22-4)",
+      "tipo": "directa"
+    },
+    {
+      "id": "c22b-02",
+      "enunciado": "Señale cuál(es) de las siguientes afirmaciones sobre el ciclo de migración nuclear es/son correcta(s).  I) En G1 el núcleo se ubica cerca de la superficie ventricular.  II) En fase S el núcleo migra hacia la superficie pial y se replica el DNA.  III) En G2 el núcleo regresa hacia la luz y la célula crece.  IV) En mitosis la célula conserva su conexión con la superficie pial.",
+      "alternativas": [
+        "Solo I, II y III",
+        "Solo I y II",
+        "Solo II y III",
+        "Solo III y IV",
+        "Todas son correctas"
+      ],
+      "respuesta": 0,
+      "pista": "Repase qué posición tiene el núcleo en cada fase y qué ocurre con la conexión pial en el momento de dividirse.",
+      "argumento": "I es verdadera: en G1 el núcleo está cerca de la superficie ventricular. II es verdadera: en fase S el núcleo y el citoplasma migran hacia la superficie pial y el DNA se replica. III es verdadera: en G2 la célula crece y el núcleo migra de nuevo hacia la luz. IV es falsa: en mitosis las células pierden su conexión con la superficie pial y se dividen. Por eso la combinación correcta es 'Solo I, II y III'. 'Solo I y II' omite III, que es verdadera. 'Solo II y III' omite I, que es verdadera. 'Solo III y IV' incluye el numeral falso y omite dos verdaderos. 'Todas son correctas' es falsa por el numeral IV.",
+      "tags": [
+        "ciclo-migracion-nuclear",
+        "neurogenesis",
+        "suficiencia"
+      ],
+      "dificultad": "media",
+      "fuente": "guía Parte II §5 (Purves cap. 22)",
+      "tipo": "suficiencia"
+    },
+    {
+      "id": "c22b-03",
+      "enunciado": "Una división asimétrica de una célula madre neural de la zona ventricular origina:",
+      "alternativas": [
+        "Dos células madre autorrenovadoras que amplifican el pool",
+        "Dos neuroblastos posmitóticos que salen del ciclo",
+        "Un neuroblasto posmitótico más una progenitora en ciclo",
+        "Una célula ependimaria y una progenitora basal",
+        "Un oligodendrocito y un astrocito ya diferenciados"
+      ],
+      "respuesta": 2,
+      "pista": "Piense en cuál de los dos productos de la división conserva la capacidad de volver a dividirse.",
+      "argumento": "La división asimétrica produce un neuroblasto posmitótico y una progenitora que reingresa al ciclo, de modo que genera neuronas sin agotar el pool de células madre. Las dos células madre autorrenovadoras corresponden a la división simétrica, cuyo efecto descrito es amplificar el pool. Los dos neuroblastos posmitóticos describen una salida total del ciclo que la guía no atribuye a este modo de división. La célula ependimaria es un linaje glial que bordea los ventrículos y no un producto de la división asimétrica. El oligodendrocito y el astrocito son destinos gliales regulados por factores propios (Olig1/Olig2/Nkx2.1 y neurregulina, respectivamente), no el resultado inmediato de esta división.",
+      "tags": [
+        "division-asimetrica",
+        "progenitoras",
+        "neurogenesis"
+      ],
+      "dificultad": "media",
+      "fuente": "guía Parte II §5 (Purves cap. 22, concepto 22-4)",
+      "tipo": "directa"
+    },
+    {
+      "id": "c22b-04",
+      "enunciado": "¿Cuál de las siguientes características corresponde a las progenitoras basales o amplificadoras de tránsito?",
+      "alternativas": [
+        "Se dividen lentamente y conservan su dominio apical en la luz",
+        "Se dividen asimétricamente y más rápido, con capacidad limitada",
+        "Son las células madre multipotentes que guían la migración radial",
+        "Extienden una prolongación basal que alcanza la superficie pial",
+        "Originan la capa externa de células granulares del cerebelo"
+      ],
+      "respuesta": 1,
+      "pista": "Compare la velocidad de división y el contacto con la luz del tubo neural entre ambos tipos de progenitoras.",
+      "argumento": "Las progenitoras basales o amplificadoras de tránsito se dividen asimétricamente y más rápido, con capacidad limitada; sus dominios apicales ya no contactan la luz y sus prolongaciones basales son de longitud variable, y son responsables de amplificar el número de células diferenciadas. La división lenta con dominio apical junto a la luz y la prolongación basal que alcanza la superficie pial son rasgos de la glía radial. Ser células madre neurales multipotentes y a la vez sustrato de migración es la doble función de la glía radial. La capa externa de células granulares del cerebelo la forman los precursores de células granulares, según se describe en la migración radial del cerebelo.",
+      "tags": [
+        "progenitoras-basales",
+        "glia-radial",
+        "neurogenesis"
+      ],
+      "dificultad": "media",
+      "fuente": "guía Parte II §5 (Purves cap. 22)",
+      "tipo": "directa"
+    },
+    {
+      "id": "c22b-05",
+      "enunciado": "En la señalización Delta-Notch, el dominio intracelular NICD, una vez escindido, actúa así:",
+      "alternativas": [
+        "Activa Gli1 y especifica neuronas motoras ventrales",
+        "Fosforila a SMAD 1/5/8 en el citoplasma celular",
+        "Estabiliza β-catenina junto con Frizzled y LRP5/6",
+        "Viaja al núcleo y se une a RBP-J, invirtiendo su represión",
+        "Se secreta hacia la hendidura quimiorrepelente vecina"
+      ],
+      "respuesta": 3,
+      "pista": "Siga la ruta del fragmento escindido: desde el receptor hacia su blanco nuclear.",
+      "argumento": "Tras la unión del ligando transmembrana Delta al receptor Notch de la célula vecina, se escinde el dominio intracelular NICD, que se transporta al núcleo, se une a RBP-J (habitualmente represor) e invierte su represión; así se transcriben genes Hes y factores neurogénicos bHLH como las neurogeninas. La célula con Delta al alza aumenta bHLH y se prepara para diferenciarse, mientras las que bajaron su Delta permanecen como células madre. Gli1 pertenece a la vía Shh (Patched/Smoothened). La fosforilación de SMAD 1/5/8 es la vía de BMP. La estabilización de β-catenina con Frizzled y LRP5/6 es la vía Wnt canónica. La hendidura quimiorrepelente y sus ligandos son parte de la guía axónica y no del mecanismo Delta-Notch aquí descrito.",
+      "tags": [
+        "notch",
+        "delta",
+        "bhlh",
+        "neurogenesis"
+      ],
+      "dificultad": "dificil",
+      "fuente": "guía Parte II §5 (Purves cap. 22)",
+      "tipo": "directa"
+    },
+    {
+      "id": "c22b-06",
+      "enunciado": "En la corteza cerebral en desarrollo, la posición final de las neuronas según su fecha de nacimiento sigue el patrón:",
+      "alternativas": [
+        "De fuera hacia adentro, con las más antiguas en capas superficiales",
+        "Sin orden definido, mezclándose todas las generaciones",
+        "Primero las capas superficiales y después las profundas",
+        "De dentro hacia afuera, con las más antiguas en capas profundas",
+        "De manera simultánea en las seis capas corticales"
+      ],
+      "respuesta": 3,
+      "pista": "Piense en si las células más antiguas quedan cerca o lejos de la superficie pial.",
+      "argumento": "La guía señala que las seis capas corticales se generan de dentro hacia afuera: las células más antiguas quedan en las capas más profundas y las generaciones posteriores migran radialmente para ubicarse superficialmente. Además, las neuronas nacidas temprano expresan factores distintos de las nacidas tarde (por ejemplo, Satb2 se enriquece en capas 2/3 y Ctip2 marca capas 4, 5 y 6). Las opciones que invierten el orden, las que niegan cualquier orden y la que afirma generación simultánea contradicen ese patrón descrito.",
+      "tags": [
+        "fecha-de-nacimiento",
+        "corteza",
+        "laminacion"
+      ],
+      "dificultad": "facil",
+      "fuente": "guía Parte II §5 (Purves cap. 22)",
+      "tipo": "directa"
+    },
+    {
+      "id": "c22b-07",
+      "enunciado": "Según la guía, la generación de oligodendrocitos está regulada principalmente por:",
+      "alternativas": [
+        "Los factores de transcripción Olig1, Olig2 y Nkx2.1",
+        "El antagonismo entre proteínas bHLH y neurregulina",
+        "La señalización de Notch en las células ependimarias",
+        "Los factores Snail, ZEB y Twist del estado mesenquimatoso",
+        "La reelina disponible en el pie terminal glial"
+      ],
+      "respuesta": 0,
+      "pista": "Distinga la regulación de cada linaje glial: la guía asigna factores distintos a oligodendrocitos y astrocitos.",
+      "argumento": "La guía asigna a los oligodendrocitos los factores Olig1, Olig2 y Nkx2.1. El antagonismo continuo entre proteínas bHLH, señalización de Notch y neurregulina (Nrg) corresponde a los astrocitos. Las células ependimarias son las que evitan diferenciarse y pueden incluir una subpoblación de células madre neurales, no las que dependen de Notch para generar oligodendrocitos. Snail, ZEB y Twist son los reguladores transcripcionales de la transición epitelio-mesenquimatosa. La reelina, disponible en el pie terminal glial, influye en el desprendimiento de la neurona de la glía radial durante la migración.",
+      "tags": [
+        "glia",
+        "oligodendrocitos",
+        "astrocitos"
+      ],
+      "dificultad": "media",
+      "fuente": "guía Parte II §5 (Purves cap. 22)",
+      "tipo": "directa"
+    },
+    {
+      "id": "c22b-08",
+      "enunciado": "La transición epitelio-mesenquimatosa (TEM) permite a las células epiteliales:",
+      "alternativas": [
+        "Formar uniones estrechas nuevas con las células vecinas",
+        "Volver a la fase G0 del ciclo celular de forma permanente",
+        "Proliferar más rápido sin abandonar el epitelio original",
+        "Convertirse en células gliales dentro de la matriz",
+        "Desprenderse de sus vecinas y adquirir capacidad migratoria"
+      ],
+      "respuesta": 4,
+      "pista": "El nombre describe un cambio de estado celular, no un cambio de velocidad de división.",
+      "argumento": "En la TEM la célula pierde sus adhesiones (uniones mediadas por cadherinas y uniones estrechas), pasa de polaridad apical-basal a polaridad frontal-trasera, desarrolla fibras de estrés de actina y protrusiones de membrana, y secreta proteasas que degradan la membrana basal; así se desprende y adquiere motilidad. El proceso está regulado por Snail, ZEB y Twist, inducidos por TGF-β, Wnt, FGF y Notch, y su opuesto es la transición mesenquimatoso-epitelial (TME), que lo termina. Formar uniones estrechas nuevas es propio del estado epitelial (lo que hace la TME). La entrada permanente a G0 no forma parte de la definición. Proliferar más rápido dentro del epitelio no es el mecanismo descrito. La conversión en células gliales no figura entre las consecuencias de la TEM en la guía.",
+      "tags": [
+        "tem",
+        "migracion",
+        "snail",
+        "zeb"
+      ],
+      "dificultad": "media",
+      "fuente": "guía Parte II §6 (Purves cap. 22, concepto 22-5)",
+      "tipo": "directa"
+    },
+    {
+      "id": "c22b-09",
+      "enunciado": "En la migración de la cresta neural del tronco, las señales guía provienen principalmente de:",
+      "alternativas": [
+        "Los pliegues craneales y el tubo neural anterior",
+        "Las somitas y otras estructuras no neurales vecinas",
+        "La capa externa de células granulares cerebelosas",
+        "Las eminencias ganglionares medial y lateral",
+        "Los pies terminales de la glía radial de la corteza"
+      ],
+      "respuesta": 1,
+      "pista": "Distinga el terreno que guía a las células de la cresta del tronco del que guía a las de la cabeza.",
+      "argumento": "Las células de la cresta neural del tronco son guiadas por señales de estructuras no neurales, como las somitas, mientras las de la cabeza lo son por señales de los pliegues craneales y el tubo neural. La identidad posicional inicial (genes Hox) viaja con la célula y le permite interpretar el terreno; entre las señales figuran N-cadherina, NCAM, receptores Eph y efrina, laminina, fibronectina y moléculas neurotróficas, y según el sitio diana se diferencian en neuronas sensoriales, simpáticas, parasimpáticas, melanocitos o células cromafines. Los pliegues craneales guían a la cresta de la cabeza. La capa externa de células granulares pertenece al cerebelo. Las eminencias ganglionares y los pies terminales de la glía radial son elementos de la migración en el SNC (tangencial y radial, respectivamente).",
+      "tags": [
+        "cresta-neural",
+        "somitas",
+        "migracion",
+        "hox"
+      ],
+      "dificultad": "media",
+      "fuente": "guía Parte II §6 (Purves cap. 22)",
+      "tipo": "directa"
+    },
+    {
+      "id": "c22b-10",
+      "enunciado": "En la migración radial del cerebelo, la progenie posmitótica de las células granulares:",
+      "alternativas": [
+        "Emplea como sustrato a las células de Purkinje vecinas",
+        "Usa la glía de Bergmann como sustrato de migración",
+        "Migra a lo largo de las vías axónicas del cerebelo",
+        "Se desplaza siguiendo las somitas hacia la capa interna",
+        "Permanece en la capa externa y no llega a migrar"
+      ],
+      "respuesta": 1,
+      "pista": "La guía nombra una célula glial propia del cerebelo que sirve de andamio a estas neuronas.",
+      "argumento": "Los precursores de células granulares migran a la superficie externa y forman la capa externa de células granulares; allí se dividen y su progenie posmitótica reconoce las prolongaciones de la glía de Bergmann y las usa como sustrato para migrar hacia la capa interna. A medida que el cuerpo celular migra, su prolongación de arrastre elabora ramas ortogonales que darán las fibras paralelas, y el propio proceso migratorio genera su axón. La guía destaca además que la célula granular, y no la glía de Bergmann, es el tipo neuronal más numeroso del encéfalo. Las células de Purkinje no son el sustrato descrito. La migración guiada por axones es una vía minoritaria del SNC descrita para otros casos. Las somitas guían a la cresta neural del tronco, no a las células granulares. Permanecer en la capa externa contradice la migración hacia la capa interna.",
+      "tags": [
+        "cerebelo",
+        "glia-bergmann",
+        "migracion-radial"
+      ],
+      "dificultad": "dificil",
+      "fuente": "guía Parte II §6 (Purves cap. 22, concepto 22-5)",
+      "tipo": "directa"
+    },
+    {
+      "id": "c22b-11",
+      "enunciado": "Señale cuál(es) de las siguientes afirmaciones sobre la migración en el SNC es/son correcta(s).  I) La migración radial guiada por glía es la forma más prominente.  II) La glía radial funciona a la vez como célula madre y como guía.  III) La migración tangencial conduce interneuronas GABAérgicas hacia regiones dorsales.  IV) La migración guiada por axones es la vía más frecuente del SNC.",
+      "alternativas": [
+        "Solo I y II",
+        "Solo II y III",
+        "Solo I, II y III",
+        "Solo III y IV",
+        "Ninguna de las anteriores"
+      ],
+      "respuesta": 2,
+      "pista": "Evalúe las tres vías por separado: radial, tangencial y guiada por axones no son igual de frecuentes.",
+      "argumento": "I es verdadera: la migración radial guiada por glía es la forma más prominente (células granulares del cerebelo y neuronas de proyección cortical). II es verdadera: la glía radial es a la vez célula madre y sustrato de migración de las neuronas posmitóticas. III es verdadera: la migración tangencial o no radial parte de estructuras ventrales, como las eminencias ganglionares medial y lateral (MGE/LGE), y lleva interneuronas GABAérgicas hacia corteza, hipocampo y bulbo olfatorio. IV es falsa: la migración guiada por axones es una minoría y se ejemplifica con subconjuntos de neuronas motoras de nervios craneales, núcleos de la protuberancia y neuronas GnRH. Por eso la respuesta es 'Solo I, II y III'; las opciones que omiten un numeral verdadero, la que incluye el falso y 'Ninguna de las anteriores' son incorrectas.",
+      "tags": [
+        "migracion-radial",
+        "migracion-tangencial",
+        "suficiencia"
+      ],
+      "dificultad": "media",
+      "fuente": "guía Parte II §6 (Purves cap. 22)",
+      "tipo": "suficiencia"
+    },
+    {
+      "id": "c22b-12",
+      "enunciado": "Señale cuál(es) de las siguientes afirmaciones sobre las proteínas de la migración es/son correcta(s).  I) LIS1 interactúa con la dineína y su mutación causa lisencefalia.  II) DCX interactúa con microtúbulos y su mutación da el fenotipo más grave.  III) La reelina se localiza en el pie terminal glial e influye en el desprendimiento.  IV) La mutación de reelina produce agrandamiento de los surcos y aumento de la sustancia blanca.",
+      "alternativas": [
+        "Solo I",
+        "Solo II y III",
+        "Solo II y IV",
+        "Todas son correctas",
+        "Solo I, II y III"
+      ],
+      "respuesta": 4,
+      "pista": "Revise qué consecuencia produce cada mutación: no todas aumentan el mismo tejido ni el mismo rasgo.",
+      "argumento": "I es verdadera: LIS1 interactúa con la dineína y su mutación produce lisencefalia ('cerebro liso'), al interrumpir la división de progenitores corticales o el transporte de orgánulos. II es verdadera: DCX interactúa con microtúbulos y participa en la integridad del citoesqueleto y el transporte de orgánulos; su mutación da el fenotipo más grave, con ventrículos espectacularmente agrandados, sustancia blanca casi ausente y ausencia de surcos y circunvoluciones. III es verdadera: la reelina está disponible en el pie terminal glial y se cree que influye en el desprendimiento de la neurona de la glía radial. IV es falsa: en la mutación de reelina hay ventrículos agrandados, sustancia blanca disminuida y patrón de surcos alterado, no aumento de la sustancia blanca. La combinación correcta es 'Solo I, II y III'; las demás omiten numerales verdaderos o incluyen el falso.",
+      "tags": [
+        "lis1",
+        "dcx",
+        "reelina",
+        "lisencefalia"
+      ],
+      "dificultad": "dificil",
+      "fuente": "guía Parte II §6 (Purves cap. 22)",
+      "tipo": "suficiencia"
+    },
+    {
+      "id": "c22b-13",
+      "enunciado": "Según la guía, el primer paso de la polaridad neuronal descrita por Ramón y Cajal es:",
+      "alternativas": [
+        "Ramificar localmente las dendritas y sus espinas",
+        "Formar los sitios postsinápticos de las dendritas",
+        "Estabilizar el cono de crecimiento con reelina",
+        "Identificar el axón como el dominio secretor basolateral",
+        "Migrar radialmente hasta la capa cortical correcta"
+      ],
+      "respuesta": 3,
+      "pista": "Los dos pasos descritos separan el axón del resto de las prolongaciones; piense cuál se establece primero.",
+      "argumento": "El primer paso es identificar el axón como equivalente del dominio secretor basolateral de las células epiteliales, mediante las proteínas PAR y los estabilizadores del citoesqueleto del axón. El segundo paso es el mantenimiento, crecimiento guiado y ramificación local de las dendritas, que aportarán los sitios postsinápticos; por eso ramificar dendritas y formar sitios postsinápticos corresponden al segundo paso, no al primero. La reelina pertenece a la regulación del desprendimiento en la migración radial. Migrar radialmente hasta la capa cortical correcta es una etapa de la migración neuronal, previa y distinta del establecimiento de la polaridad. La guía menciona como clases con polaridad dendrítica llamativa las células ganglionares de la retina, las mitrales del bulbo olfatorio, las de Purkinje del cerebelo y las piramidales corticales.",
+      "tags": [
+        "polaridad-neuronal",
+        "par",
+        "axón"
+      ],
+      "dificultad": "media",
+      "fuente": "guía Parte II §7 (Purves cap. 23)",
+      "tipo": "directa"
+    },
+    {
+      "id": "c22b-14",
+      "enunciado": "En el síndrome de Kallmann, la anosmia y la infertilidad se explican porque falla la función de KAL1 y, con ella:",
+      "alternativas": [
+        "El cruce de las vías sensitivas en el bulbo raquídeo",
+        "La división de los progenitores corticales",
+        "La migración de neuronas GnRH desde la placa olfatoria",
+        "El transporte de orgánulos dependiente de microtúbulos",
+        "La adhesión de la superfamilia de inmunoglobulinas L1"
+      ],
+      "respuesta": 2,
+      "pista": "Relacione el gen con las neuronas que no llegan a su destino hipotalámico.",
+      "argumento": "KAL1 (anosmina) codifica una señal de adhesión secretada de la superfamilia de Ig; en el síndrome de Kallmann falla la migración de las neuronas GnRH desde la placa olfatoria al hipotálamo, y por eso las personas son anósmicas e infértiles (vías afectadas: nervio olfatorio, tracto olfatorio y nervio terminal). El cruce de las vías sensitivas y motoras en el bulbo raquídeo corresponde a la parálisis de la mirada horizontal con escoliosis progresiva (ROBO3). La interrupción de la división de progenitores corticales es el mecanismo de LIS1 en la lisencefalia. El transporte de orgánulos dependiente de microtúbulos es la función de KIF21A en la fibrosis congénita de los músculos extraoculares tipo 1. L1 corresponde al síndrome L1, que compromete el cuerpo calloso y el tracto corticoespinal. La guía subraya que en los cuatro trastornos los genes mutados codifican moléculas de adhesión celular o reguladores del citoesqueleto del crecimiento axónico.",
+      "tags": [
+        "kallmann",
+        "guias-axonicas",
+        "gnrh"
+      ],
+      "dificultad": "dificil",
+      "fuente": "guía Parte II §7 (Purves cap. 23)",
+      "tipo": "directa"
+    },
+    {
+      "id": "c22b-15",
+      "enunciado": "La imagen de tensor de difusión (ITD), según la guía, permite:",
+      "alternativas": [
+        "Medir la actividad eléctrica de grupos de neuronas",
+        "Estimar la dirección de difusión del agua por vóxel",
+        "Registrar el calcio intracelular de neuronas migratorias",
+        "Establecer la fecha de nacimiento de neuronas corticales",
+        "Contar con exactitud las neuronas de cada capa cortical"
+      ],
+      "respuesta": 1,
+      "pista": "Su fundamento es físico: cómo se desplaza el agua dentro de los haces de axones.",
+      "argumento": "La ITD es un refinamiento de la fRM que estima la dirección de difusión del agua por vóxel; como los haces de axones limitan la difusión a una dirección, permite visualizar las vías de axones en el encéfalo humano vivo. Ha hecho observable la agenesia del cuerpo calloso y la falta de cruce de las vías sensitivas y motoras en el bulbo raquídeo en la parálisis de la mirada horizontal, con activación homolateral anómala de la corteza motora. La actividad eléctrica y el calcio intracelular corresponden a otras metodologías, no a la ITD. La fecha de nacimiento se define por el momento de la última división celular, no por imágenes de difusión. Contar neuronas no es el propósito de la técnica, y además la guía estima unos 86 mil millones o más de neuronas en el cerebro humano.",
+      "tags": [
+        "itd",
+        "neuroimagen",
+        "guias-axonicas"
+      ],
+      "dificultad": "media",
+      "fuente": "guía Parte II §7 (Purves cap. 23)",
+      "tipo": "directa"
+    },
+    {
+      "id": "c22b-16",
+      "enunciado": "Señale cuál(es) de las siguientes afirmaciones sobre las vías de señalización del anexo es/son correcta(s).  I) La vía BMP señaliza por serina-cinasa hacia SMAD 1/5/8.  II) La vía Shh usa Patched y Smoothened y activa Gli1.  III) La vía Wnt canónica activa β-catenina y los factores TCF/LEF.  IV) El ácido retinoico actúa sobre receptores tirosina-cinasa de membrana.",
+      "alternativas": [
+        "Solo I y II",
+        "Solo I, II y III",
+        "Solo II y III",
+        "Solo III y IV",
+        "Ninguna de las anteriores"
+      ],
+      "respuesta": 1,
+      "pista": "Recuerde qué tipo de receptor usa cada señal: nuclear, tirosina-cinasa o serina-cinasa.",
+      "argumento": "I es verdadera: BMP señaliza por serina-cinasa hacia SMAD 1/5/8 y su efecto canónico es epidermis (ectodermo) y hueso (mesodermo), con antagonistas Nogina y Cordina. II es verdadera: Shh usa Patched + Smoothened y activa Gli1, con efectos en el cierre del tubo, neuronas motoras ventrales y diferenciación posmitótica. III es verdadera: la vía Wnt canónica usa Frizzled + LRP5/6, estabiliza β-catenina y actúa por TCF/LEF, regulando proliferación, adhesión y migración de cresta neural. IV es falsa: el ácido retinoico actúa sobre receptores de retinoides nucleares y funciona como factor de transcripción que regula Shh; los receptores tirosina-cinasa corresponden a FGF (MAP cinasa-ras). La respuesta es 'Solo I, II y III'; las demás opciones omiten numerales verdaderos o incluyen el falso.",
+      "tags": [
+        "anexo",
+        "vias-de-senalizacion",
+        "shh",
+        "wnt"
+      ],
+      "dificultad": "media",
+      "fuente": "Anexo, tabla vías de señalización, de un vistazo",
+      "tipo": "suficiencia"
+    },
+    {
+      "id": "c22b-17",
+      "enunciado": "Según el anexo, ¿con qué enfermedad se asocia el gen MECP2?",
+      "alternativas": [
+        "Síndrome de Rett",
+        "Epilepsia de ausencia infantil",
+        "Ataxia episódica de tipo 1",
+        "Síndrome de Waardenburg",
+        "Sordera neurosensorial tipo 2"
+      ],
+      "respuesta": 0,
+      "pista": "Distinga los cuadros del anexo: hay genes de canales iónicos, factores de transcripción y genes de migración.",
+      "argumento": "El anexo asigna MECP2 al síndrome de Rett. La epilepsia de ausencia infantil corresponde a CACNA1H; la ataxia episódica tipo 1, a KCNA1; el síndrome de Waardenburg, a PAX3 (mientras PAX6 se asocia a aniridia); y la sordera neurosensorial no sindrómica tipo 2, a KCNQ4. Ninguna de esas enfermedades se asigna a MECP2 en el cuadro de genes y enfermedades del anexo.",
+      "tags": [
+        "anexo",
+        "genes-enfermedades",
+        "rett"
+      ],
+      "dificultad": "media",
+      "fuente": "Anexo, tabla genes y enfermedades para memorizar",
+      "tipo": "directa"
+    },
+    {
+      "id": "c22b-18",
+      "enunciado": "Los cuatro factores de reprogramación que el anexo indica para obtener células iPS son:",
+      "alternativas": [
+        "Sox2, Oct4, Klf4 y c-Myc",
+        "Sox2, Oct4, Snail y c-Myc",
+        "Sox2, Oct4, Klf4 y Twist",
+        "Oct4, Klf4, c-Myc y Gli1",
+        "Sox2, Nanog, Klf4 y c-Myc"
+      ],
+      "respuesta": 0,
+      "pista": "Incluyen dos factores clásicos de pluripotencia, Sox2 y Oct4, más otros dos.",
+      "argumento": "El anexo señala exactamente cuatro factores de reprogramación: Sox2, Oct4, Klf4 y c-Myc. Snail y Twist son factores de la transición epitelio-mesenquimatosa descritos en la sección de migración, no factores de reprogramación. Gli1 es el efector de la vía Shh según la tabla de vías de señalización. Nanog no aparece en el anexo, aunque sea un factor de pluripotencia conocido.",
+      "tags": [
+        "anexo",
+        "ips",
+        "reprogramacion"
+      ],
+      "dificultad": "facil",
+      "fuente": "Anexo, los cuatro factores de reprogramación (iPS)",
+      "tipo": "directa"
+    }
+  ]
+}
