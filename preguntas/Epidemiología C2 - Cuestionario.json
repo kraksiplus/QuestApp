@@ -6,13 +6,13 @@
       "id": "c2-01",
       "enunciado": "Según la Carta de Ottawa (1986), la promoción de la salud es el proceso que proporciona a las poblaciones los medios necesarios para:",
       "alternativas": [
+        "Recibir educación sanitaria en los controles de salud",
         "Ejercer un mayor control sobre su propia salud",
         "Exigir al Estado la construcción de nuevos hospitales",
         "Cumplir las metas sanitarias fijadas por el ministerio",
-        "Acceder a la atención primaria y a los medicamentos",
-        "Recibir educación sanitaria en los controles de salud"
+        "Acceder a la atención primaria y a los medicamentos"
       ],
-      "respuesta": 0,
+      "respuesta": 1,
       "pista": "Fíjate en la palabra control: la definición no habla de acceso a servicios ni de cumplimiento de metas, sino de la relación de las personas con su propia salud.",
       "argumento": "La Carta de Ottawa (1986) define la promoción de la salud como el proceso que proporciona a las poblaciones los medios necesarios para ejercer un mayor control sobre su propia salud y así mejorarla [diapo 6, 10]. Las tres definiciones que revisa la clase, OMS, Ottawa y MINSAL, comparten la estructura de proceso y el objetivo de aumentar el control, en escala individual y colectiva. La opción del acceso a la atención primaria y a los medicamentos describe una función de los servicios de salud, no la definición. La de recibir educación sanitaria confunde una de las estrategias, la educación para la salud, con la definición completa. La de exigir hospitales al Estado alude a infraestructura, y la de cumplir metas del ministerio describe una obligación de gestión.",
       "tipo": "directa",
@@ -28,13 +28,13 @@
       "id": "c2-02",
       "enunciado": "¿Qué aportó la Declaración de Alma-Ata (1978) al desarrollo de la promoción de la salud?",
       "alternativas": [
+        "La definición operativa de los determinantes sociales",
         "El marco de la salud en todas las políticas",
         "Las cinco líneas de acción de la Carta de Ottawa",
         "El primer llamado global a la salud para todos",
-        "La creación del Reglamento Sanitario Internacional",
-        "La definición operativa de los determinantes sociales"
+        "La creación del Reglamento Sanitario Internacional"
       ],
-      "respuesta": 2,
+      "respuesta": 3,
       "pista": "Ubica cada aporte en su conferencia: Alma-Ata es el punto de partida, Ottawa el hito fundacional y Helsinki el de la salud en todas las políticas.",
       "argumento": "Alma-Ata (1978) fue el primer llamado global a la Salud para Todos, con enfoque comunitario e intersectorial, y fijó la meta de salud para todos al año 2000 para enfrentar las inequidades de la época [diapo 4-5]. La definición operativa de los determinantes sociales es un desarrollo posterior, incorporado en Chile recién en 2005 [diapo 8]. Las cinco líneas de acción corresponden a la Carta de Ottawa de 1986 [diapo 6]. El Reglamento Sanitario Internacional es de 2005 y de la OMS [diapo 20]. La salud en todas las políticas es el aporte de Helsinki, en 2013 [diapo 7].",
       "tipo": "directa",
@@ -50,13 +50,13 @@
       "id": "c2-03",
       "enunciado": "Entre las conferencias mundiales de promoción de la salud, la de Adelaida (1988) se distinguió por poner el acento en:",
       "alternativas": [
+        "Las políticas públicas y la responsabilidad de los gobiernos",
+        "Los ambientes favorables y el entorno físico y social",
         "Las alianzas y el empoderamiento de las comunidades",
         "La salud en todas las políticas y sus factores externos",
-        "La inversión y la infraestructura de los servicios",
-        "Las políticas públicas y la responsabilidad de los gobiernos",
-        "Los ambientes favorables y el entorno físico y social"
+        "La inversión y la infraestructura de los servicios"
       ],
-      "respuesta": 3,
+      "respuesta": 0,
       "pista": "Recuerda la progresión de la clase: primero las políticas, después el entorno, luego las alianzas y finalmente lo que ocurre fuera del sector salud.",
       "argumento": "Adelaida (1988) puso el acento en las políticas públicas saludables y en la responsabilidad de los gobiernos por las consecuencias en salud de sus políticas [diapo 7]. Sundsvall (1991) se centró en los ambientes favorables, es decir, en el entorno físico, socioeconómico y político. Jakarta (1997) aportó las prioridades de responsabilidad social, inversión, alianzas, empoderamiento e infraestructura, de modo que la opción de las alianzas y el empoderamiento pertenece a esa conferencia. La salud en todas las políticas es el eje de Helsinki (2013). La inversión y la infraestructura también son prioridades de Jakarta, no de Adelaida.",
       "tipo": "directa",
@@ -72,13 +72,13 @@
       "id": "c2-04",
       "enunciado": "La promoción de la salud es la FESP N° 9. ¿Qué agrega esa función esencial al trabajo sobre las habilidades individuales?",
       "alternativas": [
-        "La formación de especialistas en salud pública",
         "El empoderamiento comunitario sobre los determinantes",
         "La fiscalización sanitaria del agua y los alimentos",
         "La rectoría y el financiamiento de la red asistencial",
-        "La vigilancia de los brotes y de las enfermedades ENO"
+        "La vigilancia de los brotes y de las enfermedades ENO",
+        "La formación de especialistas en salud pública"
       ],
-      "respuesta": 1,
+      "respuesta": 0,
       "pista": "El punto fino de la función esencial es que no se queda en la educación individual: piensa en qué actor adicional incorpora.",
       "argumento": "La promoción de la salud es la FESP N° 9 de las once funciones esenciales de la OMS, y su sello es complementar el fortalecimiento de habilidades individuales con el empoderamiento comunitario sobre los determinantes sociales [diapo 11]. La fiscalización del agua y los alimentos corresponde a la protección de la salud y a otras funciones esenciales. La vigilancia de brotes y ENO es la función de vigilancia epidemiológica. La rectoría y el financiamiento de la red son funciones de gobernanza y de servicios. La formación de especialistas es producción de recursos humanos, no la función descrita.",
       "tipo": "directa",
@@ -94,13 +94,13 @@
       "id": "c2-05",
       "enunciado": "¿Qué relación existe entre la abogacía, la educación para la salud y la participación comunitaria?",
       "alternativas": [
-        "Son modalidades de la vigilancia de base comunitaria",
         "Son enfoques que se eligen según el grupo etario",
         "Son funciones privativas de los equipos de salud",
         "Son estrategias complementarias e intersectoriales",
-        "Son etapas sucesivas de un proceso lineal"
+        "Son etapas sucesivas de un proceso lineal",
+        "Son modalidades de la vigilancia de base comunitaria"
       ],
-      "respuesta": 3,
+      "respuesta": 2,
       "pista": "La clase insiste en que no se excluyen entre sí: piensa en cómo se combinan frente a un mismo problema.",
       "argumento": "La clase presenta la abogacía y políticas públicas saludables, la educación y comunicación para la salud y la participación comunitaria y el empoderamiento como estrategias complementarias e intersectoriales, no como alternativas excluyentes [diapo 16, 52]. No son etapas sucesivas de un proceso lineal, porque se aplican en paralelo según el problema y el espacio. Tampoco se eligen por grupo etario: los enfoques transversales son los que se adaptan a la población, no las estrategias. No son privativas de los equipos de salud, porque requieren actores intersectoriales y comunidad organizada. Y no son modalidades de vigilancia, que pertenecen a otra función de salud pública.",
       "tipo": "directa",
@@ -116,13 +116,13 @@
       "id": "c2-06",
       "enunciado": "¿Cuál de las siguientes afirmaciones describe el papel de los enfoques transversales de la promoción?",
       "alternativas": [
+        "Se eligen según el territorio urbano o rural de la comuna",
         "Reemplazan a la educación para la salud en la atención primaria",
         "Cruzan todas las estrategias y todos los espacios de acción",
         "Se aplican solo en el espacio de municipios y comunas",
-        "Constituyen una cuarta estrategia metodológica propia",
-        "Se eligen según el territorio urbano o rural de la comuna"
+        "Constituyen una cuarta estrategia metodológica propia"
       ],
-      "respuesta": 1,
+      "respuesta": 2,
       "pista": "Distingue un lente de análisis de una estrategia o de un espacio: el enfoque no se elige, se aplica siempre.",
       "argumento": "Los cinco enfoques transversales son desarrollo humano, derechos en salud, equidad en salud, equidad de género e interculturalidad, y su función es cruzar todas las estrategias y todos los espacios [diapo 17]. No son una estrategia metodológica adicional, porque las estrategias siguen siendo tres. No se aplican solo en municipios y comunidades, ya que atraviesan también escuelas, instituciones de educación superior y lugares de trabajo. No reemplazan a la educación para la salud, que es una de las tres estrategias. Y no se eligen por territorio urbano o rural: la territorialidad es un criterio del marco operativo, no un enfoque transversal.",
       "tipo": "directa",
@@ -138,13 +138,13 @@
       "id": "c2-07",
       "enunciado": "En el modelo socioecológico aplicado a la alimentación saludable, el desayuno en primera hora y los kioscos saludables del proyecto educativo corresponden al nivel:",
       "alternativas": [
-        "Organizacional, del proyecto educativo",
         "Político, de las ordenanzas municipales",
         "Individual, de la consejería en APS",
         "Interpersonal, de las familias",
-        "Comunitario, de las redes del barrio"
+        "Comunitario, de las redes del barrio",
+        "Organizacional, del proyecto educativo"
       ],
-      "respuesta": 0,
+      "respuesta": 4,
       "pista": "Pregúntate quién ejecuta la medida: si es el propio establecimiento a través de su proyecto educativo, el nivel no es el de las políticas ni el de las familias.",
       "argumento": "En el modelo socioecológico de la OMS que la clase aplica a la alimentación saludable, el nivel organizacional incluye contenidos de alimentación en el proyecto educativo, el desayuno en primera hora y los kioscos escolares saludables [diapo 42-43]. El nivel comunitario corresponde a escuelas de gestores sociales y huertos comunitarios. El interpersonal incluye los huertos familiares. El individual corresponde al Programa Vida Sana en APS. El nivel de políticas corresponde a las ordenanzas que restringen la venta de alimentos no saludables cerca de colegios.",
       "tipo": "directa",
@@ -158,81 +158,36 @@
     },
     {
       "id": "c2-08",
-      "enunciado": "Señale cuál(es) de las siguientes afirmaciones sobre los espacios de promoción de la salud es/son correcta(s).  I) El LTPS protege a los trabajadores de riesgos físicos, ambientales y psicológicos.  II) El PCPS se formula con el gobierno local y la comunidad.  III) El EEPS se limita a los establecimientos de educación básica y media.  IV) El IESPS reemplaza al PCPS en las comunas que tienen universidades.",
+      "enunciado": "Señale cuál(es) de las siguientes afirmaciones sobre los espacios de promoción de la salud es/son correcta(s). I) El LTPS se limita a prevenir accidentes laborales y no aborda el bienestar. II) El PCPS se formula con el gobierno local y la comunidad. III) El EEPS se restringe a la educación básica y media. IV) El IESPS y el PCPS son espacios distintos y coexistentes.",
       "alternativas": [
+        "Solo II y IV",
         "Solo III y IV",
-        "Solo I",
-        "Solo I y II",
+        "Solo I y III",
         "Solo II",
-        "Solo II y III"
+        "Solo I y II"
       ],
-      "respuesta": 2,
-      "pista": "Revisa la definición de cada espacio y su alcance: dos numerales describen correctamente el espacio y dos le atribuyen un límite o un reemplazo que la clase no plantea.",
-      "argumento": "Valor de verdad de cada numeral: I) VERDADERO. El LTPS promueve el bienestar de los trabajadores protegiendo riesgos físicos, ambientales y psicológicos [diapo 29-30]. II) VERDADERO. El Plan Comunal de Promoción de Salud es un instrumento técnico-social de creación colectiva, preparado con el gobierno local y la comunidad [diapo 35]. III) FALSO. El EEPS abarca a la comunidad educativa y la clase no lo restringe a básica y media; de hecho, el PCPS operacionaliza el entorno educacional en básica, media, técnica y universidades [diapo 38]. IV) FALSO. El IESPS y el PCPS son espacios distintos y coexistentes, no sustitutos [diapo 19]. Por eso solo I y II son verdaderos.",
+      "respuesta": 0,
+      "pista": "Distinga qué abarca cada espacio y si uno reemplaza al otro.",
+      "argumento": "I es falsa: el LTPS promueve el bienestar laboral y aborda riesgos físicos, ambientales y psicológicos, no solo accidentes [diapo 29-30]. II es verdadera: el PCPS se construye con el gobierno local y la comunidad [diapo 35]. III es falsa: el EEPS abarca a la comunidad educativa y no se restringe a básica y media [diapo 38]. IV es verdadera: IESPS y PCPS son espacios distintos y coexistentes [diapo 19]. Por eso la respuesta es solo II y IV.",
       "tipo": "suficiencia",
       "tags": [
         "promocion",
-        "espacios",
-        "eeps"
+        "espacios"
       ],
       "dificultad": "media",
       "fuente": "Guía C2 §9"
     },
     {
       "id": "c2-09",
-      "enunciado": "Señale cuál(es) de las siguientes afirmaciones sobre las buenas prácticas en promoción es/son correcta(s).  I) El primer paso es identificar el problema con la comunidad.  II) La evaluación y la sistematización se realizan antes de implementar.  III) La replicabilidad permite aplicarlas en otros espacios.  IV) La innovación exige que la experiencia sea inédita a nivel mundial.",
-      "alternativas": [
-        "Solo III",
-        "Solo I y III",
-        "Solo I y IV",
-        "Solo II y IV",
-        "Solo I"
-      ],
-      "respuesta": 1,
-      "pista": "Ordena los cinco pasos y revisa qué significa innovación en el contexto local: eso basta para descartar dos numerales.",
-      "argumento": "Valor de verdad de cada numeral: I) VERDADERO. El primer paso es identificar el problema mediante un diagnóstico participativo con la comunidad [diapo 50]. II) FALSO. Evaluar y sistematizar es el quinto y último paso, no uno previo a la implementación. III) VERDADERO. La replicabilidad es una de las seis características, porque la práctica puede aplicarse en otros espacios [diapo 48]. IV) FALSO. La innovación significa aportar algo nuevo en el contexto local, no ser inédita a nivel mundial. Las opciones con II o IV suman un numeral falso, y las que excluyen I descartan un paso que la guía señala como primero.",
-      "tipo": "suficiencia",
-      "tags": [
-        "promocion",
-        "buenas-practicas",
-        "pasos"
-      ],
-      "dificultad": "media",
-      "fuente": "Guía C2 §11"
-    },
-    {
-      "id": "c2-10",
-      "enunciado": "Respecto de las buenas prácticas en APS, ¿cuál de las siguientes afirmaciones es correcta?",
-      "alternativas": [
-        "Exigen pertinencia local y evidencia de resultados",
-        "Deben ser sustentables y replicables en otros espacios",
-        "Incorporan la participación activa de la comunidad",
-        "Se formulan a partir de un problema identificado",
-        "Todas las anteriores"
-      ],
-      "respuesta": 4,
-      "pista": "Recuerda las seis características de una buena práctica y el primer paso de su formulación: todas las afirmaciones apuntan en la misma dirección.",
-      "argumento": "Las seis características de una buena práctica en APS son pertinencia local, innovación, participación comunitaria, sustentabilidad, evidencia de resultados y replicabilidad [diapo 48]. Los cinco pasos comienzan identificando el problema con la comunidad y definiendo objetivos medibles [diapo 50]. Por eso las cuatro afirmaciones son verdaderas: exigen pertinencia local y evidencia, deben ser sustentables y replicables, incorporan la participación de la comunidad y se formulan a partir de un problema identificado. Al ser todas verdaderas, la opción que las incluye a todas es la correcta.",
-      "tipo": "todas-ninguna",
-      "tags": [
-        "promocion",
-        "buenas-practicas",
-        "caracteristicas"
-      ],
-      "dificultad": "media",
-      "fuente": "Guía C2 §11"
-    },
-    {
-      "id": "c2-11",
       "enunciado": "Respecto del concepto de promoción de la salud, ¿cuál de las siguientes afirmaciones es correcta?",
       "alternativas": [
-        "Se limita al fortalecimiento de habilidades individuales",
         "Se define como una intervención puntual y acotada",
         "Depende exclusivamente del sector salud",
         "Su objetivo es aumentar el control sobre la salud",
-        "Ninguna de las anteriores"
+        "Ninguna de las anteriores",
+        "Se limita al fortalecimiento de habilidades individuales"
       ],
-      "respuesta": 3,
+      "respuesta": 2,
       "pista": "Las tres definiciones que revisa la clase comparten algo: no es un hecho aislado, no es solo individual y no es exclusivo del sector salud.",
       "argumento": "Las definiciones de la OMS, de Ottawa y del MINSAL comparten tres rasgos: son proceso y no intervención puntual, buscan aumentar el control y trabajan en escala individual y colectiva [diapo 10]. Por eso es correcto que el objetivo sea aumentar el control sobre la salud y sus determinantes. Una intervención puntual y acotada contradice el carácter de proceso. Limitarse a las habilidades individuales omite el empoderamiento comunitario que la FESP N° 9 agrega explícitamente [diapo 11]. Depender solo del sector salud ignora el carácter intersectorial y político de la promoción. Como hay una afirmación verdadera, la opción de ninguna de las anteriores es falsa.",
       "tipo": "todas-ninguna",
@@ -245,38 +200,70 @@
       "fuente": "Guía C2 §4"
     },
     {
-      "id": "c2-12",
-      "enunciado": "Respecto del enfoque de entornos saludables, ¿cuál de las siguientes afirmaciones es correcta?",
+      "id": "c2-10",
+      "enunciado": "La Carta de Ottawa define la promoción de la salud como el proceso que permite a las personas aumentar el control sobre su propia salud.",
       "alternativas": [
-        "Se limita a las escuelas y a los lugares de trabajo",
-        "Concentra sus acciones en los grupos de mayores ingresos",
-        "Busca llegar también a la población más vulnerable",
-        "Excluye los entornos digitales por no ser territoriales",
-        "Ninguna de las anteriores"
+        "Verdadero",
+        "Falso"
       ],
-      "respuesta": 2,
-      "pista": "Piensa en la lista de entornos que nombra la clase, que es más amplia que los espacios de promoción, y en a quién pretende alcanzar.",
-      "argumento": "El enfoque de entornos saludables abarca escuelas, universidades, viviendas, lugares de trabajo, mercados, espacios comunes urbanos y rurales y entornos digitales [diapo 21]. Su fundamento es que intervenir en todos esos entornos, considerando la diversidad y la multiculturalidad, permite llegar a toda la población, incluidas las personas en mayor vulnerabilidad [diapo 22]. Por eso es correcto que busque llegar también a la población más vulnerable. Limitarse a escuelas y trabajos deja fuera viviendas, mercados y entornos digitales. Excluir los entornos digitales contradice la lista de la clase. Concentrarse en los grupos de mayores ingresos invierte el propósito declarado.",
-      "tipo": "todas-ninguna",
+      "respuesta": 0,
+      "pista": "Recuerde la definición de Ottawa: no es solo educación ni acceso a servicios.",
+      "argumento": "La Carta de Ottawa define la promoción de la salud como el proceso que proporciona a las poblaciones los medios para ejercer mayor control sobre su salud y mejorarla [diapo 6, 10]. No se limita a educación sanitaria ni a acceso a servicios.",
+      "tipo": "verdadero-falso",
       "tags": [
         "promocion",
-        "entornos",
-        "vulnerabilidad"
+        "ottawa"
+      ],
+      "dificultad": "facil",
+      "fuente": "Guía C2 §2"
+    },
+    {
+      "id": "c2-11",
+      "enunciado": "El Programa de Buenas Prácticas en APS del MINSAL se vincula con la implementación del MAIS Familiar y Comunitario.",
+      "alternativas": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta": 0,
+      "pista": "Piense en el marco de la APS chilena y en el programa de buenas prácticas.",
+      "argumento": "El programa busca contribuir al desarrollo y difusión de experiencias valiosas en la implementación del MAIS Familiar y Comunitario [diapo 48]. El MAIS es el Modelo de Atención Integral de Salud Familiar y Comunitario.",
+      "tipo": "verdadero-falso",
+      "tags": [
+        "promocion",
+        "mais"
+      ],
+      "dificultad": "facil",
+      "fuente": "Guía C2 §11"
+    },
+    {
+      "id": "c2-12",
+      "enunciado": "El PCPS se formula solo por el equipo de salud, sin participación de la comunidad.",
+      "alternativas": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta": 1,
+      "pista": "El plan comunal es un instrumento técnico y social a la vez.",
+      "argumento": "El Plan Comunal de Promoción de Salud es un instrumento técnico-social de creación colectiva, preparado con el gobierno local y la comunidad [diapo 35].",
+      "tipo": "verdadero-falso",
+      "tags": [
+        "promocion",
+        "participacion"
       ],
       "dificultad": "media",
-      "fuente": "Guía C2 §10"
+      "fuente": "Guía C2 §9"
     },
     {
       "id": "c2-13",
       "enunciado": "¿Cuál es el objetivo central del Diagnóstico de Situación de Salud?",
       "alternativas": [
+        "Identificar necesidades de salud y priorizarlas",
         "Fiscalizar el cumplimiento de las normas sanitarias",
         "Calcular la proyección presupuestaria del servicio",
         "Acreditar a los equipos de atención primaria municipal",
-        "Evaluar el desempeño de los hospitales de la red",
-        "Identificar necesidades de salud y priorizarlas"
+        "Evaluar el desempeño de los hospitales de la red"
       ],
-      "respuesta": 4,
+      "respuesta": 0,
       "pista": "Distingue un diagnóstico poblacional de una tarea de gestión, fiscalización o acreditación: ¿cuál de ellas usa mortalidad, morbilidad y factores de riesgo?",
       "argumento": "El DSS es el proceso que permite conocer la realidad de un territorio y determinar las características del nivel de salud de su población, sus determinantes y tendencias, con el fin de identificar necesidades y establecer prioridades [diapo 3]. Sus cuatro utilidades son conocer, comparar, priorizar y planificar [diapo 4]. Evaluar el desempeño hospitalario corresponde a la gestión de la red. Fiscalizar normas sanitarias es una función de la autoridad sanitaria. La proyección presupuestaria pertenece a la programación financiera. La acreditación de equipos de APS es un proceso de calidad y no el objetivo del DSS.",
       "tipo": "directa",
@@ -292,13 +279,13 @@
       "id": "c2-14",
       "enunciado": "¿Cuál de los siguientes es un componente del DSS y no una de sus fuentes de información?",
       "alternativas": [
+        "El diagnóstico participativo de la comunidad",
+        "El Censo de Población y Vivienda del INE",
         "Los estilos de vida y los factores de riesgo",
         "El Registro Social de Hogares y la ENS",
-        "La vigilancia epidemiológica y sus brotes",
-        "El diagnóstico participativo de la comunidad",
-        "El Censo de Población y Vivienda del INE"
+        "La vigilancia epidemiológica y sus brotes"
       ],
-      "respuesta": 0,
+      "respuesta": 2,
       "pista": "Separa las dos listas de la clase: una dice qué se describe y la otra, de dónde se obtienen los datos.",
       "argumento": "Los seis componentes son contexto territorial, determinantes sociales, estilos de vida y factores de riesgo, morbilidad, mortalidad y daño en salud, y oferta y demanda sanitaria [diapo 5]. Los estilos de vida y los factores de riesgo son el tercer componente. El Registro Social de Hogares, la ENS, el Censo del INE, la vigilancia epidemiológica y el diagnóstico participativo aparecen en la tabla de fuentes de información [diapo 6], que es otra categoría del diagnóstico. La pregunta pide un componente, y solo una opción pertenece a esa lista.",
       "tipo": "directa",
@@ -314,13 +301,13 @@
       "id": "c2-15",
       "enunciado": "En un DSS se describe la mortalidad de una comuna y luego se la compara con el promedio nacional. ¿Qué etapas se aplicaron, en ese orden?",
       "alternativas": [
+        "Explicación y luego pronóstico",
         "Descripción y luego apreciación",
         "Apreciación y luego pronóstico",
         "Apreciación y luego descripción",
-        "Descripción y luego explicación",
-        "Explicación y luego pronóstico"
+        "Descripción y luego explicación"
       ],
-      "respuesta": 0,
+      "respuesta": 1,
       "pista": "Ubica el momento en que aparece el juicio de valor: ese es el límite entre las dos primeras etapas.",
       "argumento": "La descripción caracteriza el nivel de salud y sus determinantes en un lugar y tiempo definidos sin emitir juicio de valor; la apreciación compara esa situación con un referente, como el promedio nacional, para emitir un juicio [diapo 8-9]. Por eso la secuencia del enunciado es descripción y luego apreciación. Invertir el orden confunde el momento en que aparece el juicio. La explicación busca relaciones causales y el pronóstico proyecta escenarios, de modo que esas combinaciones no corresponden a lo descrito. La última opción también invierte la secuencia.",
       "tipo": "directa",
@@ -336,13 +323,13 @@
       "id": "c2-16",
       "enunciado": "¿Qué busca la etapa de explicación del DSS?",
       "alternativas": [
+        "Relacionar el nivel de salud con sus determinantes",
+        "Proyectar la situación de salud a futuro",
         "Ordenar los datos por fuente e indicador",
         "Comparar la comuna con el promedio nacional",
-        "Sistematizar la información recogida en terreno",
-        "Relacionar el nivel de salud con sus determinantes",
-        "Proyectar la situación de salud a futuro"
+        "Sistematizar la información recogida en terreno"
       ],
-      "respuesta": 3,
+      "respuesta": 0,
       "pista": "Pregúntate cuál de las etapas responde por qué ocurre lo descrito, y no solo qué ocurre o qué pasará.",
       "argumento": "La explicación establece las relaciones entre el nivel de salud y sus determinantes, incluida la atención de salud, y responde por qué ocurre lo descrito, incorporando la mirada intersectorial [diapo 10]. Comparar con el promedio nacional es la apreciación. Proyectar la situación futura es el pronóstico. Ordenar datos por fuente e indicador es parte de la descripción. Sistematizar la información recogida es un requisito de organización de datos, no una etapa de análisis causal.",
       "tipo": "directa",
@@ -356,15 +343,15 @@
     },
     {
       "id": "c2-17",
-      "enunciado": "Según la guía, ¿cuál de los seis requisitos de un DSS suele omitirse y deja el diagnóstico como una colección de datos?",
+      "enunciado": "¿Cuál de los seis requisitos de un DSS suele omitirse y termina debilitando el diagnóstico?",
       "alternativas": [
-        "Los instrumentos y las fuentes de financiamiento",
         "El lugar, el tiempo y los objetivos del estudio",
         "Los responsables y la organización de los datos",
         "Los objetivos y las metas de mediano plazo",
-        "Los indicadores y los instrumentos de medición"
+        "Los indicadores y los instrumentos de medición",
+        "Los instrumentos y las fuentes de financiamiento"
       ],
-      "respuesta": 2,
+      "respuesta": 1,
       "pista": "Piensa en qué falta cuando el informe existe pero nadie lo usa: no es un dato, es quién lo hace y cómo se ordena.",
       "argumento": "Los seis requisitos son lugar y tiempo, objetivos, responsables, indicadores, instrumentos y organización de datos [diapo 12]. La guía advierte que los que suelen omitirse son los responsables y la organización de los datos, y que sin ellos el diagnóstico queda como una colección de datos sin uso. Las otras opciones combinan requisitos que sí se declaran habitualmente, como el lugar y el tiempo o los indicadores y los instrumentos, o agregan elementos que no figuran en la lista, como las metas de mediano plazo y el financiamiento.",
       "tipo": "directa",
@@ -380,13 +367,13 @@
       "id": "c2-18",
       "enunciado": "El índice de vejez y el índice de dependencia son indicadores:",
       "alternativas": [
+        "Demográficos, de estructura poblacional",
         "De oferta, de recursos asistenciales",
         "De morbimortalidad, de daño en salud",
         "De calidad, de desempeño de la red",
-        "Socioeconómicos, de nivel de ingreso",
-        "Demográficos, de estructura poblacional"
+        "Socioeconómicos, de nivel de ingreso"
       ],
-      "respuesta": 4,
+      "respuesta": 0,
       "pista": "Fíjate en que ambos describen la composición por edad de la población, no el daño ni los recursos.",
       "argumento": "Los indicadores demográficos incluyen población, natalidad, índice de vejez, índice de dependencia e índice de masculinidad [diapo 13]. Los socioeconómicos son pobreza, escolaridad, ocupación, vivienda, pueblos originarios y migración. Los de morbimortalidad son tasas de mortalidad, egresos hospitalarios y AVPP. Los de oferta y recursos son producción asistencial, dotación de recursos humanos y afiliación previsional. El índice de vejez y el de dependencia describen la estructura de la población.",
       "tipo": "directa",
@@ -402,13 +389,13 @@
       "id": "c2-19",
       "enunciado": "¿Qué aporta el diagnóstico participativo que no entregan los registros estadísticos?",
       "alternativas": [
+        "La proyección de escenarios a mediano plazo",
         "La comparación con el promedio nacional",
         "La percepción y las prioridades de la comunidad",
         "La medición exacta de las tasas de mortalidad",
-        "La validez estadística de los indicadores",
-        "La proyección de escenarios a mediano plazo"
+        "La validez estadística de los indicadores"
       ],
-      "respuesta": 1,
+      "respuesta": 2,
       "pista": "Distingue lo que aporta la comunidad de lo que aportan los registros: son dimensiones distintas y complementarias.",
       "argumento": "El diagnóstico participativo complementa los datos estadísticos con la percepción y el saber de la propia comunidad sobre sus problemas, prioridades y recursos locales [diapo 14]. Con eso fortalece la legitimidad y la pertinencia cultural de las decisiones sanitarias. Las tasas de mortalidad y su comparación con promedios provienen de registros y estadísticas vitales. La proyección de escenarios es la etapa de pronóstico. La validez estadística es una propiedad de los instrumentos de medición y no un aporte de la participación.",
       "tipo": "directa",
@@ -422,103 +409,15 @@
     },
     {
       "id": "c2-20",
-      "enunciado": "Señale cuál(es) de las siguientes afirmaciones sobre las etapas del DSS es/son correcta(s).  I) La descripción caracteriza el nivel de salud sin emitir juicio de valor.  II) La apreciación compara la situación local con un referente externo.  III) El pronóstico explica las causas del daño observado.  IV) El DSS termina en el informe y no se vincula con la planificación.",
-      "alternativas": [
-        "Solo II y III",
-        "Solo III y IV",
-        "Solo I y II",
-        "Solo II",
-        "Solo I"
-      ],
-      "respuesta": 2,
-      "pista": "Asigna a cada etapa su verbo: describir, comparar, explicar y proyectar. Con eso los cuatro numerales se resuelven rápido.",
-      "argumento": "Valor de verdad de cada numeral: I) VERDADERO. La descripción solo ordena los datos y no emite juicio de valor; el juicio aparece en la apreciación [diapo 8-9]. II) VERDADERO. La apreciación compara la situación descrita con un modelo o referente, como el promedio nacional o regional. III) FALSO. Explicar las causas corresponde a la explicación; el pronóstico proyecta escenarios futuros según si los factores se mantienen, mejoran o empeoran [diapo 11]. IV) FALSO. El DSS es el punto de partida de la priorización y del plan regional o comunal, y luego se evalúa y ajusta [diapo 24].",
-      "tipo": "suficiencia",
-      "tags": [
-        "diagnostico",
-        "etapas",
-        "descripcion"
-      ],
-      "dificultad": "media",
-      "fuente": "Guía C2 §4"
-    },
-    {
-      "id": "c2-21",
-      "enunciado": "Señale cuál(es) de las siguientes afirmaciones sobre las fuentes del DSS es/son correcta(s).  I) El Censo del INE entrega la estructura demográfica de la población.  II) El DEIS aporta egresos hospitalarios y defunciones.  III) La ENS reemplaza a los registros locales en la estimación de la mortalidad.  IV) Ninguna fuente basta por sí sola para caracterizar el nivel de salud.",
-      "alternativas": [
-        "Solo II, III y IV",
-        "Solo I, II y IV",
-        "Solo I y II",
-        "Solo I y IV",
-        "Todas son correctas"
-      ],
-      "respuesta": 1,
-      "pista": "Revisa qué aporta cada fuente y si alguna puede sustituir a otra: la clase insiste en que se complementan.",
-      "argumento": "Valor de verdad de cada numeral: I) VERDADERO. El Censo del INE aporta la estructura demográfica y los determinantes sociales [diapo 6]. II) VERDADERO. El DEIS entrega egresos, defunciones y natalidad. III) FALSO. La ENS aporta factores de riesgo, no reemplaza a los registros locales en la estimación de la mortalidad, que provienen de estadísticas vitales y fichas clínicas. IV) VERDADERO. Ninguna fuente basta sola, porque los registros dan magnitud, las encuestas dan factores de riesgo y el diagnóstico participativo da percepción y prioridades locales.",
-      "tipo": "suficiencia",
-      "tags": [
-        "diagnostico",
-        "fuentes",
-        "deis"
-      ],
-      "dificultad": "media",
-      "fuente": "Guía C2 §3"
-    },
-    {
-      "id": "c2-22",
-      "enunciado": "Señale cuál(es) de las siguientes afirmaciones sobre el diagnóstico de Ñuble es/son correcta(s).  I) La escolaridad promedio es de 10 años, bajo el promedio nacional.  II) El 18% de las viviendas carece de red pública de agua potable.  III) El hacinamiento supera el promedio nacional.  IV) La mortalidad general fue mayor en mujeres que en hombres.",
-      "alternativas": [
-        "Solo I y II",
-        "Solo III y IV",
-        "Solo II",
-        "Solo I",
-        "Solo II y III"
-      ],
-      "respuesta": 0,
-      "pista": "Recuerda las dos comparaciones que la guía destaca: una está peor que el país y la otra está algo mejor. Revisa también la brecha por sexo.",
-      "argumento": "Valor de verdad de cada numeral: I) VERDADERO. La escolaridad promedio de Ñuble es de 10,0 años, la más baja del país junto al Maule y 1,7 años bajo el promedio nacional [diapo 17]. II) VERDADERO. El 18% de las viviendas no tiene red pública de agua potable, frente a 7% nacional, y 91% de ellas están en zonas rurales. III) FALSO. El hacinamiento es de 6%, bajo el promedio nacional de 7%, es decir, está algo mejor. IV) FALSO. La mortalidad general fue de 718,7 en hombres y 598,7 en mujeres, de modo que fue mayor en hombres [diapo 20].",
-      "tipo": "suficiencia",
-      "tags": [
-        "diagnostico",
-        "nuble",
-        "determinantes"
-      ],
-      "dificultad": "dificil",
-      "fuente": "Guía C2 §8"
-    },
-    {
-      "id": "c2-23",
-      "enunciado": "Respecto del paso del diagnóstico a la planificación, ¿cuál de las siguientes afirmaciones es correcta?",
-      "alternativas": [
-        "La priorización se hace antes de describir la situación",
-        "La evaluación del plan se hace antes de implementarlo",
-        "El DSS es un fin en sí mismo y no conduce a decisiones",
-        "El diagnóstico orienta dónde intervenir y con qué urgencia",
-        "Ninguna de las anteriores"
-      ],
-      "respuesta": 3,
-      "pista": "Repasa la secuencia de cuatro pasos que cierra la clase y fíjate en el lugar que ocupa cada uno.",
-      "argumento": "La secuencia es DSS en cuatro etapas, priorización de problemas, plan regional o comunal, y evaluación y ajuste [diapo 24]. El diagnóstico es el punto de partida para decidir dónde intervenir y con qué urgencia. Decir que es un fin en sí mismo contradice esa secuencia. Priorizar antes de describir invierte el orden metodológico. Que el plan comunal reemplace al diagnóstico regional confunde instrumentos de distinto nivel. Evaluar antes de implementar es imposible, porque la evaluación mide los resultados de la implementación.",
-      "tipo": "todas-ninguna",
-      "tags": [
-        "diagnostico",
-        "priorizacion",
-        "planificacion"
-      ],
-      "dificultad": "media",
-      "fuente": "Guía C2 §9"
-    },
-    {
-      "id": "c2-24",
       "enunciado": "En el diagnóstico de Ñuble, la mortalidad general de 2020 fue de 651,1 por 100.000 habitantes, con 718,7 en hombres y 598,7 en mujeres. ¿Qué etapa del DSS busca interpretar el origen de esa brecha?",
       "alternativas": [
+        "La descripción, que ordena los datos observados",
+        "La explicación, que vincula salud y determinantes",
         "El pronóstico, que proyecta escenarios futuros",
         "La priorización, que selecciona las intervenciones",
-        "La apreciación, que compara con un referente",
-        "La descripción, que ordena los datos observados",
-        "La explicación, que vincula salud y determinantes"
+        "La apreciación, que compara con un referente"
       ],
-      "respuesta": 4,
+      "respuesta": 1,
       "pista": "Una brecha ya descrita deja de ser un dato y pasa a ser una pregunta: ¿cuál de las etapas responde por qué?",
       "argumento": "La explicación busca las relaciones entre el nivel de salud y sus determinantes y responde por qué ocurre lo descrito [diapo 10]. La diferencia de mortalidad entre hombres y mujeres es un dato que la descripción registra como brecha y que la explicación debe interpretar [diapo 20]. La descripción solo ordena los datos, sin interpretarlos. La apreciación compara con un referente externo, pero no explica el origen de la diferencia. El pronóstico proyecta escenarios futuros y la priorización selecciona intervenciones, sin establecer relaciones causales.",
       "tipo": "directa",
@@ -531,16 +430,113 @@
       "fuente": "Guía C2 §8"
     },
     {
+      "id": "c2-21",
+      "enunciado": "Señale cuál(es) de las siguientes afirmaciones sobre las etapas del DSS es/son correcta(s). I) La descripción caracteriza el nivel de salud sin emitir juicio de valor. II) La apreciación compara la situación local con un referente. III) El pronóstico explica las causas del daño observado. IV) El DSS termina en el informe y no se vincula con la planificación.",
+      "alternativas": [
+        "Solo I",
+        "Solo I y II",
+        "Solo II y III",
+        "Solo I y IV",
+        "Solo III y IV"
+      ],
+      "respuesta": 1,
+      "pista": "Separe describir, comparar, explicar y proyectar.",
+      "argumento": "I es verdadera: la descripción ordena y caracteriza los datos sin emitir juicio; el juicio aparece en la apreciación [diapo 21-22]. II es verdadera: la apreciación compara la situación local con un referente [diapo 22]. III es falsa: explicar las causas corresponde a la explicación; el pronóstico proyecta escenarios futuros [diapo 23]. IV es falsa: el DSS alimenta la priorización y el plan regional o comunal [diapo 24]. Por eso la respuesta es solo I y II.",
+      "tipo": "suficiencia",
+      "tags": [
+        "diagnostico",
+        "etapas"
+      ],
+      "dificultad": "media",
+      "fuente": "Guía C2 §4"
+    },
+    {
+      "id": "c2-22",
+      "enunciado": "Respecto del paso del diagnóstico a la planificación, ¿cuál de las siguientes afirmaciones es correcta?",
+      "alternativas": [
+        "Ninguna de las anteriores",
+        "La priorización se hace antes de describir la situación",
+        "La evaluación del plan se hace antes de implementarlo",
+        "El DSS es un fin en sí mismo y no conduce a decisiones",
+        "El diagnóstico orienta dónde intervenir y con qué urgencia"
+      ],
+      "respuesta": 4,
+      "pista": "Repasa la secuencia de cuatro pasos que cierra la clase y fíjate en el lugar que ocupa cada uno.",
+      "argumento": "La secuencia es DSS en cuatro etapas, priorización de problemas, plan regional o comunal, y evaluación y ajuste [diapo 24]. El diagnóstico es el punto de partida para decidir dónde intervenir y con qué urgencia. Decir que es un fin en sí mismo contradice esa secuencia. Priorizar antes de describir invierte el orden metodológico. Que el plan comunal reemplace al diagnóstico regional confunde instrumentos de distinto nivel. Evaluar antes de implementar es imposible, porque la evaluación mide los resultados de la implementación.",
+      "tipo": "todas-ninguna",
+      "tags": [
+        "diagnostico",
+        "priorizacion",
+        "planificacion"
+      ],
+      "dificultad": "media",
+      "fuente": "Guía C2 §9"
+    },
+    {
+      "id": "c2-23",
+      "enunciado": "La etapa de descripción del DSS busca explicar el origen de las diferencias de salud.",
+      "alternativas": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta": 1,
+      "pista": "Distinga describir de explicar.",
+      "argumento": "La descripción ordena y caracteriza el nivel de salud sin emitir juicio; la explicación es la que vincula el nivel de salud con sus determinantes [diapo 21-23].",
+      "tipo": "verdadero-falso",
+      "tags": [
+        "diagnostico",
+        "etapas"
+      ],
+      "dificultad": "media",
+      "fuente": "Guía C2 §4"
+    },
+    {
+      "id": "c2-24",
+      "enunciado": "El diagnóstico participativo incorpora la percepción de la comunidad y no solo los registros estadísticos.",
+      "alternativas": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta": 0,
+      "pista": "Piense qué agrega la comunidad al diagnóstico.",
+      "argumento": "El diagnóstico participativo suma la mirada de la comunidad a las fuentes estadísticas y permite priorizar con ella [diapo 19, 21].",
+      "tipo": "verdadero-falso",
+      "tags": [
+        "diagnostico",
+        "participativo"
+      ],
+      "dificultad": "facil",
+      "fuente": "Guía C2 §7"
+    },
+    {
       "id": "c2-25",
+      "enunciado": "El pronóstico del DSS consiste en seleccionar las intervenciones prioritarias.",
+      "alternativas": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta": 1,
+      "pista": "El pronóstico mira hacia adelante; la priorización elige qué hacer.",
+      "argumento": "El pronóstico proyecta escenarios futuros; la priorización selecciona las intervenciones [diapo 23-24].",
+      "tipo": "verdadero-falso",
+      "tags": [
+        "diagnostico",
+        "etapas"
+      ],
+      "dificultad": "media",
+      "fuente": "Guía C2 §4"
+    },
+    {
+      "id": "c2-26",
       "enunciado": "¿Qué tres características definen a la vigilancia epidemiológica?",
       "alternativas": [
+        "Oportuna, confidencial y de base hospitalaria",
         "Universal, gratuita y de cobertura nacional",
         "Descriptiva, puntual y de carácter normativo",
         "Selectiva, anual y centrada en la mortalidad",
-        "Sistemática, continua y orientada a la acción",
-        "Oportuna, confidencial y de base hospitalaria"
+        "Sistemática, continua y orientada a la acción"
       ],
-      "respuesta": 3,
+      "respuesta": 4,
       "pista": "Piensa en las tres palabras que la clase repite: cómo se recoge, cada cuánto y para qué sirve.",
       "argumento": "La vigilancia epidemiológica es sistemática, porque usa métodos, definiciones de caso y plazos estandarizados; continua, porque es permanente y permite ver tendencias; y para la acción, porque si no lleva a decisiones no es vigilancia [diapo 5]. La confidencialidad es una obligación legal del DS N°7/2019, no una de las tres palabras clave. La cobertura nacional y la gratuidad describen atributos del sistema sanitario. La periodicidad anual contradice el carácter continuo. El carácter normativo y puntual describe una norma o un estudio, no la vigilancia.",
       "tipo": "directa",
@@ -553,16 +549,16 @@
       "fuente": "Guía C2 §1"
     },
     {
-      "id": "c2-26",
+      "id": "c2-27",
       "enunciado": "¿Con qué elemento se cierra el ciclo de la vigilancia y por qué importa?",
       "alternativas": [
-        "Con la notificación inmediata a la OPS",
         "Con la dictación de una nueva norma técnica",
         "Con la retroalimentación a quienes notifican",
         "Con la publicación del boletín epidemiológico",
-        "Con la investigación del brote en terreno"
+        "Con la investigación del brote en terreno",
+        "Con la notificación inmediata a la OPS"
       ],
-      "respuesta": 2,
+      "respuesta": 1,
       "pista": "El ciclo no termina cuando el informe se publica: piensa en qué necesita recibir quien notificó para seguir haciéndolo.",
       "argumento": "El ciclo es recolección, análisis, interpretación, difusión y acción, y se cierra con la retroalimentación a quienes notifican y a la comunidad, tras lo cual se reinicia [diapo 6-7]. Sin esa retroalimentación el notificador pierde el incentivo para seguir notificando. El boletín es un instrumento de difusión dentro del ciclo, no el cierre. Una norma técnica nueva es un producto normativo. La notificación a la OPS es un flujo de nivel internacional. La investigación en terreno es una acción de control.",
       "tipo": "directa",
@@ -575,16 +571,16 @@
       "fuente": "Guía C2 §2"
     },
     {
-      "id": "c2-27",
+      "id": "c2-28",
       "enunciado": "Ante un brote de sarampión, el equipo de vigilancia revisa registros y visita hogares para encontrar casos no notificados. ¿Qué modalidad aplica?",
       "alternativas": [
-        "La vigilancia activa, porque el equipo busca casos",
-        "La vigilancia centinela, porque hay un centro designado",
         "La vigilancia sindrómica, porque vigila un síndrome",
         "La vigilancia de laboratorio, porque confirma el agente",
-        "La vigilancia pasiva, porque el establecimiento avisa"
+        "La vigilancia pasiva, porque el establecimiento avisa",
+        "La vigilancia activa, porque el equipo busca casos",
+        "La vigilancia centinela, porque hay un centro designado"
       ],
-      "respuesta": 0,
+      "respuesta": 3,
       "pista": "Fíjate en quién toma la iniciativa: si el equipo sale a buscar los casos, la modalidad cambia de nombre.",
       "argumento": "En la vigilancia activa el equipo de vigilancia busca los casos mediante revisión de registros, visitas, llamadas y búsqueda en terreno, como en un brote de sarampión [diapo 13-14]. En la pasiva es el establecimiento el que notifica según la norma, y su debilidad es la subnotificación. La centinela se apoya en establecimientos seleccionados que notifican semanalmente con datos de calidad. La sindrómica vigila síndromes antes del diagnóstico. La de laboratorio confirma agentes y caracteriza cepas a través del ISP.",
       "tipo": "directa",
@@ -597,7 +593,7 @@
       "fuente": "Guía C2 §5"
     },
     {
-      "id": "c2-28",
+      "id": "c2-29",
       "enunciado": "¿Por qué la vigilancia sindrómica detecta señales antes que la basada en diagnósticos?",
       "alternativas": [
         "Porque se apoya en la confirmación del laboratorio",
@@ -619,16 +615,16 @@
       "fuente": "Guía C2 §5"
     },
     {
-      "id": "c2-29",
+      "id": "c2-30",
       "enunciado": "¿Cuáles son las cuatro categorías de notificación que establece el DS N°7/2019?",
       "alternativas": [
-        "Urgente, semanal, mensual y vigilancia anual",
-        "Inmediata, 24 horas, centinela y otros eventos",
         "Inmediata, dentro de 24 horas, semanal y anual",
         "Inmediata, 48 horas, centinela y brotes",
-        "Sospechosa, probable, confirmada y descartada"
+        "Sospechosa, probable, confirmada y descartada",
+        "Urgente, semanal, mensual y vigilancia anual",
+        "Inmediata, 24 horas, centinela y otros eventos"
       ],
-      "respuesta": 1,
+      "respuesta": 4,
       "pista": "Una de las categorías no es un plazo sino un tipo de evento: eso descarta las combinaciones que solo usan plazos.",
       "argumento": "El DS N°7/2019 define cuatro categorías: notificación inmediata, con 25 eventos; dentro de 24 horas, con 22; centinela, con 4 eventos semanales; y otros eventos de notificación inmediata, con 5 [diapo 23-24]. La opción de 48 horas no existe en el reglamento. Las categorías no son urgentes, semanales, mensuales y anuales. La combinación que reemplaza centinela y otros eventos por semanal y anual omite dos categorías. Sospechoso, probable y confirmado son clasificaciones del caso en el formulario ENO, no categorías de notificación [diapo 40].",
       "tipo": "directa",
@@ -641,16 +637,16 @@
       "fuente": "Guía C2 §8"
     },
     {
-      "id": "c2-30",
+      "id": "c2-31",
       "enunciado": "Un adulto tiene tuberculosis pulmonar confirmada por baciloscopía. ¿Cuándo corresponde notificarla?",
       "alternativas": [
+        "De inmediato, ante la sola sospecha clínica",
         "Cuando el ISP confirme la cepa bacteriana",
         "Dentro de 24 horas desde la confirmación",
         "Solo si el establecimiento es centinela",
-        "En la semana epidemiológica siguiente",
-        "De inmediato, ante la sola sospecha clínica"
+        "En la semana epidemiológica siguiente"
       ],
-      "respuesta": 1,
+      "respuesta": 2,
       "pista": "Clasifica primero la tuberculosis en una de las cuatro categorías y recién después pregúntate desde cuándo corre el plazo.",
       "argumento": "La tuberculosis figura entre los 22 eventos de notificación dentro de 24 horas desde la confirmación o clasificación final del diagnóstico [diapo 23-24, 59-62]. Por eso la notificación corresponde una vez confirmada por baciloscopía. La notificación inmediata ante la sospecha se reserva para los 25 eventos de esa categoría, como sarampión o hantavirus. La semana epidemiológica siguiente corresponde a la categoría centinela. La exigencia de ser establecimiento centinela se aplica a los cuatro eventos centinela, no a la tuberculosis. Esperar al ISP retrasa un plazo que ya corre desde la confirmación local.",
       "tipo": "directa",
@@ -663,82 +659,59 @@
       "fuente": "Guía C2 §8"
     },
     {
-      "id": "c2-31",
-      "enunciado": "Señale cuál(es) de las siguientes afirmaciones sobre las categorías del DS N°7/2019 es/son correcta(s).  I) La notificación inmediata se activa ante la sospecha clínica.  II) La notificación de 24 horas se cuenta desde la confirmación diagnóstica.  III) La notificación centinela es semanal y la realizan todos los establecimientos.  IV) Los brotes de cualquier etiología se notifican en la categoría de 24 horas.",
+      "id": "c2-32",
+      "enunciado": "¿Quién es personalmente responsable de notificar una enfermedad de declaración obligatoria?",
       "alternativas": [
-        "Solo I y II",
-        "Solo II y III",
-        "Solo I",
-        "Solo II",
-        "Solo I, II y IV"
+        "El médico cirujano que atiende al paciente",
+        "El director del establecimiento asistencial",
+        "El delegado de epidemiología del servicio",
+        "El equipo de estadística del nivel central",
+        "El laboratorio que confirma la muestra"
       ],
       "respuesta": 0,
-      "pista": "El punto crítico está en la palabra todos y en el plazo de los brotes: revisa quién notifica de forma centinela y en qué categoría entran los brotes.",
-      "argumento": "Valor de verdad de cada numeral: I) VERDADERO. La notificación inmediata se dispara ante la sospecha clínica, sin esperar el resultado, por la vía más expedita [diapo 23, 25]. II) VERDADERO. La categoría de 24 horas se cuenta desde la confirmación o clasificación final del diagnóstico. III) FALSO. La notificación centinela es semanal, pero solo la realizan los establecimientos definidos por la SEREMI, no todos [diapo 29]. IV) FALSO. Los brotes de cualquier etiología, incluidos ETA e IAAS, se notifican de forma inmediata como otros eventos [diapo 30].",
-      "tipo": "suficiencia",
+      "pista": "La obligación es personal y no se delega en el establecimiento: pregúntate quién atiende al paciente.",
+      "argumento": "La obligación es personal del médico cirujano que atiende a un paciente con una ENO, y no se delega en el establecimiento [diapo 32]. El director vela por la notificación y nombra al delegado de epidemiología, pero no notifica en lugar del médico. El delegado valida y consolida la información del establecimiento [diapo 33]. El laboratorio clínico comunica los resultados de las ENO al delegado, obligación distinta de la notificación clínica [diapo 32]. El equipo de estadística del nivel central consolida y publica, sin ser el responsable primario.",
+      "tipo": "directa",
       "tags": [
         "vigilancia",
-        "ds-7",
-        "plazos"
+        "notificacion",
+        "delegado"
       ],
-      "dificultad": "media",
-      "fuente": "Guía C2 §8"
-    },
-    {
-      "id": "c2-32",
-      "enunciado": "Señale cuál(es) de las siguientes afirmaciones sobre los eventos de notificación inmediata es/son correcta(s).  I) El sarampión y la rubéola se notifican ante la sospecha.  II) El hantavirus y el cólera están en esa categoría.  III) La tuberculosis y la sífilis se notifican de forma inmediata.  IV) La parálisis flácida aguda se notifica dentro de 24 horas.",
-      "alternativas": [
-        "Solo I, II y III",
-        "Solo II y IV",
-        "Solo I y II",
-        "Solo I",
-        "Solo II"
-      ],
-      "respuesta": 2,
-      "pista": "Recuerda qué eventos son de 24 horas desde la confirmación: hay dos numerales que los ubican en la categoría equivocada.",
-      "argumento": "Valor de verdad de cada numeral: I) VERDADERO. El sarampión y la rubéola están entre los 25 eventos de notificación inmediata [diapo 25-26]. II) VERDADERO. El hantavirus y el cólera también figuran en esa lista, junto con botulismo, rabia, dengue y fiebre amarilla. III) FALSO. La tuberculosis y la sífilis son eventos de notificación dentro de 24 horas desde la confirmación [diapo 27-28]. IV) FALSO. La parálisis flácida aguda, vigilada por la sospecha de poliomielitis, es de notificación inmediata, no de 24 horas.",
-      "tipo": "suficiencia",
-      "tags": [
-        "vigilancia",
-        "ds-7",
-        "inmediata"
-      ],
-      "dificultad": "dificil",
-      "fuente": "Guía C2 §8"
+      "dificultad": "facil",
+      "fuente": "Guía C2 §9"
     },
     {
       "id": "c2-33",
-      "enunciado": "Señale cuál(es) de las siguientes afirmaciones sobre los atributos de un sistema de vigilancia es/son correcta(s).  I) La sensibilidad mide la capacidad de detectar los casos reales.  II) El valor predictivo positivo mide si los notificados son casos reales.  III) La oportunidad mide el costo de operar el sistema.  IV) La flexibilidad mide la capacidad de adaptarse a eventos nuevos.",
+      "enunciado": "Señale cuál(es) de las siguientes afirmaciones sobre las categorías del DS N°7/2019 es/son correcta(s). I) La notificación inmediata se activa solo cuando el laboratorio confirma el agente. II) La notificación de 24 horas se cuenta desde la confirmación o clasificación final. III) La notificación centinela es semanal y la realizan solo los establecimientos definidos. IV) Todos los brotes se notifican en la categoría de 24 horas.",
       "alternativas": [
-        "Solo I, III y IV",
+        "Solo II",
         "Solo I y II",
-        "Solo II y IV",
-        "Solo I, II y IV",
-        "Todas son correctas"
+        "Solo II y III",
+        "Solo I y III",
+        "Solo III y IV"
       ],
-      "respuesta": 3,
-      "pista": "Cada atributo responde una pregunta distinta: separa la que habla de tiempo, la que habla de costo y las que hablan de casos detectados.",
-      "argumento": "Valor de verdad de cada numeral: I) VERDADERO. La sensibilidad responde a la pregunta de si el sistema detecta los casos reales [diapo 52-54]. II) VERDADERO. El valor predictivo positivo responde a si los notificados son casos reales. III) FALSO. La oportunidad mide si la información llega a tiempo para actuar; el costo y la facilidad de operación corresponden a la simplicidad. IV) VERDADERO. La flexibilidad mide la capacidad de adaptarse a eventos nuevos, como ocurrió con COVID-19.",
+      "respuesta": 2,
+      "pista": "Recuerde qué dispara la notificación inmediata y a quién corresponde la centinela.",
+      "argumento": "I es falsa: la notificación inmediata se activa ante la sospecha clínica, sin esperar el laboratorio [diapo 23, 25]. II es verdadera: la categoría de 24 horas se cuenta desde la confirmación o clasificación final [diapo 27]. III es verdadera: la centinela es semanal y solo la realizan los establecimientos definidos [diapo 29]. IV es falsa: los brotes de cualquier etiología se notifican de forma inmediata como otros eventos [diapo 30]. Por eso la respuesta es solo II y III.",
       "tipo": "suficiencia",
       "tags": [
         "vigilancia",
-        "atributos",
-        "sensibilidad"
+        "categorias"
       ],
       "dificultad": "media",
-      "fuente": "Guía C2 §15"
+      "fuente": "Guía C2 §8"
     },
     {
       "id": "c2-34",
       "enunciado": "Respecto de las modalidades de vigilancia, ¿cuál de las siguientes afirmaciones es correcta?",
       "alternativas": [
+        "Ninguna de las anteriores",
         "La vigilancia pasiva es más oportuna que la activa",
         "La centinela amplía la cobertura a todo el país",
         "La sindrómica requiere confirmar el agente causal",
-        "La de laboratorio reemplaza a la notificación clínica",
-        "Ninguna de las anteriores"
+        "La de laboratorio reemplaza a la notificación clínica"
       ],
-      "respuesta": 4,
+      "respuesta": 0,
       "pista": "Revisa ventajas y desventajas de cada modalidad: hay tres afirmaciones que invierten una desventaja y una que atribuye un reemplazo que no existe.",
       "argumento": "En la vigilancia pasiva el establecimiento notifica y su desventaja es la subnotificación y la menor oportunidad; la activa es más completa y oportuna, pero más costosa [diapo 13-14]. La centinela gana calidad de datos a cambio de cobertura, porque solo participan establecimientos seleccionados. La sindrómica vigila síndromes sin esperar la confirmación del agente. La de laboratorio confirma y caracteriza cepas, pero no reemplaza la notificación clínica, que es una obligación del médico [diapo 32]. Al ser falsas las cuatro afirmaciones, la respuesta es ninguna de las anteriores.",
       "tipo": "todas-ninguna",
@@ -774,235 +747,87 @@
     },
     {
       "id": "c2-36",
-      "enunciado": "¿Quién es personalmente responsable de notificar una enfermedad de declaración obligatoria?",
+      "enunciado": "La notificación inmediata se activa ante la sospecha clínica, sin esperar la confirmación.",
       "alternativas": [
-        "El director del establecimiento asistencial",
-        "El delegado de epidemiología del servicio",
-        "El equipo de estadística del nivel central",
-        "El laboratorio que confirma la muestra",
-        "El médico cirujano que atiende al paciente"
+        "Verdadero",
+        "Falso"
       ],
-      "respuesta": 4,
-      "pista": "La obligación es personal y no se delega en el establecimiento: pregúntate quién atiende al paciente.",
-      "argumento": "La obligación es personal del médico cirujano que atiende a un paciente con una ENO, y no se delega en el establecimiento [diapo 32]. El director vela por la notificación y nombra al delegado de epidemiología, pero no notifica en lugar del médico. El delegado valida y consolida la información del establecimiento [diapo 33]. El laboratorio clínico comunica los resultados de las ENO al delegado, obligación distinta de la notificación clínica [diapo 32]. El equipo de estadística del nivel central consolida y publica, sin ser el responsable primario.",
-      "tipo": "directa",
+      "respuesta": 0,
+      "pista": "Recuerde el momento en que se dispara la notificación inmediata.",
+      "argumento": "La notificación inmediata se dispara ante la sospecha clínica, por la vía más expedita [diapo 23, 25].",
+      "tipo": "verdadero-falso",
       "tags": [
         "vigilancia",
-        "notificacion",
-        "delegado"
+        "notificacion"
       ],
       "dificultad": "facil",
-      "fuente": "Guía C2 §9"
+      "fuente": "Guía C2 §8"
     },
     {
       "id": "c2-37",
-      "enunciado": "Al elaborar el DSS de una comuna, ¿qué fuente aporta la notificación de enfermedades transmisibles y de brotes?",
+      "enunciado": "La vigilancia centinela la realizan todos los establecimientos de salud.",
       "alternativas": [
-        "El Censo de población y vivienda del INE",
-        "La Encuesta Nacional de Salud aplicada",
-        "La vigilancia epidemiológica y sus registros",
-        "El índice de dependencia demográfica",
-        "El Registro Social de Hogares municipal"
-      ],
-      "respuesta": 2,
-      "pista": "Busca la fuente cuyo insumo principal es la notificación obligatoria, no la que describe la población ni la que mide factores de riesgo.",
-      "argumento": "Entre las fuentes del DSS, la vigilancia epidemiológica aporta la notificación obligatoria de enfermedades transmisibles y de brotes [diapo 6]. El Censo del INE aporta estructura demográfica y determinantes sociales. La ENS aporta factores de riesgo de la población adulta. El Registro Social de Hogares aporta condición socioeconómica. El índice de dependencia es un indicador demográfico construido a partir de la estructura de la población, no una fuente de notificación.",
-      "tipo": "directa",
-      "tags": [
-        "integrador",
-        "fuentes",
-        "dss"
-      ],
-      "dificultad": "media",
-      "fuente": "Guía C2 §3"
-    },
-    {
-      "id": "c2-38",
-      "enunciado": "El canal endémico de una enfermedad muestra que los casos del año actual están sobre el cuartil 3. ¿Qué lectura corresponde?",
-      "alternativas": [
-        "Zona de epidemia: más casos de lo esperado",
-        "Zona de éxito: menos casos de lo habitual",
-        "Zona endémica: no hay casos en el período",
-        "Zona de alarma: aumento que exige vigilancia",
-        "Zona de seguridad: comportamiento esperado"
-      ],
-      "respuesta": 0,
-      "pista": "Ordena las cuatro zonas por cuartiles: bajo el cuartil 1, hasta la mediana, hasta el cuartil 3 y sobre el cuartil 3.",
-      "argumento": "El canal endémico compara los casos del año actual con la distribución histórica por semana epidemiológica y define cuatro zonas por cuartiles [diapo 50]. Sobre el cuartil 3 se ubica la zona de epidemia, donde hay más casos de lo esperado y se configura un brote o epidemia. Entre el cuartil 1 y la mediana está la zona de seguridad. Entre la mediana y el cuartil 3 está la alarma, que exige vigilancia pero aún no es exceso. Bajo el cuartil 1 está la zona de éxito. La decisión se toma por la zona, no por el número absoluto de casos.",
-      "tipo": "directa",
-      "tags": [
-        "integrador",
-        "canal-endemico",
-        "brotes"
-      ],
-      "dificultad": "dificil",
-      "fuente": "Guía C2 §14"
-    },
-    {
-      "id": "c2-39",
-      "enunciado": "¿Qué diferencia de fondo separa la vigilancia de las ECNT de la de las enfermedades transmisibles?",
-      "alternativas": [
-        "La obligatoriedad legal de notificar los casos",
-        "La existencia de una norma técnica específica",
-        "El tipo de profesional que realiza la notificación",
-        "El uso de encuestas frente a registros clínicos",
-        "La escala temporal: años frente a horas"
-      ],
-      "respuesta": 4,
-      "pista": "Piensa en cuánto tarda en cambiar lo que se vigila: el contagio es inmediato, la exposición poblacional no.",
-      "argumento": "La diferencia de fondo es la escala temporal: en una enfermedad transmisible la acción se mide en horas porque el contagio es inmediato, y en una crónica se mide en años porque lo que cambia es la exposición poblacional [diapo 44-45]. El profesional que notifica es el médico en ambos casos. La obligatoriedad legal no distingue las dos lógicas, porque las ECNT se vigilan con leyes y programas como la Ley 21.258 y el GES. Ambas usan registros y encuestas. La norma técnica existe en los dos ámbitos.",
-      "tipo": "directa",
-      "tags": [
-        "integrador",
-        "ecnt",
-        "escala-temporal"
-      ],
-      "dificultad": "media",
-      "fuente": "Guía C2 §13"
-    },
-    {
-      "id": "c2-40",
-      "enunciado": "El diagnóstico participativo del DSS y la participación comunitaria de la promoción comparten el supuesto de que:",
-      "alternativas": [
-        "La autoridad sanitaria decide sin consultar a los vecinos",
-        "La comunidad conoce su territorio y sus prioridades",
-        "Las encuestas nacionales reemplazan el trabajo local",
-        "Los equipos técnicos bastan para priorizar los problemas",
-        "Los datos estadísticos son insuficientes y deben descartarse"
+        "Verdadero",
+        "Falso"
       ],
       "respuesta": 1,
-      "pista": "Ambos enfoques suman la voz de la comunidad a la técnica, sin eliminar ninguna de las dos.",
-      "argumento": "El diagnóstico participativo complementa los datos estadísticos con la percepción y el saber de la comunidad sobre sus problemas, prioridades y recursos locales, bajo la idea de que nadie conoce mejor el territorio que quienes lo habitan [diapo 14]. La participación comunitaria de la promoción persigue el mismo supuesto: que la comunidad controle los factores que determinan su salud [diapo 16]. No se trata de descartar los datos estadísticos, sino de complementarlos. La autoridad que decide sin consultar contradice ambos enfoques. Las encuestas nacionales no reemplazan el trabajo local, y los equipos técnicos solos no bastan.",
-      "tipo": "directa",
+      "pista": "La centinela es selectiva, no universal.",
+      "argumento": "La notificación centinela es semanal y solo la realizan los establecimientos definidos por la SEREMI, no todos [diapo 29].",
+      "tipo": "verdadero-falso",
       "tags": [
-        "integrador",
-        "participacion",
-        "dss"
-      ],
-      "dificultad": "media",
-      "fuente": "Guía C2 §7"
-    },
-    {
-      "id": "c2-41",
-      "enunciado": "Doce estudiantes de una escuela presentan vómitos y diarrea seis horas después del almuerzo escolar. Según el DS N°7/2019, ¿cómo se notifica?",
-      "alternativas": [
-        "De inmediato, como brote de cualquier etiología",
-        "Solo si el ISP identifica el agente causal",
-        "Dentro de 24 horas, desde la confirmación",
-        "No se notifica, porque no es una ENO",
-        "Semanalmente, si la escuela es centinela"
-      ],
-      "respuesta": 0,
-      "pista": "Un brote no necesita esperar el agente: revisa en qué categoría del reglamento entran los brotes de cualquier causa.",
-      "argumento": "Los brotes de cualquier etiología transmisible, incluidos los de enfermedad transmitida por alimentos, son otros eventos de notificación inmediata [diapo 30]. El caso descrito es un brote de ETA con doce personas afectadas, y las medidas de control no esperan al final de la investigación [diapo 47]. La categoría de 24 horas se reserva para los 22 eventos que se notifican desde la confirmación. La vía centinela es semanal y solo para los cuatro eventos definidos. Exigir la identificación del agente retrasa una notificación que se activa ante la sospecha. Un brote es un evento de notificación obligatoria aunque no corresponda a una ENO individual.",
-      "tipo": "directa",
-      "tags": [
-        "integrador",
-        "brote",
-        "eta"
+        "vigilancia",
+        "centinela"
       ],
       "dificultad": "facil",
       "fuente": "Guía C2 §8"
     },
     {
-      "id": "c2-42",
-      "enunciado": "Señale cuál(es) de las siguientes afirmaciones que cruzan las tres clases es/son correcta(s).  I) Los determinantes sociales son objeto de la promoción y componente del DSS.  II) La participación comunitaria es estrategia de la promoción y base del diagnóstico participativo.  III) La vigilancia entrega datos que alimentan el DSS comunal.  IV) El DSS reemplaza a la vigilancia en la detección de brotes.",
+      "id": "c2-38",
+      "enunciado": "La subnotificación es el principal problema de la vigilancia pasiva.",
       "alternativas": [
-        "Solo II, III y IV",
-        "Solo I y II",
-        "Solo I y III",
-        "Solo I, II y III",
-        "Todas son correctas"
-      ],
-      "respuesta": 3,
-      "pista": "Busca el numeral que atribuye a un instrumento la función de otro: la detección de brotes tiene un dueño claro.",
-      "argumento": "Valor de verdad de cada numeral: I) VERDADERO. Los determinantes sociales son el objeto de la promoción y, a la vez, el componente 2 del DSS [diapo 5, 17]. II) VERDADERO. La participación comunitaria es una de las tres estrategias de la promoción y la base metodológica del diagnóstico participativo [diapo 14, 16]. III) VERDADERO. La vigilancia entrega datos de morbilidad y brotes que alimentan el diagnóstico comunal [diapo 6]. IV) FALSO. El DSS y la vigilancia son funciones complementarias: la vigilancia detecta el brote y el DSS lo interpreta en el contexto del territorio, sin sustituirse.",
-      "tipo": "suficiencia",
-      "tags": [
-        "integrador",
-        "determinantes",
-        "participacion"
-      ],
-      "dificultad": "media",
-      "fuente": "Guía C2 §1"
-    },
-    {
-      "id": "c2-43",
-      "enunciado": "Señale cuál(es) de las siguientes afirmaciones sobre la respuesta ante un caso sospechoso de sarampión es/son correcta(s).  I) Se notifica de inmediato, sin esperar la confirmación.  II) Corresponden el bloqueo y la vacunación de contactos.  III) Se espera el resultado del ISP antes de notificar.  IV) Un solo caso basta para considerarlo brote.",
-      "alternativas": [
-        "Solo I y II",
-        "Solo I y IV",
-        "Solo I, II y IV",
-        "Solo II, III y IV",
-        "Todas son correctas"
-      ],
-      "respuesta": 2,
-      "pista": "El sarampión está en eliminación: piensa en qué implica eso para el plazo, para los contactos y para el número de casos que activa la alarma.",
-      "argumento": "Valor de verdad de cada numeral: I) VERDADERO. El sarampión es un evento de notificación inmediata, que se activa ante la sospecha clínica sin esperar la confirmación [diapo 25, 59]. II) VERDADERO. Al ser una enfermedad en eliminación, un caso sospechoso activa bloqueo y vacunación de contactos [diapo 55-56]. III) FALSO. Esperar el resultado del ISP antes de notificar contradice el sentido de la notificación inmediata. IV) VERDADERO. Un solo caso basta para considerarlo brote en sarampión y poliomielitis [diapo 47].",
-      "tipo": "suficiencia",
-      "tags": [
-        "integrador",
-        "sarampion",
-        "brote"
-      ],
-      "dificultad": "dificil",
-      "fuente": "Guía C2 §8"
-    },
-    {
-      "id": "c2-44",
-      "enunciado": "¿Cuál de las siguientes afirmaciones sobre el uso de la información en salud pública es correcta?",
-      "alternativas": [
-        "La notificación es responsabilidad del establecimiento",
-        "Un dato que no se analiza ni se usa no es vigilancia",
-        "El DSS y la vigilancia son sistemas independientes",
-        "Los registros administrativos bastan para priorizar",
-        "Ninguna de las anteriores"
-      ],
-      "respuesta": 1,
-      "pista": "Vuelve a la idea que ordena toda la clase de vigilancia: la información existe para decidir, y eso también vale para el diagnóstico.",
-      "argumento": "La vigilancia es información para la acción: si el dato no se analiza ni se usa para decidir, es solo un registro [diapo 5]. El DSS y la vigilancia no son sistemas independientes, porque la vigilancia aporta datos al diagnóstico y este orienta la priorización [diapo 6]. La notificación es responsabilidad personal del médico, no del establecimiento, aunque el director vele por ella [diapo 32]. Los registros administrativos dan magnitud, pero por sí solos no permiten priorizar: requieren encuestas y diagnóstico participativo [diapo 6]. Como la primera afirmación es verdadera, ninguna de las anteriores es falsa.",
-      "tipo": "todas-ninguna",
-      "tags": [
-        "integrador",
-        "informacion",
-        "accion"
-      ],
-      "dificultad": "media",
-      "fuente": "Guía C2 §1"
-    },
-    {
-      "id": "c2-45",
-      "enunciado": "Respecto del abordaje de las enfermedades crónicas no transmisibles, ¿cuál de las siguientes afirmaciones es correcta?",
-      "alternativas": [
-        "Se vigilan con encuestas y estadísticas vitales",
-        "Se vigilan con notificación inmediata en EPIVIGILA",
-        "Su vigilancia mide casos individuales en horas",
-        "Se abordan solo con acciones del sector salud",
-        "Ninguna de las anteriores"
+        "Verdadero",
+        "Falso"
       ],
       "respuesta": 0,
-      "pista": "Piensa en las fuentes de la vigilancia de ECNT y en la escala temporal: no se parece a la de una enfermedad transmisible.",
-      "argumento": "Las ECNT se vigilan con encuestas poblacionales como la ENS y la ENCAVI, con estadísticas vitales del DEIS, con registros de cáncer y egresos, y con programas como el PSCV [diapo 43]. La notificación inmediata en EPIVIGILA corresponde a las enfermedades transmisibles, no a las crónicas. La vigilancia de ECNT mide factores de riesgo, prevalencia y mortalidad en series de años, no casos individuales en horas [diapo 44-45]. El abordaje requiere políticas, programas y regulación intersectorial, como el etiquetado, y no solo acciones del sector salud. Por eso la primera afirmación es la única verdadera.",
-      "tipo": "todas-ninguna",
+      "pista": "Piense qué pasa con un caso que nunca se notifica.",
+      "argumento": "La subnotificación hace que un caso no notificado no exista para el sistema y es el principal problema de la vigilancia pasiva [diapo 58].",
+      "tipo": "verdadero-falso",
       "tags": [
-        "integrador",
-        "ecnt",
-        "encuestas"
+        "vigilancia",
+        "subnotificacion"
       ],
-      "dificultad": "dificil",
-      "fuente": "Guía C2 §13"
+      "dificultad": "media",
+      "fuente": "Guía C2 §20"
     },
     {
-      "id": "c2-46",
-      "enunciado": "En una comuna, los casos de tuberculosis aumentaron de 60 a 80 entre 2024 y 2026, mientras la población creció de 30.000 a 50.000 habitantes. ¿Qué concluye el análisis correcto de esos datos?",
+      "id": "c2-39",
+      "enunciado": "Un brote de sarampión requiere al menos dos casos relacionados para notificarse.",
       "alternativas": [
-        "Que la tasa de tuberculosis se duplicó en el período",
-        "Que el riesgo relativo de tuberculosis disminuyó",
-        "Que el riesgo absoluto de tuberculosis aumentó",
-        "Que la incidencia se mantuvo constante en el período",
-        "Que el número absoluto de casos nuevos se redujo"
+        "Verdadero",
+        "Falso"
       ],
       "respuesta": 1,
+      "pista": "Para algunas enfermedades basta un solo caso.",
+      "argumento": "En sarampión y poliomielitis basta un solo caso para considerar brote [diapo 47].",
+      "tipo": "verdadero-falso",
+      "tags": [
+        "vigilancia",
+        "brotes"
+      ],
+      "dificultad": "media",
+      "fuente": "Guía C2 §18"
+    },
+    {
+      "id": "c2-40",
+      "enunciado": "En una comuna, los casos de tuberculosis aumentaron de 60 a 80 entre 2024 y 2026, mientras la población creció de 30.000 a 50.000 habitantes. ¿Qué concluye el análisis correcto de esos datos?",
+      "alternativas": [
+        "Que la incidencia se mantuvo constante en el período",
+        "Que el número absoluto de casos nuevos se redujo",
+        "Que la tasa de tuberculosis se duplicó en el período",
+        "Que la tasa de tuberculosis disminuyó en el período",
+        "Que el riesgo absoluto de tuberculosis aumentó"
+      ],
+      "respuesta": 3,
       "pista": "Antes de comparar los casos, relacione cada cifra con la población de la que proviene y observe qué pasó con el cociente.",
       "argumento": "El cálculo correcto relaciona casos con población: 60/30.000 = 0,0020, es decir 20 por 10.000 en 2024, y 80/50.000 = 0,0016, es decir 16 por 10.000 en 2026; la tasa bajó aunque los casos absolutos subieran, porque la población creció más que los casos [diapo 36-40]. Los números absolutos dimensionan el evento, pero no permiten inferir riesgo [diapo 33, 35]. La opción del riesgo absoluto aumentado confunde el alza de casos con un alza de riesgo; la de incidencia constante ignora el cambio del denominador; la de casos nuevos reducidos es falsa, porque subieron de 60 a 80; la de tasa duplicada invierte la lectura, ya que la tasa disminuyó.",
       "tipo": "directa",
@@ -1015,16 +840,16 @@
       "fuente": "Guía C2 §3"
     },
     {
-      "id": "c2-47",
-      "enunciado": "Según el material de la clase, ¿cuál de los siguientes tipos de medida es el único que permite cuantificar el riesgo de un evento en salud?",
+      "id": "c2-41",
+      "enunciado": "¿Cuál de los siguientes tipos de medida permite cuantificar el riesgo de un evento en salud?",
       "alternativas": [
+        "Las proporciones calculadas sobre el total",
+        "Los porcentajes acumulados del total",
         "Los números absolutos de casos",
         "Las tasas de incidencia y de mortalidad",
-        "Las razones entre dos cantidades",
-        "Las proporciones calculadas sobre el total",
-        "Los porcentajes acumulados del total"
+        "Las razones entre dos cantidades"
       ],
-      "respuesta": 1,
+      "respuesta": 3,
       "pista": "Distinga las medidas que describen una parte del total de aquellas que incorporan el tiempo y la población en riesgo.",
       "argumento": "El material es explícito: solamente las tasas miden riesgos [diapo 108]. Las razones o índices son cuocientes entre cantidades de igual o distinta naturaleza y no incorporan población a riesgo [diapo 76]; las proporciones y los porcentajes describen una parte del total y su valor es inferior a la unidad [diapo 45]; los números absolutos solo dimensionan el evento y no permiten inferir riesgo [diapo 35]. Ninguna de esas cuatro medidas cuantifica riesgo, aunque todas sean útiles para describir.",
       "tipo": "directa",
@@ -1036,16 +861,16 @@
       "fuente": "Guía C2 §4"
     },
     {
-      "id": "c2-48",
-      "enunciado": "Al calcular la razón de mortalidad materna, el material indica que la base de multiplicación habitual es:",
+      "id": "c2-42",
+      "enunciado": "Al calcular la razón de mortalidad materna, la base de multiplicación habitual es:",
       "alternativas": [
-        "1.000",
         "100.000",
         "100",
         "1.000.000",
-        "10.000"
+        "10.000",
+        "1.000"
       ],
-      "respuesta": 4,
+      "respuesta": 3,
       "pista": "Recuerde que el material asigna una base distinta a las tasas brutas, a la mortalidad materna y a las tasas chicas.",
       "argumento": "El material ordena las bases así: tasas brutas por 1.000, mortalidad materna por 10.000 y tasas chicas por 100.000 [diapo 108]. Por eso 10.000 es la base de la mortalidad materna. La base 1.000 corresponde a las tasas brutas, como la mortalidad general [diapo 54, 109]; 100.000 corresponde a las tasas chicas [diapo 108]; 100 es la base del porcentaje y no se usa para mortalidad materna [diapo 44]; 1.000.000 no aparece como base en el material.",
       "tipo": "directa",
@@ -1058,38 +883,38 @@
       "fuente": "Guía C2 §4"
     },
     {
-      "id": "c2-49",
-      "enunciado": "En Chile se registran 1.683 muertes de menores de 1 año y 245.406 nacidos vivos en un año. ¿Cuál es la tasa de mortalidad infantil?",
+      "id": "c2-43",
+      "enunciado": "En una comunidad se registran 50 muertes de menores de 1 año y 10.000 nacidos vivos en un año. ¿Cuál es la tasa de mortalidad infantil?",
       "alternativas": [
-        "6,9 por 1.000 nacidos vivos",
-        "0,7 por 1.000 nacidos vivos",
-        "13,6 por 1.000 nacidos vivos",
-        "68,5 por 1.000 nacidos vivos",
-        "1,7 por 1.000 nacidos vivos"
+        "0,5 por 1.000 nacidos vivos",
+        "50 por 1.000 nacidos vivos",
+        "500 por 1.000 nacidos vivos",
+        "2 por 1.000 nacidos vivos",
+        "5 por 1.000 nacidos vivos"
       ],
-      "respuesta": 0,
-      "pista": "El numerador son las muertes del primer año y el denominador los nacidos vivos; revise qué base de multiplicación corresponde.",
-      "argumento": "La tasa de mortalidad infantil es muertos menores de 1 año sobre nacidos vivos en un año, multiplicada por una base; con los datos del material, 1.683/245.406 x 1.000 = 6,9 por 1.000 nacidos vivos [diapo 68-69]. La cifra 0,7 aparece si se omite la base o se usa 100; 13,6 es la tasa cruda de natalidad del mismo período, no la infantil [diapo 66]; 68,5 y 1,7 no se obtienen de la fórmula y confunden el orden de la división o la base.",
+      "respuesta": 4,
+      "pista": "Divida las muertes de menores de 1 año por los nacidos vivos y multiplique por 1.000.",
+      "argumento": "La tasa de mortalidad infantil es muertes de menores de 1 año sobre nacidos vivos en un año, multiplicada por una base. Con los datos: 50/10.000 x 1.000 = 5 por 1.000 nacidos vivos [diapo 68-69]. La opción 0,5 omite la base; 50 no multiplica por 1.000; 500 y 2 alteran la división.",
       "tipo": "directa",
       "tags": [
         "indicadores",
         "tasas",
         "mortalidad-infantil"
       ],
-      "dificultad": "media",
+      "dificultad": "facil",
       "fuente": "Guía C2 §4"
     },
     {
-      "id": "c2-50",
+      "id": "c2-44",
       "enunciado": "Se sigue durante dos años a seis personas sanas y tres de ellas desarrollan la enfermedad. ¿Qué medida corresponde y cuál es su valor?",
       "alternativas": [
+        "Prevalencia puntual de 50% al final del estudio",
         "Incidencia acumulada de 50% en dos años",
         "Densidad de incidencia de 50% por año",
         "Incidencia acumulada de 33% en dos años",
-        "Densidad de incidencia de 3 casos por año",
-        "Prevalencia puntual de 50% al final del estudio"
+        "Densidad de incidencia de 3 casos por año"
       ],
-      "respuesta": 0,
+      "respuesta": 1,
       "pista": "Pregúntese si el denominador son las seis personas a riesgo o los años-persona aportados por ellas.",
       "argumento": "Con seis individuos a riesgo seguidos dos años y tres casos nuevos, la incidencia acumulada es 3/6 = 50% en dos años, una proporción que siempre debe declararse con su período [diapo 83]. La densidad de incidencia se usa cuando los tiempos en riesgo difieren y su denominador son personas-tiempo, como en el ejemplo 5/90 = 0,056 año⁻¹ [diapo 85, 87]; por eso las opciones de densidad no corresponden a estos datos. El 33% usaría un denominador de nueve personas, inexistente; los 3 casos por año confunden el numerador con una tasa; la prevalencia puntual cuenta casos existentes, no casos nuevos, y no es la medida del ejemplo.",
       "tipo": "directa",
@@ -1101,16 +926,16 @@
       "fuente": "Guía C2 §6"
     },
     {
-      "id": "c2-51",
+      "id": "c2-45",
       "enunciado": "En una enfermedad crónica, la incidencia se mantiene estable, pero un nuevo tratamiento prolonga la sobrevida de los enfermos. ¿Qué se espera de la prevalencia?",
       "alternativas": [
+        "Disminuye, porque bajan los casos nuevos",
         "Se mantiene, porque la incidencia no cambia",
         "Disminuye, porque aumenta la letalidad",
         "Aumenta, porque la incidencia se duplica",
-        "Aumenta, porque la duración se prolonga",
-        "Disminuye, porque bajan los casos nuevos"
+        "Aumenta, porque la duración se prolonga"
       ],
-      "respuesta": 3,
+      "respuesta": 4,
       "pista": "Recuerde la fórmula que relaciona prevalencia, incidencia y duración, y piense qué componente cambia con el tratamiento.",
       "argumento": "La prevalencia se aproxima a incidencia por duración de la enfermedad; la incidencia la alimenta y la curación y la mortalidad la drenan [diapo 94-95]. Si la incidencia no cambia y el tratamiento alarga la sobrevida, la duración aumenta y la prevalencia sube. La opción de disminución por menos casos nuevos es falsa, porque la incidencia se mantiene; la de prevalencia constante ignora el efecto de la duración; la de disminución por mayor letalidad contradice el enunciado, ya que la sobrevida aumenta; la de aumento por incidencia duplicada atribuye el cambio a un componente que no varió.",
       "tipo": "directa",
@@ -1122,16 +947,16 @@
       "fuente": "Guía C2 §7"
     },
     {
-      "id": "c2-52",
+      "id": "c2-46",
       "enunciado": "La letalidad por SIDA en Chile cayó de 66,6% en 1984 a 13,1% en 2003. ¿Qué mide ese indicador?",
       "alternativas": [
-        "La prevalencia de SIDA en ese período",
-        "La proporción de enfermos que fallece",
         "El riesgo de morir en la población general",
         "La proporción de muertes por SIDA en el total",
-        "La incidencia de SIDA en la población"
+        "La incidencia de SIDA en la población",
+        "La prevalencia de SIDA en ese período",
+        "La proporción de enfermos que fallece"
       ],
-      "respuesta": 1,
+      "respuesta": 4,
       "pista": "El denominador de este indicador son las personas que tienen la enfermedad, no la población total.",
       "argumento": "La letalidad es la mortalidad relacionada con igual patología, es decir, la proporción de personas con la enfermedad que fallece por ella; por eso es propia de una patología específica y mejora con el tratamiento, como muestra la caída del SIDA [diapo 98-99]. El riesgo de morir en la población general es la mortalidad general, que se calcula sobre el total de habitantes [diapo 109]; la proporción de muertes por SIDA en el total es una importancia relativa, no letalidad; la incidencia cuenta casos nuevos y la prevalencia casos existentes, y ninguna de las dos usa el fallecimiento como numerador [diapo 79, 89].",
       "tipo": "directa",
@@ -1143,16 +968,16 @@
       "fuente": "Guía C2 §8"
     },
     {
-      "id": "c2-53",
+      "id": "c2-47",
       "enunciado": "Se mide la glicemia a adultos con factores de riesgo para detectar diabetes en fase asintomática y tratarla precozmente. ¿Qué nivel de prevención se aplica?",
       "alternativas": [
-        "Promoción de la salud",
-        "Prevención secundaria",
         "Prevención primaria",
         "Prevención terciaria",
-        "Prevención cuaternaria"
+        "Prevención cuaternaria",
+        "Promoción de la salud",
+        "Prevención secundaria"
       ],
-      "respuesta": 1,
+      "respuesta": 4,
       "pista": "Ubique la acción en la historia natural: no evita el factor de riesgo, sino que busca un diagnóstico temprano.",
       "argumento": "La prevención secundaria actúa mediante el diagnóstico precoz para detectar y tratar tempranamente la enfermedad [diapo 102]. La primaria actúa sobre el factor de riesgo en el sano y evita que la enfermedad aparezca; la terciaria corresponde al tratamiento y la rehabilitación para reducir secuelas; la cuaternaria actúa sobre los efectos del sistema de salud; la promoción es la base transversal del esquema y no un nivel de detección. El tamizaje descrito ya busca enfermedad establecida en fase asintomática, por lo que es secundaria.",
       "tipo": "directa",
@@ -1164,100 +989,37 @@
       "fuente": "Guía C2 §9"
     },
     {
-      "id": "c2-54",
-      "enunciado": "Señale cuál(es) de las siguientes afirmaciones sobre las tasas es/son correcta(s).  I) Toda tasa debe declararse con tiempo, lugar y persona.  II) Las tasas brutas se amplifican habitualmente por 1.000.  III) Las proporciones permiten inferir riesgo igual que las tasas.  IV) La mortalidad materna se amplifica habitualmente por 10.000.",
+      "id": "c2-48",
+      "enunciado": "Señale cuál(es) de las siguientes afirmaciones sobre prevalencia e incidencia es/son correcta(s). I) La prevalencia incluye casos antiguos y nuevos. II) La incidencia acumulada no necesita un período de observación. III) La prevalencia es la mejor medida para enfermedades agudas. IV) La prevalencia puede aumentar si la duración de la enfermedad se prolonga.",
       "alternativas": [
-        "Solo I y II",
-        "Solo II y IV",
-        "Solo I, III y IV",
-        "Todas son correctas",
-        "Solo I, II y IV"
-      ],
-      "respuesta": 4,
-      "pista": "Revise cada numeral por separado: uno de ellos atribuye a las proporciones una propiedad que el material reserva solo a las tasas.",
-      "argumento": "I es verdadera: toda tasa debe referirse al momento en que se calcula, al grupo humano y al lugar, es decir, tiempo, lugar y persona [diapo 61]. II es verdadera: las tasas brutas se multiplican por 1.000 [diapo 108]. III es falsa: solamente las tasas miden riesgos; las proporciones describen una parte del total [diapo 45, 108]. IV es verdadera: la mortalidad materna usa base 10.000 [diapo 108]. Por eso la respuesta es solo I, II y IV. La opción solo I y II omite el numeral IV, que es verdadero; solo II y IV omite el I; solo I, III y IV incluye el numeral III falso; todas son correctas incluye también el III falso.",
-      "tipo": "suficiencia",
-      "tags": [
-        "indicadores",
-        "tasas"
-      ],
-      "dificultad": "media",
-      "fuente": "Guía C2 §4"
-    },
-    {
-      "id": "c2-55",
-      "enunciado": "Señale cuál(es) de las siguientes afirmaciones sobre prevalencia e incidencia es/son correcta(s).  I) La prevalencia incluye casos antiguos y nuevos.  II) La incidencia requiere seguimiento en el tiempo.  III) La prevalencia es la mejor medida para enfermedades agudas.  IV) La prevalencia se aproxima a incidencia por duración.",
-      "alternativas": [
-        "Solo I, II y III",
-        "Todas son correctas",
+        "Solo II y III",
         "Solo I, II y IV",
         "Solo I y IV",
-        "Solo II y III"
+        "Solo I y II",
+        "Solo III y IV"
       ],
       "respuesta": 2,
-      "pista": "Compare los numeradores de ambas medidas y recuerde para qué tipo de enfermedad se recomienda cada una.",
-      "argumento": "I es verdadera: la prevalencia cuenta casos antiguos y nuevos [diapo 89, 97]. II es verdadera: la incidencia solo cuenta casos nuevos y necesita seguimiento en el tiempo [diapo 97]. III es falsa: la prevalencia es poco útil para enfermedades agudas y se prefiere para estimar la carga de enfermedades crónicas [diapo 97]. IV es verdadera: prevalencia = incidencia por duración [diapo 95]. Por eso corresponde solo I, II y IV. Solo I y IV omite el numeral II verdadero; solo II y III incluye el III falso y omite el I; solo I, II y III incluye el III falso; todas son correctas incluye el III falso.",
+      "pista": "Piense qué casos cuenta cada medida y cómo influye la duración.",
+      "argumento": "I es verdadera: la prevalencia cuenta casos antiguos y nuevos [diapo 89, 97]. II es falsa: la incidencia acumulada se declara con su período, por ejemplo 50% en dos años [diapo 83]. III es falsa: la prevalencia es poco útil para enfermedades agudas [diapo 97]. IV es verdadera: la prevalencia se aproxima a incidencia por duración [diapo 95]. Por eso la respuesta es solo I y IV.",
       "tipo": "suficiencia",
       "tags": [
         "indicadores",
-        "prevalencia-incidencia"
+        "prevalencia"
       ],
       "dificultad": "media",
       "fuente": "Guía C2 §7"
     },
     {
-      "id": "c2-56",
-      "enunciado": "Señale cuál(es) de las siguientes afirmaciones sobre las medidas de incidencia es/son correcta(s).  I) La incidencia acumulada es una proporción que mide riesgo.  II) La densidad de incidencia mide la velocidad de aparición de casos.  III) La densidad de incidencia usa personas-tiempo en el denominador.  IV) La incidencia acumulada puede calcularse sin definir un período.",
-      "alternativas": [
-        "Solo I, III y IV",
-        "Todas son correctas",
-        "Solo I, II y III",
-        "Solo I y II",
-        "Solo II y III"
-      ],
-      "respuesta": 2,
-      "pista": "Distinga riesgo de velocidad y recuerde que una proporción de incidencia siempre se declara con su período.",
-      "argumento": "I es verdadera: la incidencia acumulada es una proporción que expresa el riesgo del suceso [diapo 82]. II es verdadera: la densidad de incidencia mide la velocidad de aparición de casos respecto del tamaño de la población [diapo 82]. III es verdadera: cuando los tiempos de observación difieren, el denominador son las personas-tiempo en riesgo, como en 5/90 años-persona [diapo 85, 87]. IV es falsa: la incidencia acumulada siempre debe declararse con su período, por ejemplo 50% en dos años [diapo 83]. Por eso la respuesta es solo I, II y III. Las opciones que excluyen I o II omiten numerales verdaderos, y solo I, III y IV incluye el IV falso.",
-      "tipo": "suficiencia",
-      "tags": [
-        "indicadores",
-        "incidencia"
-      ],
-      "dificultad": "media",
-      "fuente": "Guía C2 §6"
-    },
-    {
-      "id": "c2-57",
-      "enunciado": "Señale cuál(es) de las siguientes afirmaciones sobre la estructura de la población es/son correcta(s).  I) El índice de masculinidad se calcula como hombres sobre mujeres por 100.  II) Una base ancha y una cumbre angosta caracterizan a una población joven.  III) El índice de juventud mide la proporción de ancianos sobre el total.  IV) Chile en 1970 correspondía a una población en transición.",
-      "alternativas": [
-        "Solo I y III",
-        "Solo II y IV",
-        "Solo III y IV",
-        "Todas son correctas",
-        "Solo I, II y IV"
-      ],
-      "respuesta": 4,
-      "pista": "Recuerde qué grupo etario mide cada índice y qué forma de pirámide se asocia a cada etapa demográfica.",
-      "argumento": "I es verdadera: el índice de masculinidad es (número de hombres / número de mujeres) x 100 [diapo 76]. II es verdadera: la pirámide de población joven tiene base ancha y marcado angostamiento hacia la cumbre, por alta natalidad y mortalidad [diapo 77]. III es falsa: el índice de juventud mide cuántos jóvenes hay respecto de la población total; el que mide ancianos es el índice de vejez [diapo 74]. IV es verdadera: Chile en 1970 se presenta como población en transición, con rectángulos de primeras edades menores que los siguientes [diapo 77]. Por eso corresponde solo I, II y IV. Solo I y III incluye el III falso; solo II y IV omite el I verdadero; solo III y IV incluye el III falso y omite los dos primeros; todas incluye el III falso.",
-      "tipo": "suficiencia",
-      "tags": [
-        "indicadores",
-        "estructura-poblacion"
-      ],
-      "dificultad": "dificil",
-      "fuente": "Guía C2 §5"
-    },
-    {
-      "id": "c2-58",
+      "id": "c2-49",
       "enunciado": "Respecto del uso de números absolutos en epidemiología, ¿cuál de las siguientes afirmaciones es correcta?",
       "alternativas": [
-        "Ninguna de las anteriores es correcta",
         "Solo dimensionan el evento, sin medir riesgo",
         "Permiten calcular el riesgo en poblaciones grandes",
         "Equivalen a una tasa cuando se anualizan",
-        "Comparan poblaciones de distinto tamaño"
+        "Comparan poblaciones de distinto tamaño",
+        "Ninguna de las anteriores es correcta"
       ],
-      "respuesta": 1,
+      "respuesta": 0,
       "pista": "Piense si un recuento de casos, por sí solo, dice algo sobre la probabilidad de enfermar.",
       "argumento": "Los números absolutos solo dimensionan un evento en términos absolutos y no permiten inferir riesgo, porque no se relacionan con el tamaño de la población de la que provienen [diapo 33, 35]. La afirmación de que permiten calcular riesgo en poblaciones grandes es falsa: el tamaño no reemplaza la relación con el denominador. La de que equivalen a una tasa al anualizarse es falsa: una tasa exige numerador, denominador y base, no solo un período. La de que comparan poblaciones de distinto tamaño es falsa: para compararlas hay que transformar los absolutos en tasas, razones o proporciones [diapo 33]. Por eso ninguna de las anteriores es correcta no aplica: la primera opción es verdadera.",
       "tipo": "todas-ninguna",
@@ -1269,37 +1031,16 @@
       "fuente": "Guía C2 §3"
     },
     {
-      "id": "c2-59",
-      "enunciado": "Respecto de la interpretación de las tasas, ¿cuál de las siguientes afirmaciones es correcta?",
-      "alternativas": [
-        "El numerador de una tasa es la población",
-        "Las tasas no requieren declarar el lugar",
-        "Todas las anteriores son correctas",
-        "Una TMI baja indica mejor nivel de vida",
-        "Una tasa bruta compara grupos de edad"
-      ],
-      "respuesta": 3,
-      "pista": "Recuerde qué indicador se usa como medida del nivel de vida y qué elementos debe declarar toda tasa.",
-      "argumento": "La tasa de mortalidad infantil es uno de los indicadores de nivel de vida más usados: cuanto menor es, mejores son el desarrollo o las prestaciones sanitarias de la población [diapo 71]. La afirmación de que una tasa bruta compara grupos de edad es falsa, porque la bruta mide riesgos globales y la que considera edad es la específica [diapo 54, 67]. La de que el numerador es la población es falsa: el numerador son los eventos y el denominador la población [diapo 108]. La de que no requieren declarar el lugar es falsa: toda tasa debe declararse con tiempo, lugar y persona [diapo 61]. Por eso todas las anteriores son correctas es falsa.",
-      "tipo": "todas-ninguna",
-      "tags": [
-        "indicadores",
-        "tasas"
-      ],
-      "dificultad": "facil",
-      "fuente": "Guía C2 §4"
-    },
-    {
-      "id": "c2-60",
+      "id": "c2-50",
       "enunciado": "Respecto de la letalidad, ¿cuál de las siguientes afirmaciones es correcta?",
       "alternativas": [
-        "Mide la gravedad de una patología específica",
-        "Equivale a la mortalidad general de la población",
         "Se calcula con casos nuevos sobre la población",
         "Aumenta siempre al mejorar el tratamiento",
-        "Ninguna de las anteriores es correcta"
+        "Ninguna de las anteriores es correcta",
+        "Mide la gravedad de una patología específica",
+        "Equivale a la mortalidad general de la población"
       ],
-      "respuesta": 0,
+      "respuesta": 3,
       "pista": "Fíjese en cuál es el denominador de la letalidad y qué pasó con la letalidad del SIDA entre 1984 y 2003.",
       "argumento": "La letalidad es la mortalidad relacionada con igual patología, de modo que mide la gravedad de una enfermedad específica y mejora con el tratamiento, como la caída del SIDA de 66,6% a 13,1% [diapo 98-99]. No equivale a la mortalidad general, que se calcula sobre toda la población [diapo 109]. No se calcula con casos nuevos sobre la población: esa es la forma de la incidencia [diapo 79]. No aumenta al mejorar el tratamiento, sino que disminuye, como muestra el ejemplo del SIDA. Por eso la opción de ninguna de las anteriores es incorrecta: la primera afirmación es verdadera.",
       "tipo": "todas-ninguna",
@@ -1311,7 +1052,97 @@
       "fuente": "Guía C2 §8"
     },
     {
-      "id": "c2-61",
+      "id": "c2-51",
+      "enunciado": "La prevalencia puede aumentar aunque la incidencia se mantenga estable, si la duración de la enfermedad aumenta.",
+      "alternativas": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta": 0,
+      "pista": "Relacione prevalencia con incidencia y duración.",
+      "argumento": "La prevalencia se aproxima a incidencia por duración; si la duración sube, la prevalencia sube aunque la incidencia no cambie [diapo 95].",
+      "tipo": "verdadero-falso",
+      "tags": [
+        "indicadores",
+        "prevalencia"
+      ],
+      "dificultad": "media",
+      "fuente": "Guía C2 §7"
+    },
+    {
+      "id": "c2-52",
+      "enunciado": "La incidencia acumulada no necesita un período de observación.",
+      "alternativas": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta": 1,
+      "pista": "Toda incidencia acumulada se declara en un intervalo.",
+      "argumento": "La incidencia acumulada siempre se declara con su período, por ejemplo 50% en dos años [diapo 83].",
+      "tipo": "verdadero-falso",
+      "tags": [
+        "indicadores",
+        "incidencia"
+      ],
+      "dificultad": "facil",
+      "fuente": "Guía C2 §6"
+    },
+    {
+      "id": "c2-53",
+      "enunciado": "La letalidad mide la proporción de enfermos que fallece por esa enfermedad.",
+      "alternativas": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta": 0,
+      "pista": "Distinga letalidad de mortalidad general.",
+      "argumento": "La letalidad es la mortalidad relacionada con igual patología; mide la gravedad de una enfermedad específica [diapo 98].",
+      "tipo": "verdadero-falso",
+      "tags": [
+        "indicadores",
+        "letalidad"
+      ],
+      "dificultad": "facil",
+      "fuente": "Guía C2 §8"
+    },
+    {
+      "id": "c2-54",
+      "enunciado": "Los números absolutos permiten comparar el riesgo entre poblaciones de distinto tamaño.",
+      "alternativas": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta": 1,
+      "pista": "Piense qué pasa cuando la población cambia de tamaño.",
+      "argumento": "Los números absolutos dimensionan el evento, pero no permiten inferir riesgo; para comparar se usan tasas [diapo 33, 35].",
+      "tipo": "verdadero-falso",
+      "tags": [
+        "indicadores",
+        "numeros-absolutos"
+      ],
+      "dificultad": "facil",
+      "fuente": "Guía C2 §3"
+    },
+    {
+      "id": "c2-55",
+      "enunciado": "Una tasa específica estima el riesgo en un subgrupo definido por edad, sexo u otra característica.",
+      "alternativas": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta": 0,
+      "pista": "Piense en la diferencia entre tasa bruta y específica.",
+      "argumento": "Las tasas específicas estiman el riesgo considerando un atributo de interés, como enfermedad, sexo o grupo de edad [diapo 67].",
+      "tipo": "verdadero-falso",
+      "tags": [
+        "indicadores",
+        "tasas"
+      ],
+      "dificultad": "media",
+      "fuente": "Guía C2 §4"
+    },
+    {
+      "id": "c2-56",
       "enunciado": "Un estudio en el que el investigador no asigna la exposición y no incluye grupo de comparación se clasifica como:",
       "alternativas": [
         "Estudio analítico observacional",
@@ -1332,16 +1163,16 @@
       "fuente": "Guía C2 §2"
     },
     {
-      "id": "c2-62",
+      "id": "c2-57",
       "enunciado": "En 1981, el Boletín Semanal de los CDC describió a cinco hombres jóvenes previamente sanos de Los Ángeles con neumonía por Pneumocystis. ¿Qué diseño fue y qué permitió?",
       "alternativas": [
+        "Ensayo clínico; evaluó un tratamiento",
+        "Serie de casos; alertó de una enfermedad nueva",
         "Estudio ecológico; comparó poblaciones enteras",
         "Transversal; estimó la prevalencia del cuadro",
-        "Cohorte; siguió a los expuestos en el tiempo",
-        "Ensayo clínico; evaluó un tratamiento",
-        "Serie de casos; alertó de una enfermedad nueva"
+        "Cohorte; siguió a los expuestos en el tiempo"
       ],
-      "respuesta": 4,
+      "respuesta": 1,
       "pista": "Piense cuántos pacientes se describen, si había grupo de comparación y qué se puede hacer con esos datos.",
       "argumento": "La serie de casos agrupa varios pacientes con el mismo cuadro y lo que tienen en común; su fortaleza es detectar enfermedades nuevas o efectos adversos de forma rápida, y su límite es que, sin grupo de comparación ni denominador, no permite calcular tasas [diapo 6]. El reporte de 1981 con cinco hombres jóvenes previamente sanos y neumonía por Pneumocystis es el ejemplo clásico de esa función [diapo 5-6]. Un estudio ecológico compara grupos con datos agregados; un transversal mide prevalencia en una muestra; una cohorte sigue expuestos y no expuestos; un ensayo clínico asigna una intervención. Ninguno de esos rasgos está en el relato.",
       "tipo": "directa",
@@ -1354,16 +1185,16 @@
       "fuente": "Guía C2 §3"
     },
     {
-      "id": "c2-63",
+      "id": "c2-58",
       "enunciado": "Un estudio muestra que los países con mayor consumo de chocolate tienen más premios Nobel. Si se concluye que comer chocolate hace ganar premios, ¿qué error se comete?",
       "alternativas": [
+        "Sesgo de memoria",
         "Confusión por indicación",
         "Error de clasificación",
         "Falacia ecológica",
-        "Sesgo de prevalencia",
-        "Sesgo de memoria"
+        "Sesgo de prevalencia"
       ],
-      "respuesta": 2,
+      "respuesta": 3,
       "pista": "La comparación es entre países, no entre personas: pregúntese si el hallazgo grupal se puede trasladar a cada individuo.",
       "argumento": "El estudio ecológico compara poblaciones y su riesgo propio es la falacia ecológica: una asociación observada entre grupos puede no existir en las personas, porque lo cierto para la población no es necesariamente cierto para el individuo [diapo 8]. El ejemplo del chocolate y los premios Nobel ilustra exactamente eso: no sabemos si quienes comen chocolate son quienes ganan el premio [diapo 7-8]. El sesgo de prevalencia y el de memoria son problemas del transversal y del caso-control, respectivamente; la confusión por indicación y el error de clasificación no son el nombre que el material da a este fenómeno.",
       "tipo": "directa",
@@ -1376,16 +1207,16 @@
       "fuente": "Guía C2 §4"
     },
     {
-      "id": "c2-64",
+      "id": "c2-59",
       "enunciado": "En un estudio transversal sobre infarto, los pacientes que fallecieron antes de la medición no aparecen en la muestra. ¿Qué límite del diseño ilustra esta situación?",
       "alternativas": [
+        "Sesgo de memoria",
+        "Falta de aleatorización",
         "Pérdida de seguimiento",
         "Sesgo de prevalencia",
-        "Falacia ecológica",
-        "Sesgo de memoria",
-        "Falta de aleatorización"
+        "Falacia ecológica"
       ],
-      "respuesta": 1,
+      "respuesta": 3,
       "pista": "Pregúntese quiénes son los que quedan disponibles para ser medidos en una fotografía tomada hoy.",
       "argumento": "El sesgo de prevalencia consiste en que solo vemos a quienes siguen enfermos el día de la medición, es decir, a los sobrevivientes; en un estudio de infarto, los que murieron no aparecen en la foto, y eso puede hacer parecer protector un factor que solo alarga la enfermedad [diapo 16]. La falacia ecológica pertenece a los estudios de grupos, no al transversal individual. El sesgo de memoria es propio del caso-control retrospectivo. La falta de aleatorización y la pérdida de seguimiento no describen el problema: el transversal no sigue a los sujetos y su muestra se selecciona sin conocer exposición ni enfermedad [diapo 12].",
       "tipo": "directa",
@@ -1398,16 +1229,16 @@
       "fuente": "Guía C2 §6"
     },
     {
-      "id": "c2-65",
+      "id": "c2-60",
       "enunciado": "En el desarrollo de un fármaco, ¿qué fase del ensayo clínico evalúa la seguridad en pocos voluntarios, a menudo sanos?",
       "alternativas": [
-        "Fase IV, de farmacovigilancia",
-        "Fase previa, de laboratorio",
         "Fase I, de seguridad",
         "Fase II, de eficacia y dosis",
-        "Fase III, comparativa"
+        "Fase III, comparativa",
+        "Fase IV, de farmacovigilancia",
+        "Fase previa, de laboratorio"
       ],
-      "respuesta": 2,
+      "respuesta": 0,
       "pista": "Ordene las fases por tamaño y pregunta: primero seguridad, después dosis y eficacia, luego comparación y finalmente vigilancia en uso.",
       "argumento": "La fase I pregunta si el fármaco es seguro y se realiza en pocos voluntarios, a menudo sanos [diapo 23]. La fase II evalúa si funciona y qué dosis, en cientos de pacientes; la fase III es el ensayo comparativo en miles de pacientes que sustenta la aprobación; la fase IV es la farmacovigilancia cuando el medicamento ya está en uso, para detectar efectos adversos raros [diapo 23]. La fase previa de laboratorio no es una de las cuatro fases del ensayo clínico descritas en el material.",
       "tipo": "directa",
@@ -1420,16 +1251,16 @@
       "fuente": "Guía C2 §7"
     },
     {
-      "id": "c2-66",
+      "id": "c2-61",
       "enunciado": "¿Cuál es la función principal de la aleatorización en un ensayo clínico?",
       "alternativas": [
-        "Garantizar el ciego del investigador",
         "Eliminar la necesidad de un placebo",
         "Repartir la confusión entre los grupos",
         "Aumentar el tamaño de la muestra estudiada",
-        "Evitar que el paciente abandone el estudio"
+        "Evitar que el paciente abandone el estudio",
+        "Garantizar el ciego del investigador"
       ],
-      "respuesta": 2,
+      "respuesta": 1,
       "pista": "Piense qué problema resuelve asignar al azar, como lanzar una moneda, en lugar de dejar que el médico elija el tratamiento.",
       "argumento": "La aleatorización asigna al azar y reparte por igual los factores de confusión, conocidos y desconocidos; el azar hace comparables los grupos [diapo 21]. No aumenta el tamaño muestral, que se define antes; no evita las pérdidas de seguimiento, que dependen del plan del estudio; no garantiza por sí sola el ciego, que es una herramienta distinta y se apoya en el placebo [diapo 21]; y no elimina la necesidad de un grupo control, porque el ensayo compara intervención con control o placebo [diapo 19].",
       "tipo": "directa",
@@ -1442,16 +1273,16 @@
       "fuente": "Guía C2 §7"
     },
     {
-      "id": "c2-67",
+      "id": "c2-62",
       "enunciado": "Se asigna al azar a comunidades completas para recibir fluoración del agua potable y se compara la caries dental. ¿Qué tipo de ensayo es?",
       "alternativas": [
+        "Estudio ecológico",
+        "Cuasiexperimento",
         "Ensayo comunitario",
         "Ensayo clínico",
-        "Ensayo de campo",
-        "Estudio ecológico",
-        "Cuasiexperimento"
+        "Ensayo de campo"
       ],
-      "respuesta": 0,
+      "respuesta": 2,
       "pista": "Fíjese en la unidad que se asigna: no son pacientes ni personas sanas, sino comunidades enteras.",
       "argumento": "El ensayo comunitario asigna comunidades y evalúa una intervención poblacional; el ejemplo del material es la fluoración del agua potable [diapo 25]. El ensayo clínico asigna pacientes para evaluar tratamientos; el ensayo de campo asigna personas sanas para evaluar prevención, como una vacuna [diapo 25]. El estudio ecológico también compara poblaciones, pero es observacional y no asigna la intervención [diapo 4, 8]. El cuasiexperimento no tiene asignación aleatoria, y aquí la asignación es al azar.",
       "tipo": "directa",
@@ -1464,39 +1295,18 @@
       "fuente": "Guía C2 §7"
     },
     {
-      "id": "c2-68",
-      "enunciado": "Señale cuál(es) de las siguientes afirmaciones sobre los diseños es/son correcta(s).  I) El ensayo clínico pertenece a los diseños experimentales.  II) El transversal analítico es observacional y compara grupos.  III) El estudio ecológico analiza individuos.  IV) La serie de casos carece de grupo de comparación.",
+      "id": "c2-63",
+      "enunciado": "Señale cuál(es) de las siguientes afirmaciones sobre el estudio transversal y el experimental es/son correcta(s). I) El transversal permite establecer qué ocurrió primero. II) El transversal mide exposición y enfermedad en una sola ocasión. III) El ensayo clínico aleatorizado es un diseño observacional. IV) La aleatorización busca equilibrar factores de confusión entre los grupos.",
       "alternativas": [
         "Solo II y IV",
-        "Solo I, III y IV",
-        "Todas son correctas",
-        "Solo I, II y IV",
+        "Solo I y IV",
+        "Solo II y III",
+        "Solo III y IV",
         "Solo I y II"
       ],
-      "respuesta": 3,
-      "pista": "Distinga la unidad de análisis del estudio ecológico y recuerde qué convierte a un diseño en analítico.",
-      "argumento": "I es verdadera: los experimentales son ensayo clínico, ensayo de campo y ensayo comunitario [diapo 4]. II es verdadera: el transversal analítico es observacional y compara prevalencias entre grupos [diapo 4, 14]. III es falsa: el estudio ecológico tiene como unidad de análisis el grupo, no el individuo; compara países, regiones o comunas [diapo 8]. IV es verdadera: la serie de casos describe pacientes sin grupo de comparación y solo genera hipótesis [diapo 6]. Por eso corresponde solo I, II y IV. Solo I y II omite el IV verdadero; solo II y IV omite el I; solo I, III y IV incluye el III falso; todas incluye el III falso.",
-      "tipo": "suficiencia",
-      "tags": [
-        "disenos",
-        "clasificacion"
-      ],
-      "dificultad": "media",
-      "fuente": "Guía C2 §2"
-    },
-    {
-      "id": "c2-69",
-      "enunciado": "Señale cuál(es) de las siguientes afirmaciones sobre el estudio transversal es/son correcta(s).  I) Mide exposición y enfermedad en una sola ocasión.  II) Permite establecer qué ocurrió primero.  III) Estima la prevalencia y puede comparar grupos.  IV) Es la mejor opción para enfermedades raras.",
-      "alternativas": [
-        "Todas son correctas",
-        "Solo I y III",
-        "Solo I y II",
-        "Solo II y IV",
-        "Solo I, II y III"
-      ],
-      "respuesta": 1,
-      "pista": "Recuerde que el transversal es una fotografía y pregúntese qué información temporal entrega una fotografía.",
-      "argumento": "I es verdadera: el transversal mide exposición y enfermedad a la vez, en una sola medición [diapo 12]. II es falsa: al medirlas juntas no hay temporalidad y no se sabe cuál fue primero [diapo 16]. III es verdadera: su resultado es la prevalencia y, en su versión analítica, compara prevalencias entre grupos mediante la razón de prevalencias [diapo 12, 14]. IV es falsa: el transversal no sirve para enfermedades raras ni de corta duración [diapo 17]. Por eso la respuesta es solo I y III. Solo I y II incluye el II falso; solo II y IV incluye dos falsos; solo I, II y III incluye el II falso; todas incluye el II y el IV falsos.",
+      "respuesta": 0,
+      "pista": "Distinga observación de intervención y qué permite afirmar la temporalidad.",
+      "argumento": "I es falsa: el transversal mide exposición y enfermedad a la vez y no establece temporalidad [diapo 16]. II es verdadera: se mide una sola vez [diapo 12]. III es falsa: el ensayo aleatorizado es experimental, no observacional [diapo 19]. IV es verdadera: la aleatorización reparte los factores de confusión conocidos y desconocidos [diapo 21]. Por eso la respuesta es solo II y IV.",
       "tipo": "suficiencia",
       "tags": [
         "disenos",
@@ -1506,28 +1316,7 @@
       "fuente": "Guía C2 §5"
     },
     {
-      "id": "c2-70",
-      "enunciado": "Señale cuál(es) de las siguientes afirmaciones sobre los estudios experimentales es/son correcta(s).  I) Son siempre prospectivos.  II) El enmascaramiento evita que las expectativas influyan.  III) La fase IV detecta efectos adversos raros.  IV) La aleatorización reemplaza al grupo control.",
-      "alternativas": [
-        "Solo I y II",
-        "Solo II y III",
-        "Solo I, III y IV",
-        "Todas son correctas",
-        "Solo I, II y III"
-      ],
-      "respuesta": 4,
-      "pista": "Revise qué herramienta reparte la confusión y qué herramienta evita que saber el grupo cambie el resultado; no son la misma.",
-      "argumento": "I es verdadera: el experimental es siempre prospectivo, porque sigue a los grupos hacia el futuro [diapo 19]. II es verdadera: el enmascaramiento evita que saber qué grupo recibe qué cambie el resultado y se apoya en el placebo [diapo 21]. III es verdadera: la fase IV es la vigilancia del medicamento en uso y detecta efectos adversos raros, que solo aparecen en miles de usuarios [diapo 23]. IV es falsa: la aleatorización reparte la confusión, pero el ensayo sigue necesitando un grupo control o placebo con el que comparar [diapo 19]. Por eso corresponde solo I, II y III; las opciones que incluyen el IV suman un numeral falso, y las que excluyen I o II omiten verdaderos.",
-      "tipo": "suficiencia",
-      "tags": [
-        "disenos",
-        "experimental"
-      ],
-      "dificultad": "media",
-      "fuente": "Guía C2 §7"
-    },
-    {
-      "id": "c2-71",
+      "id": "c2-64",
       "enunciado": "Respecto del estudio transversal, ¿cuál de las siguientes afirmaciones es correcta?",
       "alternativas": [
         "Es el mejor diseño para enfermedades raras",
@@ -1548,16 +1337,16 @@
       "fuente": "Guía C2 §6"
     },
     {
-      "id": "c2-72",
+      "id": "c2-65",
       "enunciado": "Respecto de los estudios ecológicos, ¿cuál de las siguientes afirmaciones es correcta?",
       "alternativas": [
+        "Comparan individuos dentro de una muestra",
         "Establecen causalidad sin riesgo de falacia",
         "Requieren seguimiento de cada persona",
         "Ninguna de las anteriores es correcta",
-        "Su unidad de análisis es el grupo o población",
-        "Comparan individuos dentro de una muestra"
+        "Su unidad de análisis es el grupo o población"
       ],
-      "respuesta": 3,
+      "respuesta": 4,
       "pista": "Piense qué se compara cuando el estudio usa datos agregados de países, regiones o comunas.",
       "argumento": "En el estudio ecológico la unidad de análisis es el grupo, no el individuo: se comparan poblaciones como países, regiones o comunas usando datos agregados disponibles [diapo 8]. Por eso es falsa la afirmación de que compara individuos dentro de una muestra. También es falsa la de que establece causalidad sin falacia: su riesgo propio es la falacia ecológica y muestra correlación, no causalidad [diapo 8-9]. Es falsa la de que requiere seguimiento de cada persona: usa estadísticas ya disponibles y no sigue individuos [diapo 8]. Y es falsa la de ninguna de las anteriores, porque la primera afirmación es verdadera.",
       "tipo": "todas-ninguna",
@@ -1569,16 +1358,88 @@
       "fuente": "Guía C2 §4"
     },
     {
-      "id": "c2-73",
+      "id": "c2-66",
+      "enunciado": "En un estudio transversal se puede establecer la secuencia temporal entre exposición y enfermedad.",
+      "alternativas": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta": 1,
+      "pista": "El transversal es una fotografía, no una película.",
+      "argumento": "El transversal mide exposición y enfermedad a la vez; no hay temporalidad para saber qué ocurrió primero [diapo 16].",
+      "tipo": "verdadero-falso",
+      "tags": [
+        "disenos",
+        "transversal"
+      ],
+      "dificultad": "facil",
+      "fuente": "Guía C2 §5"
+    },
+    {
+      "id": "c2-67",
+      "enunciado": "La aleatorización busca que los grupos sean comparables en factores de confusión conocidos y desconocidos.",
+      "alternativas": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta": 0,
+      "pista": "Piense qué hace el azar con los factores de confusión.",
+      "argumento": "La aleatorización reparte por igual los factores de confusión, conocidos y desconocidos, entre los grupos [diapo 21].",
+      "tipo": "verdadero-falso",
+      "tags": [
+        "disenos",
+        "experimental"
+      ],
+      "dificultad": "media",
+      "fuente": "Guía C2 §7"
+    },
+    {
+      "id": "c2-68",
+      "enunciado": "El estudio ecológico usa al individuo como unidad de análisis.",
+      "alternativas": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta": 1,
+      "pista": "Piense en el estudio del chocolate y los Nobel.",
+      "argumento": "El estudio ecológico usa el grupo o población como unidad de análisis, no al individuo [diapo 8].",
+      "tipo": "verdadero-falso",
+      "tags": [
+        "disenos",
+        "ecologicos"
+      ],
+      "dificultad": "facil",
+      "fuente": "Guía C2 §4"
+    },
+    {
+      "id": "c2-69",
+      "enunciado": "Un ensayo clínico aleatorizado es un diseño experimental.",
+      "alternativas": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta": 0,
+      "pista": "Distinga observacional de experimental.",
+      "argumento": "El ensayo clínico aleatorizado asigna la intervención al azar y es el diseño experimental por excelencia [diapo 19].",
+      "tipo": "verdadero-falso",
+      "tags": [
+        "disenos",
+        "experimental"
+      ],
+      "dificultad": "facil",
+      "fuente": "Guía C2 §7"
+    },
+    {
+      "id": "c2-70",
       "enunciado": "El diseño de casos y controles se clasifica, dentro de las investigaciones epidemiológicas, como:",
       "alternativas": [
+        "Observacional, descriptivo y transversal",
         "Observacional, analítico y prospectivo",
         "Experimental, descriptivo y retrospectivo",
         "Observacional, analítico y retrospectivo",
-        "Experimental, analítico y prospectivo",
-        "Observacional, descriptivo y transversal"
+        "Experimental, analítico y prospectivo"
       ],
-      "respuesta": 2,
+      "respuesta": 3,
       "pista": "Pregúntese si el investigador asigna la exposición, si compara grupos y hacia dónde mira en el tiempo.",
       "argumento": "El material ubica los casos y controles entre los estudios observacionales, analíticos y retrospectivos, con selección de sujetos a partir del efecto [diapo 3]. No son experimentales, porque el investigador no asigna la exposición; no son descriptivos, porque comparan casos con controles; y no son prospectivos, porque parten de la enfermedad y miran hacia atrás buscando la exposición [diapo 12, 14]. Las otras opciones fallan en al menos uno de esos tres atributos.",
       "tipo": "directa",
@@ -1590,18 +1451,18 @@
       "fuente": "Guía C2 §1"
     },
     {
-      "id": "c2-74",
-      "enunciado": "En la tabla 2x2 de tabaquismo y enfermedad coronaria, los casos son 112 fumadores y 88 no fumadores, y los controles 176 fumadores y 224 no fumadores. ¿Cuál es el OR?",
+      "id": "c2-71",
+      "enunciado": "En una tabla 2x2, los casos son 40 expuestos y 10 no expuestos; los controles, 20 expuestos y 30 no expuestos. ¿Cuál es el OR?",
       "alternativas": [
-        "2,62",
-        "1,26",
-        "0,80",
-        "1,62",
-        "0,62"
+        "0,5",
+        "6",
+        "2",
+        "3",
+        "1,5"
       ],
-      "respuesta": 3,
+      "respuesta": 1,
       "pista": "Multiplique en cruz las casillas concordantes y divida por el producto de las discordantes.",
-      "argumento": "Con a = 112, b = 176, c = 88 y d = 224, el OR es (a x d)/(b x c) = (112 x 224)/(176 x 88) = 25.088/15.488 = 1,62 [diapo 14, 16]. Un valor 0,62 sugiere invertir el cociente; 2,62 y 1,26 corresponden a errores aritméticos en los productos cruzados; 0,80 no se obtiene de ninguna combinación correcta de las casillas. El resultado se interpreta como 1,62 veces más riesgo de enfermedad coronaria en los fumadores, con p = 0,05 [diapo 16, 21].",
+      "argumento": "Con a=40, b=20, c=10 y d=30, el OR es (a x d)/(b x c) = (40 x 30)/(20 x 10) = 1.200/200 = 6 [diapo 14, 16]. Las otras cifras surgen de invertir o mezclar las casillas.",
       "tipo": "directa",
       "tags": [
         "casos-controles",
@@ -1611,16 +1472,16 @@
       "fuente": "Guía C2 §5"
     },
     {
-      "id": "c2-75",
+      "id": "c2-72",
       "enunciado": "Un estudio de casos y controles obtiene un OR de 0,60 con p < 0,05 entre consumo de frutas y cáncer colorrectal. ¿Cómo se interpreta?",
       "alternativas": [
+        "Error de cálculo, porque el OR no baja de 1",
+        "Asociación positiva, pero de magnitud débil",
         "Asociación negativa, compatible con factor protector",
         "Asociación positiva, compatible con factor de riesgo",
-        "Ausencia de asociación entre las variables",
-        "Error de cálculo, porque el OR no baja de 1",
-        "Asociación positiva, pero de magnitud débil"
+        "Ausencia de asociación entre las variables"
       ],
-      "respuesta": 0,
+      "respuesta": 2,
       "pista": "Recuerde los tres rangos del OR en torno a la unidad y qué lado corresponde a protección.",
       "argumento": "Un OR menor que 1 indica asociación negativa respecto del daño, es decir, compatible con factor protector; el material lo expresa como asociación (-) al daño [diapo 23]. Un OR mayor que 1 indicaría asociación positiva con el daño, no un valor bajo como 0,60. La ausencia de asociación corresponde al OR igual a 1, el punto medio. El OR sí puede ser menor que 1: de hecho, ese es el rango de protección, por lo que no hay error de cálculo. La última opción se contradice: 0,60 no es una asociación positiva.",
       "tipo": "directa",
@@ -1632,16 +1493,16 @@
       "fuente": "Guía C2 §7"
     },
     {
-      "id": "c2-76",
-      "enunciado": "Además de la fuerza de la asociación del OR, ¿qué otros dos criterios de causalidad exige el material para validar el resultado?",
+      "id": "c2-73",
+      "enunciado": "Además de la fuerza de la asociación del OR, ¿qué otros dos criterios de causalidad se exigen para validar el resultado?",
       "alternativas": [
+        "Aleatorización y enmascaramiento del estudio",
         "Sensibilidad y especificidad del instrumento",
         "Validez y confiabilidad del indicador usado",
         "Incidencia y prevalencia del daño medido",
-        "Significación e intervalos de confianza",
-        "Aleatorización y enmascaramiento del estudio"
+        "Significación e intervalos de confianza"
       ],
-      "respuesta": 3,
+      "respuesta": 4,
       "pista": "Recuerde la prueba de docimasia más usada y los dos límites que delimitan la dirección de la asociación.",
       "argumento": "El material exige tres criterios: fuerza de la asociación, que es el valor intrínseco del OR; significación estadística de la distribución, con la prueba de docimasia más usada, el Ji² o X²; y cálculo de los límites de confianza, inferior y superior [diapo 21-22]. La aleatorización y el enmascaramiento son herramientas del ensayo, no criterios de validación del OR. Sensibilidad y especificidad son características de un indicador o prueba. Validez y confiabilidad también son atributos de indicadores. Incidencia y prevalencia son medidas de frecuencia, no criterios de causalidad.",
       "tipo": "directa",
@@ -1653,16 +1514,16 @@
       "fuente": "Guía C2 §7"
     },
     {
-      "id": "c2-77",
+      "id": "c2-74",
       "enunciado": "¿Por qué el diseño de casos y controles no permite calcular directamente tasas de incidencia?",
       "alternativas": [
+        "Porque falta aleatorizar a los grupos",
         "Porque falta el denominador poblacional",
         "Porque la exposición se mide después del daño",
         "Porque los casos son siempre prevalentes",
-        "Porque el OR no es un estadígrafo válido",
-        "Porque falta aleatorizar a los grupos"
+        "Porque el OR no es un estadígrafo válido"
       ],
-      "respuesta": 0,
+      "respuesta": 1,
       "pista": "Piense qué datos exige una tasa de incidencia y cuáles de ellos no se conocen cuando se selecciona por enfermedad.",
       "argumento": "Al no disponer de un denominador, en casos y controles no se pueden calcular directamente tasas de ataque ni incidencia de la enfermedad en expuestos y no expuestos; por eso no permite calcular riesgos directos y se usa el OR [diapo 39]. Que la exposición se mida después del daño es cierto y explica el carácter retrospectivo, pero no es la razón del impedimento matemático. Los casos no son siempre prevalentes: pueden ser incidentes, y mezclarlos con prevalentes altera el OR [diapo 29]. El OR sí es un estadígrafo válido y es el que se usa [diapo 16]. La aleatorización es propia del ensayo, no un requisito del cálculo de tasas.",
       "tipo": "directa",
@@ -1674,16 +1535,16 @@
       "fuente": "Guía C2 §6"
     },
     {
-      "id": "c2-78",
+      "id": "c2-75",
       "enunciado": "¿Qué consecuencia tiene aparear los controles por una variable, por ejemplo la edad?",
       "alternativas": [
-        "Se pierde la significación estadística",
         "Disminuye la validez del OR calculado",
         "Se anula el estudio de esa variable",
         "Aumenta el tamaño muestral necesario",
-        "Se duplica el sesgo de memoria"
+        "Se duplica el sesgo de memoria",
+        "Se pierde la significación estadística"
       ],
-      "respuesta": 2,
+      "respuesta": 1,
       "pista": "Si todos los controles se igualan a los casos en una característica, ¿queda alguna diferencia que medir en esa característica?",
       "argumento": "Al restringir los controles a una característica igual a la de los casos se anula la posibilidad de estudiar si esa característica es diferente en casos y controles [diapo 37]. El apareamiento no aumenta por sí mismo el tamaño muestral, que depende del diseño general; tampoco duplica el sesgo de memoria ni elimina la significación estadística. No disminuye la validez del OR: es una herramienta para acercar el diferencial de exposición, aunque se advierte que no se debe abusar de ella incluyendo más variables de las necesarias [diapo 33, 36].",
       "tipo": "directa",
@@ -1695,49 +1556,28 @@
       "fuente": "Guía C2 §9"
     },
     {
-      "id": "c2-79",
-      "enunciado": "Señale cuál(es) de las siguientes afirmaciones sobre los estudios de casos y controles es/son correcta(s).  I) Son útiles para enfermedades raras o de latencia larga.  II) Permiten calcular directamente la incidencia en expuestos.  III) El OR se calcula como (a x d) / (b x c).  IV) Son rápidos, baratos y sin problemas éticos.",
+      "id": "c2-76",
+      "enunciado": "Señale cuál(es) de las siguientes afirmaciones sobre los estudios de casos y controles es/son correcta(s). I) Son útiles para enfermedades raras o de latencia larga. II) Permiten calcular directamente la incidencia en expuestos. III) El OR se calcula con prevalencias puntuales. IV) El sesgo de recuerdo es frecuente porque la exposición se reconstruye hacia atrás.",
       "alternativas": [
         "Solo II y III",
-        "Solo I, II y III",
-        "Todas son correctas",
-        "Solo I, III y IV",
-        "Solo I y III"
+        "Solo III y IV",
+        "Solo I, II y IV",
+        "Solo I y IV",
+        "Solo I y II"
       ],
       "respuesta": 3,
-      "pista": "Separe las ventajas del diseño de su limitación para calcular riesgos directos.",
-      "argumento": "I es verdadera: entre las ventajas está ser útil para enfermedades raras o de latencia larga [diapo 40]. II es falsa: al no tener denominador, el diseño no permite calcular directamente la tasa de incidencia en expuestos ni en no expuestos [diapo 39]. III es verdadera: el OR es el producto cruzado de las casillas concordantes sobre el de las discordantes, (a x d)/(b x c) [diapo 16]. IV es verdadera: entre sus ventajas están requerir menor muestra, ser rápidos y baratos y no tener problemas de ética [diapo 40]. Por eso corresponde solo I, III y IV. Solo I y III omite el IV verdadero; solo II y III incluye el II falso; solo I, II y III incluye el II falso; todas incluye el II falso.",
-      "tipo": "suficiencia",
-      "tags": [
-        "casos-controles",
-        "ventajas"
-      ],
-      "dificultad": "media",
-      "fuente": "Guía C2 §11"
-    },
-    {
-      "id": "c2-80",
-      "enunciado": "Señale cuál(es) de las siguientes afirmaciones sobre los sesgos de los casos y controles es/son correcta(s).  I) El sesgo del observador aparece cuando el investigador conoce la hipótesis.  II) El sesgo del observado hace que los casos den más detalles de su exposición.  III) El sesgo de admisión depende de las políticas de ingreso hospitalario.  IV) El apareamiento excesivo amplía las variables que se pueden estudiar.",
-      "alternativas": [
-        "Solo I, III y IV",
-        "Todas son correctas",
-        "Solo I, II y III",
-        "Solo I y II",
-        "Solo II y III"
-      ],
-      "respuesta": 2,
-      "pista": "Distinga quién sesga la información, el que pregunta o el que responde, y recuerde qué le hace el apareamiento a una variable.",
-      "argumento": "I es verdadera: si el investigador conoce la hipótesis, puede interrogar más detalladamente a los casos y detectar falsamente mayor exposición [diapo 31]. II es verdadera: los casos tienden a dar más detalles de sus fuentes de exposición que los controles, por deseo de ayudar o por haber pensado más en los factores [diapo 32]. III es verdadera: el sesgo de admisión se debe a que algunos hospitales tienen políticas de ingreso, por ejemplo cirróticos graves [diapo 42]. IV es falsa: el apareamiento excesivo no amplía lo estudiable; al igualar una característica se anula la posibilidad de estudiarla [diapo 37]. Por eso corresponde solo I, II y III; las opciones con IV incluyen un numeral falso.",
+      "pista": "Recuerde que el diseño parte del efecto y mira hacia atrás.",
+      "argumento": "I es verdadera: es útil para enfermedades raras o de latencia larga [diapo 40]. II es falsa: al no tener denominador, no permite calcular directamente la incidencia [diapo 39]. III es falsa: el OR se calcula con la tabla 2x2, no con prevalencias puntuales [diapo 16]. IV es verdadera: el diseño retrospectivo favorece el sesgo de recuerdo [diapo 40]. Por eso la respuesta es solo I y IV.",
       "tipo": "suficiencia",
       "tags": [
         "casos-controles",
         "sesgos"
       ],
-      "dificultad": "dificil",
+      "dificultad": "media",
       "fuente": "Guía C2 §10"
     },
     {
-      "id": "c2-81",
+      "id": "c2-77",
       "enunciado": "Respecto del Odds Ratio, ¿cuál de las siguientes afirmaciones es correcta?",
       "alternativas": [
         "Un OR de 1 indica ausencia de asociación",
@@ -1758,16 +1598,16 @@
       "fuente": "Guía C2 §7"
     },
     {
-      "id": "c2-82",
+      "id": "c2-78",
       "enunciado": "Respecto de la selección de controles, ¿cuál de las siguientes afirmaciones es correcta?",
       "alternativas": [
-        "Deben tener siempre la exposición de interés",
         "Deben ser siempre pacientes hospitalizados",
         "Ninguna de las anteriores es correcta",
         "Deben venir de la población de los casos",
-        "Pueden ser enfermos de otra patología relacionada"
+        "Pueden ser enfermos de otra patología relacionada",
+        "Deben tener siempre la exposición de interés"
       ],
-      "respuesta": 3,
+      "respuesta": 2,
       "pista": "Piense qué población representa el grupo control y qué condiciones no debe tener alguien para servir como control.",
       "argumento": "Los controles deben ser lo más representativos posible de la población de referencia; cuando se han tomado todos los casos de una comunidad, se recomienda una muestra representativa de la población donde se originaron los casos [diapo 30-31]. No pueden ser enfermos de otra patología relacionada, porque no basta con ser no enfermo del daño: un diabético, obeso o hipertenso con glicemia normal no sirve como control [diapo 38]. No deben tener siempre la exposición: se supone que son los no expuestos y lo que interesa es el diferencial de exposición [diapo 30]. No se eligen después de conocer la exposición, porque la selección no debe depender de ella. Por eso ninguna de las anteriores es falsa: la primera es correcta.",
       "tipo": "todas-ninguna",
@@ -1779,16 +1619,70 @@
       "fuente": "Guía C2 §3"
     },
     {
-      "id": "c2-83",
-      "enunciado": "Un estudio identifica a los sujetos según la presencia o ausencia de una exposición, verifica que estén libres de la enfermedad y los sigue en el tiempo. ¿Qué diseño es?",
+      "id": "c2-79",
+      "enunciado": "En casos y controles se puede calcular directamente la incidencia en expuestos.",
       "alternativas": [
-        "Estudio ecológico",
-        "Cohorte prospectiva",
-        "Casos y controles",
-        "Estudio transversal",
-        "Ensayo comunitario"
+        "Verdadero",
+        "Falso"
       ],
       "respuesta": 1,
+      "pista": "Piense si el diseño tiene denominador poblacional.",
+      "argumento": "Al no tener denominador, el diseño de casos y controles no permite calcular directamente la incidencia en expuestos ni en no expuestos [diapo 39].",
+      "tipo": "verdadero-falso",
+      "tags": [
+        "casos-controles",
+        "incidencia"
+      ],
+      "dificultad": "media",
+      "fuente": "Guía C2 §6"
+    },
+    {
+      "id": "c2-80",
+      "enunciado": "Un OR menor que 1 sugiere un factor protector.",
+      "alternativas": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta": 0,
+      "pista": "Ubique el valor de no asociación del OR.",
+      "argumento": "Un OR menor que 1 indica asociación negativa respecto del daño, compatible con factor protector [diapo 23].",
+      "tipo": "verdadero-falso",
+      "tags": [
+        "casos-controles",
+        "odds-ratio"
+      ],
+      "dificultad": "facil",
+      "fuente": "Guía C2 §7"
+    },
+    {
+      "id": "c2-81",
+      "enunciado": "El apareamiento por una variable permite estudiar el efecto de esa variable.",
+      "alternativas": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta": 1,
+      "pista": "Piense qué pasa cuando casos y controles se igualan en esa variable.",
+      "argumento": "Al igualar esa característica entre casos y controles se anula la posibilidad de estudiar su efecto [diapo 37].",
+      "tipo": "verdadero-falso",
+      "tags": [
+        "casos-controles",
+        "apareamiento"
+      ],
+      "dificultad": "media",
+      "fuente": "Guía C2 §9"
+    },
+    {
+      "id": "c2-82",
+      "enunciado": "Un estudio identifica a los sujetos según la presencia o ausencia de una exposición, verifica que estén libres de la enfermedad y los sigue en el tiempo. ¿Qué diseño es?",
+      "alternativas": [
+        "Estudio transversal",
+        "Ensayo comunitario",
+        "Estudio ecológico",
+        "Cohorte prospectiva",
+        "Casos y controles"
+      ],
+      "respuesta": 3,
       "pista": "Fíjese en el punto de partida: aquí se parte de la exposición y se espera la aparición del efecto.",
       "argumento": "El diseño de cohorte parte de la causa o exposición en busca del efecto, identifica a los individuos por presencia o ausencia de exposición, exige que estén libres de la enfermedad al inicio y los sigue en el tiempo [diapo 5, 16]. El caso-control parte del efecto y mira hacia atrás; el transversal mide una sola vez, sin seguimiento; el ensayo comunitario asigna la intervención, mientras aquí solo se observa; el ecológico compara grupos con datos agregados y no sigue individuos [diapo 8, 12]. Por eso corresponde a una cohorte.",
       "tipo": "directa",
@@ -1800,37 +1694,37 @@
       "fuente": "Guía C2 §3"
     },
     {
-      "id": "c2-84",
-      "enunciado": "En una cohorte con expuestos y no expuestos seguidos en el tiempo, ¿cómo se calcula el riesgo relativo?",
+      "id": "c2-83",
+      "enunciado": "En una cohorte, ¿qué compara el riesgo relativo?",
       "alternativas": [
-        "Incidencia en no expuestos sobre expuestos",
-        "Casos expuestos sobre el total de expuestos",
-        "Odds de expuestos sobre odds de no expuestos",
-        "Prevalencia en casos sobre la de controles",
-        "Incidencia en expuestos sobre no expuestos"
+        "La mortalidad general con la natalidad",
+        "El número de casos nuevos con el total de la población",
+        "La incidencia en expuestos con la incidencia en no expuestos",
+        "La prevalencia en casos con la de controles",
+        "La odds de exposición en casos con la de controles"
       ],
-      "respuesta": 4,
-      "pista": "El numerador y el denominador son dos incidencias: una por grupo de exposición.",
-      "argumento": "En la tabla 2x2 de la cohorte, la incidencia en expuestos es a/(a+b) y la incidencia en no expuestos es c/(c+d); el riesgo relativo es el cociente entre ambas, es decir, incidencia en expuestos dividida por incidencia en no expuestos [diapo 21]. La opción invertida calcularía el recíproco y cambiaría la interpretación. Casos expuestos sobre el total de expuestos es solo la incidencia del grupo expuesto, no un cociente entre grupos. El odds de expuestos sobre odds de no expuestos corresponde al OR del caso-control, no al RR. La prevalencia en casos sobre la de controles es una razón de prevalencias del transversal [diapo 14].",
+      "respuesta": 2,
+      "pista": "Piense en dos grupos que parten sin la enfermedad y se siguen en el tiempo.",
+      "argumento": "El riesgo relativo compara la incidencia en expuestos con la incidencia en no expuestos [diapo 21]. La prevalencia en casos versus controles corresponde a una razón de prevalencias; la odds de exposición en casos versus controles corresponde al OR; las otras opciones no son comparaciones de incidencia.",
       "tipo": "directa",
       "tags": [
         "cohortes",
         "riesgo-relativo"
       ],
-      "dificultad": "facil",
+      "dificultad": "media",
       "fuente": "Guía C2 §6"
     },
     {
-      "id": "c2-85",
+      "id": "c2-84",
       "enunciado": "Una cohorte obtiene un RR de 0,70 con IC 95% de 0,5 a 0,9 para una exposición. ¿Cómo se interpreta?",
       "alternativas": [
+        "Error en el cálculo del riesgo relativo",
+        "Asociación con factor protector",
         "Asociación con un factor de riesgo",
         "Asociación estadísticamente nula",
-        "Ausencia de asociación entre las variables",
-        "Error en el cálculo del riesgo relativo",
-        "Asociación con factor protector"
+        "Ausencia de asociación entre las variables"
       ],
-      "respuesta": 4,
+      "respuesta": 1,
       "pista": "Mire de qué lado de la unidad está el RR y si el intervalo de confianza incluye o no el valor 1.",
       "argumento": "Un RR menor que 1 denota asociación a un factor de protección [diapo 22]. Además, el IC 95% de 0,5 a 0,9 no incluye el 1, por lo que la asociación es estadísticamente significativa, como en el ejemplo del material, donde el IC 1,1 a 5,6 tampoco incluye el 1 [diapo 23]. Un RR mayor que 1 indicaría factor de riesgo, no 0,70. La asociación nula corresponde a un RR de 1, y la ausencia de asociación también. El valor es coherente con la fórmula y el intervalo, así que no hay error de cálculo.",
       "tipo": "directa",
@@ -1842,8 +1736,8 @@
       "fuente": "Guía C2 §7"
     },
     {
-      "id": "c2-86",
-      "enunciado": "Según el material, el sesgo de confusión en un estudio de cohorte se ubica:",
+      "id": "c2-85",
+      "enunciado": "El sesgo de confusión en un estudio de cohorte se ubica:",
       "alternativas": [
         "En la fase de reclutamiento de sujetos",
         "Al momento de seleccionar los casos",
@@ -1863,16 +1757,16 @@
       "fuente": "Guía C2 §8"
     },
     {
-      "id": "c2-87",
-      "enunciado": "En el ejemplo de salud ocupacional del material, ¿cuál de los siguientes pares de exposición y enfermedad se usa como ejemplo de cohorte?",
+      "id": "c2-86",
+      "enunciado": "En el ejemplo de salud ocupacional, ¿cuál de los siguientes pares de exposición y enfermedad se usa como ejemplo de cohorte?",
       "alternativas": [
+        "Trabajadores del ruido y silicosis",
+        "Trabajadores del lino y silicosis",
         "Trabajadores del carbón y sordera",
         "Trabajadores del lino y linosis",
-        "Trabajadores del carbón y asbestosis",
-        "Trabajadores del ruido y silicosis",
-        "Trabajadores del lino y silicosis"
+        "Trabajadores del carbón y asbestosis"
       ],
-      "respuesta": 1,
+      "respuesta": 3,
       "pista": "Recuerde que el carbón se asocia a silicosis y el ruido a sordera; el lino tiene su propia enfermedad.",
       "argumento": "El material usa la salud ocupacional como campo típico de la cohorte y enumera: trabajadores del carbón con riesgo de silicosis, trabajadores expuestos a ruido con riesgo de sordera, trabajadores de lino con riesgo de linosis y exposición a radiación [diapo 20]. Por eso el par correcto es lino y linosis. Carbón con asbestosis, ruido con silicosis, lino con silicosis y carbón con sordera cruzan exposición y enfermedad de manera equivocada; la asbestosis no aparece en el listado del material.",
       "tipo": "directa",
@@ -1884,7 +1778,7 @@
       "fuente": "Guía C2 §9"
     },
     {
-      "id": "c2-88",
+      "id": "c2-87",
       "enunciado": "¿A qué pregunta responde el diseño de cohorte y cuál es su dirección temporal?",
       "alternativas": [
         "¿Qué pasará?; hacia el futuro",
@@ -1905,37 +1799,37 @@
       "fuente": "Guía C2 §3"
     },
     {
-      "id": "c2-89",
-      "enunciado": "Señale cuál(es) de las siguientes afirmaciones sobre el diseño de cohorte es/son correcta(s).  I) Parte de la exposición y busca el efecto.  II) Exige que los sujetos estén libres de la enfermedad al inicio.  III) Permite calcular la incidencia en expuestos y no expuestos.  IV) El investigador asigna la exposición.",
+      "id": "c2-88",
+      "enunciado": "Señale cuál(es) de las siguientes afirmaciones sobre el diseño de cohorte es/son correcta(s). I) El investigador asigna la exposición. II) Los sujetos deben estar libres de la enfermedad al inicio. III) Permite calcular la incidencia en expuestos y no expuestos. IV) El riesgo relativo se calcula con prevalencias puntuales.",
       "alternativas": [
+        "Solo I y III",
+        "Solo III y IV",
+        "Solo II y IV",
         "Solo I y II",
-        "Solo II y III",
-        "Solo I, III y IV",
-        "Todas son correctas",
-        "Solo I, II y III"
+        "Solo II y III"
       ],
       "respuesta": 4,
-      "pista": "Distinga observar de intervenir: la cohorte sigue a los grupos, pero no decide quién se expone.",
-      "argumento": "I es verdadera: la cohorte parte de la causa o exposición en busca del efecto [diapo 5, 16]. II es verdadera: no se incluyen sujetos con el efecto al inicio del estudio [diapo 13]. III es verdadera: con la tabla 2x2 se calcula la incidencia en expuestos, a/(a+b), y en no expuestos, c/(c+d) [diapo 21]. IV es falsa: el investigador no asigna la exposición; la cohorte es observacional y, si asignara, sería un experimental [diapo 2]. Por eso corresponde solo I, II y III. Las opciones que incluyen el IV suman un numeral falso, y las que excluyen I o III omiten verdaderos.",
+      "pista": "Distinga exposición observada de exposición asignada y qué denominador usa el RR.",
+      "argumento": "I es falsa: la cohorte es observacional; el investigador no asigna la exposición [diapo 2]. II es verdadera: no se incluyen sujetos con la enfermedad al inicio [diapo 13]. III es verdadera: la tabla 2x2 permite calcular la incidencia en expuestos y no expuestos [diapo 21]. IV es falsa: el RR usa incidencias, no prevalencias puntuales [diapo 21]. Por eso la respuesta es solo II y III.",
       "tipo": "suficiencia",
       "tags": [
         "cohortes",
-        "definicion"
+        "riesgo-relativo"
       ],
       "dificultad": "media",
       "fuente": "Guía C2 §6"
     },
     {
-      "id": "c2-90",
+      "id": "c2-89",
       "enunciado": "Respecto del riesgo relativo en un estudio de cohorte, ¿cuál de las siguientes afirmaciones es correcta?",
       "alternativas": [
-        "Un RR mayor que 1 indica factor de riesgo",
-        "Un RR igual a 1 indica asociación fuerte",
         "Un RR menor que 1 indica factor de riesgo",
         "El RR se calcula con prevalencias puntuales",
-        "Todas las anteriores son correctas"
+        "Todas las anteriores son correctas",
+        "Un RR mayor que 1 indica factor de riesgo",
+        "Un RR igual a 1 indica asociación fuerte"
       ],
-      "respuesta": 0,
+      "respuesta": 3,
       "pista": "Ubique el valor de no asociación y recuerde qué incidencias entran en el cociente del RR.",
       "argumento": "Los valores de RR mayores que 1 denotan asociación a un mayor riesgo de enfermedad [diapo 22]. El RR igual a 1 indica no asociación, no una asociación fuerte [diapo 22]. Un RR menor que 1 denota factor de protección, no factor de riesgo [diapo 22]. El RR se calcula como cociente de incidencias en expuestos y no expuestos, no con prevalencias puntuales [diapo 21]. Por eso todas las anteriores son correctas es falsa: solo la primera afirmación es verdadera.",
       "tipo": "todas-ninguna",
@@ -1945,6 +1839,231 @@
       ],
       "dificultad": "facil",
       "fuente": "Guía C2 §7"
+    },
+    {
+      "id": "c2-90",
+      "enunciado": "En una cohorte, los participantes deben estar libres de la enfermedad al inicio.",
+      "alternativas": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta": 0,
+      "pista": "Piense en el punto de partida del seguimiento.",
+      "argumento": "No se incluyen sujetos con el efecto al inicio; se sigue a expuestos y no expuestos para ver quién desarrolla la enfermedad [diapo 13].",
+      "tipo": "verdadero-falso",
+      "tags": [
+        "cohortes",
+        "definicion"
+      ],
+      "dificultad": "facil",
+      "fuente": "Guía C2 §3"
+    },
+    {
+      "id": "c2-91",
+      "enunciado": "El riesgo relativo se calcula con prevalencias puntuales.",
+      "alternativas": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta": 1,
+      "pista": "El RR compara incidencias, no prevalencias.",
+      "argumento": "El riesgo relativo se calcula con la incidencia en expuestos y la incidencia en no expuestos [diapo 21].",
+      "tipo": "verdadero-falso",
+      "tags": [
+        "cohortes",
+        "riesgo-relativo"
+      ],
+      "dificultad": "media",
+      "fuente": "Guía C2 §6"
+    },
+    {
+      "id": "c2-92",
+      "enunciado": "Al elaborar el DSS de una comuna, ¿qué fuente aporta la notificación de enfermedades transmisibles y de brotes?",
+      "alternativas": [
+        "La vigilancia epidemiológica y sus registros",
+        "El índice de dependencia demográfica",
+        "El Registro Social de Hogares municipal",
+        "El Censo de población y vivienda del INE",
+        "La Encuesta Nacional de Salud aplicada"
+      ],
+      "respuesta": 0,
+      "pista": "Busca la fuente cuyo insumo principal es la notificación obligatoria, no la que describe la población ni la que mide factores de riesgo.",
+      "argumento": "Entre las fuentes del DSS, la vigilancia epidemiológica aporta la notificación obligatoria de enfermedades transmisibles y de brotes [diapo 6]. El Censo del INE aporta estructura demográfica y determinantes sociales. La ENS aporta factores de riesgo de la población adulta. El Registro Social de Hogares aporta condición socioeconómica. El índice de dependencia es un indicador demográfico construido a partir de la estructura de la población, no una fuente de notificación.",
+      "tipo": "directa",
+      "tags": [
+        "integrador",
+        "fuentes",
+        "dss"
+      ],
+      "dificultad": "media",
+      "fuente": "Guía C2 §3"
+    },
+    {
+      "id": "c2-93",
+      "enunciado": "El canal endémico de una enfermedad muestra que los casos del año actual están sobre el cuartil 3. ¿Qué lectura corresponde?",
+      "alternativas": [
+        "Zona de éxito: menos casos de lo habitual",
+        "Zona endémica: no hay casos en el período",
+        "Zona de alarma: aumento que exige vigilancia",
+        "Zona de seguridad: comportamiento esperado",
+        "Zona de epidemia: más casos de lo esperado"
+      ],
+      "respuesta": 4,
+      "pista": "Ordena las cuatro zonas por cuartiles: bajo el cuartil 1, hasta la mediana, hasta el cuartil 3 y sobre el cuartil 3.",
+      "argumento": "El canal endémico compara los casos del año actual con la distribución histórica por semana epidemiológica y define cuatro zonas por cuartiles [diapo 50]. Sobre el cuartil 3 se ubica la zona de epidemia, donde hay más casos de lo esperado y se configura un brote o epidemia. Entre el cuartil 1 y la mediana está la zona de seguridad. Entre la mediana y el cuartil 3 está la alarma, que exige vigilancia pero aún no es exceso. Bajo el cuartil 1 está la zona de éxito. La decisión se toma por la zona, no por el número absoluto de casos.",
+      "tipo": "directa",
+      "tags": [
+        "integrador",
+        "canal-endemico",
+        "brotes"
+      ],
+      "dificultad": "dificil",
+      "fuente": "Guía C2 §14"
+    },
+    {
+      "id": "c2-94",
+      "enunciado": "¿Qué diferencia de fondo separa la vigilancia de las ECNT de la de las enfermedades transmisibles?",
+      "alternativas": [
+        "El tipo de profesional que realiza la notificación",
+        "El uso de encuestas frente a registros clínicos",
+        "La escala temporal: años frente a horas",
+        "La obligatoriedad legal de notificar los casos",
+        "La existencia de una norma técnica específica"
+      ],
+      "respuesta": 2,
+      "pista": "Piensa en cuánto tarda en cambiar lo que se vigila: el contagio es inmediato, la exposición poblacional no.",
+      "argumento": "La diferencia de fondo es la escala temporal: en una enfermedad transmisible la acción se mide en horas porque el contagio es inmediato, y en una crónica se mide en años porque lo que cambia es la exposición poblacional [diapo 44-45]. El profesional que notifica es el médico en ambos casos. La obligatoriedad legal no distingue las dos lógicas, porque las ECNT se vigilan con leyes y programas como la Ley 21.258 y el GES. Ambas usan registros y encuestas. La norma técnica existe en los dos ámbitos.",
+      "tipo": "directa",
+      "tags": [
+        "integrador",
+        "ecnt",
+        "escala-temporal"
+      ],
+      "dificultad": "media",
+      "fuente": "Guía C2 §13"
+    },
+    {
+      "id": "c2-95",
+      "enunciado": "El diagnóstico participativo del DSS y la participación comunitaria de la promoción comparten el supuesto de que:",
+      "alternativas": [
+        "Los datos estadísticos son insuficientes y deben descartarse",
+        "La autoridad sanitaria decide sin consultar a los vecinos",
+        "La comunidad conoce su territorio y sus prioridades",
+        "Las encuestas nacionales reemplazan el trabajo local",
+        "Los equipos técnicos bastan para priorizar los problemas"
+      ],
+      "respuesta": 2,
+      "pista": "Ambos enfoques suman la voz de la comunidad a la técnica, sin eliminar ninguna de las dos.",
+      "argumento": "El diagnóstico participativo complementa los datos estadísticos con la percepción y el saber de la comunidad sobre sus problemas, prioridades y recursos locales, bajo la idea de que nadie conoce mejor el territorio que quienes lo habitan [diapo 14]. La participación comunitaria de la promoción persigue el mismo supuesto: que la comunidad controle los factores que determinan su salud [diapo 16]. No se trata de descartar los datos estadísticos, sino de complementarlos. La autoridad que decide sin consultar contradice ambos enfoques. Las encuestas nacionales no reemplazan el trabajo local, y los equipos técnicos solos no bastan.",
+      "tipo": "directa",
+      "tags": [
+        "integrador",
+        "participacion",
+        "dss"
+      ],
+      "dificultad": "media",
+      "fuente": "Guía C2 §7"
+    },
+    {
+      "id": "c2-96",
+      "enunciado": "Doce estudiantes de una escuela presentan vómitos y diarrea seis horas después del almuerzo escolar. Según el DS N°7/2019, ¿cómo se notifica?",
+      "alternativas": [
+        "Semanalmente, si la escuela es centinela",
+        "De inmediato, como brote de cualquier etiología",
+        "Solo si el ISP identifica el agente causal",
+        "Dentro de 24 horas, desde la confirmación",
+        "No se notifica, porque no es una ENO"
+      ],
+      "respuesta": 1,
+      "pista": "Un brote no necesita esperar el agente: revisa en qué categoría del reglamento entran los brotes de cualquier causa.",
+      "argumento": "Los brotes de cualquier etiología transmisible, incluidos los de enfermedad transmitida por alimentos, son otros eventos de notificación inmediata [diapo 30]. El caso descrito es un brote de ETA con doce personas afectadas, y las medidas de control no esperan al final de la investigación [diapo 47]. La categoría de 24 horas se reserva para los 22 eventos que se notifican desde la confirmación. La vía centinela es semanal y solo para los cuatro eventos definidos. Exigir la identificación del agente retrasa una notificación que se activa ante la sospecha. Un brote es un evento de notificación obligatoria aunque no corresponda a una ENO individual.",
+      "tipo": "directa",
+      "tags": [
+        "integrador",
+        "brote",
+        "eta"
+      ],
+      "dificultad": "facil",
+      "fuente": "Guía C2 §8"
+    },
+    {
+      "id": "c2-97",
+      "enunciado": "Señale cuál(es) de las siguientes afirmaciones que cruzan las clases es/son correcta(s). I) El DSS aporta prioridades que la promoción interviene y la vigilancia monitorea. II) La vigilancia y el DSS son sistemas independientes que no comparten datos. III) La participación comunitaria aparece en la promoción, en el diagnóstico participativo y en la retroalimentación de la vigilancia. IV) Los diseños de estudio no se relacionan con las preguntas de un DSS.",
+      "alternativas": [
+        "Solo I y III",
+        "Solo I y II",
+        "Solo II y IV",
+        "Solo III y IV",
+        "Solo I, II y III"
+      ],
+      "respuesta": 0,
+      "pista": "Piense en el DSS como bisagra entre las clases.",
+      "argumento": "I es verdadera: el DSS prioriza, la promoción interviene y la vigilancia monitorea [diapo 6-9, 21]. II es falsa: la vigilancia alimenta el DSS con datos de morbilidad y brotes; son funciones complementarias [diapo 6]. III es verdadera: la participación es estrategia de promoción, método del diagnóstico participativo y retroalimentación de la vigilancia [diapo 14-16, 21, 48]. IV es falsa: el diseño se elige según la pregunta que plantea el DSS [diapo 1-65]. Por eso la respuesta es solo I y III.",
+      "tipo": "suficiencia",
+      "tags": [
+        "integrador",
+        "participacion"
+      ],
+      "dificultad": "dificil",
+      "fuente": "Guía C2 §2"
+    },
+    {
+      "id": "c2-98",
+      "enunciado": "Respecto del abordaje de las enfermedades crónicas no transmisibles, ¿cuál de las siguientes afirmaciones es correcta?",
+      "alternativas": [
+        "Ninguna de las anteriores",
+        "Se vigilan con encuestas y estadísticas vitales",
+        "Se vigilan con notificación inmediata en EPIVIGILA",
+        "Su vigilancia mide casos individuales en horas",
+        "Se abordan solo con acciones del sector salud"
+      ],
+      "respuesta": 1,
+      "pista": "Piensa en las fuentes de la vigilancia de ECNT y en la escala temporal: no se parece a la de una enfermedad transmisible.",
+      "argumento": "Las ECNT se vigilan con encuestas poblacionales como la ENS y la ENCAVI, con estadísticas vitales del DEIS, con registros de cáncer y egresos, y con programas como el PSCV [diapo 43]. La notificación inmediata en EPIVIGILA corresponde a las enfermedades transmisibles, no a las crónicas. La vigilancia de ECNT mide factores de riesgo, prevalencia y mortalidad en series de años, no casos individuales en horas [diapo 44-45]. El abordaje requiere políticas, programas y regulación intersectorial, como el etiquetado, y no solo acciones del sector salud. Por eso la primera afirmación es la única verdadera.",
+      "tipo": "todas-ninguna",
+      "tags": [
+        "integrador",
+        "ecnt",
+        "encuestas"
+      ],
+      "dificultad": "dificil",
+      "fuente": "Guía C2 §13"
+    },
+    {
+      "id": "c2-99",
+      "enunciado": "Un dato que no se analiza ni se usa no es vigilancia.",
+      "alternativas": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta": 0,
+      "pista": "Recuerde la frase que define la vigilancia.",
+      "argumento": "La vigilancia es información para la acción; sin análisis ni uso queda solo en registro [diapo 5, 7].",
+      "tipo": "verdadero-falso",
+      "tags": [
+        "integrador",
+        "vigilancia"
+      ],
+      "dificultad": "facil",
+      "fuente": "Guía C2 §2"
+    },
+    {
+      "id": "c2-100",
+      "enunciado": "El DSS y la vigilancia son sistemas independientes que no comparten datos.",
+      "alternativas": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta": 1,
+      "pista": "Piense si la vigilancia alimenta el diagnóstico comunal.",
+      "argumento": "La vigilancia alimenta el DSS con datos de morbilidad y brotes; son funciones complementarias [diapo 6-9].",
+      "tipo": "verdadero-falso",
+      "tags": [
+        "integrador",
+        "dss"
+      ],
+      "dificultad": "media",
+      "fuente": "Guía C2 §2"
     }
   ]
 }
